@@ -365,9 +365,9 @@ Madu	Мед
 Batu	Камень
 Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	Память была {0}, теперь {1}. Вкладки, воспроизводящие звук или заполняющиеся, остались в покое.
 Hemat	Экономный
-Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	Вкладки переходят в режим сна через 5 минут, объем памяти ограничен 1 ГБ.
+Tab ditinggal 1 menit langsung tidur, memori dibatasi 1 GB.	Вкладки переходят в режим сна через 1 минуту, объем памяти ограничен 1 ГБ.
 Seimbang	Сбалансированный
-Tab ditinggal 30 menit tidur, memori tidak dibatasi.	Вкладки спят через 30 минут, память не ограничена.
+Tab ditinggal 5 menit tidur, memori tidak dibatasi.	Вкладки спят через 5 минут, память не ограничена.
 Kencang	На полную
 Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	Вкладки никогда не спят, страницы рисует видеокарта. Для мощных компьютеров и игр.
 Cara menggambar halaman berubah setelah Flow dibuka ulang.	Способ отрисовки страниц меняется после перезапуска Flow.
@@ -889,7 +889,7 @@ Tab paling berat	Вкладки, использующие больше всег�
 Memori tiap tab, dari yang terbesar.	Память на вкладку, сначала по величине.
 Atur sendiri	Ручные настройки
 Tidurkan tab	Усыпляйте вкладки
-Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	Вкладки, которые вы давно не открывали, перестают использовать процессор. Вкладки, воспроизводящие звук, не спят.
+Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	Вкладки, оставленные на некоторое время в покое, перестают использовать процессор. Вкладки, которые воспроизводят звук, загружают или могут отправлять уведомления, продолжают работать.
 Setelah 1 jam	Через 1 час
 Batas memori	Ограничение памяти
 Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	При превышении вкладки, которые вы не просматривали дольше всего, выгружаются и загружаются снова при открытии. Закрепленные вкладки, вкладки, воспроизводящие звук, или заполняемые вкладки безопасны.
@@ -1274,7 +1274,15 @@ Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	Кноп�
 Atur tombol toolbar	Настройка кнопок панели инструментов
 Buka ulang Flow	Перезапустить Flow
 Tutup jendela ini	Закрыть это окно
-Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Щелчок правой кнопкой мыши по кнопке на панели инструментов теперь открывает меню, а не сразу его скрывает.
-Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	В режиме чтения в Википедии теперь отображается сама статья, а не список языков.
-Daftar pemblokir iklan memakai memori lebih sedikit.	Списки блокировки рекламы используют меньше памяти.
-Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	Новые вкладки легче: во время простоя они используют гораздо меньше процессорного времени.
+Tidurkan saat diminimalkan	Усыплять при сворачивании
+Tab yang terakhir kamu lihat ikut tidur selama jendelanya diminimalkan.	Вкладка, которую вы просматривали в последний раз, также находится в спящем режиме, пока ее окно свернуто.
+Tutup tab di sebelah kiri	Закрыть вкладки слева
+Tempel dan buka	Вставить и открыть
+Papan klip kosong.	Буфер обмена пуст.
+Potong	Вырезать
+Tempel	Вставить
+Pilih semua	Выбрать все
+Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	Вкладки, которые вы оставляете, теперь переходят в режим сна через 5 минут вместо 30. Когда окно свернуто, вкладка, которую вы просматривали в последний раз, тоже переходит в режим сна.
+Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Значки сайта создаются с самого сайта и остаются на вашем компьютере, а не через Google. В закладках отображается первая буква, пока вы снова не откроете сайт.
+Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	Щелкните правой кнопкой мыши адресную строку для «Вставить и перейти» или нажмите Ctrl+Shift+V.
+Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Введите одно слово и нажмите Ctrl+Enter: токопедия станет www.tokopedia.com. Щелкните вкладку правой кнопкой мыши, чтобы закрыть каждую вкладку слева от нее.

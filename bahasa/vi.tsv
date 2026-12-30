@@ -365,9 +365,9 @@ Madu	Em yêu
 Batu	Cục đá
 Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	Bộ nhớ là {0}, bây giờ là {1}. Các tab đang phát âm thanh hoặc đang được điền đều được giữ nguyên.
 Hemat	Tiết kiệm
-Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	Các tab sẽ chuyển sang chế độ ngủ sau 5 phút, bộ nhớ bị giới hạn ở mức 1 GB.
+Tab ditinggal 1 menit langsung tidur, memori dibatasi 1 GB.	Các tab sẽ chuyển sang chế độ ngủ sau 1 phút, bộ nhớ bị giới hạn ở mức 1 GB.
 Seimbang	Cân bằng
-Tab ditinggal 30 menit tidur, memori tidak dibatasi.	Tab ngủ sau 30 phút, bộ nhớ không bị giới hạn.
+Tab ditinggal 5 menit tidur, memori tidak dibatasi.	Tab ngủ sau 5 phút, bộ nhớ không bị giới hạn.
 Kencang	Hết tốc lực
 Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	Các tab không bao giờ ngủ, các trang được vẽ bởi card đồ họa. Dành cho máy tính và game mạnh.
 Cara menggambar halaman berubah setelah Flow dibuka ulang.	Cách vẽ các trang sẽ thay đổi sau khi Flow khởi động lại.
@@ -889,7 +889,7 @@ Tab paling berat	Các tab sử dụng nhiều bộ nhớ nhất
 Memori tiap tab, dari yang terbesar.	Bộ nhớ trên mỗi tab, lớn nhất trước tiên.
 Atur sendiri	Cài đặt thủ công
 Tidurkan tab	Đặt các tab vào chế độ ngủ
-Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	Các tab bạn chưa mở trong một thời gian sẽ ngừng sử dụng bộ xử lý. Các tab phát âm thanh luôn hoạt động.
+Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	Các tab còn lại một lúc sẽ ngừng sử dụng bộ xử lý. Các tab phát âm thanh, tải lên hoặc có thể gửi thông báo vẫn tiếp tục chạy.
 Setelah 1 jam	Sau 1 giờ
 Batas memori	Giới hạn bộ nhớ
 Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	Khi vượt quá mức này, các tab bạn không xem lâu nhất sẽ được dỡ bỏ và tải lại khi mở. Các tab được ghim, các tab phát âm thanh hoặc các tab đang được điền đều an toàn.
@@ -1274,7 +1274,15 @@ Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	Nút ẩn
 Atur tombol toolbar	Tùy chỉnh các nút trên thanh công cụ
 Buka ulang Flow	Khởi động lại Flow
 Tutup jendela ini	Đóng cửa sổ này
-Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Nhấp chuột phải vào nút thanh công cụ bây giờ sẽ mở menu thay vì ẩn nó ngay lập tức.
-Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	Chế độ đọc trên Wikipedia hiện hiển thị chính bài viết chứ không hiển thị danh sách ngôn ngữ.
-Daftar pemblokir iklan memakai memori lebih sedikit.	Danh sách chặn quảng cáo sử dụng ít bộ nhớ hơn.
-Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	Các tab mới nhẹ hơn: chúng sử dụng ít thời gian xử lý hơn khi không hoạt động.
+Tidurkan saat diminimalkan	Cho ngủ khi thu nhỏ
+Tab yang terakhir kamu lihat ikut tidur selama jendelanya diminimalkan.	Tab bạn xem lần cuối cũng ở chế độ ngủ trong khi cửa sổ của nó được thu nhỏ.
+Tutup tab di sebelah kiri	Đóng các tab bên trái
+Tempel dan buka	Dán và mở
+Papan klip kosong.	Bảng tạm trống.
+Potong	Cắt
+Tempel	Dán
+Pilih semua	Chọn tất cả
+Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	Các tab bạn rời khỏi bây giờ sẽ chuyển sang chế độ ngủ sau 5 phút thay vì 30 phút. Khi cửa sổ được thu nhỏ, tab bạn xem lần cuối cũng sẽ chuyển sang chế độ ngủ.
+Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Các biểu tượng trang web đến từ chính trang web đó và nằm trên máy tính của bạn chứ không còn thông qua Google nữa. Dấu trang hiển thị chữ cái đầu tiên cho đến khi bạn mở lại trang web.
+Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	Nhấp chuột phải vào thanh địa chỉ để Dán và đi hoặc nhấn Ctrl+Shift+V ở đó.
+Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Nhập một từ và nhấn Ctrl+Enter: tokopedia trở thành www.tokopedia.com. Nhấp chuột phải vào một tab để đóng mọi tab ở bên trái của nó.

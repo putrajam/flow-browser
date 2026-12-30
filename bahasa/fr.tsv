@@ -365,9 +365,9 @@ Madu	Chéri
 Batu	Pierre
 Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	La mémoire était {0}, maintenant {1}. Les onglets diffusant du son ou en cours de remplissage étaient laissés seuls.
 Hemat	Économe
-Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	Les onglets se mettent en veille après 5 minutes, la mémoire est limitée à 1 Go.
+Tab ditinggal 1 menit langsung tidur, memori dibatasi 1 GB.	Les onglets se mettent en veille après 1 minute, la mémoire est limitée à 1 Go.
 Seimbang	Équilibré
-Tab ditinggal 30 menit tidur, memori tidak dibatasi.	Les onglets se mettent en veille après 30 minutes, la mémoire n'est pas plafonnée.
+Tab ditinggal 5 menit tidur, memori tidak dibatasi.	Les onglets se mettent en veille après 5 minutes, la mémoire n'est pas plafonnée.
 Kencang	Pleine vitesse
 Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	Les onglets ne dorment jamais, les pages sont dessinées par la carte graphique. Pour ordinateurs et jeux puissants.
 Cara menggambar halaman berubah setelah Flow dibuka ulang.	La façon dont les pages sont dessinées change après le redémarrage de Flow.
@@ -889,7 +889,7 @@ Tab paling berat	Onglets utilisant le plus de mémoire
 Memori tiap tab, dari yang terbesar.	Mémoire par onglet, la plus grande en premier.
 Atur sendiri	Paramètres manuels
 Tidurkan tab	Mettre les onglets en veille
-Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	Les onglets que vous n'avez pas ouverts depuis un certain temps cessent d'utiliser le processeur. Les onglets jouant du son restent éveillés.
+Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	Les onglets laissés seuls pendant un certain temps cessent d'utiliser le processeur. Les onglets qui diffusent du son, téléchargent ou peuvent envoyer des notifications continuent de fonctionner.
 Setelah 1 jam	Après 1 heure
 Batas memori	Limite de mémoire
 Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	En cas de dépassement, les onglets que vous n'avez pas consultés le plus longtemps sont déchargés et se chargent à nouveau à l'ouverture. Les onglets épinglés, les onglets diffusant du son ou les onglets remplis sont en sécurité.
@@ -1274,7 +1274,15 @@ Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	Bouton ca
 Atur tombol toolbar	Personnaliser les boutons de la barre d'outils
 Buka ulang Flow	Redémarrer Flow
 Tutup jendela ini	Fermez cette fenêtre
-Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Un clic droit sur un bouton de la barre d'outils ouvre désormais un menu au lieu de le masquer immédiatement.
-Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	Le mode lecture sur Wikipédia affiche désormais l'article lui-même, et non la liste des langues.
-Daftar pemblokir iklan memakai memori lebih sedikit.	Les listes de blocage de publicités utilisent moins de mémoire.
-Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	Les nouveaux onglets sont plus légers : ils utilisent beaucoup moins de temps processeur lorsqu'ils sont inactifs.
+Tidurkan saat diminimalkan	Mettre en veille si réduite
+Tab yang terakhir kamu lihat ikut tidur selama jendelanya diminimalkan.	L'onglet que vous avez consulté pour la dernière fois se met également en veille tandis que sa fenêtre est réduite.
+Tutup tab di sebelah kiri	Fermer les onglets à gauche
+Tempel dan buka	Coller et ouvrir
+Papan klip kosong.	Le presse-papiers est vide.
+Potong	Couper
+Tempel	Coller
+Pilih semua	Tout sélectionner
+Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	Les onglets que vous quittez se mettent désormais en veille après 5 minutes au lieu de 30. Lorsque la fenêtre est réduite, l'onglet que vous avez consulté pour la dernière fois se met également en veille.
+Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Les icônes du site proviennent du site lui-même et restent sur votre ordinateur, et non plus via Google. Les signets affichent leur première lettre jusqu'à ce que vous ouvriez à nouveau le site.
+Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	Cliquez avec le bouton droit sur la barre d'adresse pour Coller et c'est parti, ou appuyez ici sur Ctrl+Shift+V.
+Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Tapez un mot et appuyez sur Ctrl+Entrée : tokopedia devient www.tokopedia.com. Cliquez avec le bouton droit sur un onglet pour fermer chaque onglet à sa gauche.

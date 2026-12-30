@@ -217,7 +217,7 @@ footer a:not(.brand) { text-underline-offset: 4px; }
         <div class="putaran">
             <div class="baling" data-baling aria-hidden="true"></div>
             <div class="laju" role="group" aria-label="Kecepatan kipas"><button type="button" data-laju="1" aria-pressed="false">Hemat</button><button type="button" data-laju="3" aria-pressed="true">Seimbang</button><button type="button" data-laju="8" aria-pressed="false">Kencang</button></div>
-            <p id="arti" aria-live="polite">Tab yang ditinggal 30 menit tidur sendiri.</p>
+            <p id="arti" aria-live="polite">Tab yang ditinggal 5 menit tidur sendiri.</p>
         </div>
     </div></div>
     <div class="panggung"><div class="tegel" data-tegel="hero"></div><img class="shot" src="assets/foto/beranda.webp" width="1600" height="1000" alt="Beranda Flow Browser: jam, kotak pencarian, dan pola dari logo Kincir" fetchpriority="high"></div>
@@ -359,7 +359,7 @@ footer a:not(.brand) { text-underline-offset: 4px; }
     const baling = document.querySelector('[data-baling]'), lajus = [...document.querySelectorAll('[data-laju]')];
     baling.innerHTML = LOGO_MARK;
     // Sama dengan FAN_SPEEDS di aplikasi.
-    const ARTI = { 1: 'Tab yang ditinggal 5 menit tidur, memori dibatasi 1 GB.', 3: 'Tab yang ditinggal 30 menit tidur sendiri.', 8: 'Tab tidak pernah tidur. Untuk komputer kuat dan game.' };
+    const ARTI = { 1: 'Tab yang ditinggal 1 menit tidur, memori dibatasi 1 GB.', 3: 'Tab yang ditinggal 5 menit tidur sendiri.', 8: 'Tab tidak pernah tidur. Untuk komputer kuat dan game.' };
     let sudut = 0;
     lajus.forEach((button) => button.addEventListener('click', () => {
         const laju = Number(button.dataset.laju);

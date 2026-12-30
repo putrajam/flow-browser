@@ -365,9 +365,9 @@ Madu	Mas
 Batu	Watu
 Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	Memori sadurungé {0}, saiki {1}. Tab sing ora bisu utawa saiki diisi ditinggalake.
 Hemat	Irit
-Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	Ninggalake tab kanggo 5 menit lan turu, memori diwatesi nganti 1 GB.
+Tab ditinggal 1 menit langsung tidur, memori dibatasi 1 GB.	Tab kiwa 1 menit langsung turu, memori diwatesi nganti 1 GB.
 Seimbang	Imbang
-Tab ditinggal 30 menit tidur, memori tidak dibatasi.	Tab kiwa kanggo 30 menit turu, memori ora winates.
+Tab ditinggal 5 menit tidur, memori tidak dibatasi.	Tab kiwa kanggo 5 menit turu, memori ora winates.
 Kencang	Banter
 Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	Tab ora tau turu, kaca digambar ing kertu grafis. Kanggo komputer lan game kuat.
 Cara menggambar halaman berubah setelah Flow dibuka ulang.	Cara kaca digambar diganti sawise mbukak maneh Flow.
@@ -889,7 +889,7 @@ Tab paling berat	Tab nggunakake memori paling
 Memori tiap tab, dari yang terbesar.	Memori kanggo saben tab, saka paling gedhe.
 Atur sendiri	Setelan manual
 Tidurkan tab	Sijine tab kanggo turu
-Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	Tab sing wis suwe ora dibukak mandheg nggunakake prosesor. Tab swara ora dilebokake turu.
+Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	Tab sing wis suwe ora dibukak mandheg nggunakake prosesor. Sing ngomong, ngunggah, utawa bisa menehi kabar bakal terus.
 Setelah 1 jam	Sawise 1 jam
 Batas memori	Watesan memori
 Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	Yen ora kejawab, tab sing wis suwe ora dideleng bakal dirilis lan dimuat maneh nalika dibukak. Tab sing disematake, ora bisu, utawa ngisi daya aman.
@@ -1274,7 +1274,15 @@ Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	Tombol di
 Atur tombol toolbar	Setel tombol toolbar
 Buka ulang Flow	Mbukak maneh Flow
 Tutup jendela ini	Nutup jendhela iki
-Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Ngeklik tengen tombol ing toolbar saiki mbukak pilihan, tinimbang langsung ndhelikake.
-Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	Mode maca langsung nampilake artikel ing Wikipedia, dudu dhaptar basa.
-Daftar pemblokir iklan memakai memori lebih sedikit.	Dhaptar pamblokir iklan nggunakake memori sing kurang.
-Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	Tab anyar luwih entheng: nalika nganggur, prosesor ora bisa digunakake.
+Tidurkan saat diminimalkan	Turokake nalika diminimalake
+Tab yang terakhir kamu lihat ikut tidur selama jendelanya diminimalkan.	Tab pungkasan sing dideleng sampeyan bakal turu anggere jendhela diminimalisir.
+Tutup tab di sebelah kiri	Nutup tab ing sisih kiwa
+Tempel dan buka	Tempel lan bukak
+Papan klip kosong.	Papan klip kosong.
+Potong	Potong
+Tempel	Tempel
+Pilih semua	Pilih kabeh
+Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	Tab sing ditinggalake 5 menit saiki turu, biyen 30 menit. Nalika jendhela diminimalisir, tab sing pungkasan katon bakal turu.
+Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Lambang situs dijupuk saka situs dhewe lan disimpen ing komputer, ora liwat Google. Tetenger nampilake huruf pisanan nganti situs dibukak maneh.
+Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	Klik-tengen ing kothak alamat kanggo Tempel lan mbukak, utawa pencet Ctrl+Shift+V ing kana.
+Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Ketik siji tembung banjur Ctrl+Enter: tokopedia dadi www.tokopedia.com. Klik-tengen tab kanggo nutup kabeh tab ing sisih kiwa.

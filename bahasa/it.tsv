@@ -365,9 +365,9 @@ Madu	Miele
 Batu	Calcolo
 Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	La memoria era {0}, ora {1}. Le schede che riproducono suoni o vengono compilate sono state lasciate intatte.
 Hemat	Risparmio
-Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	Le schede vanno in stop dopo 5 minuti di distanza, la memoria è limitata a 1 GB.
+Tab ditinggal 1 menit langsung tidur, memori dibatasi 1 GB.	Le schede vengono disattivate dopo 1 minuto di distanza, la memoria è limitata a 1 GB.
 Seimbang	Bilanciato
-Tab ditinggal 30 menit tidur, memori tidak dibatasi.	Le schede dormono dopo 30 minuti di distanza, la memoria non è limitata.
+Tab ditinggal 5 menit tidur, memori tidak dibatasi.	Le schede si spengono dopo 5 minuti di distanza, la memoria non è limitata.
 Kencang	Massima velocità
 Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	Le schede non dormono mai, le pagine vengono disegnate dalla scheda grafica. Per computer e giochi potenti.
 Cara menggambar halaman berubah setelah Flow dibuka ulang.	Il modo in cui vengono disegnate le pagine cambia dopo il riavvio di Flow.
@@ -889,7 +889,7 @@ Tab paling berat	Schede che utilizzano più memoria
 Memori tiap tab, dari yang terbesar.	Memoria per scheda, prima la più grande.
 Atur sendiri	Impostazioni manuali
 Tidurkan tab	Metti le schede in stato di stop
-Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	Le schede che non vengono aperte da un po' smettono di utilizzare il processore. Le schede che riproducono l'audio rimangono attive.
+Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	Le schede lasciate da sole per un po' smettono di utilizzare il processore. Le schede che riproducono suoni, caricano o possono inviare notifiche continuano a funzionare.
 Setelah 1 jam	Dopo 1 ora
 Batas memori	Limite di memoria
 Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	Una volta superato, le schede che non hai guardato per più tempo verranno scaricate e caricate nuovamente all'apertura. Le schede bloccate, le schede che riproducono suoni o le schede in fase di compilazione sono sicure.
@@ -1274,7 +1274,15 @@ Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	Pulsante 
 Atur tombol toolbar	Personalizza i pulsanti della barra degli strumenti
 Buka ulang Flow	Riavviare Flow
 Tutup jendela ini	Chiudi questa finestra
-Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Facendo clic con il pulsante destro del mouse su un pulsante della barra degli strumenti ora si apre un menu invece di nasconderlo immediatamente.
-Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	La modalità di lettura su Wikipedia ora mostra l'articolo stesso, non l'elenco delle lingue.
-Daftar pemblokir iklan memakai memori lebih sedikit.	Gli elenchi di blocco degli annunci utilizzano meno memoria.
-Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	Le nuove schede sono più leggere: utilizzano molto meno tempo del processore quando sono inattive.
+Tidurkan saat diminimalkan	Sospendi se ridotta a icona
+Tab yang terakhir kamu lihat ikut tidur selama jendelanya diminimalkan.	Anche la scheda che hai guardato per ultima va in stop mentre la sua finestra è ridotta a icona.
+Tutup tab di sebelah kiri	Chiudi le schede a sinistra
+Tempel dan buka	Incolla e apri
+Papan klip kosong.	Gli appunti sono vuoti.
+Potong	Taglia
+Tempel	Incolla
+Pilih semua	Seleziona tutto
+Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	Le schede che lasci ora vanno in stop dopo 5 minuti anziché 30. Quando la finestra è ridotta a icona, anche l'ultima scheda che hai guardato va in stop.
+Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Le icone del sito provengono dal sito stesso e rimangono sul tuo computer, non più tramite Google. I segnalibri mostrano la loro prima lettera finché non riapri il sito.
+Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	Fai clic con il pulsante destro del mouse sulla barra degli indirizzi per Incolla e vai oppure premi Ctrl+Shift+V lì.
+Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Digita una parola e premi Ctrl+Invio: tokopedia diventa www.tokopedia.com. Fare clic con il pulsante destro del mouse su una scheda per chiudere tutte le schede alla sua sinistra.

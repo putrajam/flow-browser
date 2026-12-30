@@ -365,9 +365,9 @@ Madu	Mel
 Batu	Pedra
 Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	A memória era {0}, agora {1}. As guias que reproduziam som ou eram preenchidas eram deixadas de lado.
 Hemat	Econômico
-Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	As guias são suspensas após 5 minutos, a memória é limitada a 1 GB.
+Tab ditinggal 1 menit langsung tidur, memori dibatasi 1 GB.	As guias são suspensas após 1 minuto, a memória é limitada a 1 GB.
 Seimbang	Equilibrado
-Tab ditinggal 30 menit tidur, memori tidak dibatasi.	As guias são suspensas após 30 minutos, a memória não é limitada.
+Tab ditinggal 5 menit tidur, memori tidak dibatasi.	As guias são suspensas após 5 minutos, a memória não é limitada.
 Kencang	Velocidade máxima
 Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	As guias nunca dormem, as páginas são desenhadas pela placa gráfica. Para computadores e jogos potentes.
 Cara menggambar halaman berubah setelah Flow dibuka ulang.	A maneira como as páginas são desenhadas muda após a reinicialização do Flow.
@@ -889,7 +889,7 @@ Tab paling berat	Guias usando mais memória
 Memori tiap tab, dari yang terbesar.	Memória por guia, a maior primeiro.
 Atur sendiri	Configurações manuais
 Tidurkan tab	Coloque as guias para dormir
-Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	As guias que você não abre há algum tempo param de usar o processador. As guias que reproduzem som permanecem ativadas.
+Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	As guias deixadas sozinhas por um tempo param de usar o processador. As guias que reproduzem som, fazem upload ou podem enviar notificações continuam em execução.
 Setelah 1 jam	Depois de 1 hora
 Batas memori	Limite de memória
 Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	Quando excedido, as guias que você não visualiza há mais tempo são descarregadas e carregadas novamente quando abertas. Guias fixadas, guias reproduzindo som ou guias preenchidas são seguras.
@@ -1274,7 +1274,15 @@ Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	Botão oc
 Atur tombol toolbar	Personalize os botões da barra de ferramentas
 Buka ulang Flow	Reiniciar Flow
 Tutup jendela ini	Fechar esta janela
-Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Clicar com o botão direito em um botão da barra de ferramentas agora abre um menu em vez de ocultá-lo imediatamente.
-Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	O modo de leitura na Wikipedia agora mostra o artigo em si, não a lista de idiomas.
-Daftar pemblokir iklan memakai memori lebih sedikit.	As listas de bloqueio de anúncios usam menos memória.
-Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	As novas abas são mais leves: elas usam muito menos tempo do processador enquanto estão ociosas.
+Tidurkan saat diminimalkan	Suspender ao minimizar
+Tab yang terakhir kamu lihat ikut tidur selama jendelanya diminimalkan.	A guia que você viu pela última vez também dorme enquanto sua janela está minimizada.
+Tutup tab di sebelah kiri	Fechar guias à esquerda
+Tempel dan buka	Colar e abrir
+Papan klip kosong.	A área de transferência está vazia.
+Potong	Recortar
+Tempel	Colar
+Pilih semua	Selecionar tudo
+Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	As guias que você deixa agora dormem após 5 minutos em vez de 30. Quando a janela é minimizada, a guia que você visualizou pela última vez também dorme.
+Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Os ícones do site vêm do próprio site e permanecem no seu computador, não mais através do Google. Os favoritos mostram a primeira letra até você abrir o site novamente.
+Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	Clique com o botão direito na barra de endereço para Colar e pronto ou pressione Ctrl+Shift+V lá.
+Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Digite uma palavra e pressione Ctrl+Enter: tokopedia se torna www.tokopedia.com. Clique com o botão direito em uma guia para fechar todas as guias à sua esquerda.

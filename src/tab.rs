@@ -230,6 +230,8 @@ pub struct Tab {
     pub shown: bool,
     /// Jendela pemilik tab. Berubah saat tab dilepas atau dipindah, tanpa memuat ulang halamannya.
     pub home: Rc<Cell<u32>>,
+    /// Kapan halaman ini terakhir mengirim data ke server. Yang sedang mengunggah tidak ditidurkan.
+    pub sent: Rc<Cell<u64>>,
     scripts: Rc<RefCell<Vec<String>>>,
     listening: bool,
 }
@@ -276,6 +278,7 @@ pub fn create(ctx: &Rc<Ctx>, window: &Window, win: u32, id: &str, url: &str, pri
     let (page_ctx, page_tab, page_home, dir) = (ctx.clone(), id.to_string(), home.clone(), ctx.dir.clone());
     let quiet = Rc::new(Cell::new(0u64));
     let page_quiet = quiet.clone();
+    let sent = Rc::new(Cell::new(0u64));
     let mut builder = WebViewBuilder::new();
     if let Some(active) = side {
         builder = builder.with_initialization_script(side_script(active));
@@ -294,6 +297,9 @@ pub fn create(ctx: &Rc<Ctx>, window: &Window, win: u32, id: &str, url: &str, pri
             if request.uri().path() == "/latar" && own {
                 return crate::background(&dir);
             }
+            if let Some(host) = request.uri().path().strip_prefix("/ikon/").filter(|_| own) {
+                return crate::ikon::serve(&dir, host, !private && request.uri().query() == Some("ambil"));
+            }
             crate::serve(request.uri().path(), false)
         })
         .with_initialization_script_for_main_only(include_str!("page.js"), true)
@@ -301,11 +307,11 @@ pub fn create(ctx: &Rc<Ctx>, window: &Window, win: u32, id: &str, url: &str, pri
         .build_as_child(window)
         .map_err(|e| e.to_string())?;
     let core = view.webview();
-    unsafe { attach(ctx, &env, &view, &core, &home, &quiet, id) }.map_err(|e| e.to_string())?;
+    unsafe { attach(ctx, &env, &view, &core, &home, &quiet, &sent, private, id) }.map_err(|e| e.to_string())?;
     if dark {
         force_dark(&core, true);
     }
-    let mut tab = Tab { private, view, core, last_dialog: 0, shown: false, home, scripts: Rc::default(), listening: false };
+    let mut tab = Tab { private, view, core, last_dialog: 0, shown: false, home, sent, scripts: Rc::default(), listening: false };
     tab.set_scripts(ctx, id, scripts);
     // Alamat kosong: tab ini diisi mesin web sendiri, sebagai jendela yang dibuka sebuah halaman.
     if !url.is_empty() {
@@ -355,6 +361,19 @@ impl Tab {
     }
 }
 
+/// Isi aliran, paling banyak 256 KB.
+unsafe fn read_stream(stream: &windows::Win32::System::Com::IStream) -> Vec<u8> {
+    let (mut all, mut part) = (Vec::new(), [0u8; 8192]);
+    while all.len() < 256 * 1024 {
+        let mut got = 0u32;
+        if stream.Read(part.as_mut_ptr().cast(), part.len() as u32, Some(&mut got)).is_err() || got == 0 {
+            break;
+        }
+        all.extend_from_slice(&part[..got as usize]);
+    }
+    all
+}
+
 pub fn playing(core: &ICoreWebView2) -> bool {
     let mut on = windows::core::BOOL::default();
     core.cast::<ICoreWebView2_8>().is_ok_and(|c| unsafe { c.IsDocumentPlayingAudio(&mut on) }.is_ok()) && on.as_bool()
@@ -369,7 +388,8 @@ pub fn force_dark(core: &ICoreWebView2, on: bool) {
     let _ = devtools(core, "Emulation.setAutoDarkModeOverride", if on { json!({"enabled": true}) } else { json!({}) });
 }
 
-unsafe fn attach(ctx: &Rc<Ctx>, env: &ICoreWebView2Environment, view: &WebView, core: &ICoreWebView2, home: &Rc<Cell<u32>>, quiet: &Rc<Cell<u64>>, id: &str) -> windows::core::Result<()> {
+#[allow(clippy::too_many_arguments)]
+unsafe fn attach(ctx: &Rc<Ctx>, env: &ICoreWebView2Environment, view: &WebView, core: &ICoreWebView2, home: &Rc<Cell<u32>>, quiet: &Rc<Cell<u64>>, sent: &Rc<Cell<u64>>, private: bool, id: &str) -> windows::core::Result<()> {
     let settings = core.Settings()?;
     settings.SetIsStatusBarEnabled(false)?;
     settings.SetAreDefaultScriptDialogsEnabled(false)?;
@@ -609,13 +629,24 @@ unsafe fn attach(ctx: &Rc<Ctx>, env: &ICoreWebView2Environment, view: &WebView, 
     }
 
     if let Ok(core15) = core.cast::<ICoreWebView2_15>() {
-        let send = emit.clone();
+        let (send, dir) = (Rc::new(emit.clone()), ctx.dir.clone());
         core15.add_FaviconChanged(&FaviconChangedEventHandler::create(Box::new(move |core, _| {
             if let Some(core) = core.and_then(|c| c.cast::<ICoreWebView2_15>().ok()) {
-                let url = text_of!(core.FaviconUri);
-                if !url.is_empty() {
-                    send("page-favicon-updated", json!({"favicons": [url]}));
+                if text_of!(core.FaviconUri).is_empty() {
+                    return Ok(());
                 }
+                // Gambarnya diambil dari mesin yang sudah memuatnya, jadi tidak ada permintaan kedua.
+                let (send, dir, site) = (send.clone(), dir.clone(), host(&text_of!(core.Source)));
+                core.GetFavicon(COREWEBVIEW2_FAVICON_IMAGE_FORMAT_PNG, &GetFaviconCompletedHandler::create(Box::new(move |_, stream| {
+                    let data = stream.map(|stream| read_stream(&stream)).unwrap_or_default();
+                    if data.starts_with(b"\x89PNG") {
+                        if !private {
+                            crate::ikon::save(&dir, &site, &data);
+                        }
+                        send("page-favicon-updated", json!({"favicons": [format!("data:image/png;base64,{}", crate::ikon::base64(&data))]}));
+                    }
+                    Ok(())
+                })))?;
             }
             Ok(())
         })), &mut token)?;
@@ -625,7 +656,7 @@ unsafe fn attach(ctx: &Rc<Ctx>, env: &ICoreWebView2Environment, view: &WebView, 
     if let Ok(core22) = core.cast::<ICoreWebView2_22>() {
         core22.AddWebResourceRequestedFilterWithRequestSourceKinds(&HSTRING::from(SIDE), COREWEBVIEW2_WEB_RESOURCE_CONTEXT_ALL, COREWEBVIEW2_WEB_RESOURCE_REQUEST_SOURCE_KINDS_SERVICE_WORKER)?;
     }
-    let (shared, maker) = (ctx.clone(), env.clone());
+    let (shared, maker, sent) = (ctx.clone(), env.clone(), sent.clone());
     core.add_WebResourceRequested(&WebResourceRequestedEventHandler::create(Box::new(move |core, args| {
         let (Some(core), Some(args)) = (core, args) else { return Ok(()) };
         let kind: COREWEBVIEW2_WEB_RESOURCE_CONTEXT = value_of!(args.ResourceContext);
@@ -643,6 +674,9 @@ unsafe fn attach(ctx: &Rc<Ctx>, env: &ICoreWebView2Environment, view: &WebView, 
                 args.SetResponse(&maker.CreateWebResourceResponse(None, 403, &HSTRING::from("Ditahan"), &HSTRING::new())?)?;
             }
             return Ok(());
+        }
+        if matches!(kind, COREWEBVIEW2_WEB_RESOURCE_CONTEXT_XML_HTTP_REQUEST | COREWEBVIEW2_WEB_RESOURCE_CONTEXT_FETCH) && matches!(text_of!(request.Method).as_str(), "POST" | "PUT" | "PATCH") {
+            sent.set(crate::util::now_ms());
         }
         let page = text_of!(core.Source);
         if shared.adblock.borrow().blocks(&uri, &page, request_kind(kind)) {

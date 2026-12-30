@@ -594,6 +594,7 @@ function handleContextMenuCommand(payload = {}) {
         case 'tab-return': detachTab(payload.id, 'utama'); return;
         case 'tab-close': closeTab(payload.id); return;
         case 'tab-close-others': closeOtherTabs(payload.id); return;
+        case 'tab-close-left': closeTabsToLeft(payload.id); return;
         case 'tab-close-right': closeTabsToRight(payload.id); return;
 
         case 'open-url': openUrl(payload.url, { active: payload.active !== false, private: Boolean(payload.private) }); return;
@@ -635,7 +636,7 @@ function toolbarEntries(id) {
 }
 
 document.addEventListener('DOMContentLoaded', () => ['toolbar', 'tab-list-btn'].forEach((id) => $(id).addEventListener('contextmenu', (event) => {
-    // Kotak alamat memakai menu salin dan tempel bawaan.
+    // Kotak alamat punya menu salin dan tempel sendiri (script.js).
     if (event.target.closest('.url-box, .toolbar-menu-panel')) return;
     event.preventDefault();
     closeToolbarMenu();

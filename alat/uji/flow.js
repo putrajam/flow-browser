@@ -33,7 +33,7 @@ const S = 'http://127.0.0.1:9897/';
         ok('bagian ' + nama, r.n === 1 && !r.tanpaIkon && r.lebar <= 0, r); A.shot('setelan-' + i);
     }
     await A.ui("void openSettingsAt('performa')"); await A.sleep(500); await A.ui("document.querySelector('.settings-page section:not([hidden]) [data-value=hemat]').click()"); await A.sleep(500);
-    ok('kipas Hemat', await A.ui("App.settings.sleepMinutes===5&&App.settings.memoryLimit===1024&&fanSpeed()==='hemat'"));
+    ok('kipas Hemat', await A.ui("App.settings.sleepMinutes===1&&App.settings.memoryLimit===1024&&fanSpeed()==='hemat'"));
     ok('grafis terbaca', /WebGL 2 menyala/.test(await A.ui('graphicsText()')), await A.ui('graphicsText()'));
     await A.ui("(()=>{const i=document.querySelector('.settings-page nav input');i.value='iklan';i.dispatchEvent(new Event('input'))})()"); await A.sleep(200);
     ok('cari di semua bagian', await A.ui("[...document.querySelectorAll('.settings-page .settings-row')].filter(r=>r.offsetParent).length>=2")); A.shot('setelan-cari');

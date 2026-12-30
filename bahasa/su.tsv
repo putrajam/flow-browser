@@ -365,9 +365,9 @@ Madu	Madu
 Batu	Batu
 Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	Mémori saméméhna {0}, ayeuna {1}. Tab anu teu dihurungkeun atanapi ayeuna dieusi ditinggalkeun.
 Hemat	Irit
-Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	Ninggalkeun tab pikeun 5 menit sareng bobo, mémori dugi ka 1 GB.
+Tab ditinggal 1 menit langsung tidur, memori dibatasi 1 GB.	Tab ditinggalkeun pikeun 1 menit langsung bobo, mémori dugi ka 1 GB.
 Seimbang	Saimbang
-Tab ditinggal 30 menit tidur, memori tidak dibatasi.	Tab ditinggalkeun pikeun 30 menit sare, memori teu diwatesan.
+Tab ditinggal 5 menit tidur, memori tidak dibatasi.	Tab ditinggalkeun pikeun 5 menit sare, memori teu diwatesan.
 Kencang	Tarik
 Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	Tab teu pernah bobo, kaca digambar dina kartu grafik. Pikeun komputer kuat sarta kaulinan.
 Cara menggambar halaman berubah setelah Flow dibuka ulang.	Cara ngagambar kaca robah sanggeus muka deui Flow.
@@ -889,7 +889,7 @@ Tab paling berat	Tab ngagunakeun paling memori
 Memori tiap tab, dari yang terbesar.	Mémori pikeun tiap tab, ti pangbadagna.
 Atur sendiri	Setélan manual
 Tidurkan tab	Pasang tab pikeun bobo
-Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	Tab nu geus lila teu dibuka eureun maké prosésor. Tab sora teu ditunda.
+Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	Tab nu geus lila teu dibuka eureun maké prosésor. Anu nyarita, anu unggah, atawa bisa nyadiakeun warta baris nuluykeun.
 Setelah 1 jam	Sanggeus 1 jam
 Batas memori	Wates memori
 Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	Upami lasut, tab anu teu acan ditingali salami waktos dileupaskeun sareng dimuat deui nalika dibuka. Tab anu disematkeun, teu dipareuman, atanapi ngecas aman.
@@ -1274,7 +1274,15 @@ Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	Tombol di
 Atur tombol toolbar	Setel tombol tulbar
 Buka ulang Flow	Buka deui Flow
 Tutup jendela ini	Tutup jandela ieu
-Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Ngaklik katuhu tombol dina tulbar ayeuna muka pilihan, tinimbang langsung nyumputkeunana.
-Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	Modeu maca langsung mintonkeun artikel dina Wikipedia, sanes daptar basa.
-Daftar pemblokir iklan memakai memori lebih sedikit.	Daptar pameungpeuk ad ngagunakeun memori kirang.
-Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	The Tab anyar torek: lamun keur dianggurkeun, processor jalan teuing kirang.
+Tidurkan saat diminimalkan	Sarekeun nalika diminimalkeun
+Tab yang terakhir kamu lihat ikut tidur selama jendelanya diminimalkan.	Tab anu terakhir anjeun tingali bakal bobo salami jandelana diminimalkeun.
+Tutup tab di sebelah kiri	Tutup tab di kénca
+Tempel dan buka	Tempel jeung buka
+Papan klip kosong.	Papan klip kosong.
+Potong	Potong
+Tempel	Tempel
+Pilih semua	Pilih sadayana
+Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	Tab anu ditinggalkeun dina 5 menit ayeuna bobo, baheulana 30 menit. Nalika jandela diminimalkeun, tab anu terakhir anjeun tingali bakal bobo.
+Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Ikon situs dicandak tina situs sorangan sareng disimpen dina komputer anjeun, henteu deui ngalangkungan Google. Tetengger mintonkeun hurup kahiji nepi ka loka dibuka deui.
+Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	Klik-katuhu kotak alamat pikeun Témpél sareng buka, atanapi pencét Ctrl+Shift+V di dinya.
+Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Ketik hiji kecap teras Ctrl+Enter: tokopedia janten www.tokopedia.com. Klik-katuhu hiji tab pikeun nutup sadaya tab di kénca.

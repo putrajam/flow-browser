@@ -365,9 +365,9 @@ Madu	Miel
 Batu	Piedra
 Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	La memoria era {0}, ahora {1}. Las pestañas que reproducían sonido o se completaban se dejaron en paz.
 Hemat	Ahorro
-Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	Las pestañas duermen después de 5 minutos de ausencia, la memoria tiene un límite de 1 GB.
+Tab ditinggal 1 menit langsung tidur, memori dibatasi 1 GB.	Las pestañas duermen después de 1 minuto de ausencia, la memoria tiene un límite de 1 GB.
 Seimbang	Equilibrado
-Tab ditinggal 30 menit tidur, memori tidak dibatasi.	Las pestañas duermen después de 30 minutos, la memoria no está limitada.
+Tab ditinggal 5 menit tidur, memori tidak dibatasi.	Las pestañas duermen después de 5 minutos de ausencia, la memoria no está limitada.
 Kencang	A tope
 Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	Las pestañas nunca duermen, las páginas las dibuja la tarjeta gráfica. Para ordenadores y juegos potentes.
 Cara menggambar halaman berubah setelah Flow dibuka ulang.	La forma en que se dibujan las páginas cambia después de que se reinicia Flow.
@@ -889,7 +889,7 @@ Tab paling berat	Pestañas que utilizan más memoria
 Memori tiap tab, dari yang terbesar.	Memoria por pestaña, la más grande primero.
 Atur sendiri	Configuraciones manuales
 Tidurkan tab	Pon pestañas para dormir
-Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	Las pestañas que no has abierto durante un tiempo dejan de usar el procesador. Las pestañas que reproducen sonido permanecen activas.
+Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	Las pestañas que se dejan solas por un tiempo dejan de usar el procesador. Las pestañas que reproducen sonido, cargan o pueden enviar notificaciones siguen ejecutándose.
 Setelah 1 jam	Después de 1 hora
 Batas memori	Límite de memoria
 Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	Cuando se excede, las pestañas que no has mirado por más tiempo se descargan y se cargan nuevamente cuando se abren. Las pestañas fijadas, las pestañas que reproducen sonido o las pestañas que se están completando son seguras.
@@ -1274,7 +1274,15 @@ Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	Botón oc
 Atur tombol toolbar	Personalizar los botones de la barra de herramientas
 Buka ulang Flow	Reiniciar Flow
 Tutup jendela ini	Cerrar esta ventana
-Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Al hacer clic derecho en un botón de la barra de herramientas ahora se abre un menú en lugar de ocultarlo de inmediato.
-Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	El modo de lectura en Wikipedia ahora muestra el artículo en sí, no la lista de idiomas.
-Daftar pemblokir iklan memakai memori lebih sedikit.	Las listas de bloqueo de anuncios utilizan menos memoria.
-Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	Las nuevas pestañas son más ligeras: utilizan mucho menos tiempo del procesador mientras están inactivas.
+Tidurkan saat diminimalkan	Suspender al minimizar
+Tab yang terakhir kamu lihat ikut tidur selama jendelanya diminimalkan.	La pestaña que viste por última vez también duerme mientras su ventana está minimizada.
+Tutup tab di sebelah kiri	Cerrar pestañas a la izquierda
+Tempel dan buka	Pegar y abrir
+Papan klip kosong.	El portapapeles está vacío.
+Potong	Cortar
+Tempel	Pegar
+Pilih semua	Seleccionar todo
+Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	Las pestañas que dejas ahora duermen después de 5 minutos en lugar de 30. Cuando se minimiza la ventana, la pestaña que miraste por última vez también duerme.
+Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Los íconos del sitio provienen del sitio mismo y permanecen en su computadora, ya no a través de Google. Los marcadores muestran su primera letra hasta que abres el sitio nuevamente.
+Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	Haga clic derecho en la barra de direcciones para Pegar y listo, o presione Ctrl+Shift+V allí.
+Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Escriba una palabra y presione Ctrl+Entrar: tokopedia se convierte en www.tokopedia.com. Haga clic derecho en una pestaña para cerrar todas las pestañas a su izquierda.

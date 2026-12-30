@@ -16,7 +16,7 @@ body:
     attributes:
       label: Flow version / Versi Flow
       description: Menu, About / Menu, Tentang
-      placeholder: 3.9.1
+      placeholder: 3.10.0
     validations:
       required: true
   - type: dropdown

@@ -365,9 +365,9 @@ Madu	शहद
 Batu	पत्थर
 Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	मेमोरी {0} थी, अब {1} है। ध्वनि बजाने वाले या भरे जाने वाले टैब अकेले छोड़ दिए गए थे।
 Hemat	बचत
-Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	टैब 5 मिनट की दूरी के बाद सो जाते हैं, मेमोरी 1 जीबी पर सीमित है।
+Tab ditinggal 1 menit langsung tidur, memori dibatasi 1 GB.	टैब 1 मिनट की दूरी के बाद सो जाते हैं, मेमोरी 1 जीबी पर सीमित है।
 Seimbang	संतुलित
-Tab ditinggal 30 menit tidur, memori tidak dibatasi.	टैब 30 मिनट की दूरी के बाद सो जाते हैं, मेमोरी सीमित नहीं होती है।
+Tab ditinggal 5 menit tidur, memori tidak dibatasi.	टैब्स 5 मिनट की दूरी के बाद सो जाते हैं, मेमोरी कैप नहीं होती है।
 Kencang	पूरी रफ़्तार
 Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	टैब कभी नहीं सोते, पन्ने ग्राफ़िक्स कार्ड द्वारा खींचे जाते हैं। मजबूत कंप्यूटर और गेम के लिए.
 Cara menggambar halaman berubah setelah Flow dibuka ulang.	Flow पुनरारंभ होने के बाद पृष्ठों को बनाने का तरीका बदल जाता है।
@@ -889,7 +889,7 @@ Tab paling berat	सबसे अधिक मेमोरी का उपय�
 Memori tiap tab, dari yang terbesar.	प्रति टैब मेमोरी, सबसे पहले।
 Atur sendiri	मैन्युअल सेटिंग्स
 Tidurkan tab	सोने के लिए टैब लगाएं
-Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	जो टैब आपने कुछ समय से नहीं खोले हैं वे प्रोसेसर का उपयोग बंद कर दें। ध्वनि बजाने वाले टैब जागते रहें।
+Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	थोड़ी देर के लिए अकेले छोड़े गए टैब प्रोसेसर का उपयोग करना बंद कर देते हैं। ध्वनि बजाने, अपलोड करने या सूचनाएं भेजने वाले टैब चलते रहते हैं।
 Setelah 1 jam	एक घण्टे बाद
 Batas memori	स्मृति सीमा
 Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	अधिक होने पर, जिन टैब को आपने लंबे समय तक नहीं देखा है वे अनलोड हो जाते हैं और खोले जाने पर फिर से लोड हो जाते हैं। पिन किए गए टैब, ध्वनि बजाने वाले टैब, या भरे जा रहे टैब सुरक्षित हैं।
@@ -1274,7 +1274,15 @@ Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	बटन
 Atur tombol toolbar	टूलबार बटन कस्टमाइज़ करें
 Buka ulang Flow	Flow पुनः प्रारंभ करें
 Tutup jendela ini	इस विंडो को बंद करें
-Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	टूलबार बटन पर राइट-क्लिक करने से अब उसे तुरंत छिपाने के बजाय एक मेनू खुल जाता है।
-Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	विकिपीडिया पर रीडिंग मोड अब लेख ही दिखाता है, भाषाओं की सूची नहीं।
-Daftar pemblokir iklan memakai memori lebih sedikit.	विज्ञापन अवरोधक सूचियाँ कम मेमोरी का उपयोग करती हैं।
-Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	नए टैब हल्के हैं: निष्क्रिय रहने पर वे बहुत कम प्रोसेसर समय का उपयोग करते हैं।
+Tidurkan saat diminimalkan	मिनिमाइज़ होने पर सुलाएं
+Tab yang terakhir kamu lihat ikut tidur selama jendelanya diminimalkan.	जिस टैब को आपने आखिरी बार देखा था वह भी सो जाता है जबकि उसकी विंडो छोटी हो जाती है।
+Tutup tab di sebelah kiri	बाईं ओर के टैब बंद करें
+Tempel dan buka	चिपकाएं और खोलें
+Papan klip kosong.	क्लिपबोर्ड खाली है.
+Potong	काटें
+Tempel	चिपकाएं
+Pilih semua	सबका चयन करें
+Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	आपके द्वारा छोड़े गए टैब अब 30 के बजाय 5 मिनट के बाद निष्क्रिय हो जाते हैं। जब विंडो छोटी हो जाती है, तो जिस टैब को आपने आखिरी बार देखा था वह भी निष्क्रिय हो जाता है।
+Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	साइट आइकन साइट से ही आते हैं और आपके कंप्यूटर पर रहते हैं, अब Google के माध्यम से नहीं। जब तक आप साइट को दोबारा नहीं खोलते तब तक बुकमार्क अपना पहला अक्षर दिखाते हैं।
+Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	पेस्ट के लिए एड्रेस बार पर राइट-क्लिक करें और जाएं, या वहां Ctrl+Shift+V दबाएं।
+Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	एक शब्द टाइप करें और Ctrl+Enter दबाएँ: tokopedia www.tokopedia.com बन जाता है। किसी टैब के बाईं ओर के प्रत्येक टैब को बंद करने के लिए उस पर राइट-क्लिक करें।

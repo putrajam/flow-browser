@@ -365,9 +365,9 @@ Madu	ハニー
 Batu	石
 Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	メモリは{0}でしたが、現在は{1}。サウンドを再生しているタブや入力中のタブはそのまま残されました。
 Hemat	節約
-Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	タブは 5 分離れるとスリープ状態になり、メモリは 1 GB に制限されます。
+Tab ditinggal 1 menit langsung tidur, memori dibatasi 1 GB.	タブは 1 分離れるとスリープし、メモリは 1 GB に制限されます。
 Seimbang	バランス
-Tab ditinggal 30 menit tidur, memori tidak dibatasi.	タブは 30 分離れるとスリープし、メモリの上限はありません。
+Tab ditinggal 5 menit tidur, memori tidak dibatasi.	タブは 5 分離れるとスリープし、メモリは制限されません。
 Kencang	フルパワー
 Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	タブはスリープすることはなく、ページはグラフィック カードによって描画されます。強力なコンピューターとゲーム向け。
 Cara menggambar halaman berubah setelah Flow dibuka ulang.	Flow を再起動すると、ページの描画方法が変わります。
@@ -889,7 +889,7 @@ Tab paling berat	最も多くのメモリを使用するタブ
 Memori tiap tab, dari yang terbesar.	タブごとのメモリ、大きい順。
 Atur sendiri	手動設定
 Tidurkan tab	タブをスリープ状態にする
-Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	しばらく開いていないタブはプロセッサの使用を停止します。サウンドを再生しているタブは起動したままになります。
+Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	タブをしばらく放置すると、プロセッサの使用が停止されます。サウンドの再生、アップロード、または通知の送信を行うタブは実行され続けます。
 Setelah 1 jam	1時間後
 Batas memori	メモリ制限
 Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	これを超えると、最も長く見ていなかったタブがアンロードされ、開いたときに再度ロードされます。固定されたタブ、サウンドを再生しているタブ、または入力中のタブは安全です。
@@ -1274,7 +1274,15 @@ Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	ボタン
 Atur tombol toolbar	ツールバーのボタンをカスタマイズする
 Buka ulang Flow	再起動Flow
 Tutup jendela ini	このウィンドウを閉じます
-Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	ツールバー ボタンを右クリックすると、メニューがすぐに非表示になるのではなく、メニューが開くようになりました。
-Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	Wikipedia の読書モードでは、言語のリストではなく、記事自体が表示されるようになりました。
-Daftar pemblokir iklan memakai memori lebih sedikit.	広告ブロック リストはメモリ使用量を減らします。
-Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	新しいタブは軽量です。アイドル時のプロセッサ時間が大幅に短縮されます。
+Tidurkan saat diminimalkan	最小化中はスリープ
+Tab yang terakhir kamu lihat ikut tidur selama jendelanya diminimalkan.	最後に表示していたタブも、ウィンドウが最小化されている間はスリープ状態になります。
+Tutup tab di sebelah kiri	左側のタブを閉じる
+Tempel dan buka	貼り付けて開く
+Papan klip kosong.	クリップボードが空です。
+Potong	切り取り
+Tempel	貼り付け
+Pilih semua	すべて選択
+Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	放置したタブは、30 分ではなく 5 分後にスリープするようになりました。ウィンドウが最小化されると、最後に表示していたタブもスリープします。
+Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	サイト アイコンはサイト自体から取得され、Google を介さずにコンピューター上に残ります。ブックマークには、サイトを再度開くまで最初の文字が表示されます。
+Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	アドレスバーを右クリックして「貼り付けて移動」するか、そこで Ctrl+Shift+V を押します。
+Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	単語を 1 つ入力して Ctrl+Enter を押します。tokopedia は www.tokopedia.com になります。タブを右クリックして、その左側にあるすべてのタブを閉じます。

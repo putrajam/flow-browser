@@ -365,9 +365,9 @@ Madu	Honing
 Batu	Steen
 Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	Het geheugen was {0}, nu {1}. Tabbladen die geluid afspelen of worden ingevuld, werden met rust gelaten.
 Hemat	Zuinig
-Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	Tabbladen slapen na 5 minuten, het geheugen is beperkt tot 1 GB.
+Tab ditinggal 1 menit langsung tidur, memori dibatasi 1 GB.	Tabbladen slapen na 1 minuut, het geheugen is beperkt tot 1 GB.
 Seimbang	Gebalanceerd
-Tab ditinggal 30 menit tidur, memori tidak dibatasi.	Tabs slapen na 30 minuten, het geheugen is niet beperkt.
+Tab ditinggal 5 menit tidur, memori tidak dibatasi.	Tabs slapen na 5 minuten, het geheugen is niet beperkt.
 Kencang	Volle kracht
 Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	Tabbladen slapen nooit, pagina's worden getekend door de grafische kaart. Voor sterke computers en games.
 Cara menggambar halaman berubah setelah Flow dibuka ulang.	De manier waarop pagina's worden getekend verandert nadat Flow opnieuw is opgestart.
@@ -889,7 +889,7 @@ Tab paling berat	Tabbladen die het meeste geheugen gebruiken
 Memori tiap tab, dari yang terbesar.	Geheugen per tabblad, grootste eerst.
 Atur sendiri	Handmatige instellingen
 Tidurkan tab	Zet tabbladen in slaap
-Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	Tabbladen die je een tijdje niet hebt geopend, gebruiken de processor niet meer. Tabbladen die geluid afspelen, blijven wakker.
+Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	Tabbladen die een tijdje met rust worden gelaten, gebruiken de processor niet meer. Tabbladen die geluid afspelen, uploaden of meldingen kunnen verzenden, blijven actief.
 Setelah 1 jam	Na 1 uur
 Batas memori	Geheugenlimiet
 Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	Bij overschrijding worden de tabbladen waar je het langst niet naar gekeken hebt, uitgeladen en bij het openen weer geladen. Vastgezette tabbladen, tabbladen die geluid afspelen of tabbladen die worden ingevuld, zijn veilig.
@@ -1274,7 +1274,15 @@ Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	Knop verb
 Atur tombol toolbar	Werkbalkknoppen aanpassen
 Buka ulang Flow	Start Flow opnieuw
 Tutup jendela ini	Sluit dit venster
-Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Als u met de rechtermuisknop op een werkbalkknop klikt, wordt er nu een menu geopend in plaats van dat u dit meteen verbergt.
-Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	De leesmodus op Wikipedia toont nu het artikel zelf, niet de lijst met talen.
-Daftar pemblokir iklan memakai memori lebih sedikit.	De advertentieblokkeringslijsten gebruiken minder geheugen.
-Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	Nieuwe tabbladen zijn lichter: ze gebruiken veel minder processortijd als ze niet worden gebruikt.
+Tidurkan saat diminimalkan	Slaapstand bij minimaliseren
+Tab yang terakhir kamu lihat ikut tidur selama jendelanya diminimalkan.	Het tabblad waar u het laatst naar keek, slaapt ook terwijl het venster is geminimaliseerd.
+Tutup tab di sebelah kiri	Sluit tabbladen aan de linkerkant
+Tempel dan buka	Plakken en openen
+Papan klip kosong.	Het klembord is leeg.
+Potong	Knippen
+Tempel	Plakken
+Pilih semua	Selecteer alles
+Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	Tabbladen die u verlaat, slapen nu na 5 minuten in plaats van na 30 minuten. Wanneer het venster is geminimaliseerd, slaapt het tabblad dat u het laatst hebt bekeken ook.
+Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Sitepictogrammen komen van de site zelf en blijven op uw computer staan, niet langer via Google. Bladwijzers tonen hun eerste letter totdat u de site opnieuw opent.
+Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	Klik met de rechtermuisknop op de adresbalk voor Plakken en gaan, of druk daar op Ctrl+Shift+V.
+Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Typ één woord en druk op Ctrl+Enter: tokopedia wordt www.tokopedia.com. Klik met de rechtermuisknop op een tabblad om elk tabblad aan de linkerkant te sluiten.

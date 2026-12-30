@@ -21,7 +21,7 @@ fn defaults() -> Value {
         "searchEngine": "google", "customSearch": "", "suggestEngine": "", "suggestHistory": true, "suggestBookmarks": true, "suggestTabs": true, "autofill": true, "askDefault": true, "askDefaultAfter": 0, "showTabList": true, "homepage": "", "searchSuggest": true, "seenVersion": "", "bangs": true, "customBangs": [], "aiProvider": "gemini", "customAi": "",
         "homeGreeting": "", "homeClock": true, "homeClock24": true, "homeNote": true, "homeSites": true, "homeTitle": true,
         "homeBackground": "tegel", "homeDim": 30, "homeLayout": "tengah", "homeApps": "google", "homeStamp": 0, "homeRecent": true, "homeIconSize": "sedang", "homeSearchShape": "bulat",
-        "restoreMode": "tanya", "sleepMinutes": 30, "saveMemory": true, "forceDark": false, "defaultZoom": 1.0, "zoomLevels": {},
+        "restoreMode": "tanya", "sleepMinutes": 5, "sleepMinimized": true, "saveMemory": true, "forceDark": false, "defaultZoom": 1.0, "zoomLevels": {},
         "adblockEnabled": true, "filterLists": true, "adblockAllow": [], "adblockExtra": [], "blockedSites": [],
         "focusMinutes": 25, "focusStrict": false, "focusSites": ["youtube.com", "instagram.com", "tiktok.com", "facebook.com", "x.com", "reddit.com", "netflix.com"],
         "shortcuts": {}, "windMinutes": 10, "agentAccess": false, "memoryLimit": 0, "keepAwake": [], "stopAutoplay": false, "dnsServer": "", "dnsStrict": false, "downloadLanes": 8, "downloadDirectory": "", "askWhereToSave": false, "autoUpdate": true
@@ -58,6 +58,14 @@ impl Store {
             // Bawaan baru di 3.7: alamat di tengah. Berlaku sekali, sama seperti di atas.
             if saved.get("filterLists").is_none() {
                 settings["addressAlign"] = json!("tengah");
+            }
+            // Bawaan baru di 3.10: tab tidur setelah 5 menit, bukan 30; mode Hemat 1 menit, bukan 5. Berlaku sekali, sama seperti di atas.
+            if saved.get("sleepMinimized").is_none() {
+                match settings["sleepMinutes"].as_u64() {
+                    Some(30) => settings["sleepMinutes"] = json!(5),
+                    Some(5) if settings["memoryLimit"] == 1024 => settings["sleepMinutes"] = json!(1),
+                    _ => {}
+                }
             }
             // Sampai 3.3 hanya ada satu alamat pencari sendiri; sekarang menjadi satu dari daftar mesin pencari sendiri.
             if settings["searchEngine"] == "custom" {
@@ -211,6 +219,13 @@ impl Store {
         read_json(&self.dir.join("permission-preferences.json")).filter(Value::is_object).unwrap_or(json!({}))
     }
 
+    /// Situs yang diizinkan memberi kabar atau memakai kamera dan mikrofon tidak ditidurkan: pesan dan panggilannya bisa terlewat.
+    pub fn stays_awake(&self, address: &str) -> bool {
+        let Ok(origin) = url::Url::parse(address).map(|u| u.origin().ascii_serialization()) else { return false };
+        let saved = self.permissions();
+        ["notifications", "camera", "microphone"].iter().any(|name| saved[format!("{origin}|{name}")] == "allow")
+    }
+
     pub fn save_permissions(&self, value: &Value) {
         self.save("permission-preferences.json", value);
     }
@@ -272,6 +287,11 @@ mod tests {
         let settings = Store::new(dir.clone()).settings;
         assert_eq!((text(&settings, "theme"), text(&settings, "homepage"), text(&settings, "restoreMode")), ("light", "", "jangan"));
         assert_eq!((settings["adblockEnabled"].clone(), text(&settings, "homeBackground")), (json!(true), "tegel"));
+        // Waktu tidur bawaan lama dipindah sekali; pilihan sendiri dan yang sudah pernah dipindah dibiarkan.
+        for (old, new) in [(json!({"sleepMinutes": 30}), 5), (json!({"sleepMinutes": 5, "memoryLimit": 1024}), 1), (json!({"sleepMinutes": 15}), 15), (json!({"sleepMinutes": 0}), 0), (json!({"sleepMinutes": 30, "sleepMinimized": true}), 30)] {
+            write_json(&dir.join("settings.json"), &old).unwrap();
+            assert_eq!(Store::new(dir.clone()).settings["sleepMinutes"], new, "{old}");
+        }
         let store = Store::new(dir.clone());
         store.save_session(&json!([{"url": "http://pufu.localhost/home.html?p=0"}, {"url": "https://a.id/"}, {"url": "pufutara://settings"}, {"url": "javascript:1"}]));
         assert_eq!(store.session()["tabs"].as_array().map(Vec::len), Some(2));

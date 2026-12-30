@@ -365,9 +365,9 @@ Madu	Bal
 Batu	Taş
 Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	Bellek {0} idi, şimdi {1}. Ses çalan veya doldurulan sekmeler yalnız bırakıldı.
 Hemat	Tasarruf
-Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	Sekmeler 5 dakika uzakta kaldıktan sonra uyku moduna geçer, hafıza 1 GB ile sınırlıdır.
+Tab ditinggal 1 menit langsung tidur, memori dibatasi 1 GB.	Sekmeler 1 dakika uzakta kaldıktan sonra uyku moduna geçer, hafıza 1 GB ile sınırlıdır.
 Seimbang	Dengeli
-Tab ditinggal 30 menit tidur, memori tidak dibatasi.	Sekmeler 30 dakika uzakta kaldıktan sonra uyku moduna geçer, hafıza sınırlı değildir.
+Tab ditinggal 5 menit tidur, memori tidak dibatasi.	Sekmeler 5 dakika uzakta kaldıktan sonra uyku moduna geçer, hafıza sınırlı değildir.
 Kencang	Tam hız
 Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	Sekmeler asla uyumaz, sayfalar grafik kartı tarafından çizilir. Güçlü bilgisayarlar ve oyunlar için.
 Cara menggambar halaman berubah setelah Flow dibuka ulang.	Flow yeniden başlatıldıktan sonra sayfaların çizilme şekli değişir.
@@ -889,7 +889,7 @@ Tab paling berat	En fazla belleği kullanan sekmeler
 Memori tiap tab, dari yang terbesar.	Sekme başına bellek, önce en büyüğü.
 Atur sendiri	Manuel ayarlar
 Tidurkan tab	Sekmeleri uyku moduna geçirin
-Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	Bir süredir açmadığınız sekmeler işlemciyi kullanmayı bırakır. Ses çalan sekmeler uyanık kalır.
+Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	Bir süre yalnız bırakılan sekmeler işlemciyi kullanmayı bırakır. Ses çalan, yükleyen veya bildirim gönderebilen sekmeler çalışmaya devam eder.
 Setelah 1 jam	1 saat sonra
 Batas memori	Bellek sınırı
 Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	Aşıldığında uzun süre bakmadığınız sekmeler boşaltılır ve açıldığında tekrar yüklenir. Sabitlenmiş sekmeler, ses çalan sekmeler veya doldurulan sekmeler güvenlidir.
@@ -1274,7 +1274,15 @@ Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	Düğme g
 Atur tombol toolbar	Araç çubuğu düğmelerini özelleştirme
 Buka ulang Flow	Flow Yeniden Başlat
 Tutup jendela ini	Bu pencereyi kapat
-Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Bir araç çubuğu düğmesine sağ tıklandığında artık menüyü hemen gizlemek yerine açılıyor.
-Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	Wikipedia'daki okuma modu artık dil listesini değil makalenin kendisini gösteriyor.
-Daftar pemblokir iklan memakai memori lebih sedikit.	Reklam engelleme listeleri daha az bellek kullanır.
-Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	Yeni sekmeler daha hafiftir: Boştayken çok daha az işlemci süresi kullanırlar.
+Tidurkan saat diminimalkan	Küçültülünce uyut
+Tab yang terakhir kamu lihat ikut tidur selama jendelanya diminimalkan.	En son baktığınız sekme de penceresi simge durumuna küçültülmüş haldeyken uyku moduna geçer.
+Tutup tab di sebelah kiri	Soldaki sekmeleri kapat
+Tempel dan buka	Yapıştır ve aç
+Papan klip kosong.	Pano boş.
+Potong	Kes
+Tempel	Yapıştır
+Pilih semua	Tümünü seç
+Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	Bıraktığınız sekmeler artık 30 dakika yerine 5 dakika sonra uyku moduna geçecektir. Pencere simge durumuna küçültüldüğünde, en son baktığınız sekme de uyku moduna geçecektir.
+Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Site simgeleri sitenin kendisinden gelir ve artık Google aracılığıyla değil, bilgisayarınızda kalır. Yer imleri, siz siteyi tekrar açana kadar ilk harflerini gösterir.
+Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	Yapıştır ve git için adres çubuğuna sağ tıklayın veya orada Ctrl+Shift+V tuşlarına basın.
+Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Bir kelime yazın ve Ctrl+Enter tuşlarına basın: tokopedia, www.tokopedia.com olur. Sol tarafındaki her sekmeyi kapatmak için bir sekmeye sağ tıklayın.

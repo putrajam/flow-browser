@@ -365,9 +365,9 @@ Madu	Honig
 Batu	Stein
 Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	Der Speicher war {0}, jetzt {1}. Tabs, die Ton abspielten oder ausgefüllt wurden, wurden in Ruhe gelassen.
 Hemat	Sparsam
-Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	Tabs gehen nach 5 Minuten in den Ruhezustand, der Speicher ist auf 1 GB begrenzt.
+Tab ditinggal 1 menit langsung tidur, memori dibatasi 1 GB.	Tabs gehen nach 1 Minute in den Ruhezustand, der Speicher ist auf 1 GB begrenzt.
 Seimbang	Ausgewogen
-Tab ditinggal 30 menit tidur, memori tidak dibatasi.	Tabs gehen nach 30 Minuten in den Ruhezustand, der Speicher ist nicht begrenzt.
+Tab ditinggal 5 menit tidur, memori tidak dibatasi.	Tabs gehen nach 5 Minuten in den Ruhezustand, der Speicher ist nicht begrenzt.
 Kencang	Volle Kraft
 Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	Tabs schlafen nie, Seiten werden von der Grafikkarte gezeichnet. Für starke Computer und Spiele.
 Cara menggambar halaman berubah setelah Flow dibuka ulang.	Die Art und Weise, wie Seiten gezeichnet werden, ändert sich nach dem Neustart von Flow.
@@ -889,7 +889,7 @@ Tab paling berat	Tabs, die den meisten Speicher beanspruchen
 Memori tiap tab, dari yang terbesar.	Speicher pro Registerkarte, der größte zuerst.
 Atur sendiri	Manuelle Einstellungen
 Tidurkan tab	Tabs in den Ruhezustand versetzen
-Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	Tabs, die Sie längere Zeit nicht geöffnet haben, nutzen den Prozessor nicht mehr. Tabs, die Ton abspielen, bleiben wach.
+Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	Tabs, die eine Weile in Ruhe gelassen werden, nutzen den Prozessor nicht mehr. Tabs, die Töne abspielen, hochladen oder Benachrichtigungen senden können, werden weiterhin ausgeführt.
 Setelah 1 jam	Nach 1 Stunde
 Batas memori	Speicherlimit
 Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	Bei Überschreitung werden die Tabs, die Sie am längsten nicht angeschaut haben, entladen und beim Öffnen wieder geladen. Angeheftete Tabs, Tabs, die Ton abspielen, oder Tabs, die ausgefüllt werden, sind sicher.
@@ -1274,7 +1274,15 @@ Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	Schaltfl�
 Atur tombol toolbar	Passen Sie die Schaltflächen der Symbolleiste an
 Buka ulang Flow	Flow neu starten
 Tutup jendela ini	Schließen Sie dieses Fenster
-Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Wenn Sie mit der rechten Maustaste auf eine Symbolleistenschaltfläche klicken, wird jetzt ein Menü geöffnet, anstatt es sofort auszublenden.
-Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	Im Lesemodus auf Wikipedia wird jetzt der Artikel selbst angezeigt, nicht die Liste der Sprachen.
-Daftar pemblokir iklan memakai memori lebih sedikit.	Die Werbeblockerlisten verbrauchen weniger Speicher.
-Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	Neue Tabs sind leichter: Sie verbrauchen im Leerlauf deutlich weniger Prozessorzeit.
+Tidurkan saat diminimalkan	Beim Minimieren schlafen legen
+Tab yang terakhir kamu lihat ikut tidur selama jendelanya diminimalkan.	Die Registerkarte, die Sie sich zuletzt angesehen haben, schläft ebenfalls, während das Fenster minimiert ist.
+Tutup tab di sebelah kiri	Tabs auf der linken Seite schließen
+Tempel dan buka	Einfügen und öffnen
+Papan klip kosong.	Die Zwischenablage ist leer.
+Potong	Ausschneiden
+Tempel	Einfügen
+Pilih semua	Alles auswählen
+Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	Tabs, die Sie verlassen, werden jetzt nach 5 Minuten statt nach 30 Minuten in den Ruhezustand versetzt. Wenn das Fenster minimiert wird, wird auch der Tab, den Sie zuletzt angesehen haben, in den Ruhezustand versetzt.
+Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Website-Symbole stammen von der Website selbst und verbleiben auf Ihrem Computer, nicht mehr über Google. Lesezeichen zeigen ihren Anfangsbuchstaben, bis Sie die Website erneut öffnen.
+Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	Klicken Sie mit der rechten Maustaste auf die Adressleiste für „Einfügen und los“ oder drücken Sie dort Ctrl+Shift+V.
+Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Geben Sie ein Wort ein und drücken Sie Strg+Eingabetaste: aus tokopedia wird www.tokopedia.com. Klicken Sie mit der rechten Maustaste auf eine Registerkarte, um alle Registerkarten links davon zu schließen.

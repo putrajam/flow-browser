@@ -239,7 +239,7 @@ const ROW_GLYPHS = {
     addressStyle: 'globe', addressAlign: 'text', tabWidth: 'size', sideWidth: 'size', sideAuto: 'tabs', windMinutes: 'wind', bookmarkBarVisible: 'star', bookmarkIconsOnly: 'star', showTabList: 'list', showForward: 'buttons', showReload: 'back', showHome: 'house',
     showStar: 'star', showTranslate: 'globe', showTools: 'wrench', showVideo: 'play', showDownloads: 'down', showExtensions: 'puzzle', showName: 'user', showProfile: 'user', translateTo: 'globe', showMemory: 'chip', homepage: 'house', homeApps: 'buttons', homeLayout: 'text', homeSearchShape: 'search', homeIconSize: 'size',
     homeDim: 'sun', homeGreeting: 'chat', homeTitle: 'chat', homeSites: 'star', homeClock: 'clock', homeClock24: 'clock', homeRecent: 'back', homeNote: 'note', suggestHistory: 'back', suggestBookmarks: 'star', suggestTabs: 'tabs', autofill: 'bolt', customAi: 'chat',
-    bangs: 'bolt', agentAccess: 'bolt', sleepMinutes: 'moon', keepAwake: 'sun', memoryLimit: 'chip', saveMemory: 'cube', stopAutoplay: 'play', adblockEnabled: 'ban', adblockAllow: 'list', filterLists: 'shield', blockedSites: 'ban', adblockExtra: 'list', downloadLanes: 'bolt', askWhereToSave: 'folder'
+    bangs: 'bolt', agentAccess: 'bolt', sleepMinutes: 'moon', sleepMinimized: 'moon', keepAwake: 'sun', memoryLimit: 'chip', saveMemory: 'cube', stopAutoplay: 'play', adblockEnabled: 'ban', adblockAllow: 'list', filterLists: 'shield', blockedSites: 'ban', adblockExtra: 'list', downloadLanes: 'bolt', askWhereToSave: 'folder'
 };
 Object.keys(settingRow).forEach((kind) => {
     const make = settingRow[kind];
@@ -370,7 +370,8 @@ function settingSections() {
             'Kecepatan kipas': [fanPick(refreshActivePageView)],
             'Keadaan sekarang': [glyphRow('chip', memoryRow), glyphRow('cube', graphicsRow), glyphRow('list', makeSettingsRow('Tab paling berat', 'Memori tiap tab, dari yang terbesar.', settingButton('Lihat', () => openPageView('tasks'))))],
             'Atur sendiri': [
-                settingRow.pick('sleepMinutes', 'Tidurkan tab', 'Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.', { 0: 'Jangan', 5: 'Setelah 5 menit', 15: 'Setelah 15 menit', 30: 'Setelah 30 menit', 60: 'Setelah 1 jam' }, Number),
+                settingRow.pick('sleepMinutes', 'Tidurkan tab', 'Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.', { 0: 'Jangan', 1: 'Setelah 1 menit', 5: 'Setelah 5 menit', 15: 'Setelah 15 menit', 30: 'Setelah 30 menit', 60: 'Setelah 1 jam' }, Number),
+                settingRow.toggle('sleepMinimized', 'Tidurkan saat diminimalkan', 'Tab yang terakhir kamu lihat ikut tidur selama jendelanya diminimalkan.'),
                 settingRow.pick('memoryLimit', 'Batas memori', 'Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.', { 0: 'Tanpa batas', 768: '768 MB', 1024: '1 GB', 1536: '1,5 GB', 2048: '2 GB', 3072: '3 GB', 4096: '4 GB' }, Number),
                 settingRow.toggle('saveMemory', 'Hemat memori kartu grafis', 'Matikan kalau gulir terasa berat di layar 4K. Game 3D tetap memakai kartu grafis. Berlaku setelah dibuka ulang.'),
                 settingRow.toggle('stopAutoplay', 'Tahan putar otomatis', 'Video dan suara menunggu sampai halamannya kamu klik. Berlaku setelah dibuka ulang.'),

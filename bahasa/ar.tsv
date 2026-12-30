@@ -365,9 +365,9 @@ Madu	عسل
 Batu	حجر
 Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	الذاكرة كانت {0} والآن {1}. تم ترك علامات التبويب التي تعمل بالصوت أو التي يتم ملؤها بمفردها.
 Hemat	توفير
-Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	تنام علامات التبويب بعد مرور 5 دقائق، وتكون الذاكرة بحد أقصى 1 جيجابايت.
+Tab ditinggal 1 menit langsung tidur, memori dibatasi 1 GB.	تنام علامات التبويب بعد مرور دقيقة واحدة، وتكون الذاكرة بحد أقصى 1 جيجابايت.
 Seimbang	متوازن
-Tab ditinggal 30 menit tidur, memori tidak dibatasi.	تنام علامات التبويب بعد مرور 30 دقيقة، ولا يتم تحديد سقف للذاكرة.
+Tab ditinggal 5 menit tidur, memori tidak dibatasi.	تنام علامات التبويب بعد مرور 5 دقائق، ولا يتم تحديد سقف للذاكرة.
 Kencang	سرعة قصوى
 Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	علامات التبويب لا تنام أبدًا، ويتم رسم الصفحات بواسطة بطاقة الرسومات. لأجهزة الكمبيوتر والألعاب القوية.
 Cara menggambar halaman berubah setelah Flow dibuka ulang.	تتغير طريقة رسم الصفحات بعد إعادة تشغيل Flow.
@@ -889,7 +889,7 @@ Tab paling berat	علامات التبويب التي تستخدم معظم ال
 Memori tiap tab, dari yang terbesar.	الذاكرة لكل علامة تبويب، الأكبر أولاً.
 Atur sendiri	الإعدادات اليدوية
 Tidurkan tab	وضع علامات التبويب للنوم
-Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	تتوقف علامات التبويب التي لم تفتحها منذ فترة عن استخدام المعالج. علامات التبويب التي تلعب الصوت تبقى مستيقظة.
+Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	علامات التبويب التي تركت بمفردها لفترة من الوقت تتوقف عن استخدام المعالج. يستمر تشغيل علامات التبويب التي تقوم بتشغيل الصوت أو التحميل أو إرسال إشعارات.
 Setelah 1 jam	بعد 1 ساعة
 Batas memori	حد الذاكرة
 Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	عند تجاوز ذلك، يتم إلغاء تحميل علامات التبويب التي لم تنظر إليها لفترة طويلة ويتم تحميلها مرة أخرى عند فتحها. تعتبر علامات التبويب المثبتة أو علامات التبويب التي تقوم بتشغيل الصوت أو علامات التبويب التي يتم ملؤها آمنة.
@@ -1274,7 +1274,15 @@ Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	الزر 
 Atur tombol toolbar	تخصيص أزرار شريط الأدوات
 Buka ulang Flow	إعادة تشغيل Flow
 Tutup jendela ini	أغلق هذه النافذة
-Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	يؤدي النقر بزر الماوس الأيمن على زر شريط الأدوات الآن إلى فتح القائمة بدلاً من إخفائها على الفور.
-Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	يعرض وضع القراءة في ويكيبيديا الآن المقالة نفسها، وليس قائمة اللغات.
-Daftar pemblokir iklan memakai memori lebih sedikit.	تستخدم قوائم حظر الإعلانات ذاكرة أقل.
-Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	علامات التبويب الجديدة أخف وزنًا: فهي تستهلك وقتًا أقل بكثير للمعالج عندما تكون في وضع الخمول.
+Tidurkan saat diminimalkan	إسبات عند التصغير
+Tab yang terakhir kamu lihat ikut tidur selama jendelanya diminimalkan.	علامة التبويب التي نظرت إليها آخر مرة تنام أيضًا أثناء تصغير نافذتها.
+Tutup tab di sebelah kiri	إغلاق علامات التبويب على اليسار
+Tempel dan buka	لصق وفتح
+Papan klip kosong.	الحافظة فارغة.
+Potong	قص
+Tempel	لصق
+Pilih semua	حدد الكل
+Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	علامات التبويب التي تتركها الآن تنام بعد 5 دقائق بدلاً من 30. عند تصغير النافذة، تدخل علامة التبويب التي نظرت إليها آخر مرة في وضع السكون أيضًا.
+Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	تأتي أيقونات الموقع من الموقع نفسه وتبقى على جهاز الكمبيوتر الخاص بك، وليس من خلال Google بعد الآن. تظهر الإشارات المرجعية الحرف الأول منها حتى تفتح الموقع مرة أخرى.
+Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	انقر بزر الماوس الأيمن فوق شريط العناوين للصق وانطلق، أو اضغط على Ctrl+Shift+V هناك.
+Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	اكتب كلمة واحدة واضغط على Ctrl+Enter: يصبح tokopedia www.tokopedia.com. انقر بزر الماوس الأيمن فوق علامة التبويب لإغلاق كل علامة تبويب على يسارها.

@@ -116,7 +116,7 @@ function prettyUrl(url) {
 function faviconUrlFor(url) {
     const host = hostOf(url);
     if (!host) return '';
-    return `https://www.google.com/s2/favicons?sz=32&domain=${encodeURIComponent(host)}`;
+    return siteIcon(url);
 }
 
 function debounce(fn, wait) {
@@ -654,6 +654,11 @@ function closeOtherTabs(id) {
     closeTabs(allTabIds().filter((other) => other !== id && !isPinned(tabElement(other))), id);
 }
 
+function closeTabsToLeft(id) {
+    const ids = allTabIds();
+    closeTabs(ids.slice(0, ids.indexOf(id)).filter((other) => !isPinned(tabElement(other))), id);
+}
+
 function closeTabsToRight(id) {
     const ids = allTabIds();
     const index = ids.indexOf(id);
@@ -938,6 +943,15 @@ function moveOmniSelection(direction) {
 // --------------------------------------------------------------------------
 // Toolbar state
 // --------------------------------------------------------------------------
+
+/** Isi papan klip langsung dibuka: alamat menuju situsnya, kata lain dicari. */
+async function pasteAndGo() {
+    const text = (await pufu.tools.clipboard()).replace(/\s+/g, ' ').trim();
+    if (!text) return toast('Papan klip kosong.');
+    $('omnibox-popup').classList.remove('show');
+    $('url-input').blur();
+    navigateActive(text);
+}
 
 function updateNavButtons() {
     const webview = activeWebview();
@@ -1497,10 +1511,25 @@ function bindToolbar() {
             updateOmnibox(currentUrl());
             return;
         }
+        if (event.key.toLowerCase() === 'v' && event.ctrlKey && event.shiftKey) {
+            event.preventDefault();
+            event.stopPropagation();
+            pasteAndGo();
+            return;
+        }
         if (event.key !== 'Enter') return;
 
         const value = input.value.trim();
         if (!value) return;
+
+        // Ctrl+Enter melengkapi satu kata menjadi alamat: tokopedia menjadi www.tokopedia.com.
+        const word = omniFill ? omniTyped.trim() : value;
+        if (event.ctrlKey && /^[a-z0-9-]+$/i.test(word)) {
+            $('omnibox-popup').classList.remove('show');
+            input.blur();
+            navigateActive(`https://www.${word.toLowerCase()}.com/`);
+            return;
+        }
 
         if ($('omnibox-popup').classList.contains('show') && omniItems[omniIndex]) {
             selectOmniItem(omniItems[omniIndex], event.altKey);
@@ -1521,6 +1550,17 @@ function bindToolbar() {
         omniFill = null;
         omniGrowing = event.inputType === 'insertText' && !event.isComposing;
         renderOmniboxSuggestions();
+    });
+    input.addEventListener('contextmenu', (event) => {
+        event.preventDefault();
+        const [from, to] = [input.selectionStart, input.selectionEnd];
+        const chosen = input.value.slice(from, to);
+        const put = (text) => { input.focus(); input.setRangeText(text, from, to, 'end'); input.dispatchEvent(new InputEvent('input', { bubbles: true })); };
+        pufu.page.contextMenu({ entries: [
+            ...(chosen ? [['Potong', () => { navigator.clipboard.writeText(chosen); put(''); }], ['Salin', () => navigator.clipboard.writeText(chosen)]] : []),
+            ['Tempel', async () => put((await pufu.tools.clipboard()).replace(/\s+/g, ' ').trim())], ['Tempel dan buka', pasteAndGo], null,
+            ['Pilih semua', () => { input.focus(); setTimeout(() => input.select(), 0); }]
+        ] });
     });
     // select() memfokuskan lagi, jadi dilewati kalau alamatnya sudah dikirim lebih dulu.
     input.addEventListener('focus', () => setTimeout(() => { if (document.activeElement === input) input.select(); }, 0));

@@ -256,7 +256,7 @@ function lockedSiteList() {
     const list = document.createElement('ul');
     lockState.sites.forEach((site) => {
         const item = document.createElement('li');
-        item.append(Object.assign(new Image(), { src: siteIcon(`https://${site}/`), alt: '' }), Object.assign(document.createElement('span'), { textContent: site }),
+        item.append(Object.assign(new Image(), { src: siteIcon(`https://${site}/`), alt: '', onerror() { this.src = 'assets/logo.svg'; } }), Object.assign(document.createElement('span'), { textContent: site }),
             settingButton('Lepas', () => loosenLock({ sites: lockState.sites.filter((other) => other !== site) }, `Lepas kunci ${site}?`, 'Situs ini bisa dibuka lagi tanpa kata sandi.')));
         list.append(item);
     });

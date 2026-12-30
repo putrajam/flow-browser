@@ -90,6 +90,29 @@ pub fn address(link: &str) -> Option<String> {
     (page && file.is_file()).then(|| url::Url::from_file_path(file).ok().map(String::from)).flatten()
 }
 
+/// Teks di papan klip, atau kosong.
+pub fn clipboard() -> String {
+    use windows::Win32::{Foundation::HGLOBAL, System::{DataExchange::{CloseClipboard, GetClipboardData, OpenClipboard}, Memory::{GlobalLock, GlobalSize, GlobalUnlock}, Ole::CF_UNICODETEXT}};
+    unsafe {
+        if OpenClipboard(None).is_err() {
+            return String::new();
+        }
+        let text = GetClipboardData(CF_UNICODETEXT.0 as u32).ok().and_then(|data| {
+            let memory = HGLOBAL(data.0);
+            let start = GlobalLock(memory) as *const u16;
+            if start.is_null() {
+                return None;
+            }
+            let all = std::slice::from_raw_parts(start, GlobalSize(memory) / 2);
+            let text = String::from_utf16_lossy(all.split(|c| *c == 0).next().unwrap_or_default());
+            let _ = GlobalUnlock(memory);
+            Some(text)
+        });
+        let _ = CloseClipboard();
+        text.unwrap_or_default()
+    }
+}
+
 pub fn is_http(url: &str) -> bool {
     let lower = url.get(..8).unwrap_or(url).to_ascii_lowercase();
     lower.starts_with("http://") || lower.starts_with("https://")

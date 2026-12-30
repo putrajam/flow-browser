@@ -365,9 +365,9 @@ Madu	꿀
 Batu	결석
 Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	메모리는 {0} 이었지만 현재는 {1} 입니다. 소리를 재생하거나 채워지는 탭은 그대로 남겨졌습니다.
 Hemat	절약
-Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	탭은 5분 후에 절전 모드로 전환되며 메모리는 1GB로 제한됩니다.
+Tab ditinggal 1 menit langsung tidur, memori dibatasi 1 GB.	탭은 1분 후에 절전 모드로 전환되며 메모리는 1GB로 제한됩니다.
 Seimbang	균형
-Tab ditinggal 30 menit tidur, memori tidak dibatasi.	탭은 30분 후에 잠자기 상태가 되며 메모리는 제한되지 않습니다.
+Tab ditinggal 5 menit tidur, memori tidak dibatasi.	5분 후에 탭이 절전 모드로 전환되고 메모리가 제한되지 않습니다.
 Kencang	최대 속도
 Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	탭은 잠들지 않으며 페이지는 그래픽 카드에 의해 그려집니다. 강력한 컴퓨터와 게임에 적합합니다.
 Cara menggambar halaman berubah setelah Flow dibuka ulang.	Flow가 다시 시작된 후 페이지가 그려지는 방식이 변경됩니다.
@@ -889,7 +889,7 @@ Tab paling berat	가장 많은 메모리를 사용하는 탭
 Memori tiap tab, dari yang terbesar.	탭당 메모리(가장 큰 것부터).
 Atur sendiri	수동 설정
 Tidurkan tab	탭을 잠자기 상태로 설정
-Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	한동안 열지 않은 탭은 프로세서 사용을 중지합니다. 소리를 재생하는 탭은 깨어 있습니다.
+Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	잠시 동안 방치된 탭은 프로세서 사용을 중지합니다. 소리를 재생하거나 업로드하거나 알림을 보낼 수 있는 탭은 계속 실행됩니다.
 Setelah 1 jam	1시간 후
 Batas memori	메모리 한도
 Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	초과되면 오랫동안 보지 않은 탭이 언로드되었다가 열 때 다시 로드됩니다. 고정된 탭, 소리가 나는 탭, 채워져 있는 탭은 안전합니다.
@@ -1274,7 +1274,15 @@ Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	버튼이
 Atur tombol toolbar	도구 모음 버튼 사용자 정의
 Buka ulang Flow	Flow 다시 시작
 Tutup jendela ini	이 창을 닫으세요
-Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	이제 도구 모음 버튼을 마우스 오른쪽 버튼으로 클릭하면 메뉴가 바로 숨겨지지 않고 열립니다.
-Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	이제 Wikipedia의 읽기 모드에는 언어 목록이 아닌 문서 자체가 표시됩니다.
-Daftar pemblokir iklan memakai memori lebih sedikit.	광고 차단 목록은 메모리를 덜 사용합니다.
-Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	새 탭은 더 가벼워졌습니다. 유휴 상태에서는 프로세서 시간을 훨씬 적게 사용합니다.
+Tidurkan saat diminimalkan	최소화하면 절전
+Tab yang terakhir kamu lihat ikut tidur selama jendelanya diminimalkan.	마지막으로 본 탭은 창이 최소화된 동안에도 잠자기 상태입니다.
+Tutup tab di sebelah kiri	왼쪽 탭 닫기
+Tempel dan buka	붙여넣고 열기
+Papan klip kosong.	클립보드가 비어 있습니다.
+Potong	잘라내기
+Tempel	붙여넣기
+Pilih semua	모두 선택
+Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	이제 떠나는 탭은 30분이 아닌 5분 후에 잠자기 상태가 됩니다. 창이 최소화되면 마지막으로 본 탭도 잠자기 상태가 됩니다.
+Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	사이트 아이콘은 더 이상 Google을 통하지 않고 사이트 자체에서 제공되며 컴퓨터에 유지됩니다. 북마크는 사이트를 다시 열 때까지 첫 글자를 표시합니다.
+Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	붙여넣기 및 이동은 주소 표시줄을 마우스 오른쪽 버튼으로 클릭하거나 Ctrl+Shift+V를 누르세요.
+Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	한 단어를 입력하고 Ctrl+Enter를 누르면 tokopedia가 www.tokopedia.com이 됩니다. 탭을 마우스 오른쪽 버튼으로 클릭하면 왼쪽에 있는 모든 탭이 닫힙니다.

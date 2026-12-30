@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.10.0 (2026-12-30)
+
+- Tabs sleep after 5 minutes instead of 30 (1 minute in Saver mode). When the window is minimized, the tab you last looked at sleeps too; this can be turned off.
+- Tabs that play sound, are sending data, or belong to a site you allowed to send notifications or use the camera or microphone keep running.
+- Site icons are taken from the page itself and stored on your computer. Flow no longer asks Google for them. Clearing history removes them.
+- Paste and go: right-click the address bar, or press Ctrl+Shift+V in it.
+- Ctrl+Enter turns one word into www.word.com.
+- Close tabs to the left.
+
 ## 3.9.1 (2026-12-30)
 
 - Reading mode on Wikipedia now shows the article itself, not the list of languages.

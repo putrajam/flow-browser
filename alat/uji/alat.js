@@ -24,7 +24,8 @@ module.exports = (name, port, settings) => {
     const js = async (match, expression) => { const r = await on(match, 'Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true, userGesture: true }); if (r.exceptionDetails) console.log('GALAT', match, expression.slice(0, 80), r.exceptionDetails.exception?.description); return r.result.value; };
     // Tunggu sampai UI dan tab pertamanya siap.
     const siap = async () => { for (let i = 0; i < 40; i++) { await sleep(400); if (await js('index.html', "typeof App==='object'&&!!App.settings&&(!!App.activeId||!!document.getElementById('onboarding'))").catch(() => false)) return sleep(1500); } throw Error('UI tidak siap: ' + JSON.stringify(await list().catch((e) => String(e.cause?.code || e)))); };
-    const muat = async (match) => { for (let i = 0; i < 25; i++) { if (await js(match, "document.readyState==='complete'&&location.href!=='about:blank'")) return; await sleep(200); } throw Error('tidak selesai dimuat: ' + match); };
+    // Alamat diperiksa di dokumennya: daftar CDP sudah memakai alamat baru selagi dokumen lama masih terpasang.
+    const muat = async (match) => { for (let i = 0; i < 25; i++) { if (await js(match, `document.readyState==='complete'&&location.href.includes(${JSON.stringify(match)})`)) return; await sleep(200); } throw Error('tidak selesai dimuat: ' + match); };
     // Tunggu keadaan, bukan jeda tetap: laptop yang sibuk tidak boleh membuat uji gagal palsu.
     const sampai = async (e, ms = 10000) => { for (const t = Date.now(); Date.now() - t < ms; await sleep(100)) if (await js('index.html', e).catch(() => false)) return true; return false; };
     process.on('exit', () => { if (p && p.exitCode === null) p.kill(); try { fs.rmSync(dir, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 }); } catch { /* Masih dipegang mesin web; aman dihapus kapan saja. */ } });

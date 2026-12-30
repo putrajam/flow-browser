@@ -92,18 +92,21 @@ const lastSeen = new Map();
 setInterval(() => {
     const minutes = Number(App.settings?.sleepMinutes) || 0;
     const now = Date.now();
+    // Jendela yang diminimalkan: tab yang terakhir dilihat pun boleh tidur, setelah waktu yang sama.
+    const seen = (id) => tabShown(id) && !(document.hidden && App.settings?.sleepMinimized);
     allTabIds().forEach((id) => {
         const { element, webview } = tabEntry(id);
-        const busy = tabShown(id) || element.dataset.loading === 'true' || siteIn('keepAwake', hostOf(safeUrl(webview)));
+        const busy = seen(id) || element.dataset.loading === 'true' || siteIn('keepAwake', hostOf(safeUrl(webview)));
         if (busy || !lastSeen.has(id)) lastSeen.set(id, now);
         else if (minutes && now - lastSeen.get(id) > minutes * 60000 && !element.classList.contains('asleep')) {
             // Rust menolak kalau tabnya sedang bersuara.
             if (!webview.pufuState.made) return;
             webview.suspend().then((result) => element.classList.toggle('asleep', result !== false));
         }
-        if (id === App.activeId) element.classList.remove('asleep');
+        if (seen(id)) element.classList.remove('asleep');
     });
 }, 20000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) allTabIds().filter(tabShown).forEach((id) => { lastSeen.set(id, Date.now()); tabElement(id).classList.remove('asleep'); }); });
 
 /* ---------------- Batas memori: tab latar yang paling lama tidak dilihat dilepas sampai di bawah batas ---------------- */
 
@@ -153,8 +156,8 @@ async function freeMemory() {
 /* ---------------- Kecepatan kipas: tiga setelan performa sekaligus ---------------- */
 
 const FAN_SPEEDS = {
-    hemat: ['Hemat', 'Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.', { sleepMinutes: 5, memoryLimit: 1024, saveMemory: true }],
-    seimbang: ['Seimbang', 'Tab ditinggal 30 menit tidur, memori tidak dibatasi.', { sleepMinutes: 30, memoryLimit: 0, saveMemory: true }],
+    hemat: ['Hemat', 'Tab ditinggal 1 menit langsung tidur, memori dibatasi 1 GB.', { sleepMinutes: 1, memoryLimit: 1024, saveMemory: true }],
+    seimbang: ['Seimbang', 'Tab ditinggal 5 menit tidur, memori tidak dibatasi.', { sleepMinutes: 5, memoryLimit: 0, saveMemory: true }],
     kencang: ['Kencang', 'Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.', { sleepMinutes: 0, memoryLimit: 0, saveMemory: false }]
 };
 const fanSpeed = () => Object.keys(FAN_SPEEDS).find((name) => Object.entries(FAN_SPEEDS[name][2]).every(([key, value]) => App.settings[key] === value)) || '';
@@ -237,10 +240,10 @@ const updateText = () => ({
 
 // Tulis ulang tiap rilis. Tampil sekali setelah pengguna memakai versi ini.
 const NEWS = [
-    'Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.',
-    'Daftar pemblokir iklan memakai memori lebih sedikit.',
-    'Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.',
-    'Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.'
+    'Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.',
+    'Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.',
+    'Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.',
+    'Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.'
 ];
 
 async function tellNews() {

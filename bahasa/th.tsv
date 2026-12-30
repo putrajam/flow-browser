@@ -365,9 +365,9 @@ Madu	น้ำผึ้ง
 Batu	หิน
 Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	หน่วยความจำเดิมคือ {0} ขณะนี้เป็น {1} แท็บที่เล่นเสียงหรือถูกเติมถูกทิ้งไว้ตามลำพัง
 Hemat	ประหยัด
-Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	แท็บจะเข้าสู่โหมดสลีปหลังจากผ่านไป 5 นาที หน่วยความจำถูกจำกัดไว้ที่ 1 GB
+Tab ditinggal 1 menit langsung tidur, memori dibatasi 1 GB.	แท็บจะเข้าสู่โหมดสลีปหลังจากผ่านไป 1 นาที หน่วยความจำถูกจำกัดไว้ที่ 1 GB
 Seimbang	สมดุล
-Tab ditinggal 30 menit tidur, memori tidak dibatasi.	แท็บจะเข้าสู่โหมดสลีปหลังจากผ่านไป 30 นาที หน่วยความจำไม่ถูกจำกัด
+Tab ditinggal 5 menit tidur, memori tidak dibatasi.	แท็บจะเข้าสู่โหมดสลีปหลังจากผ่านไป 5 นาที หน่วยความจำไม่ถูกจำกัด
 Kencang	เต็มกำลัง
 Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	แท็บไม่เคยหลับ เพจต่างๆ ถูกวาดโดยการ์ดกราฟิก สำหรับคอมพิวเตอร์และเกมที่แข็งแกร่ง
 Cara menggambar halaman berubah setelah Flow dibuka ulang.	วิธีการวาดหน้าจะเปลี่ยนไปหลังจากที่ Flow รีสตาร์ท
@@ -889,7 +889,7 @@ Tab paling berat	แท็บที่ใช้หน่วยความจำ
 Memori tiap tab, dari yang terbesar.	หน่วยความจำต่อแท็บ ใหญ่ที่สุดก่อน
 Atur sendiri	การตั้งค่าด้วยตนเอง
 Tidurkan tab	วางแท็บเข้าสู่โหมดสลีป
-Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	แท็บที่คุณไม่ได้เปิดมาระยะหนึ่งแล้วหยุดใช้โปรเซสเซอร์ แท็บที่เล่นเสียงจะตื่นอยู่เสมอ
+Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	แท็บที่ถูกทิ้งไว้ตามลำพังชั่วขณะหนึ่งจะหยุดใช้โปรเซสเซอร์ แท็บที่เล่นเสียง อัปโหลด หรืออาจส่งการแจ้งเตือนจะยังคงทำงานต่อไป
 Setelah 1 jam	หลังจากผ่านไป 1 ชั่วโมง
 Batas memori	ขีดจำกัดหน่วยความจำ
 Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	เมื่อเกินแท็บที่คุณไม่ได้ดูนานที่สุดจะถูกยกเลิกการโหลดและโหลดอีกครั้งเมื่อเปิด แท็บที่ปักหมุด แท็บที่เล่นเสียง หรือแท็บที่ถูกเติมไว้จะปลอดภัย
@@ -1274,7 +1274,15 @@ Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	ปุ่
 Atur tombol toolbar	ปรับแต่งปุ่มแถบเครื่องมือ
 Buka ulang Flow	เริ่ม Flow อีกครั้ง
 Tutup jendela ini	ปิดหน้าต่างนี้
-Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	การคลิกขวาที่ปุ่มแถบเครื่องมือจะเป็นการเปิดเมนูแทนที่จะซ่อนทันที
-Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	ขณะนี้โหมดการอ่านบนวิกิพีเดียจะแสดงบทความ ไม่ใช่รายการภาษา
-Daftar pemblokir iklan memakai memori lebih sedikit.	รายการบล็อกโฆษณาใช้หน่วยความจำน้อยกว่า
-Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	แท็บใหม่มีน้ำหนักเบากว่า: ใช้เวลาประมวลผลน้อยลงมากในขณะที่ไม่ได้ใช้งาน
+Tidurkan saat diminimalkan	พักแท็บเมื่อย่อหน้าต่าง
+Tab yang terakhir kamu lihat ikut tidur selama jendelanya diminimalkan.	แท็บที่คุณดูครั้งล่าสุดจะเข้าสู่โหมดสลีปเช่นกันในขณะที่หน้าต่างย่อเล็กสุด
+Tutup tab di sebelah kiri	ปิดแท็บทางด้านซ้าย
+Tempel dan buka	วางแล้วเปิด
+Papan klip kosong.	คลิปบอร์ดว่างเปล่า
+Potong	ตัด
+Tempel	วาง
+Pilih semua	เลือกทั้งหมด
+Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	แท็บที่คุณทิ้งไว้ตอนนี้จะเข้าสู่โหมดสลีปหลังจากผ่านไป 5 นาที แทนที่จะเป็น 30 นาที เมื่อหน้าต่างย่อเล็กสุด แท็บที่คุณดูครั้งล่าสุดก็จะเข้าสู่โหมดสลีปเช่นกัน
+Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	ไอคอนไซต์มาจากไซต์และจะคงอยู่ในคอมพิวเตอร์ของคุณ ไม่ใช่ผ่านทาง Google อีกต่อไป บุ๊กมาร์กจะแสดงตัวอักษรตัวแรกจนกว่าคุณจะเปิดเว็บไซต์อีกครั้ง
+Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	คลิกขวาที่แถบที่อยู่สำหรับวางแล้วไป หรือกด Ctrl+Shift+V ที่นั่น
+Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	พิมพ์หนึ่งคำแล้วกด Ctrl+Enter: tokopedia จะกลายเป็น www.tokopedia.com คลิกขวาที่แท็บเพื่อปิดทุกแท็บทางด้านซ้าย

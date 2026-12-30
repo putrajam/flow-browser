@@ -138,7 +138,8 @@ const SUGGEST_ICONS = {
     search: '<circle cx="11" cy="11" r="7"/><path d="m21 21-4.500-4.500"/>', globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18"/>',
     bang: '<path d="M12 4v11M12 19.500v.1"/>', page: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>', download: '<path d="M12 4v11M7 11l5 5 5-5M5 20h14"/>'
 };
-const siteIcon = (url, size = 32) => { try { if (/^(putraazzamelfathin\.pages\.dev|pufutara\.vercel\.app)$/.test(new URL(url).host)) return 'assets/logo.svg'; return `https://www.google.com/s2/favicons?sz=${size}&domain=${encodeURIComponent(new URL(url).host)}`; } catch (error) { return ''; } };
+/** Ikon yang disimpan Flow saat situsnya dibuka (src/ikon.rs). Yang belum pernah dibuka tidak punya ikon. */
+const siteIcon = (url) => { try { if (/^(putraazzamelfathin\.pages\.dev|pufutara\.vercel\.app)$/.test(new URL(url).host)) return 'assets/logo.svg'; const { hostname, protocol } = new URL(url); return /^https?:$/.test(protocol) ? `/ikon/${hostname.replace(/^www\./, '')}` : ''; } catch (error) { return ''; } };
 
 const suggestSvg = (name) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${SUGGEST_ICONS[name]}</svg>`;
 
@@ -150,7 +151,7 @@ function renderSuggestions(box, items, selected, onPick, { edit, remove }) {
         row.setAttribute('aria-selected', String(index === selected));
         const mark = document.createElement('i');
         if (item.icon) mark.innerHTML = suggestSvg(item.icon);
-        else mark.append(Object.assign(new Image(), { src: siteIcon(item.url), alt: '' }));
+        else mark.append(Object.assign(new Image(), { src: siteIcon(item.url), alt: '', onerror: () => { mark.innerHTML = suggestSvg('globe'); } }));
         const title = document.createElement('b');
         // Bagian yang belum diketik ditebalkan, supaya beda tiap saran langsung kelihatan.
         if (item.match && item.title.toLowerCase().startsWith(item.match)) {

@@ -365,9 +365,9 @@ Madu	Sayang
 Batu	Rock
 Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	Memori sebelumnya {0}, kini {1}. Tab yang dinyahredamkan atau sedang diisi ditinggalkan.
 Hemat	Jimat
-Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	Biarkan tab selama 5 minit dan tidur, memori terhad kepada 1 GB.
+Tab ditinggal 1 menit langsung tidur, memori dibatasi 1 GB.	Tab yang ditinggalkan selama 1 minit terus tidur, memori dihadkan kepada 1 GB.
 Seimbang	Seimbang
-Tab ditinggal 30 menit tidur, memori tidak dibatasi.	Tab dibiarkan selama 30 minit tidur, ingatan tidak terhad.
+Tab ditinggal 5 menit tidur, memori tidak dibatasi.	Tab dibiarkan selama 5 minit tidur, ingatan tidak terhad.
 Kencang	Laju
 Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	Tab tidak pernah tidur, halaman dilukis pada kad grafik. Untuk komputer dan permainan yang berkuasa.
 Cara menggambar halaman berubah setelah Flow dibuka ulang.	Cara halaman dilukis berubah selepas membuka semula Flow.
@@ -889,7 +889,7 @@ Tab paling berat	Tab menggunakan paling banyak memori
 Memori tiap tab, dari yang terbesar.	Memori untuk setiap tab, daripada terbesar.
 Atur sendiri	Tetapan manual
 Tidurkan tab	Letakkan tab untuk tidur
-Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	Tab yang sudah lama tidak dibuka berhenti menggunakan pemproses. Tab bunyi tidak ditidurkan.
+Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	Tab yang sudah lama tidak dibuka berhenti menggunakan pemproses. Mereka yang bercakap, memuat naik, atau boleh memberikan berita akan diteruskan.
 Setelah 1 jam	Selepas 1 jam
 Batas memori	Had ingatan
 Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	Jika terlepas, tab yang paling lama tidak dilihat akan dikeluarkan dan dimuat semula apabila dibuka. Tab yang disematkan, dinyahredamkan atau mengecas adalah selamat.
@@ -1274,7 +1274,15 @@ Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	Butang di
 Atur tombol toolbar	Tetapkan butang bar alat
 Buka ulang Flow	Buka semula Flow
 Tutup jendela ini	Tutup tingkap ini
-Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Mengklik kanan butang dalam bar alat kini membuka pilihan, bukannya segera menyembunyikannya.
-Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	Mod membaca terus memaparkan artikel di Wikipedia, bukan senarai bahasa.
-Daftar pemblokir iklan memakai memori lebih sedikit.	Senarai penyekat iklan menggunakan kurang memori.
-Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	Tab baharu lebih ringan: apabila ia melahu, pemproses berfungsi lebih kurang.
+Tidurkan saat diminimalkan	Tidurkan semasa diminimumkan
+Tab yang terakhir kamu lihat ikut tidur selama jendelanya diminimalkan.	Tab terakhir anda dilihat akan tidur selagi tetingkapnya diminimumkan.
+Tutup tab di sebelah kiri	Tutup tab di sebelah kiri
+Tempel dan buka	Tampal dan buka
+Papan klip kosong.	Papan keratan kosong.
+Potong	Potong
+Tempel	Tampal
+Pilih semua	Pilih semua
+Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	Tab yang dibiarkan hidup selama 5 minit kini tidur, dahulunya 30 minit. Apabila tetingkap diminimumkan, tab terakhir anda dilihat akan tidur.
+Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Ikon tapak diambil daripada tapak itu sendiri dan disimpan pada komputer anda, bukan lagi melalui Google. Penanda halaman memaparkan huruf pertama sehingga tapak dibuka semula.
+Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	Klik kanan kotak alamat untuk Tampal dan buka, atau tekan Ctrl+Shift+V di sana.
+Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Taip satu perkataan kemudian Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.

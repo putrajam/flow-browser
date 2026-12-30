@@ -44,7 +44,7 @@ const RTL = document.documentElement.dir === 'rtl';
         lock: group('lock', ['status', 'gate', 'now', 'idle', 'setup', 'change', 'unlock', 'site', 'configure', 'focus', 'stopFocus']),
         scripts: group('scripts', ['list', 'code', 'fetch', 'put', 'remove', 'setEnabled', 'forget']),
         site: group('site', ['cookies', 'clear', 'permissions', 'permit']),
-        tools: group('tools', ['qr', 'dnsTest', 'translate', 'language']),
+        tools: group('tools', ['qr', 'dnsTest', 'translate', 'language', 'clipboard']),
         agent: group('agent', ['reply', 'snapshot']),
         clip: group('clip', ['start', 'ready']),
         data: group('data', ['clear', 'adblockStats', 'tabMemory']),
@@ -164,6 +164,7 @@ const RTL = document.documentElement.dir === 'rtl';
             ...(allTabIds().length > 1 ? [['Lepas ke jendela baru', { command: 'tab-detach' }]] : []),
             ...(others ? [['Kembalikan ke jendela utama', { command: 'tab-return' }]] : []), null,
             ['Tutup tab', { command: 'tab-close' }], ['Tutup tab lain', { command: 'tab-close-others' }],
+            ['Tutup tab di sebelah kiri', { command: 'tab-close-left' }],
             ['Tutup tab di sebelah kanan', { command: 'tab-close-right' }],
             ...(App.closedTabs.length ? [['Buka lagi tab yang ditutup', { command: 'tab-reopen' }]] : [])
         ].map((entry) => entry && [entry[0], { ...entry[1], id: tab.id }]) : [

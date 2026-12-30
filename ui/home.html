@@ -330,14 +330,16 @@
         $('apps-btn').focus();
     });
 
+    const homeIcon = (url) => { const icon = siteIcon(url); return icon.startsWith('/ikon/') ? `${icon}?ambil` : icon; };
     function siteTile(tag, name, url) {
         const tile = document.createElement(tag);
         tile.className = 'site';
         const icon = document.createElement('b');
         const label = Object.assign(document.createElement('span'), { textContent: name });
         if (url) {
-            const image = Object.assign(new Image(), { src: siteIcon(url, 64), alt: '' });
-            image.addEventListener('error', () => { icon.textContent = name.charAt(0).toUpperCase(); });
+            const image = Object.assign(new Image(), { src: homeIcon(url), alt: '' });
+            // Ikon yang belum ada diminta sekali ke situsnya sendiri, lalu dicoba lagi. Kalau tetap tidak ada: huruf depannya.
+            image.addEventListener('error', () => { image.remove(); icon.textContent = name.charAt(0).toUpperCase(); setTimeout(() => { const later = Object.assign(new Image(), { src: siteIcon(url), alt: '' }); later.onload = () => icon.replaceChildren(later); }, 2500); });
             icon.append(image);
         }
         tile.append(icon, label);
@@ -367,7 +369,7 @@
         document.body.classList.toggle('center', look.homeLayout !== 'kiri');
         const ai = aiProvider(look);
         $('ask-ai').querySelector('span').textContent = `Tanya ${ai.name}`;
-        $('ask-ai').querySelector('img').src = siteIcon(ai.url);
+        $('ask-ai').querySelector('img').src = homeIcon(ai.url);
         $('ask-ai').title = `Tanya ${ai.name}`;
         updateClock();
         drawBand();
@@ -567,7 +569,7 @@
         document.body.classList.toggle('no-recent', !list.length || look.homeRecent === false);
         $('recent').replaceChildren(...list.slice(0, 5).map((site) => {
             const link = Object.assign(document.createElement('a'), { href: site.url });
-            link.append(Object.assign(new Image(), { src: siteIcon(site.url), alt: '' }),
+            link.append(Object.assign(new Image(), { src: siteIcon(site.url), alt: '', onerror() { this.src = 'assets/logo.svg'; } }),
                 Object.assign(document.createElement('span'), { textContent: site.title || site.url }),
                 Object.assign(document.createElement('span'), { textContent: new URL(site.url).host.replace(/^www\./, '') }));
             return link;

@@ -365,9 +365,9 @@ Madu	Honey
 Batu	Stone
 Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	Memory was {0}, now {1}. Tabs playing sound or being filled in were left alone.
 Hemat	Saver
-Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	Tabs sleep after 5 minutes away, memory is capped at 1 GB.
+Tab ditinggal 1 menit langsung tidur, memori dibatasi 1 GB.	Tabs sleep after 1 minute away, memory is capped at 1 GB.
 Seimbang	Balanced
-Tab ditinggal 30 menit tidur, memori tidak dibatasi.	Tabs sleep after 30 minutes away, memory is not capped.
+Tab ditinggal 5 menit tidur, memori tidak dibatasi.	Tabs sleep after 5 minutes away, memory is not capped.
 Kencang	Full speed
 Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	Tabs never sleep, pages are drawn by the graphics card. For strong computers and games.
 Cara menggambar halaman berubah setelah Flow dibuka ulang.	The way pages are drawn changes after Flow restarts.
@@ -889,7 +889,7 @@ Tab paling berat	Heaviest tabs
 Memori tiap tab, dari yang terbesar.	Memory per tab, largest first.
 Atur sendiri	Set it yourself
 Tidurkan tab	Put tabs to sleep
-Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	Tabs you have not opened for a while stop using the processor. Tabs playing sound stay awake.
+Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	Tabs left alone for a while stop using the processor. Tabs that play sound, upload, or may send notifications keep running.
 Setelah 1 jam	After 1 hour
 Batas memori	Memory limit
 Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	When exceeded, the tabs you have not looked at longest are unloaded and load again when opened. Pinned tabs, tabs playing sound, or tabs being filled in are safe.
@@ -1274,7 +1274,15 @@ Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	Button hi
 Atur tombol toolbar	Customize toolbar buttons
 Buka ulang Flow	Restart Flow
 Tutup jendela ini	Close this window
-Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Right-clicking a toolbar button now opens a menu instead of hiding it right away.
-Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	Reading mode on Wikipedia now shows the article itself, not the list of languages.
-Daftar pemblokir iklan memakai memori lebih sedikit.	The ad blocking lists use less memory.
-Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	New tabs are lighter: they use much less processor time while idle.
+Tidurkan saat diminimalkan	Sleep while minimized
+Tab yang terakhir kamu lihat ikut tidur selama jendelanya diminimalkan.	The tab you last looked at sleeps too while its window is minimized.
+Tutup tab di sebelah kiri	Close tabs to the left
+Tempel dan buka	Paste and go
+Papan klip kosong.	The clipboard is empty.
+Potong	Cut
+Tempel	Paste
+Pilih semua	Select all
+Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	Tabs you leave now sleep after 5 minutes instead of 30. When the window is minimized, the tab you last looked at sleeps too.
+Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Site icons come from the site itself and stay on your computer, no longer through Google. Bookmarks show their first letter until you open the site again.
+Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	Right-click the address bar for Paste and go, or press Ctrl+Shift+V there.
+Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Type one word and press Ctrl+Enter: tokopedia becomes www.tokopedia.com. Right-click a tab to close every tab to its left.

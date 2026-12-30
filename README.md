@@ -83,7 +83,7 @@ Flow does contact these services on its own:
 | --- | --- |
 | putraazzamelfathin.pages.dev | Checks for updates, and downloads the language you choose |
 | easylist.to | Refreshes the ad blocking lists |
-| google.com | Fetches site icons for bookmarks, history, and suggestions, which sends the names of those sites to Google |
+| Sites on your new tab page | Fetches their icon once, from the site itself |
 | Your search engine | Suggests searches while you type. You can turn this off |
 | Google Translate | Only when you translate, with the text of the page |
 | GitHub | Fetches yt-dlp the first time you download a video |

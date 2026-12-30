@@ -8,6 +8,7 @@ mod cepat;
 mod clip;
 mod extensions;
 mod guard;
+mod ikon;
 mod kerangka;
 mod net;
 mod profiles;
@@ -38,6 +39,8 @@ use windows::{core::{Interface, HSTRING}, Win32::{Foundation::{HANDLE, HWND}, Gr
 use wry::{http::Response, WebView, WebViewBuilder, WebViewBuilderExtWindows, WebViewExtWindows};
 
 static UI: include_dir::Dir = include_dir::include_dir!("$CARGO_MANIFEST_DIR/ui");
+/// Jeda sejak kiriman data terakhir sebelum tab boleh tidur, supaya unggahan bertahap tidak terputus.
+const UPLOAD_MS: u64 = 120_000;
 const DIALOG_REPEAT_MS: u64 = 1500;
 
 /// UI ditanam di dalam exe. Halaman web hanya boleh meminta beranda dan bahan-bahannya.
@@ -286,7 +289,7 @@ impl App {
 
         let config = json!({"version": env!("CARGO_PKG_VERSION"), "exe": util::installed_exe().unwrap_or_default(), "isPrivate": private, "isGuest": self.profiles.is_guest(), "win": win, "locked": self.ctx.guard.borrow().locked, "openUrl": url, "adopt": adopt.map(|adopt| adopt.info), "certs": self.ctx.certs.borrow().iter().collect::<Vec<_>>(), "welcome": welcome, "look": {"theme": self.store.settings["theme"], "language": bahasa::code()}, "restore": std::mem::take(&mut self.restore)});
         let page = if picker { "http://pufu.localhost/picker.html" } else { "http://pufu.localhost/index.html" };
-        let (ctx, icons) = (self.ctx.clone(), self.ctx.dir.join("Extensions"));
+        let (ctx, icons) = (self.ctx.clone(), self.ctx.dir.clone());
         let env = self.ctx.env.get().cloned().ok_or("mesin web belum siap")?;
         // Tab pertama dibuat dan dimuat SEBELUM UI, karena halamannya yang ditunggu orang. UI mengambil alih lewat "create" dengan id yang sama (App.tabSeq).
         let first = if ready_tab { self.open_first(win, &window, url, private, auto, &saved) } else { None };
@@ -298,9 +301,12 @@ impl App {
             .with_browser_accelerator_keys(false)
             .with_default_context_menus(false)
             .with_devtools(cfg!(debug_assertions))
-            .with_custom_protocol("pufu".into(), move |_, request| match request.uri().path().strip_prefix("/ikon-extension/") {
-                Some(id) => Extensions::new(icons.clone()).icon(id).map_or_else(|| serve("", true), |icon| Response::new(Cow::Owned(icon))),
-                None => serve(request.uri().path(), true),
+            .with_custom_protocol("pufu".into(), move |_, request| {
+                let path = request.uri().path();
+                if let Some(id) = path.strip_prefix("/ikon-extension/") {
+                    return Extensions::new(icons.join("Extensions")).icon(id).map_or_else(|| serve("", true), |icon| Response::new(Cow::Owned(icon)));
+                }
+                path.strip_prefix("/ikon/").map_or_else(|| serve(path, true), |host| ikon::serve(&icons, host, false))
             })
             .with_navigation_handler(move |url| url == page)
             .with_initialization_script(format!("window.PUFU_CONFIG = {config};"))
@@ -1024,6 +1030,7 @@ impl App {
         if has("history") {
             self.store.history.clear();
             self.store.save_history();
+            ikon::clear(&self.ctx.dir);
         }
         if has("permissions") {
             self.store.save_permissions(&json!({}));
@@ -1106,7 +1113,8 @@ impl App {
                 "forward" => core.GoForward(),
                 "reload" => core.Reload(),
                 "hard-reload" => tab::devtools(core, "Page.reload", json!({"ignoreCache": true})),
-                "suspend" if tab::playing(core) => return json!(false),
+                // Yang bersuara, baru mengirim data, atau boleh memberi kabar dan memakai kamera tetap jalan.
+                "suspend" if tab::playing(core) || now_ms() < tab.sent.get() + UPLOAD_MS || self.store.stays_awake(&text_of!(core.Source)) => return json!(false),
                 "suspend" => core.cast::<ICoreWebView2_3>().and_then(|c| c.TrySuspend(&TrySuspendCompletedHandler::create(Box::new(|_, _| Ok(()))))),
                 "stop" => core.Stop(),
                 "zoom" => tab.view.controller().SetZoomFactor(a["factor"].as_f64().unwrap_or(1.0).clamp(0.25, 5.0)),
@@ -1367,7 +1375,7 @@ impl App {
             "history.add" => { if !self.wins.get(&win).is_none_or(|w| w.private) { self.store.add_history(&a[0]); } Value::Null }
             "history.remove" => { self.store.history.retain(|item| item["id"] != first.as_str()); self.store.save_history(); Value::Null }
             "history.removeUrl" => { self.store.history.retain(|item| item["url"] != first.as_str()); self.store.save_history(); Value::Null }
-            "history.clear" => { self.store.history.clear(); self.store.save_history(); Value::Null }
+            "history.clear" => { self.store.history.clear(); self.store.save_history(); ikon::clear(&self.ctx.dir); Value::Null }
             "history.suggest" => json!(self.store.suggest(&first)),
             "clip.start" => self.start_clip(&first, a[1].as_str().unwrap_or("")),
             "clip.ready" => { let tool = clip::tool(&self.profiles.root); json!(tool.exists()) }
@@ -1476,6 +1484,7 @@ impl App {
                 Value::Null
             }
             "tools.qr" => qr(&first),
+            "tools.clipboard" => json!(util::clipboard()),
             "page.openExternal" => { open_external(&first); Value::Null }
             "find" => { let _ = self.find(win, &first, &a[1]); Value::Null }
             _ => Value::Null,

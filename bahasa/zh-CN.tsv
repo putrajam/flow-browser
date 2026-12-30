@@ -365,9 +365,9 @@ Madu	蜂蜜
 Batu	石头
 Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	内存是{0}，现在是{1}。播放声音或正在填充的标签页被单独保留。
 Hemat	节能
-Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	标签页在 5 分钟后进入睡眠状态，内存上限为 1 GB。
+Tab ditinggal 1 menit langsung tidur, memori dibatasi 1 GB.	标签页在 1 分钟后进入睡眠状态，内存上限为 1 GB。
 Seimbang	平衡
-Tab ditinggal 30 menit tidur, memori tidak dibatasi.	标签在 30 分钟后休眠，内存不受限制。
+Tab ditinggal 5 menit tidur, memori tidak dibatasi.	标签页在 5 分钟后休眠，内存不被限制。
 Kencang	全速
 Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	标签页从不休眠，页面由显卡绘制。适用于强大的计算机和游戏。
 Cara menggambar halaman berubah setelah Flow dibuka ulang.	Flow 重新启动后，页面的绘制方式会发生变化。
@@ -889,7 +889,7 @@ Tab paling berat	使用最多内存的标签页
 Memori tiap tab, dari yang terbesar.	每个标签页的内存，最大的在前。
 Atur sendiri	手动设置
 Tidurkan tab	让标签页进入睡眠状态
-Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	您一段时间未打开的标签页将停止使用处理器。播放声音的标签页保持唤醒状态。
+Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	标签页闲置一段时间后会停止使用处理器。播放声音、上传或可能发送通知的标签页继续运行。
 Setelah 1 jam	1小时后
 Batas memori	内存限制
 Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	超过时，您最长时间未查看的标签页将被卸载，并在打开时再次加载。固定的标签页、播放声音的标签页或正在填写的标签页都是安全的。
@@ -1274,7 +1274,15 @@ Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	按钮隐
 Atur tombol toolbar	自定义工具栏按钮
 Buka ulang Flow	重启Flow
 Tutup jendela ini	关闭此窗口
-Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	现在，右键单击工具栏按钮会打开一个菜单，而不是立即隐藏它。
-Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	维基百科的阅读模式现在显示文章本身，而不是语言列表。
-Daftar pemblokir iklan memakai memori lebih sedikit.	广告拦截列表使用较少的内存。
-Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	新标签页更轻：它们在空闲时使用更少的处理器时间。
+Tidurkan saat diminimalkan	最小化时休眠
+Tab yang terakhir kamu lihat ikut tidur selama jendelanya diminimalkan.	您上次查看的标签页在其窗口最小化时也会休眠。
+Tutup tab di sebelah kiri	关闭左侧的标签页
+Tempel dan buka	粘贴并打开
+Papan klip kosong.	剪贴板是空的。
+Potong	剪切
+Tempel	粘贴
+Pilih semua	选择全部
+Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	您离开的标签页现在会在 5 分钟后休眠，而不是 30 分钟。当窗口最小化时，您上次查看的标签页也会休眠。
+Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	网站图标来自网站本身并保留在您的计算机上，不再通过 Google。书签会显示其第一个字母，直到您再次打开该网站为止。
+Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	右键单击地址栏进行“粘贴并执行”，或按 Ctrl+Shift+V。
+Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	输入一个单词并按 Ctrl+Enter：tokopedia 变为 www.tokopedia.com。右键单击标签页可关闭其左侧的所有标签页。
