@@ -1275,6 +1275,6 @@ Atur tombol toolbar	Araç çubuğu düğmelerini özelleştirme
 Buka ulang Flow	Flow Yeniden Başlat
 Tutup jendela ini	Bu pencereyi kapat
 Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Bir araç çubuğu düğmesine sağ tıklandığında artık menüyü hemen gizlemek yerine açılıyor.
-Klik kanan ikon extension untuk membuka, memulai ulang, mematikan, atau melepasnya.	Bir uzantı simgesini sağ tıklayarak açın, yeniden başlatın, kapatın veya araç çubuğundan kaldırın.
-Mematikan extension tidak lagi menghapus datanya.	Bir uzantının kapatılması artık onun verilerini silmez.
+Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	Wikipedia'daki okuma modu artık dil listesini değil makalenin kendisini gösteriyor.
+Daftar pemblokir iklan memakai memori lebih sedikit.	Reklam engelleme listeleri daha az bellek kullanır.
 Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	Yeni sekmeler daha hafiftir: Boştayken çok daha az işlemci süresi kullanırlar.

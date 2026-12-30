@@ -1275,6 +1275,6 @@ Atur tombol toolbar	Настройка кнопок панели инструм�
 Buka ulang Flow	Перезапустить Flow
 Tutup jendela ini	Закрыть это окно
 Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Щелчок правой кнопкой мыши по кнопке на панели инструментов теперь открывает меню, а не сразу его скрывает.
-Klik kanan ikon extension untuk membuka, memulai ulang, mematikan, atau melepasnya.	Щелкните правой кнопкой мыши значок расширения, чтобы открыть его, перезапустить, отключить или убрать с панели инструментов.
-Mematikan extension tidak lagi menghapus datanya.	При отключении расширения его данные больше не удаляются.
+Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	В режиме чтения в Википедии теперь отображается сама статья, а не список языков.
+Daftar pemblokir iklan memakai memori lebih sedikit.	Списки блокировки рекламы используют меньше памяти.
 Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	Новые вкладки легче: во время простоя они используют гораздо меньше процессорного времени.

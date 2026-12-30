@@ -7,7 +7,9 @@
 <meta name="description" content="Browser Windows gratis {{UKURAN}} MB, ditulis dengan Rust. Dua belas alat dalam satu tombol, MCP untuk agen AI, layar terbagi, unduhan banyak jalur, menu 22 bahasa, dan extension Chrome.">
 <meta property="og:title" content="Flow Browser: browser kecil, serba bisa">
 <meta property="og:description" content="{{UKURAN}} MB, ditulis dengan Rust. Dua belas alat dalam satu tombol, dan AI-mu bisa ikut memakainya lewat MCP.">
-<meta property="og:image" content="https://putraazzamelfathin.pages.dev/browser/assets/foto/beranda.webp">
+<meta property="og:image" content="https://putraazzamelfathin.pages.dev/browser/assets/foto/bagikan.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/icon.png">
 <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
@@ -159,13 +161,33 @@ kbd { display: inline-block; padding: 5px 9px; border: 1px solid var(--line); bo
 .unduh .btn { margin-top: 32px; padding: 22px 32px; font-size: 19px; }
 .unduh p { max-width: 52ch; margin-top: 14px; color: var(--text); font-size: 16px; }
 .unduh .pembuat { margin-top: 34px; } .pembuat b { color: var(--ink); }
-.unduh #download-status { min-height: 1.6em; color: var(--ink); font-weight: 650; }
+
+.pasang { width: min(880px, 100% - 32px); max-height: calc(100dvh - 32px); margin: auto; padding: 0; border: 0; border-radius: 22px; background: #fff; color: var(--ink); overflow: auto; overscroll-behavior: contain; }
+.pasang::backdrop { background: rgba(10,10,10,.55); }
+.pasang > div { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+.kabar { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; padding: 36px; background: #eef0f4; }
+.kabar .kipas { width: 92px; height: 92px; margin-bottom: 10px; } .kabar .kipas svg { width: 100%; height: 100%; transform: rotate(var(--sudut, 0deg)); transition: transform .5s cubic-bezier(.16,1,.3,1); }
+.kabar h2 { font-size: 34px; } .kabar p { color: var(--text); font-size: 16px; overflow-wrap: anywhere; } .kabar [data-p=status] { min-height: 3.2em; font-variant-numeric: tabular-nums; }
+.kabar .btn { padding: 15px 20px; font-size: 16px; }
+.cara { padding: 36px; } .cara h3 { padding-right: 44px; } .cara p { margin-top: 10px; color: var(--text); font-size: 15.5px; line-height: 1.55; }
+.tutup { position: absolute; top: 18px; right: 18px; width: 44px; height: 44px; border: 0; border-radius: 12px; background: var(--soft); font-size: 24px; line-height: 1; } .tutup:hover { background: var(--line); }
+.latihan { margin-top: 20px; } .latihan .jendela { display: flex; flex-direction: column; min-height: 232px; padding: 20px; background: #0063b1; color: #fff; font: 400 14px/1.45 'Segoe UI', system-ui, sans-serif; }
+.jendela strong { margin-bottom: 10px; font-size: 20px; font-weight: 400; line-height: 1.25; } .jendela dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; margin-top: 10px; overflow-wrap: anywhere; } .jendela dd { margin: 0; }
+.jendela button { min-height: 34px; padding: 6px 16px; border: 2px solid #fff; background: #fff; color: #000; font: 600 14px/1.2 'Segoe UI', system-ui, sans-serif; } .jendela button:focus-visible { outline-color: #fff; }
+.jendela [data-p=info] { align-self: flex-start; min-height: 0; margin-top: 8px; padding: 4px 0; border: 0; background: none; color: #fff; font-weight: 400; text-decoration: underline; }
+.jendela div { display: flex; justify-content: flex-end; gap: 10px; margin-top: auto; padding-top: 16px; } .jendela div span { padding: 8px 16px; background: rgba(255,255,255,.22); font-weight: 600; }
+.latihan [data-p=kata] { margin-top: 12px; color: var(--ink); font-weight: 650; }
+.polosan { padding: 0; border: 0; background: none; color: var(--ink); font-size: 15.5px; font-weight: 650; text-decoration: underline; text-underline-offset: 4px; }
+.cara details { margin-top: 18px; } .cara summary { padding: 0; border: 0; font-size: 15.5px; } .cara details p { margin-top: 10px; color: var(--text); font-size: 15px; line-height: 1.55; } .cara code { overflow-wrap: anywhere; font-size: 13px; }
+.kirim { display: grid; gap: 12px; margin-top: 22px; } .kirim .btn { text-align: center; } .kirim .tipis { background: var(--soft); color: var(--ink); } .kirim .tipis:hover { background: var(--line); }
+.kirim input { width: 100%; padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: #fff; font-size: 15px; }
 footer { padding: 30px 0 42px; }
 footer .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 28px; color: var(--text); font-size: 15px; }
 footer a:not(.brand) { text-underline-offset: 4px; }
 
 @media (max-width: 1080px) { .bengkel { grid-template-columns: 1fr; } .bingkai { top: 78px; z-index: 2; } .grup { grid-template-columns: 1fr; } .grup ul { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 860px) { .hero, .laga, .ai .wrap { grid-template-columns: minmax(0, 1fr); } nav .link { display: none; } .unduh .tegel { opacity: .13; } .baling { width: 210px; } .perkakas { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 720px) { .pasang > div { grid-template-columns: minmax(0, 1fr); } .kabar, .cara { padding: 24px; } .kabar .kipas { width: 64px; height: 64px; margin: 0; } .kabar h2 { padding-right: 52px; font-size: 28px; } .kabar [data-p=status] { min-height: 0; } .tutup { top: 14px; right: 14px; background: #fff; } }
 @media (max-width: 600px) {
     .wrap { width: calc(100% - 40px); } .hero .btn, .unduh .btn { width: 100%; text-align: center; }
     .panggung .shot { width: 175%; max-width: none; margin: 40px 0 0 20px; }
@@ -281,12 +303,41 @@ footer a:not(.brand) { text-underline-offset: 4px; }
     <section class="unduh" id="unduh"><div class="tegel" data-tegel="unduh"></div><div class="wrap">
         <h2>Nyalakan kipasnya.</h2>
         <button type="button" class="btn" data-download>Unduh Flow {{VERSI}}</button>
-        <p id="download-status" role="status"></p>
-        <p>{{UKURAN}} MB, untuk Windows 10 dan 11 64-bit. Ada juga <a href="unduh/flow-portabel-{{VERSI}}.zip" download>versi portabel</a> untuk flashdisk. Windows mungkin memberi peringatan karena Flow belum punya tanda tangan digital.</p>
-        <p class="pembuat"><b>Dibuat Putra Azzam Elfathin, 15 tahun,</b> santri SMPIT Assyifa Boarding School di Subang. Kode Flow terbuka dengan lisensi MIT: <a href="https://github.com/putrajam/flow-browser">github.com/putrajam/flow-browser</a>.</p>
+        <p>{{UKURAN}} MB, untuk Windows 10 dan 11 64-bit. Ada juga <a href="unduh/flow-portabel-{{VERSI}}.zip" download data-catat="portabel">versi portabel</a> untuk flashdisk. Kalau Windows bertanya sebelum memasang, caranya muncul setelah kamu menekan unduh.</p>
+        <p class="pembuat"><b>Dibuat Putra Azzam Elfathin, 15 tahun,</b> santri SMPIT Assyifa Boarding School di Subang. Kode Flow terbuka dengan lisensi MIT: <a href="https://github.com/putrajam/flow-browser" data-catat="kode">github.com/putrajam/flow-browser</a>.</p>
     </div></section>
 </main>
-<footer><div class="wrap"><a class="brand" href="#atas"><span data-logo></span>Flow</a><span>Dibuat di Subang, Indonesia</span><a href="https://putraazzamelfathin.pages.dev/">Proyek lainnya</a><span>Artikel di gambar: Wikipedia bahasa Indonesia, CC BY-SA</span></div></footer>
+<dialog class="pasang" id="pasang" aria-labelledby="pasang-judul"><div>
+    <section class="kabar">
+        <div class="kipas" data-p="kipas" aria-hidden="true"></div>
+        <h2 id="pasang-judul" data-p="judul">Flow sedang diunduh</h2>
+        <div data-p="windows"><p data-p="status" role="status"></p><p style="margin-top:14px"><button type="button" class="polosan" data-p="ulang" hidden>Unduh lagi</button></p><p data-p="peramban" style="margin-top:28px;font-size:15px"></p></div>
+    </section>
+    <section class="cara">
+        <button type="button" class="tutup" data-p="tutup" aria-label="Tutup">×</button>
+        <div data-p="cara-windows">
+            <h3>Kalau Windows menahannya</h3>
+            <p>Windows menanyakan aplikasi yang belum punya tanda tangan berbayar, termasuk Flow. Coba dulu di sini:</p>
+            <div class="latihan" data-p="latihan">
+                <div class="jendela" data-p="jendela" role="group" aria-label="Contoh jendela peringatan Windows"><strong data-l="judul"></strong><span data-l="isi"></span>
+                    <button type="button" data-p="info" data-l="info"></button>
+                    <dl data-p="rincian" hidden><dt data-l="aplikasi"></dt><dd>Flow-Browser-Setup-{{VERSI}}.exe</dd><dt data-l="penerbit"></dt><dd data-l="asing"></dd></dl>
+                    <div><button type="button" data-p="jalan" data-l="jalan" hidden></button><span data-l="jangan"></span></div></div>
+                <p data-p="kata" role="status"></p><button type="button" class="polosan" data-p="lagi" hidden>Ulangi contohnya</button>
+            </div>
+            <details><summary>Cara memastikan berkasnya asli</summary>
+                <p>Jalankan hanya kalau namanya Flow-Browser-Setup-{{VERSI}}.exe dan kamu mengunduhnya dari halaman ini. Kalau dikirim orang lain atau namanya berbeda, jangan dibuka.</p>
+                <p>SHA-256: <code data-p="sidik">muncul setelah unduhan selesai</code></p>
+                <p><a href="https://github.com/putrajam/flow-browser" data-catat="kode">Baca kode Flow di GitHub</a></p></details>
+        </div>
+        <div data-p="hp" hidden>
+            <h3>Kirim tautannya ke dirimu</h3>
+            <p>Flow untuk Windows 10 dan 11. Buka tautan ini dari laptop, lalu tekan unduh.</p>
+            <div class="kirim"><button type="button" class="btn" data-p="bagikan">Bagikan tautan</button><a class="btn" data-p="wa" target="_blank" rel="noopener">Kirim lewat WhatsApp</a><button type="button" class="btn tipis" data-p="salin">Salin tautan</button><input data-p="tautan" readonly aria-label="Tautan Flow"></div>
+        </div>
+    </section>
+</div></dialog>
+<footer><div class="wrap"><a class="brand" href="#atas"><span data-logo></span>Flow</a><span>Dibuat di Subang, Indonesia</span><span>Kunjungan dan unduhan dihitung tanpa identitas</span><a href="https://putraazzamelfathin.pages.dev/">Proyek lainnya</a><span>Artikel di gambar: Wikipedia bahasa Indonesia, CC BY-SA</span></div></footer>
 
 <script src="tegel.js"></script>
 <script>

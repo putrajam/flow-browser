@@ -1275,6 +1275,6 @@ Atur tombol toolbar	自定义工具栏按钮
 Buka ulang Flow	重启Flow
 Tutup jendela ini	关闭此窗口
 Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	现在，右键单击工具栏按钮会打开一个菜单，而不是立即隐藏它。
-Klik kanan ikon extension untuk membuka, memulai ulang, mematikan, atau melepasnya.	右键单击扩展图标可将其打开、重新启动、关闭或将其从工具栏上删除。
-Mematikan extension tidak lagi menghapus datanya.	关闭扩展程序不再删除其数据。
+Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	维基百科的阅读模式现在显示文章本身，而不是语言列表。
+Daftar pemblokir iklan memakai memori lebih sedikit.	广告拦截列表使用较少的内存。
 Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	新标签页更轻：它们在空闲时使用更少的处理器时间。

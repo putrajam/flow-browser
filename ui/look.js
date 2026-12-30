@@ -237,9 +237,9 @@ const updateText = () => ({
 
 // Tulis ulang tiap rilis. Tampil sekali setelah pengguna memakai versi ini.
 const NEWS = [
+    'Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.',
+    'Daftar pemblokir iklan memakai memori lebih sedikit.',
     'Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.',
-    'Klik kanan ikon extension untuk membuka, memulai ulang, mematikan, atau melepasnya.',
-    'Mematikan extension tidak lagi menghapus datanya.',
     'Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.'
 ];
 

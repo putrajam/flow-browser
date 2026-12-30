@@ -1275,6 +1275,6 @@ Atur tombol toolbar	ปรับแต่งปุ่มแถบเครื่
 Buka ulang Flow	เริ่ม Flow อีกครั้ง
 Tutup jendela ini	ปิดหน้าต่างนี้
 Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	การคลิกขวาที่ปุ่มแถบเครื่องมือจะเป็นการเปิดเมนูแทนที่จะซ่อนทันที
-Klik kanan ikon extension untuk membuka, memulai ulang, mematikan, atau melepasnya.	คลิกขวาที่ไอคอนส่วนขยายเพื่อเปิด รีสตาร์ท ปิด หรือนำออกจากแถบเครื่องมือ
-Mematikan extension tidak lagi menghapus datanya.	การปิดส่วนขยายจะไม่ลบข้อมูลอีกต่อไป
+Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	ขณะนี้โหมดการอ่านบนวิกิพีเดียจะแสดงบทความ ไม่ใช่รายการภาษา
+Daftar pemblokir iklan memakai memori lebih sedikit.	รายการบล็อกโฆษณาใช้หน่วยความจำน้อยกว่า
 Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	แท็บใหม่มีน้ำหนักเบากว่า: ใช้เวลาประมวลผลน้อยลงมากในขณะที่ไม่ได้ใช้งาน

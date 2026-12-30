@@ -1275,6 +1275,6 @@ Atur tombol toolbar	تخصيص أزرار شريط الأدوات
 Buka ulang Flow	إعادة تشغيل Flow
 Tutup jendela ini	أغلق هذه النافذة
 Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	يؤدي النقر بزر الماوس الأيمن على زر شريط الأدوات الآن إلى فتح القائمة بدلاً من إخفائها على الفور.
-Klik kanan ikon extension untuk membuka, memulai ulang, mematikan, atau melepasnya.	انقر بزر الماوس الأيمن فوق رمز الامتداد لفتحه أو إعادة تشغيله أو إيقاف تشغيله أو إزالته من شريط الأدوات.
-Mematikan extension tidak lagi menghapus datanya.	لم يعد إيقاف تشغيل الإضافة يؤدي إلى حذف بياناتها.
+Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	يعرض وضع القراءة في ويكيبيديا الآن المقالة نفسها، وليس قائمة اللغات.
+Daftar pemblokir iklan memakai memori lebih sedikit.	تستخدم قوائم حظر الإعلانات ذاكرة أقل.
 Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	علامات التبويب الجديدة أخف وزنًا: فهي تستهلك وقتًا أقل بكثير للمعالج عندما تكون في وضع الخمول.

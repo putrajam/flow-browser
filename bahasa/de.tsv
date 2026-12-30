@@ -1275,6 +1275,6 @@ Atur tombol toolbar	Passen Sie die Schaltflächen der Symbolleiste an
 Buka ulang Flow	Flow neu starten
 Tutup jendela ini	Schließen Sie dieses Fenster
 Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Wenn Sie mit der rechten Maustaste auf eine Symbolleistenschaltfläche klicken, wird jetzt ein Menü geöffnet, anstatt es sofort auszublenden.
-Klik kanan ikon extension untuk membuka, memulai ulang, mematikan, atau melepasnya.	Klicken Sie mit der rechten Maustaste auf ein Erweiterungssymbol, um es zu öffnen, neu zu starten, auszuschalten oder aus der Symbolleiste zu entfernen.
-Mematikan extension tidak lagi menghapus datanya.	Durch das Deaktivieren einer Erweiterung werden deren Daten nicht mehr gelöscht.
+Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	Im Lesemodus auf Wikipedia wird jetzt der Artikel selbst angezeigt, nicht die Liste der Sprachen.
+Daftar pemblokir iklan memakai memori lebih sedikit.	Die Werbeblockerlisten verbrauchen weniger Speicher.
 Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	Neue Tabs sind leichter: Sie verbrauchen im Leerlauf deutlich weniger Prozessorzeit.

@@ -1275,6 +1275,6 @@ Atur tombol toolbar	Customize toolbar buttons
 Buka ulang Flow	Restart Flow
 Tutup jendela ini	Close this window
 Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Right-clicking a toolbar button now opens a menu instead of hiding it right away.
-Klik kanan ikon extension untuk membuka, memulai ulang, mematikan, atau melepasnya.	Right-click an extension icon to open it, restart it, turn it off, or take it off the toolbar.
-Mematikan extension tidak lagi menghapus datanya.	Turning off an extension no longer deletes its data.
+Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	Reading mode on Wikipedia now shows the article itself, not the list of languages.
+Daftar pemblokir iklan memakai memori lebih sedikit.	The ad blocking lists use less memory.
 Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	New tabs are lighter: they use much less processor time while idle.

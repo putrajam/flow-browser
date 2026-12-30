@@ -1275,6 +1275,6 @@ Atur tombol toolbar	Personnaliser les boutons de la barre d'outils
 Buka ulang Flow	Redémarrer Flow
 Tutup jendela ini	Fermez cette fenêtre
 Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Un clic droit sur un bouton de la barre d'outils ouvre désormais un menu au lieu de le masquer immédiatement.
-Klik kanan ikon extension untuk membuka, memulai ulang, mematikan, atau melepasnya.	Cliquez avec le bouton droit sur une icône d'extension pour l'ouvrir, la redémarrer, la désactiver ou la supprimer de la barre d'outils.
-Mematikan extension tidak lagi menghapus datanya.	La désactivation d'une extension ne supprime plus ses données.
+Mode baca langsung menampilkan artikelnya di Wikipedia, bukan daftar bahasanya.	Le mode lecture sur Wikipédia affiche désormais l'article lui-même, et non la liste des langues.
+Daftar pemblokir iklan memakai memori lebih sedikit.	Les listes de blocage de publicités utilisent moins de mémoire.
 Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	Les nouveaux onglets sont plus légers : ils utilisent beaucoup moins de temps processeur lorsqu'ils sont inactifs.
