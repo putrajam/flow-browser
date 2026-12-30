@@ -6,7 +6,7 @@ import fs from 'fs';
 import path from 'path';
 
 const LIMIT = 25 * 1024 * 1024; // batas Cloudflare Pages per berkas
-const nsis = path.join(process.env.LOCALAPPDATA, 'electron-builder/Cache/nsis/nsis-3.0.4.1/makensis.exe');
+const nsis = process.env.MAKENSIS || path.join(process.env.LOCALAPPDATA, 'electron-builder/Cache/nsis/nsis-3.0.4.1/makensis.exe');
 const version = fs.readFileSync('Cargo.toml', 'utf8').match(/^version = "(\d+\.\d+\.\d+)"/m)[1];
 const exe = fs.readFileSync('target/release/Pufutara.exe');
 if (!exe.includes(Buffer.from(version))) throw new Error(`Exe belum dibuild ulang untuk versi ${version}.`);

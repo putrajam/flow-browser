@@ -1,0 +1,31 @@
+name: Problem / Masalah
+description: Something in Flow does not work. Ada yang tidak jalan di Flow.
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened, and what did you expect? / Apa yang terjadi, dan seharusnya bagaimana?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps to repeat it / Langkah mengulanginya
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Flow version / Versi Flow
+      description: Menu, About / Menu, Tentang
+      placeholder: 3.9.1
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Windows
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Screenshot or site address / Tangkapan layar atau alamat situs
+      description: Leave out anything private. Jangan sertakan hal pribadi.
