@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.11.0 (2026-12-30)
+
+- Each profile has its own taskbar button, with the profile picture on the icon.
+- The main menu has square buttons and a Bookmarks button.
+- Use up to three separate logins of the same site in one profile, each in its own tab. Right-click a tab, or use the site panel. The profile button shows a differently coloured icon for each open login. Numbered tabs keep their own cookies, also after restarting. Extensions run only in the main login.
+
 ## 3.10.0 (2026-12-30)
 
 - Tabs sleep after 5 minutes instead of 30 (1 minute in Saver mode). When the window is minimized, the tab you last looked at sleeps too; this can be turned off.

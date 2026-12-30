@@ -1282,7 +1282,15 @@ Papan klip kosong.	Bảng tạm trống.
 Potong	Cắt
 Tempel	Dán
 Pilih semua	Chọn tất cả
-Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	Các tab bạn rời khỏi bây giờ sẽ chuyển sang chế độ ngủ sau 5 phút thay vì 30 phút. Khi cửa sổ được thu nhỏ, tab bạn xem lần cuối cũng sẽ chuyển sang chế độ ngủ.
-Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Các biểu tượng trang web đến từ chính trang web đó và nằm trên máy tính của bạn chứ không còn thông qua Google nữa. Dấu trang hiển thị chữ cái đầu tiên cho đến khi bạn mở lại trang web.
-Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	Nhấp chuột phải vào thanh địa chỉ để Dán và đi hoặc nhấn Ctrl+Shift+V ở đó.
-Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Nhập một từ và nhấn Ctrl+Enter: tokopedia trở thành www.tokopedia.com. Nhấp chuột phải vào một tab để đóng mọi tab ở bên trái của nó.
+Buka dengan login utama	Mở bằng tài khoản chính
+Buka dengan login ke-{0}	Mở bằng tài khoản {0}
+Login ke-{0}, terpisah dari tab lain	Tài khoản {0}, tách biệt với các tab khác
+Buka situs ini dengan login lain	Mở trang web này bằng tài khoản khác
+Ikon tiap login	Biểu tượng cho mỗi lần đăng nhập
+Muncul di samping menu saat satu situs dibuka dengan beberapa login.	Xuất hiện bên cạnh menu khi một trang web được mở với nhiều lần đăng nhập.
+Buka dulu situsnya di tab biasa.	Trước tiên hãy mở trang web trong tab thông thường.
+Login di tab ini	Tài khoản được sử dụng trong tab này
+Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	Một trang web, nhiều tài khoản: nhấp chuột phải vào một tab và chọn Mở bằng thông tin đăng nhập 2. Tối đa ba thông tin đăng nhập trong một hồ sơ, mỗi tab có thông tin đăng nhập riêng. Tiện ích mở rộng chỉ chạy trong thông tin đăng nhập chính.
+Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	Mỗi lần đăng nhập mở có biểu tượng màu riêng bên cạnh menu, khớp với số trên tab của nó.
+Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	Nếu bạn có nhiều hồ sơ, giờ đây mỗi hồ sơ đều có nút thanh tác vụ riêng kèm theo ảnh hồ sơ.
+Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	Các nút trong menu ba chấm bây giờ có hình vuông và có nút Dấu trang.

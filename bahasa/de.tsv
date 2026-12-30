@@ -1282,7 +1282,15 @@ Papan klip kosong.	Die Zwischenablage ist leer.
 Potong	Ausschneiden
 Tempel	Einfügen
 Pilih semua	Alles auswählen
-Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	Tabs, die Sie verlassen, werden jetzt nach 5 Minuten statt nach 30 Minuten in den Ruhezustand versetzt. Wenn das Fenster minimiert wird, wird auch der Tab, den Sie zuletzt angesehen haben, in den Ruhezustand versetzt.
-Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Website-Symbole stammen von der Website selbst und verbleiben auf Ihrem Computer, nicht mehr über Google. Lesezeichen zeigen ihren Anfangsbuchstaben, bis Sie die Website erneut öffnen.
-Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	Klicken Sie mit der rechten Maustaste auf die Adressleiste für „Einfügen und los“ oder drücken Sie dort Ctrl+Shift+V.
-Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Geben Sie ein Wort ein und drücken Sie Strg+Eingabetaste: aus tokopedia wird www.tokopedia.com. Klicken Sie mit der rechten Maustaste auf eine Registerkarte, um alle Registerkarten links davon zu schließen.
+Buka dengan login utama	Eröffnen Sie mit dem Hauptkonto
+Buka dengan login ke-{0}	Mit Konto {0} öffnen
+Login ke-{0}, terpisah dari tab lain	Konto {0}, getrennt von anderen Tabs
+Buka situs ini dengan login lain	Öffnen Sie diese Website mit einem anderen Konto
+Ikon tiap login	Symbol für jede Anmeldung
+Muncul di samping menu saat satu situs dibuka dengan beberapa login.	Wird neben dem Menü angezeigt, wenn eine Site mit mehr als einem Login geöffnet ist.
+Buka dulu situsnya di tab biasa.	Öffnen Sie die Website zunächst in einem regulären Tab.
+Login di tab ini	Konto, das in dieser Registerkarte verwendet wird
+Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	Eine Site, mehrere Konten: Klicken Sie mit der rechten Maustaste auf eine Registerkarte und wählen Sie „Mit Login 2 öffnen“. Bis zu drei Logins in einem Profil, jede Registerkarte mit ihrer eigenen. Erweiterungen laufen nur im Haupt-Login.
+Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	Für jedes geöffnete Login gibt es neben dem Menü ein eigenes farbiges Symbol, das mit der Nummer auf der Registerkarte übereinstimmt.
+Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	Wenn Sie mehr als ein Profil haben, verfügt jedes jetzt über eine eigene Taskleistenschaltfläche mit seinem Profilbild.
+Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	Die Schaltflächen im Dreipunktmenü sind jetzt quadratisch und es gibt eine Lesezeichenschaltfläche.

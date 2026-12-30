@@ -37,7 +37,7 @@ const RTL = document.documentElement.dir === 'rtl';
         sync: group('sync', ['status', 'login', 'logout', 'now']),
         history: group('history', ['list', 'add', 'remove', 'removeUrl', 'clear', 'suggest', 'suggestWeb']),
         session: group('session', ['save', 'load']),
-        profiles: group('profiles', ['list', 'open', 'create', 'update', 'remove', 'setPicker']),
+        profiles: group('profiles', ['list', 'open', 'create', 'update', 'remove', 'setPicker', 'icon']),
         downloads: group('downloads', ['list', 'openFolder', 'action']),
         vault: group('vault', ['status', 'setup', 'unlock', 'lock', 'list', 'reveal', 'add', 'update', 'remove', 'changeMaster', 'saveConfirm', 'saveDismiss']),
         extensions: group('extensions', ['list', 'installFolder', 'installCrx', 'installStore', 'remove', 'setEnabled', 'restart', 'popup', 'setPinned', 'setSites']),
@@ -155,6 +155,7 @@ const RTL = document.documentElement.dir === 'rtl';
         const paired = kind === 'tab' && split?.ids.includes(tab.id);
         const entries = given || (kind === 'tab' ? [
             ['Tab baru di sebelahnya', { command: 'tab-new-beside' }], ['Muat ulang', { command: 'tab-reload' }], ['Duplikat', { command: 'tab-duplicate' }],
+            ...(canSwitchLogin(document.getElementById(tab.id)) ? LOGINS.filter((slot) => slot !== document.getElementById(tab.id).login).map((slot) => [loginName(slot), { command: 'tab-login', slot }]) : []),
             [tab.pinned ? 'Lepas sematan' : 'Sematkan tab', { command: 'tab-toggle-pin' }],
             [tab.muted ? 'Bunyikan tab' : 'Bisukan tab', { command: 'tab-toggle-mute' }], null,
             ['Masukkan ke grup baru', { command: 'tab-group-new' }],

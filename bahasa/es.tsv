@@ -1282,7 +1282,15 @@ Papan klip kosong.	El portapapeles está vacío.
 Potong	Cortar
 Tempel	Pegar
 Pilih semua	Seleccionar todo
-Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	Las pestañas que dejas ahora duermen después de 5 minutos en lugar de 30. Cuando se minimiza la ventana, la pestaña que miraste por última vez también duerme.
-Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Los íconos del sitio provienen del sitio mismo y permanecen en su computadora, ya no a través de Google. Los marcadores muestran su primera letra hasta que abres el sitio nuevamente.
-Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	Haga clic derecho en la barra de direcciones para Pegar y listo, o presione Ctrl+Shift+V allí.
-Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Escriba una palabra y presione Ctrl+Entrar: tokopedia se convierte en www.tokopedia.com. Haga clic derecho en una pestaña para cerrar todas las pestañas a su izquierda.
+Buka dengan login utama	Abrir usando la cuenta principal
+Buka dengan login ke-{0}	Abrir con la cuenta {0}
+Login ke-{0}, terpisah dari tab lain	Cuenta {0}, separada de las demás pestañas
+Buka situs ini dengan login lain	Abra este sitio web usando otra cuenta
+Ikon tiap login	Icono para cada inicio de sesión
+Muncul di samping menu saat satu situs dibuka dengan beberapa login.	Aparece junto al menú cuando un sitio está abierto con más de un inicio de sesión.
+Buka dulu situsnya di tab biasa.	Primero abra el sitio en una pestaña normal.
+Login di tab ini	Cuenta utilizada en esta pestaña
+Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	Un sitio, varias cuentas: haga clic derecho en una pestaña y elija Abrir con inicio de sesión 2. Hasta tres inicios de sesión en un perfil, cada pestaña con la suya. Las extensiones se ejecutan sólo en el inicio de sesión principal.
+Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	Cada inicio de sesión abierto tiene su propio ícono de color al lado del menú, que coincide con el número en su pestaña.
+Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	Si tienes más de un perfil, cada uno ahora tiene su propio botón en la barra de tareas con su foto de perfil.
+Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	Los botones en el menú de tres puntos ahora son cuadrados y hay un botón Marcador.

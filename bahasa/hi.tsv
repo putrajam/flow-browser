@@ -1282,7 +1282,15 @@ Papan klip kosong.	क्लिपबोर्ड खाली है.
 Potong	काटें
 Tempel	चिपकाएं
 Pilih semua	सबका चयन करें
-Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	आपके द्वारा छोड़े गए टैब अब 30 के बजाय 5 मिनट के बाद निष्क्रिय हो जाते हैं। जब विंडो छोटी हो जाती है, तो जिस टैब को आपने आखिरी बार देखा था वह भी निष्क्रिय हो जाता है।
-Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	साइट आइकन साइट से ही आते हैं और आपके कंप्यूटर पर रहते हैं, अब Google के माध्यम से नहीं। जब तक आप साइट को दोबारा नहीं खोलते तब तक बुकमार्क अपना पहला अक्षर दिखाते हैं।
-Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	पेस्ट के लिए एड्रेस बार पर राइट-क्लिक करें और जाएं, या वहां Ctrl+Shift+V दबाएं।
-Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	एक शब्द टाइप करें और Ctrl+Enter दबाएँ: tokopedia www.tokopedia.com बन जाता है। किसी टैब के बाईं ओर के प्रत्येक टैब को बंद करने के लिए उस पर राइट-क्लिक करें।
+Buka dengan login utama	मुख्य खाते का उपयोग करके खोलें
+Buka dengan login ke-{0}	खाता {0} से खोलें
+Login ke-{0}, terpisah dari tab lain	खाता {0}, दूसरे टैब से अलग
+Buka situs ini dengan login lain	किसी अन्य खाते का उपयोग करके इस वेबसाइट को खोलें
+Ikon tiap login	प्रत्येक लॉगिन के लिए चिह्न
+Muncul di samping menu saat satu situs dibuka dengan beberapa login.	जब कोई साइट एक से अधिक लॉगिन के साथ खुली होती है तो मेनू के बगल में दिखाई देता है।
+Buka dulu situsnya di tab biasa.	सबसे पहले साइट को एक नियमित टैब में खोलें।
+Login di tab ini	इस टैब में उपयोग किया गया खाता
+Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	एक साइट, कई खाते: एक टैब पर राइट-क्लिक करें और लॉगिन 2 के साथ खोलें चुनें। एक प्रोफ़ाइल में तीन लॉगिन तक, प्रत्येक टैब का अपना टैब होता है। एक्सटेंशन केवल मुख्य लॉगिन में चलते हैं।
+Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	प्रत्येक खुले लॉगिन में मेनू के बगल में अपना स्वयं का रंगीन आइकन होता है, जो उसके टैब पर संख्या से मेल खाता है।
+Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	यदि आपके पास एक से अधिक प्रोफ़ाइल हैं, तो अब प्रत्येक के पास प्रोफ़ाइल चित्र के साथ अपना स्वयं का टास्कबार बटन है।
+Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	तीन-बिंदु वाले मेनू के बटन अब वर्गाकार हैं, और एक बुकमार्क बटन है।

@@ -1282,7 +1282,15 @@ Papan klip kosong.	Буфер обмена пуст.
 Potong	Вырезать
 Tempel	Вставить
 Pilih semua	Выбрать все
-Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	Вкладки, которые вы оставляете, теперь переходят в режим сна через 5 минут вместо 30. Когда окно свернуто, вкладка, которую вы просматривали в последний раз, тоже переходит в режим сна.
-Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Значки сайта создаются с самого сайта и остаются на вашем компьютере, а не через Google. В закладках отображается первая буква, пока вы снова не откроете сайт.
-Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	Щелкните правой кнопкой мыши адресную строку для «Вставить и перейти» или нажмите Ctrl+Shift+V.
-Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Введите одно слово и нажмите Ctrl+Enter: токопедия станет www.tokopedia.com. Щелкните вкладку правой кнопкой мыши, чтобы закрыть каждую вкладку слева от нее.
+Buka dengan login utama	Открыть с помощью основного аккаунта
+Buka dengan login ke-{0}	Открыть с аккаунтом {0}
+Login ke-{0}, terpisah dari tab lain	Аккаунт {0}, отдельно от других вкладок
+Buka situs ini dengan login lain	Откройте этот сайт, используя другую учетную запись
+Ikon tiap login	Значок для каждого входа в систему
+Muncul di samping menu saat satu situs dibuka dengan beberapa login.	Появляется рядом с меню, когда сайт открыт с более чем одним входом.
+Buka dulu situsnya di tab biasa.	Сначала откройте сайт в обычной вкладке.
+Login di tab ini	Аккаунт, используемый на этой вкладке
+Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	Один сайт, несколько учетных записей: щелкните вкладку правой кнопкой мыши и выберите «Открыть с логином 2». До трех логинов в одном профиле, каждая вкладка своя. Расширения запускаются только при основном входе.
+Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	Каждый открытый логин имеет свой цветной значок рядом с меню, соответствующий номеру на вкладке.
+Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	Если у вас несколько профилей, каждый из них теперь имеет собственную кнопку на панели задач с изображением профиля.
+Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	Кнопки в трехточечном меню теперь квадратные, есть кнопка «Закладка».

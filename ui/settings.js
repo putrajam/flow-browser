@@ -237,7 +237,7 @@ function backgroundPick() {
 const ROW_GLYPHS = {
     restoreMode: 'back', defaultZoom: 'size', autoUpdate: 'bolt', accent: 'drop', tint: 'drop', forceDark: 'moon', radius: 'corner', density: 'list', font: 'text', uiScale: 'size', tabClose: 'ban', newTabPlace: 'tabs',
     addressStyle: 'globe', addressAlign: 'text', tabWidth: 'size', sideWidth: 'size', sideAuto: 'tabs', windMinutes: 'wind', bookmarkBarVisible: 'star', bookmarkIconsOnly: 'star', showTabList: 'list', showForward: 'buttons', showReload: 'back', showHome: 'house',
-    showStar: 'star', showTranslate: 'globe', showTools: 'wrench', showVideo: 'play', showDownloads: 'down', showExtensions: 'puzzle', showName: 'user', showProfile: 'user', translateTo: 'globe', showMemory: 'chip', homepage: 'house', homeApps: 'buttons', homeLayout: 'text', homeSearchShape: 'search', homeIconSize: 'size',
+    showStar: 'star', showTranslate: 'globe', showTools: 'wrench', showVideo: 'play', showDownloads: 'down', showExtensions: 'puzzle', showName: 'user', showProfile: 'user', showLogins: 'user', translateTo: 'globe', showMemory: 'chip', homepage: 'house', homeApps: 'buttons', homeLayout: 'text', homeSearchShape: 'search', homeIconSize: 'size',
     homeDim: 'sun', homeGreeting: 'chat', homeTitle: 'chat', homeSites: 'star', homeClock: 'clock', homeClock24: 'clock', homeRecent: 'back', homeNote: 'note', suggestHistory: 'back', suggestBookmarks: 'star', suggestTabs: 'tabs', autofill: 'bolt', customAi: 'chat',
     bangs: 'bolt', agentAccess: 'bolt', sleepMinutes: 'moon', sleepMinimized: 'moon', keepAwake: 'sun', memoryLimit: 'chip', saveMemory: 'cube', stopAutoplay: 'play', adblockEnabled: 'ban', adblockAllow: 'list', filterLists: 'shield', blockedSites: 'ban', adblockExtra: 'list', downloadLanes: 'bolt', askWhereToSave: 'folder'
 };
@@ -310,6 +310,7 @@ function settingSections() {
                 settingRow.toggle('showTabList', 'Daftar tab', 'Jumlah tab di pojok kanan atas, untuk mencari dan mengelompokkan.'),
                 settingRow.toggle('showMemory', 'Memori', 'Pemakaian memori saat ini. Klik untuk melepas tab lain.'),
                 settingRow.toggle('showProfile', 'Profil', 'Gambar profil di samping menu. Ctrl+Shift+M tetap jalan.'),
+                settingRow.toggle('showLogins', 'Ikon tiap login', 'Muncul di samping menu saat satu situs dibuka dengan beberapa login.'),
                 settingRow.toggle('showName', 'Nama profil', 'Tampil di samping gambar profil.')],
             'Kotak alamat': [
                 settingRow.pick('addressStyle', 'Isi kotak alamat', 'Alamat lengkap muncul lagi saat kotaknya diklik.', { sorot: 'Nama situs jelas, sisanya abu-abu', bersih: 'Bersih, hanya nama situs', penuh: 'Alamat lengkap' }),

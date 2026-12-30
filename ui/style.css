@@ -346,7 +346,7 @@ button, input, select { font-family: inherit; }
     position: absolute;
     top: calc(100% + 10px);
     inset-inline-end: 0;
-    width: 324px;
+    width: 344px;
     background: var(--surface);
     border: 1px solid var(--surface-border);
     border-radius: 14px;
@@ -422,15 +422,11 @@ button, input, select { font-family: inherit; }
 .menu-banner { justify-content: center; margin-bottom: 10px; border-radius: 12px; background: var(--accent); color: var(--on-accent); font-weight: 600; }
 .menu-banner:hover { background: var(--accent); opacity: .9; }
 .toolbar-menu-panel button:disabled { opacity: .4; cursor: default; }
-.menu-blades { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; padding: 12px 0 10px; }
-.menu-blades button { display: grid; justify-items: center; align-content: start; gap: 6px; padding: 0; border: 0; background: none; color: var(--text-main); font: inherit; font-size: 12px; font-weight: 550; line-height: 1.2; cursor: pointer; }
-.menu-blades i { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 8px; background: var(--surface-soft); }
+.menu-blades { display: flex; justify-content: space-between; gap: 6px; padding: 12px 0 10px; }
+.menu-blades button { min-width: 46px; overflow-wrap: anywhere; display: grid; justify-items: center; align-content: start; gap: 6px; padding: 0; border: 0; background: none; color: var(--text-main); font: inherit; font-size: 11.5px; font-weight: 550; line-height: 1.2; cursor: pointer; }
+.menu-blades i { width: 46px; height: 46px; display: grid; place-items: center; border-radius: 12px; background: var(--surface-soft); }
 .menu-blades svg { width: 18px; height: 18px; }
 .menu-blades button:hover i { background: var(--surface-soft-2); }
-.menu-blades :nth-child(1) i { border-start-start-radius: 48px; }
-.menu-blades :nth-child(2) i { border-start-end-radius: 48px; }
-.menu-blades :nth-child(3) i { border-end-start-radius: 48px; }
-.menu-blades :nth-child(4) i { border-end-end-radius: 48px; }
 .menu-blades :nth-child(1) i, .menu-blades :nth-child(1):hover i { background: var(--accent); color: var(--on-accent); }
 .menu-page { margin-top: 8px; padding: 10px 6px 6px; border-radius: 14px; background: var(--surface-soft); }
 .menu-page > p { display: flex; align-items: baseline; gap: 10px; padding: 0 6px 8px; font-size: 13px; font-weight: 700; white-space: nowrap; }
@@ -987,6 +983,10 @@ kbd { font: 600 12px 'Inter', sans-serif; padding: 4px 9px; border-radius: 8px; 
 .avatar { width: 28px; height: 28px; flex-shrink: 0; display: grid; place-items: center; border-radius: 50%; color: #fff; font-size: 13px; font-weight: 700; line-height: 1; }
 #profile-btn { width: auto; border-radius: 17px; max-width: 150px; padding: 0 12px 0 5px; gap: 8px; font-size: 13px; font-weight: 600; }
 #profile-btn .avatar { width: 24px; height: 24px; font-size: 12px; }
+/* Beberapa login: gambarnya bertumpuk, milik tab aktif di depan dan berbingkai. */
+.many-logins #profile-btn .avatar + .avatar { margin-inline-start: -10px; }
+.many-logins #profile-btn .avatar { position: relative; box-shadow: 0 0 0 2px var(--surface); }
+.many-logins #profile-btn .avatar.own { z-index: 1; box-shadow: 0 0 0 2px var(--surface), 0 0 0 3.500px var(--text-main); }
 .avatar.big { width: 84px; height: 84px; font-size: 38px; letter-spacing: -.04em; }
 
 .profile-panel { position: absolute; top: var(--panel-top); inset-inline-end: 12px; z-index: 1001; width: 324px; padding: 10px; background: var(--surface); border: 1px solid var(--surface-border); border-radius: 20px; box-shadow: var(--shadow-soft); }
@@ -1058,7 +1058,7 @@ body[data-radius="kotak"] .avatar { border-radius: 2px; }
 body[data-radius="kotak"] *:not(.avatar, .avatar *, .track, .polaroid, .polaroid *) { border-radius: 2px !important; }
 body[data-radius="sedang"] #webview-container, body[data-radius="sedang"] .page-view, body[data-radius="kotak"] .page-view,
 body[data-radius="sedang"] #toolbar, body[data-radius="sedang"] #title-bar { border-radius: 0 !important; }
-.no-tools #tools-btn, .no-profile #profile-btn, .no-home #home-btn, .no-downloads #dl-toggle-btn, .no-extensions #ext-bar, .no-profile-name #profile-btn .profile-name { display: none; }
+.no-tools #tools-btn, .no-profile:not(.many-logins) #profile-btn, .no-home #home-btn, .no-downloads #dl-toggle-btn, .no-extensions #ext-bar, .no-profile-name #profile-btn .profile-name { display: none; }
 .no-profile-name #profile-btn { padding: 0 5px; }
 .bm-icons .bm-item .bm-label { display: none; }
 .tab.asleep { opacity: .55; }
@@ -1393,7 +1393,12 @@ body:has(#onboarding) #window-controls { position: fixed; top: 0; inset-inline-e
 
 /* Tab Angin */
 .tab.angin { box-shadow: inset 0 0 0 1.500px color-mix(in srgb, var(--text-main), transparent 72%); }
-.wind-left { flex-shrink: 0; margin-inline-start: auto; padding: 2px 6px; border-radius: 7px; background: var(--surface-soft-2); font-size: 10.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.wind-left, .login-ke { flex-shrink: 0; margin-inline-start: auto; padding: 2px 6px; border-radius: 7px; background: var(--surface-soft-2); font-size: 10.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.tab:has(.login-ke) { position: relative; }
+.login-ke { color: #fff; }
+/* Tab yang tinggal ikon: nomornya menempel di sudut ikon. */
+.tab.pinned .login-ke, .side-auto:not(.side-open) .tab .login-ke { position: absolute; inset-inline-end: 5px; bottom: 3px; padding: 0 4px; font-size: 9px; line-height: 13px; }
+.side-tabs .tab.pinned .login-ke { position: static; }
 
 /* Pengaturan: satu bagian sekali tampil, pencarian menampilkan semuanya */
 .settings-page { display: grid; grid-template-columns: 212px minmax(0, 780px); gap: 34px; justify-content: center; }

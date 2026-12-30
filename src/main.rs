@@ -17,6 +17,7 @@ mod scripts;
 mod sinkron;
 mod store;
 mod tab;
+mod taskbar;
 mod update;
 mod util;
 mod utama;
@@ -31,7 +32,7 @@ use serde_json::{json, Value};
 use std::{borrow::Cow, cell::{OnceCell, RefCell}, collections::{BTreeMap, HashMap}, path::{Path, PathBuf}, rc::Rc, result::Result, sync::Arc};
 use store::Store;
 use tab::{Ctx, Ev, Tab, UserEvent, HOME};
-use tao::{dpi::{LogicalSize, PhysicalPosition, PhysicalSize}, event::{Event, WindowEvent}, event_loop::{ControlFlow, EventLoopBuilder, EventLoopWindowTarget}, platform::{run_return::EventLoopExtRunReturn, windows::{IconExtWindows, WindowBuilderExtWindows, WindowExtWindows}}, window::{Fullscreen, Icon, ResizeDirection, Theme, Window, WindowBuilder, WindowId}};
+use tao::{dpi::{LogicalSize, PhysicalPosition, PhysicalSize}, event::{Event, WindowEvent}, event_loop::{ControlFlow, EventLoopBuilder, EventLoopWindowTarget}, platform::{run_return::EventLoopExtRunReturn, windows::{WindowBuilderExtWindows, WindowExtWindows}}, window::{Fullscreen, ResizeDirection, Theme, Window, WindowBuilder, WindowId}};
 use util::{is_http, now_ms, random_hex, text};
 use vault::Vault;
 use webview2_com::{Microsoft::Web::WebView2::Win32::*, *};
@@ -39,6 +40,10 @@ use windows::{core::{Interface, HSTRING}, Win32::{Foundation::{HANDLE, HWND}, Gr
 use wry::{http::Response, WebView, WebViewBuilder, WebViewBuilderExtWindows, WebViewExtWindows};
 
 static UI: include_dir::Dir = include_dir::include_dir!("$CARGO_MANIFEST_DIR/ui");
+/// Login terpisah per profil, termasuk yang utama. Sama dengan LOGINS di script.js.
+const SLOTS: u8 = 3;
+/// Awalan id tab sementara yang hanya menghapus data login yang tabnya tidak terbuka.
+const CLEARING: &str = "hapus-";
 /// Jeda sejak kiriman data terakhir sebelum tab boleh tidur, supaya unggahan bertahap tidak terputus.
 const UPLOAD_MS: u64 = 120_000;
 const DIALOG_REPEAT_MS: u64 = 1500;
@@ -129,7 +134,8 @@ fn first_tab(url: &str, links: &[String], tabs: &[Value], auto: bool, home: &str
         [link] => Some((kept + 1, link.clone())),
         [] if kept > 0 => {
             let at = tabs.iter().position(|tab| tab["active"] == true).unwrap_or(0);
-            Some((at + 1, text(&tabs[at], "url").to_string())).filter(|(_, url)| is_http(url))
+            // Tab dengan login lain tidak boleh sempat dimuat memakai login utama.
+            Some((at + 1, text(&tabs[at], "url").to_string())).filter(|(_, url)| is_http(url) && tabs[at]["slot"].as_u64().unwrap_or(0) == 0)
         }
         [] => [url, home].into_iter().find(|url| !url.is_empty()).filter(|url| is_http(url)).map(|url| (1, url.to_string())),
         _ => None,
@@ -242,7 +248,6 @@ impl App {
             .with_undecorated_shadow(true)
             .with_min_inner_size(LogicalSize::new(640.0, 420.0))
             .with_inner_size(LogicalSize::new(1280.0, 800.0))
-            .with_window_icon(Icon::from_resource(1, None).ok())
             .with_visible(false);
         let saved = self.store.window().unwrap_or(json!({}));
         // Ukuran hanya dipulihkan untuk jendela pertama; berikutnya memakai posisi bawaan supaya tidak menumpuk.
@@ -268,6 +273,7 @@ impl App {
             builder = builder.with_inner_size(LogicalSize::new(640.0, 520.0));
         }
         let window = builder.build(target).map_err(|e| e.to_string())?;
+        taskbar::dress(&window, &self.profiles);
         if adopt.is_none() {
             center(&window, self.wins.len() as i32);
         }
@@ -340,7 +346,7 @@ impl App {
         let (order, address) = first.unwrap_or((1, String::new()));
         let id = tab_id(win, order);
         let scripts = if private { vec![] } else { self.scripts.sources() };
-        let tab = tab::create(&self.ctx, window, win, &id, "", private, self.theme(), self.store.settings["forceDark"] == true, &scripts, None).ok()?;
+        let tab = tab::create(&self.ctx, window, win, &id, "", private, 0, self.theme(), self.store.settings["forceDark"] == true, &scripts, None).ok()?;
         if address.is_empty() {
             return Some((id, tab, None));
         }
@@ -1021,7 +1027,7 @@ impl App {
 
     fn profile_api(&self, win: u32) -> Option<ICoreWebView2Profile> {
         let w = self.wins.get(&win)?;
-        let tab = w.tabs.values().find(|tab| tab.private == w.private).or_else(|| w.tabs.values().next())?;
+        let tab = w.tabs.values().find(|tab| tab.private == w.private && tab.slot == 0)?;
         unsafe { tab.core.cast::<ICoreWebView2_13>().ok()?.Profile().ok() }
     }
 
@@ -1041,8 +1047,32 @@ impl App {
                 kinds |= kind.0;
             }
         }
-        if let Some(profile) = self.profile_api(win).and_then(|p| p.cast::<ICoreWebView2Profile2>().ok()) {
-            let _ = unsafe { profile.ClearBrowsingData(COREWEBVIEW2_BROWSING_DATA_KINDS(kinds), &ClearBrowsingDataCompletedHandler::create(Box::new(|_| Ok(())))) };
+        if kinds == 0 {
+            return;
+        }
+        let theme = self.theme();
+        let Some(private) = self.wins.get(&win).map(|w| w.private) else { return };
+        for slot in (0..=SLOTS).filter(|slot| *slot != 1 && (*slot == 0 || !private && self.ctx.dir.join(format!("WebView/EBWebView/WV2Profile_{}", tab::slot_name(*slot))).exists())) {
+            let id = format!("{CLEARING}{slot}-{}", random_hex(3));
+            let open = self.wins.values().flat_map(|w| w.tabs.values()).find(|tab| tab.private == private && tab.slot == slot).map(|tab| tab.core.clone());
+            let core = match open {
+                Some(core) => core,
+                // Datanya hanya bisa dihapus lewat halaman yang memakai login itu, jadi dibuatkan satu yang tidak tampil.
+                None => {
+                    let Some(w) = self.wins.get_mut(&win) else { return };
+                    let Ok(tab) = tab::create(&self.ctx, &w.window, win, &id, "", private, slot, theme, false, &[], None) else { continue };
+                    let core = tab.core.clone();
+                    w.leaving.insert(id.clone(), tab);
+                    core
+                }
+            };
+            let ctx = self.ctx.clone();
+            let _ = unsafe {
+                core.cast::<ICoreWebView2_13>().and_then(|c| c.Profile()).and_then(|p| p.cast::<ICoreWebView2Profile2>()).and_then(|p| p.ClearBrowsingData(COREWEBVIEW2_BROWSING_DATA_KINDS(kinds), &ClearBrowsingDataCompletedHandler::create(Box::new(move |_| {
+                    ctx.send(Ev::Cleared(win, id.clone()));
+                    Ok(())
+                }))))
+            };
         }
     }
 
@@ -1056,6 +1086,7 @@ impl App {
         let Some(w) = self.wins.get_mut(&win) else { return Value::Null };
         if action == "create" {
             let private = w.private || a["private"] == true;
+            let slot = if private { 0 } else { a["slot"].as_u64().filter(|slot| (2..=SLOTS as u64).contains(slot)).unwrap_or(0) as u8 };
             let scripts = if private { vec![] } else { self.scripts.sources() };
             let early = w.early.take();
             if early.is_some() { self.ctx.first.take(); }
@@ -1064,9 +1095,9 @@ impl App {
                 w.hold = false;
             }
             let made = match w.tabs.remove(id) {
-                Some(tab) if opened.is_none() && tab.private == private && early.as_ref().is_some_and(|early| early.id == id && early.url == text(a, "url")) => Ok(tab),
-                Some(tab) if opened.is_none() && tab.private == private => unsafe { tab.core.Navigate(&HSTRING::from(text(a, "url"))) }.map(|_| tab).map_err(|e| e.to_string()),
-                _ => tab::create(&self.ctx, &w.window, win, id, if opened.is_some() { "" } else { text(a, "url") }, private, theme, dark, &scripts, a["side"].as_str()),
+                Some(tab) if opened.is_none() && tab.private == private && tab.slot == slot && early.as_ref().is_some_and(|early| early.id == id && early.url == text(a, "url")) => Ok(tab),
+                Some(tab) if opened.is_none() && tab.private == private && tab.slot == slot => unsafe { tab.core.Navigate(&HSTRING::from(text(a, "url"))) }.map(|_| tab).map_err(|e| e.to_string()),
+                _ => tab::create(&self.ctx, &w.window, win, id, if opened.is_some() { "" } else { text(a, "url") }, private, slot, theme, dark, &scripts, a["side"].as_str()),
             };
             return match made {
                 Ok(tab) => {
@@ -1074,7 +1105,7 @@ impl App {
                         let _ = unsafe { args.SetNewWindow(&tab.core).and_then(|_| deferral.Complete()) };
                     }
                     w.tabs.insert(id.into(), tab);
-                    if !private && !std::mem::replace(&mut self.extensions_ready, true) {
+                    if !private && slot == 0 && !std::mem::replace(&mut self.extensions_ready, true) {
                         self.ctx.send(Ev::Extensions(None));
                     }
                     if let Some(early) = early.filter(|early| early.id == id && early.url == text(a, "url")) {
@@ -1389,6 +1420,11 @@ impl App {
                 json!(self.profiles.create(&payload).is_some_and(|id| self.profiles.open(&id)))
             }
             "profiles.update" => json!(self.profiles.update(&first, &a[1])),
+            "profiles.icon" => {
+                let ok = taskbar::save(&self.profiles, &a[0]);
+                self.wins.values().for_each(|w| taskbar::dress(&w.window, &self.profiles));
+                json!(ok)
+            }
             "profiles.remove" => json!(self.profiles.remove(&first)),
             "profiles.setPicker" => json!(self.profiles.set_picker(a[0] == true)),
             "downloads.list" => self.list_downloads(),
@@ -1584,6 +1620,7 @@ impl App {
             Ev::Reply(win, id, value) => self.reply(win, id, &value),
             Ev::Dialog { win, tab, args, deferral } => self.dialog(win, tab, args, deferral),
             Ev::Permission { win, tab, args, deferral } => self.permission(win, &tab, args, deferral),
+            Ev::Cleared(win, id) => if let Some(w) = self.wins.get_mut(&win) { w.leaving.remove(&id); },
             Ev::Opened { win, tab, url, background, args, deferral } => {
                 if !self.wins.contains_key(&win) {
                     let _ = unsafe { deferral.Complete() };
@@ -1598,7 +1635,7 @@ impl App {
             Ev::DownloadTick => {
                 let busy = self.downloading();
                 for (win, w) in &mut self.wins {
-                    w.leaving.retain(|id, _| busy.contains(&(*win, id.clone())));
+                    w.leaving.retain(|id, _| id.starts_with(CLEARING) || busy.contains(&(*win, id.clone())));
                 }
                 self.broadcast("downloads-changed", &self.list_downloads());
             }
@@ -1715,7 +1752,7 @@ impl App {
 
     /// Samakan isi mesin web dengan daftar extension kita: pasang yang aktif, lepas yang mati atau dihapus.
     fn sync_extensions(&self) {
-        let Some(tab) = self.wins.values().filter(|w| !w.private).flat_map(|w| w.tabs.values()).find(|tab| !tab.private) else { return };
+        let Some(tab) = self.wins.values().filter(|w| !w.private).flat_map(|w| w.tabs.values()).find(|tab| !tab.private && tab.slot == 0) else { return };
         let ctx = self.ctx.clone();
         let _ = unsafe {
             tab.core.cast::<ICoreWebView2_13>().and_then(|c| c.Profile()).and_then(|p| p.cast::<ICoreWebView2Profile7>()).and_then(|p| p.GetBrowserExtensions(&ProfileGetBrowserExtensionsCompletedHandler::create(Box::new(move |_, list| {
@@ -1727,7 +1764,7 @@ impl App {
     }
 
     fn apply_extensions(&mut self, loaded: Vec<ICoreWebView2BrowserExtension>) {
-        let Some(profile) = self.wins.iter().find(|(_, w)| !w.private && w.tabs.values().any(|tab| !tab.private)).and_then(|(win, _)| self.profile_api(*win)).and_then(|p| p.cast::<ICoreWebView2Profile7>().ok()) else { return };
+        let Some(profile) = self.wins.iter().find(|(_, w)| !w.private && w.tabs.values().any(|tab| !tab.private && tab.slot == 0)).and_then(|(win, _)| self.profile_api(*win)).and_then(|p| p.cast::<ICoreWebView2Profile7>().ok()) else { return };
         for item in self.extensions.items.clone() {
             let id = text(&item, "id").to_string();
             let present = loaded.iter().find(|extension| unsafe { text_of!(extension.Id) } == text(&item, "runtimeId"));
@@ -2035,6 +2072,7 @@ fn main() {
         profiles.wipe_guest();
     }
     profiles.mark_used();
+    taskbar::separate(&profiles);
     utama::rename_shortcuts();
     // Titipan lama yang tidak sempat dibuka dibuang; yang baru datang lewat jendelanya sendiri.
     profiles.take_links();

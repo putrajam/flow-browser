@@ -1282,7 +1282,15 @@ Papan klip kosong.	The clipboard is empty.
 Potong	Cut
 Tempel	Paste
 Pilih semua	Select all
-Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	Tabs you leave now sleep after 5 minutes instead of 30. When the window is minimized, the tab you last looked at sleeps too.
-Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Site icons come from the site itself and stay on your computer, no longer through Google. Bookmarks show their first letter until you open the site again.
-Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	Right-click the address bar for Paste and go, or press Ctrl+Shift+V there.
-Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Type one word and press Ctrl+Enter: tokopedia becomes www.tokopedia.com. Right-click a tab to close every tab to its left.
+Buka dengan login utama	Open with the main login
+Buka dengan login ke-{0}	Open with login {0}
+Login ke-{0}, terpisah dari tab lain	Login {0}, separate from other tabs
+Buka situs ini dengan login lain	Open this site with another login
+Ikon tiap login	Icon for each login
+Muncul di samping menu saat satu situs dibuka dengan beberapa login.	Appears next to the menu when a site is open with more than one login.
+Buka dulu situsnya di tab biasa.	Open the site in a regular tab first.
+Login di tab ini	Login in this tab
+Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	One site, several accounts: right-click a tab and choose Open with login 2. Up to three logins in one profile, each tab with its own. Extensions run only in the main login.
+Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	Each open login has its own colored icon next to the menu, matching the number on its tab.
+Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	If you have more than one profile, each one now has its own taskbar button with its profile picture.
+Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	The buttons in the three-dot menu are now square, and there is a Bookmark button.

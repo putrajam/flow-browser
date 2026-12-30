@@ -78,7 +78,7 @@ function gamePolaroid() {
 // Webview yang prosesnya mati tidak bisa dipakai lagi, jadi tab diganti webview baru di posisi yang sama.
 function replaceTab(id, url) {
     const old = tabElement(id);
-    const next = createTab(url || HOME_PAGE, { pinned: old.classList.contains('pinned') });
+    const next = createTab(url || HOME_PAGE, { pinned: old.classList.contains('pinned'), slot: $(id).login });
     old.before(tabElement(next));
     if (split) split.ids = split.ids.map((other) => (other === id ? next : other));
     syncPanes();
@@ -159,6 +159,7 @@ const COMMANDS = [
     { group: 'Tab dan jendela', items: [
         ['new-tab', 'Tab baru', 'Ctrl+T'],
         ['wind-tab', 'Tab Angin, privat dan hilang sendiri', 'Ctrl+Shift+K'],
+        ['other-login', 'Buka situs ini dengan login lain', ''],
         ['close-tab', 'Tutup tab', 'Ctrl+W'],
         ['reopen-tab', 'Buka lagi tab yang ditutup', 'Ctrl+Shift+T'],
         ['tab-list', 'Daftar tab', ''],

@@ -31,6 +31,7 @@ function arrangeTabs() {
         if (group) tab.style.setProperty('--group', GROUP_COLORS[group.color]);
     });
     $('tab-list-btn').querySelector('b').textContent = tabs.length;
+    paintLogins();
 }
 
 function groupHead(group, count) {
@@ -140,8 +141,8 @@ function closeTwins() {
     // Tab aktif dan sematan didahulukan supaya kembarannya yang ditutup.
     const first = (id) => (id === App.activeId ? 0 : isPinned(tabElement(id)) ? 1 : 2);
     const twins = allTabIds().sort((a, b) => first(a) - first(b)).filter((id) => {
-        const url = safeUrl($(id));
-        if (!isHttp(url) || !seen.has(url)) { seen.add(url); return false; }
+        const url = safeUrl($(id)), key = `${$(id).login} ${url}`;
+        if (!isHttp(url) || !seen.has(key)) { seen.add(key); return false; }
         return !isPinned(tabElement(id));
     });
     closeTabs(twins);
@@ -164,7 +165,7 @@ function restoreTabs(tabs) {
     const ids = tabs.map((tab) => {
         const { id, name, color, folded } = tab.group || {};
         if (id && !tabGroups.has(id)) tabGroups.set(id, { id, name: String(name || ''), color: Number(color) % GROUP_COLORS.length || 0, folded: Boolean(folded) });
-        return createTab(tab.url, { background: true, pinned: tab.pinned, lazy: true, title: tab.title, group: id });
+        return createTab(tab.url, { background: true, pinned: tab.pinned, lazy: true, title: tab.title, group: id, slot: LOGINS.includes(tab.slot) ? tab.slot : 0 });
     });
     arrangeTabs();
     return ids[Math.max(0, tabs.findIndex((tab) => tab.active))];
@@ -208,6 +209,8 @@ function tabRow({ id, title, url }, open, repaint) {
     main.addEventListener('click', () => { closeExtensionPanels(); open(); });
     row.append(main);
     if (!id) return row;
+    const mark = tabElement(id).querySelector('.login-ke');
+    if (mark) main.append(mark.cloneNode(true));
     const tab = tabElement(id);
     if (id === App.activeId) main.setAttribute('aria-current', 'true');
     if (tab.dataset.group) { row.style.setProperty('--group', GROUP_COLORS[tabGroups.get(tab.dataset.group).color]); row.classList.add('grouped'); }

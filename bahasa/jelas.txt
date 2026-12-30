@@ -186,3 +186,6 @@ Pas untuk laptop|Suited to laptop screens
 Hemat kuota|Saves mobile data
 Tanpa gambar|Without video
 Sedang dipakai|Currently in use
+Buka dengan login utama|Open using the main account
+Buka situs ini dengan login lain|Open this website using another account
+Login di tab ini|Account used in this tab

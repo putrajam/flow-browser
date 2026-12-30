@@ -57,6 +57,7 @@ function applyLook() {
     body.classList.toggle('no-downloads', look.showDownloads === false);
     body.classList.toggle('no-profile-name', look.showName !== true && !App.isPrivate && !App.isGuest);
     body.classList.toggle('no-profile', look.showProfile !== true && !App.isPrivate && !App.isGuest); // Privat dan tamu selalu diberi label.
+    paintLogins();
     body.classList.toggle('no-memory', look.showMemory !== true);
     body.classList.toggle('no-extensions', look.showExtensions === false);
     body.classList.toggle('no-video', look.showVideo === false);
@@ -240,10 +241,10 @@ const updateText = () => ({
 
 // Tulis ulang tiap rilis. Tampil sekali setelah pengguna memakai versi ini.
 const NEWS = [
-    'Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.',
-    'Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.',
-    'Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.',
-    'Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.'
+    'Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.',
+    'Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.',
+    'Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.',
+    'Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.'
 ];
 
 async function tellNews() {

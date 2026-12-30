@@ -1282,7 +1282,15 @@ Papan klip kosong.	คลิปบอร์ดว่างเปล่า
 Potong	ตัด
 Tempel	วาง
 Pilih semua	เลือกทั้งหมด
-Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	แท็บที่คุณทิ้งไว้ตอนนี้จะเข้าสู่โหมดสลีปหลังจากผ่านไป 5 นาที แทนที่จะเป็น 30 นาที เมื่อหน้าต่างย่อเล็กสุด แท็บที่คุณดูครั้งล่าสุดก็จะเข้าสู่โหมดสลีปเช่นกัน
-Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	ไอคอนไซต์มาจากไซต์และจะคงอยู่ในคอมพิวเตอร์ของคุณ ไม่ใช่ผ่านทาง Google อีกต่อไป บุ๊กมาร์กจะแสดงตัวอักษรตัวแรกจนกว่าคุณจะเปิดเว็บไซต์อีกครั้ง
-Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	คลิกขวาที่แถบที่อยู่สำหรับวางแล้วไป หรือกด Ctrl+Shift+V ที่นั่น
-Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	พิมพ์หนึ่งคำแล้วกด Ctrl+Enter: tokopedia จะกลายเป็น www.tokopedia.com คลิกขวาที่แท็บเพื่อปิดทุกแท็บทางด้านซ้าย
+Buka dengan login utama	เปิดโดยใช้บัญชีหลัก
+Buka dengan login ke-{0}	เปิดด้วยบัญชี {0}
+Login ke-{0}, terpisah dari tab lain	บัญชี {0} แยกจากแท็บอื่น
+Buka situs ini dengan login lain	เปิดเว็บไซต์นี้โดยใช้บัญชีอื่น
+Ikon tiap login	ไอคอนสำหรับการเข้าสู่ระบบแต่ละครั้ง
+Muncul di samping menu saat satu situs dibuka dengan beberapa login.	ปรากฏถัดจากเมนูเมื่อไซต์เปิดขึ้นโดยมีข้อมูลเข้าสู่ระบบมากกว่าหนึ่งรายการ
+Buka dulu situsnya di tab biasa.	เปิดไซต์ในแท็บปกติก่อน
+Login di tab ini	บัญชีที่ใช้ในแท็บนี้
+Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	ไซต์เดียว หลายบัญชี: คลิกขวาที่แท็บแล้วเลือกเปิดด้วยการเข้าสู่ระบบ 2 การเข้าสู่ระบบสูงสุดสามครั้งในโปรไฟล์เดียว แต่ละแท็บมีของตัวเอง ส่วนขยายจะทำงานเฉพาะในการเข้าสู่ระบบหลักเท่านั้น
+Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	การเข้าสู่ระบบที่เปิดอยู่แต่ละครั้งจะมีไอคอนสีของตัวเองอยู่ข้างๆ เมนู ซึ่งตรงกับหมายเลขบนแท็บ
+Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	หากคุณมีมากกว่าหนึ่งโปรไฟล์ ตอนนี้แต่ละโปรไฟล์จะมีปุ่มแถบงานพร้อมรูปโปรไฟล์ของตัวเอง
+Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	ขณะนี้ปุ่มในเมนูสามจุดเป็นรูปสี่เหลี่ยมจัตุรัส และมีปุ่มบุ๊กมาร์ก

@@ -122,8 +122,9 @@ async function detachTab(id, how) {
         if (await pufu.window.createNew({ private: App.isPrivate, url: safeUrl(webview) })) closeTab(id, { silent: true });
         return;
     }
+    if (webview.login) webview.wake(); // Yang belum dimuat dipindah lewat alamatnya saja, dan loginnya akan hilang.
     const moved = await pufu.window.moveTab(id, {
-        id, only, url: safeUrl(webview), title: element.querySelector('span').textContent, tooltip: element.title,
+        id, only, slot: webview.login, url: safeUrl(webview), title: element.querySelector('span').textContent, tooltip: element.title,
         favicon: element.querySelector('.favicon').src, pinned: element.classList.contains('pinned'), zoom: webview.dataset.zoomFactor,
         muted: state.muted, playing: state.playing, committed: state.committed, screen: tabScreens.get(id) || null
     }, how);
@@ -138,7 +139,7 @@ async function detachTab(id, how) {
 }
 
 async function adoptTab(info) {
-    const id = createTab(info.url, { adopt: info, pinned: info.pinned, title: info.title, background: true });
+    const id = createTab(info.url, { adopt: info, slot: info.slot, pinned: info.pinned, title: info.title, background: true });
     const { element, webview } = tabEntry(id);
     const state = Object.assign(webview.pufuState, { made: true, committed: info.committed, muted: info.muted, playing: info.playing });
     webview.dataset.webContentsId = String(webview.getWebContentsId());

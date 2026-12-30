@@ -144,26 +144,24 @@ impl Profiles {
         self.save(&state)
     }
 
+    /// Flag yang membuka profil ini, juga dari tombol taskbar yang disematkan.
+    pub fn flags(&self, id: &str) -> Vec<String> {
+        let root = self.custom_root.then(|| format!("--user-data-dir={}", self.root.display()));
+        root.into_iter().chain([format!("--profile={id}")]).collect()
+    }
+
     pub fn open(&self, id: &str) -> bool {
         if id != GUEST && id != PICKER && !self.state()["items"].as_array().unwrap().iter().any(|item| item["id"] == id) {
             return false;
         }
         let Ok(exe) = installed_exe() else { return false };
-        let mut command = Command::new(exe);
-        if self.custom_root {
-            command.arg(format!("--user-data-dir={}", self.root.display()));
-        }
-        command.arg(format!("--profile={id}")).spawn().is_ok()
+        Command::new(exe).args(self.flags(id)).spawn().is_ok()
     }
 
     /// Buka ulang profil ini dengan exe yang baru dipasang, lengkap dengan tab-tabnya.
     pub fn restart(&self) {
         let Ok(exe) = installed_exe() else { return };
-        let mut command = Command::new(exe);
-        if self.custom_root {
-            command.arg(format!("--user-data-dir={}", self.root.display()));
-        }
-        let _ = command.arg(format!("--profile={}", self.current)).arg("--pulihkan").spawn();
+        let _ = Command::new(exe).args(self.flags(&self.current)).arg("--pulihkan").spawn();
     }
 
     pub fn create(&self, payload: &Value) -> Option<String> {

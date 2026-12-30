@@ -249,6 +249,8 @@ function createTab(url = HOME_PAGE, options = {}) {
     const background = Boolean(options.background);
     // Tab yang dibuka dari Tab Angin ikut privat; mesin web juga mewajibkannya untuk jendela yang terhubung.
     const wind = !App.isPrivate && !page && Boolean(options.wind || $(options.opener)?.wind);
+    // Login terpisah menurun ke tab yang dibuka dari situ; mesin web juga mewajibkannya.
+    const slot = App.isPrivate || wind || page ? 0 : options.slot ?? $(options.opener)?.login ?? 0;
     const pinned = Boolean(options.pinned);
 
     const element = document.createElement('div');
@@ -264,7 +266,8 @@ function createTab(url = HOME_PAGE, options = {}) {
         <button class="close-tab" draggable="false" title="Tutup tab">&#215;</button>
     `;
 
-    const webview = createWebview(id, url === HOME_PAGE ? homeUrl(wind) : url, options.lazy || Boolean(options.adopt || page), { opened: options.opened, private: wind });
+    const webview = createWebview(id, url === HOME_PAGE ? homeUrl(wind) : url, options.lazy || Boolean(options.adopt || page), { opened: options.opened, private: wind, slot });
+    webview.login = slot;
     if (options.title) element.querySelector('span').textContent = element.title = options.title;
     if (options.lazy && isHttp(url)) element.querySelector('.favicon').src = faviconUrlFor(url);
     if (options.group) element.dataset.group = options.group;
@@ -312,6 +315,7 @@ function createTab(url = HOME_PAGE, options = {}) {
 
     attachWebviewEvents(id, webview, element);
     if (wind) startWind(id, webview, element);
+    if (slot) element.querySelector('.close-tab').before(Object.assign(document.createElement('b'), { className: 'login-ke', textContent: slot, title: `Login ke-${slot}, terpisah dari tab lain`, style: `background: var(--login-${slot}, #404040)` }));
     // Tab yang dibuka dari tab agen tetap milik agen.
     webview.agent = Boolean(options.agent || $(options.opener)?.agent);
     if (page) { webview.trail = { pages: [page], at: 0, own: true }; setPage(webview, page); }
@@ -553,6 +557,7 @@ function refreshBar() {
     updateTranslateButton();
     updateNavButtons();
     updateZoomLabel();
+    paintLogins();
     tellSide();
 }
 
@@ -563,7 +568,7 @@ function closeTab(id, options = {}) {
     if (!options.silent && !target.webview.wind) {
         const url = safeUrl(target.webview);
         if (isHttp(url) || INTERNAL_PAGES[url]) {
-            App.closedTabs.push({ url, title: target.element.querySelector('span').textContent, index: allTabIds().indexOf(id), pinned: target.element.classList.contains('pinned'), group: target.element.dataset.group });
+            App.closedTabs.push({ url, title: target.element.querySelector('span').textContent, index: allTabIds().indexOf(id), pinned: target.element.classList.contains('pinned'), group: target.element.dataset.group, slot: target.webview.login });
             if (App.closedTabs.length > 50) App.closedTabs.shift();
         }
     }
@@ -605,7 +610,7 @@ function reopenClosedTab(at = App.closedTabs.length - 1) {
         return;
     }
     const next = tabElement(allTabIds()[entry.index]);
-    const id = createTab(entry.url, { background: true, pinned: entry.pinned, group: entry.group, title: entry.title });
+    const id = createTab(entry.url, { background: true, pinned: entry.pinned, group: entry.group, title: entry.title, slot: entry.slot });
     if (next) next.before(tabElement(id));
     arrangeTabs();
     switchTab(id);
@@ -615,6 +620,17 @@ function duplicateTab(id) {
     const target = tabEntry(id);
     if (!target) return;
     createTab(safeUrl(target.webview) || HOME_PAGE, { opener: id });
+}
+
+/** Login terpisah dalam satu profil: tiap nomor punya cookie sendiri. 0 = login utama. */
+const LOGINS = [0, 2, 3];
+const loginName = (slot) => (slot ? `Buka dengan login ke-${slot}` : 'Buka dengan login utama');
+const canSwitchLogin = (webview) => Boolean(webview && !App.isPrivate && !webview.wind && !webview.page);
+
+function openLogin(id, slot) {
+    const webview = $(id);
+    if (!canSwitchLogin(webview)) { toast('Buka dulu situsnya di tab biasa.'); return; }
+    createTab(tabScreens.get(id)?.url || safeUrl(webview) || HOME_PAGE, { opener: id, slot });
 }
 
 function togglePinTab(id) {
@@ -1167,6 +1183,7 @@ function saveTabs() {
                 title: own ? entry.element.querySelector('span').textContent : web.title,
                 pinned: entry.element.classList.contains('pinned'),
                 active: id === App.activeId,
+                slot: entry.webview.login,
                 group: tabGroups.get(entry.element.dataset.group)
             };
         })
@@ -1241,6 +1258,7 @@ function handleCommand(command) {
         case 'new-tab': createTab(); break;
         case 'tab-list': openTabList(); break;
         case 'wind-tab': openWind(); break;
+        case 'other-login': openLogin(App.activeId, activeWebview()?.login ? 0 : 2); break;
         case 'close-twins': closeTwins(); break;
         case 'group-sites': groupBySite(); break;
         case 'split': toggleSplit(); break;

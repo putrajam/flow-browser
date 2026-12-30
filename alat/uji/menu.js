@@ -12,7 +12,8 @@ const A = mk('menu' + Date.now() % 1e6, 9922, { welcomed: true, seenVersion: 'ki
     await A.ui("setSetting('showTranslate',false)"); ok('bisa disembunyikan', !(await tampil('translate-btn'))); await A.ui("setSetting('showTranslate',true)");
     await A.ui("void $('toolbar-menu-btn').click()"); await A.sleep(900); A.shot('m-menu');
     const r = await A.ui("(p=>({perintah:[...p.querySelectorAll('[data-command]')].map(e=>e.dataset.command),memori:$('menu-memory-btn').textContent,kipas:Boolean($('memory-btn').querySelector('svg')&&$('menu-memory-btn').querySelector('svg')),profil:$('menu-profile-btn').textContent,kaki:$('menu-memory-btn').getBoundingClientRect().bottom<=innerHeight}))($('toolbar-menu-panel'))");
-    ok('tanpa cari, bookmark, grup, kata sandi', !['find', 'bookmarks', 'bookmark-bar', 'group-sites', 'passwords'].some((c) => r.perintah.includes(c)), r.perintah);
+    ok('lima tombol kotak dengan nama yang muat', await A.ui("(b=>b.length===5&&b.every(x=>x.scrollWidth<=x.clientWidth&&x.offsetHeight===b[2].offsetHeight&&getComputedStyle(x.firstChild).borderRadius==='12px'))([...document.querySelectorAll('.menu-blades button')])"));
+    ok('tanpa cari, grup, kata sandi', !['find', 'bookmark-bar', 'group-sites', 'passwords'].some((c) => r.perintah.includes(c)), r.perintah);
     ok('memori berlogo kipas, profil, baris bawah terlihat', /\d/.test(r.memori) && r.kipas && r.profil && r.kaki, r);
     ok('halaman ini: nama situs, enam alat, tanpa gulir', await A.ui("$('menu-host').textContent") === '127.0.0.1:9921' && await A.ui("document.querySelectorAll('#menu-page-tools button:enabled').length") === 6 && await A.ui("(p=>p.scrollHeight<=p.clientHeight)($('menu-main'))"));
     await A.ui("void $('menu-profile-btn').click()"); await A.sleep(700); A.shot('m-akun');
@@ -20,6 +21,7 @@ const A = mk('menu' + Date.now() % 1e6, 9922, { welcomed: true, seenVersion: 'ki
     ok('avatar bulat', await A.ui("getComputedStyle(document.querySelector('#menu-accounts .avatar')).borderRadius") === '50%');
     await A.ui("void document.querySelector('.menu-back').click()"); await A.sleep(200); ok('kembali ke menu', await tampil('menu-main') && !(await tampil('menu-accounts')));
     await A.ui("void document.querySelector('.menu-blades [data-command=settings]').click()"); await A.sleep(700); A.shot('m-setelan');
+    ok('tombol Bookmark ada', r.perintah.includes('bookmarks'));
     ok('Pengaturan terbuka, menu tertutup', await A.ui("activePage") === 'settings' && !(await tampil('menu-main')));
     ok('tombol terjemah hilang di halaman Flow', !(await tampil('translate-btn')));
     await A.ui("void $('toolbar-menu-btn').click()"); await A.sleep(300); ok('bukan halaman web: alat halaman mati, unduh video tetap', await A.ui("[...document.querySelectorAll('#menu-page-tools button:enabled')].map(b=>b.dataset.command).join()") === 'clip');

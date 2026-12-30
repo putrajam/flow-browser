@@ -26,6 +26,8 @@ pub enum Ev {
     Blocked,
     Raise,
     /// Halaman membuka tab baru. Pembukanya menunggu sampai tab itu siap, supaya keduanya bisa saling mengirim pesan.
+    /// Data login yang tabnya tidak terbuka selesai dihapus.
+    Cleared(u32, String),
     Opened { win: u32, tab: String, url: String, background: bool, args: ICoreWebView2NewWindowRequestedEventArgs, deferral: ICoreWebView2Deferral },
     /// Kabar dari pengunduh video.
     Clip(String, Value),
@@ -224,6 +226,8 @@ pub fn side_script(active: &str) -> String {
 pub struct Tab {
     /// Tidak meninggalkan riwayat, sandi, atau izin; bisa juga berada di jendela biasa (Tab Angin).
     pub private: bool,
+    /// Login ke berapa (2 dan seterusnya punya cookie sendiri di profil yang sama); 0 = login utama.
+    pub slot: u8,
     pub view: WebView,
     pub core: ICoreWebView2,
     pub last_dialog: u64,
@@ -271,8 +275,13 @@ pub fn engine(dir: &std::path::Path, args: String) -> Result<ICoreWebView2Enviro
     Ok(env)
 }
 
+/// Nama profil mesin web. Foldernya di EBWebView diberi awalan WV2Profile_ oleh mesin.
+pub fn slot_name(slot: u8) -> String {
+    format!("login-{slot}")
+}
+
 #[allow(clippy::too_many_arguments)]
-pub fn create(ctx: &Rc<Ctx>, window: &Window, win: u32, id: &str, url: &str, private: bool, theme: wry::Theme, dark: bool, scripts: &[(String, bool, String)], side: Option<&str>) -> Result<Tab, String> {
+pub fn create(ctx: &Rc<Ctx>, window: &Window, win: u32, id: &str, url: &str, private: bool, slot: u8, theme: wry::Theme, dark: bool, scripts: &[(String, bool, String)], side: Option<&str>) -> Result<Tab, String> {
     let env = ctx.env.get().ok_or("mesin web belum siap")?.clone();
     let home = Rc::new(Cell::new(win));
     let (page_ctx, page_tab, page_home, dir) = (ctx.clone(), id.to_string(), home.clone(), ctx.dir.clone());
@@ -282,6 +291,9 @@ pub fn create(ctx: &Rc<Ctx>, window: &Window, win: u32, id: &str, url: &str, pri
     let mut builder = WebViewBuilder::new();
     if let Some(active) = side {
         builder = builder.with_initialization_script(side_script(active));
+    }
+    if slot > 0 {
+        builder = builder.with_profile_name(slot_name(slot));
     }
     let view = builder
         .with_environment(env.clone())
@@ -311,7 +323,7 @@ pub fn create(ctx: &Rc<Ctx>, window: &Window, win: u32, id: &str, url: &str, pri
     if dark {
         force_dark(&core, true);
     }
-    let mut tab = Tab { private, view, core, last_dialog: 0, shown: false, home, sent, scripts: Rc::default(), listening: false };
+    let mut tab = Tab { private, slot, view, core, last_dialog: 0, shown: false, home, sent, scripts: Rc::default(), listening: false };
     tab.set_scripts(ctx, id, scripts);
     // Alamat kosong: tab ini diisi mesin web sendiri, sebagai jendela yang dibuka sebuah halaman.
     if !url.is_empty() {

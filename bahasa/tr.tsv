@@ -1282,7 +1282,15 @@ Papan klip kosong.	Pano boş.
 Potong	Kes
 Tempel	Yapıştır
 Pilih semua	Tümünü seç
-Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	Bıraktığınız sekmeler artık 30 dakika yerine 5 dakika sonra uyku moduna geçecektir. Pencere simge durumuna küçültüldüğünde, en son baktığınız sekme de uyku moduna geçecektir.
-Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Site simgeleri sitenin kendisinden gelir ve artık Google aracılığıyla değil, bilgisayarınızda kalır. Yer imleri, siz siteyi tekrar açana kadar ilk harflerini gösterir.
-Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	Yapıştır ve git için adres çubuğuna sağ tıklayın veya orada Ctrl+Shift+V tuşlarına basın.
-Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Bir kelime yazın ve Ctrl+Enter tuşlarına basın: tokopedia, www.tokopedia.com olur. Sol tarafındaki her sekmeyi kapatmak için bir sekmeye sağ tıklayın.
+Buka dengan login utama	Ana hesabı kullanarak aç
+Buka dengan login ke-{0}	Hesap {0} ile aç
+Login ke-{0}, terpisah dari tab lain	Hesap {0}, diğer sekmelerden ayrı
+Buka situs ini dengan login lain	Bu web sitesini başka bir hesap kullanarak aç
+Ikon tiap login	Her oturum açma simgesi
+Muncul di samping menu saat satu situs dibuka dengan beberapa login.	Bir site birden fazla girişle açıldığında menünün yanında görünür.
+Buka dulu situsnya di tab biasa.	Önce siteyi normal bir sekmede açın.
+Login di tab ini	Bu sekmede kullanılan hesap
+Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	Bir site, birkaç hesap: bir sekmeye sağ tıklayın ve Oturum açmayla aç'ı seçin 2. Bir profilde en fazla üç oturum açma, her sekmenin kendine ait olması. Uzantılar yalnızca ana girişte çalışır.
+Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	Her açık oturum açma işleminin, menünün yanında, sekmesindeki sayıyla eşleşen kendi renkli simgesi vardır.
+Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	Birden fazla profiliniz varsa artık her birinin profil resmiyle birlikte kendi görev çubuğu düğmesi var.
+Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	Üç noktalı menüdeki düğmeler artık kare şeklindedir ve bir Yer İşareti düğmesi vardır.

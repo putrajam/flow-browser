@@ -73,6 +73,7 @@ F={
 ('Folder bookmark','Seret untuk mengurutkan, impor dari browser lama, ekspor kapan saja.',''),
 ('Pintasan buatanmu','Ganti atau matikan pintasan keyboard satu per satu.',''),
 ('Banyak profil','Login, bookmark, riwayat, extension, dan tampilan terpisah.','Ctrl+Shift+M'),
+('Beberapa login','Dua atau tiga akun di situs yang sama, tiap tab punya login sendiri.',''),
 ('Mode tamu','Untuk teman yang pinjam sebentar. Datanya dihapus setelah selesai.',''),
 ('Brankas sandi','Dienkripsi dengan satu kata sandi utama. Kalau lupa, kami pun tidak bisa membukanya.',''),
 ('Impor sandi','Pindahkan sandi dari Chrome, Edge, Firefox, atau Bitwarden lewat berkas CSV.',''),

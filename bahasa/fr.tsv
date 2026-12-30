@@ -1282,7 +1282,15 @@ Papan klip kosong.	Le presse-papiers est vide.
 Potong	Couper
 Tempel	Coller
 Pilih semua	Tout sélectionner
-Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	Les onglets que vous quittez se mettent désormais en veille après 5 minutes au lieu de 30. Lorsque la fenêtre est réduite, l'onglet que vous avez consulté pour la dernière fois se met également en veille.
-Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Les icônes du site proviennent du site lui-même et restent sur votre ordinateur, et non plus via Google. Les signets affichent leur première lettre jusqu'à ce que vous ouvriez à nouveau le site.
-Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	Cliquez avec le bouton droit sur la barre d'adresse pour Coller et c'est parti, ou appuyez ici sur Ctrl+Shift+V.
-Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Tapez un mot et appuyez sur Ctrl+Entrée : tokopedia devient www.tokopedia.com. Cliquez avec le bouton droit sur un onglet pour fermer chaque onglet à sa gauche.
+Buka dengan login utama	Ouvrir en utilisant le compte principal
+Buka dengan login ke-{0}	Ouvrir avec le compte {0}
+Login ke-{0}, terpisah dari tab lain	Compte {0}, séparé des autres onglets
+Buka situs ini dengan login lain	Ouvrez ce site Web en utilisant un autre compte
+Ikon tiap login	Icône pour chaque connexion
+Muncul di samping menu saat satu situs dibuka dengan beberapa login.	Apparaît à côté du menu lorsqu'un site est ouvert avec plusieurs connexions.
+Buka dulu situsnya di tab biasa.	Ouvrez d’abord le site dans un onglet normal.
+Login di tab ini	Compte utilisé dans cet onglet
+Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	Un site, plusieurs comptes : faites un clic droit sur un onglet et choisissez Ouvrir avec connexion 2. Jusqu'à trois connexions dans un profil, chaque onglet ayant le sien. Les extensions s'exécutent uniquement dans la connexion principale.
+Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	Chaque connexion ouverte a sa propre icône colorée à côté du menu, correspondant au numéro sur son onglet.
+Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	Si vous avez plusieurs profils, chacun possède désormais son propre bouton dans la barre des tâches avec sa photo de profil.
+Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	Les boutons du menu à trois points sont désormais carrés et il y a un bouton Favoris.

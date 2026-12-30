@@ -1282,7 +1282,15 @@ Papan klip kosong.	Walang laman ang clipboard.
 Potong	I-cut
 Tempel	I-paste
 Pilih semua	Piliin lahat
-Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	Ang mga tab na iniiwan mo ngayon ay natutulog pagkatapos ng 5 minuto sa halip na 30. Kapag ang window ay pinaliit, ang tab na huli mong tiningnan ay matutulog din.
-Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Ang mga icon ng site ay nagmula sa mismong site at nananatili sa iyong computer, hindi na sa pamamagitan ng Google. Ipinapakita ng mga bookmark ang kanilang unang titik hanggang sa muli mong buksan ang site.
-Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	I-right-click ang address bar para sa I-paste at pumunta, o pindutin ang Ctrl+Shift+V doon.
-Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Mag-type ng isang salita at pindutin ang Ctrl+Enter: ang tokopedia ay nagiging www.tokopedia.com. I-right-click ang isang tab upang isara ang bawat tab sa kaliwa nito.
+Buka dengan login utama	Buksan gamit ang pangunahing account
+Buka dengan login ke-{0}	Buksan gamit ang account {0}
+Login ke-{0}, terpisah dari tab lain	Account {0}, hiwalay sa ibang tab
+Buka situs ini dengan login lain	Buksan ang website na ito gamit ang isa pang account
+Ikon tiap login	Icon para sa bawat pag-login
+Muncul di samping menu saat satu situs dibuka dengan beberapa login.	Lumalabas sa tabi ng menu kapag ang isang site ay bukas na may higit sa isang pag-login.
+Buka dulu situsnya di tab biasa.	Buksan muna ang site sa isang regular na tab.
+Login di tab ini	Account na ginamit sa tab na ito
+Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	Isang site, maraming account: i-right-click ang isang tab at piliin ang Buksan gamit ang pag-login 2. Hanggang tatlong login sa isang profile, bawat tab ay may sarili nitong. Ang mga extension ay tumatakbo lamang sa pangunahing pag-login.
+Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	Ang bawat bukas na pag-login ay may sariling kulay na icon sa tabi ng menu, na tumutugma sa numero sa tab nito.
+Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	Kung mayroon kang higit sa isang profile, ang bawat isa ay mayroon na ngayong sariling taskbar button kasama ang larawan sa profile nito.
+Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	Ang mga button sa tatlong-tuldok na menu ay parisukat na ngayon, at mayroong isang Bookmark na button.

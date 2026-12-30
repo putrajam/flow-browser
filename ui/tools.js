@@ -151,6 +151,20 @@ function zoomStepper() {
     return box;
 }
 
+/** Nomor login tab ini. Nomor lain membuka situs yang sama di tab sebelahnya. */
+function loginPicker() {
+    const box = Object.assign(document.createElement('div'), { className: 'stepper' });
+    box.append(...LOGINS.map((slot) => {
+        const button = settingButton(String(slot || 1), () => { closeExtensionPanels(); openLogin(App.activeId, slot); });
+        const own = slot === activeWebview().login;
+        button.disabled = own;
+        button.setAttribute('aria-pressed', String(own));
+        button.title = button.ariaLabel = loginName(slot);
+        return button;
+    }));
+    return box;
+}
+
 async function openSitePanel() {
     const url = currentUrl();
     const kind = securityOf(url);
@@ -177,6 +191,7 @@ async function openSitePanel() {
             toggleSiteIn('adblockAllow', host, !on).then(() => { if (!covered) activeWebview().reload(); });
         })),
         siteLine('Zoom', zoomStepper()),
+        ...(canSwitchLogin(activeWebview()) ? [siteLine('Login di tab ini', loginPicker())] : []),
         siteLine(covered ? 'Cookie' : count ? `${count} cookie tersimpan` : 'Tidak ada cookie', clear),
         all);
 }

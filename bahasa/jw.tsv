@@ -1282,7 +1282,15 @@ Papan klip kosong.	Papan klip kosong.
 Potong	Potong
 Tempel	Tempel
 Pilih semua	Pilih kabeh
-Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	Tab sing ditinggalake 5 menit saiki turu, biyen 30 menit. Nalika jendhela diminimalisir, tab sing pungkasan katon bakal turu.
-Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Lambang situs dijupuk saka situs dhewe lan disimpen ing komputer, ora liwat Google. Tetenger nampilake huruf pisanan nganti situs dibukak maneh.
-Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	Klik-tengen ing kothak alamat kanggo Tempel lan mbukak, utawa pencet Ctrl+Shift+V ing kana.
-Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Ketik siji tembung banjur Ctrl+Enter: tokopedia dadi www.tokopedia.com. Klik-tengen tab kanggo nutup kabeh tab ing sisih kiwa.
+Buka dengan login utama	Bukak nggunakake akun utama
+Buka dengan login ke-{0}	Bukak nganggo akun {0}
+Login ke-{0}, terpisah dari tab lain	Akun {0}, kapisah saka tab liyane
+Buka situs ini dengan login lain	Bukak situs web iki nggunakake akun liyane
+Ikon tiap login	Ikon kanggo saben login
+Muncul di samping menu saat satu situs dibuka dengan beberapa login.	Katon ing jejere menu nalika siji situs dibukak kanthi pirang-pirang login.
+Buka dulu situsnya di tab biasa.	Pisanan mbukak situs ing tab normal.
+Login di tab ini	Akun sing digunakake ing tab iki
+Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	Siji situs, pirang-pirang akun: klik-tengen ing tab kasebut, banjur pilih Open with 2nd login. Maksimal telung login ing siji profil, saben tab duwe login dhewe. Ekstensi mung mlaku ing login utama.
+Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	Saben mlebu mbukak duwe lambang colored dhewe ing jejere menu, werna padha karo nomer ing tab.
+Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	Yen sampeyan duwe pirang-pirang profil, saben profil saiki duwe tombol dhewe ing taskbar, kanthi gambar profil.
+Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	Tombol ing menu telung titik saiki kothak, lan ana tombol Bookmark.

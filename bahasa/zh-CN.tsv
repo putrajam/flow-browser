@@ -1282,7 +1282,15 @@ Papan klip kosong.	剪贴板是空的。
 Potong	剪切
 Tempel	粘贴
 Pilih semua	选择全部
-Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	您离开的标签页现在会在 5 分钟后休眠，而不是 30 分钟。当窗口最小化时，您上次查看的标签页也会休眠。
-Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	网站图标来自网站本身并保留在您的计算机上，不再通过 Google。书签会显示其第一个字母，直到您再次打开该网站为止。
-Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	右键单击地址栏进行“粘贴并执行”，或按 Ctrl+Shift+V。
-Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	输入一个单词并按 Ctrl+Enter：tokopedia 变为 www.tokopedia.com。右键单击标签页可关闭其左侧的所有标签页。
+Buka dengan login utama	使用主账户开设
+Buka dengan login ke-{0}	用账号 {0} 打开
+Login ke-{0}, terpisah dari tab lain	账号 {0}，与其他标签页分开
+Buka situs ini dengan login lain	使用其他帐户打开此网站
+Ikon tiap login	每次登录的图标
+Muncul di samping menu saat satu situs dibuka dengan beberapa login.	当使用多个登录名打开站点时，将显示在菜单旁边。
+Buka dulu situsnya di tab biasa.	首先在常规标签页中打开该网站。
+Login di tab ini	此标签页中使用的帐户
+Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	一个站点，多个帐户：右键单击一个标签页，然后选择“通过登录名打开” 2. 一个配置文件中最多三个登录名，每个标签页都有自己的登录名。扩展程序仅在主登录中运行。
+Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	每个打开的登录名在菜单旁边都有自己的彩色图标，与其标签页上的数字相匹配。
+Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	如果您有多个个人资料，则每个个人资料现在都有自己的任务栏按钮及其个人资料图片。
+Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	三点菜单中的按钮现在是方形的，并且有一个书签按钮。

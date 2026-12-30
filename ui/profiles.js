@@ -14,11 +14,70 @@ async function refreshProfileButton() {
     if (!profile) return;
     activeProfile = profile;
     document.querySelectorAll('webview').forEach(sendProfileToHome);
-    const name = document.createElement('span');
-    name.className = 'profile-name';
-    name.textContent = App.isPrivate ? 'Privat' : profile.name;
-    $('profile-btn').replaceChildren(makeAvatar(App.isPrivate ? PRIVATE_PROFILE : profile), name);
+    LOGINS.slice(1).forEach((slot) => document.body.style.setProperty(`--login-${slot}`, PROFILE_COLORS[loginColor(slot)]));
     $('profile-btn').title = `Profil: ${profile.name} (Ctrl+Shift+M)`;
+    $('profile-btn').replaceChildren();
+    paintLogins();
+    requestIdleCallback(() => sendTaskbarIcon(profile, App.isGuest || items.length > 1), { timeout: 3000 });
+}
+
+let taskbarMark = null;
+
+/** Ikon taskbar: logo Flow dengan gambar profil di sudutnya. Hanya kalau profilnya lebih dari satu. */
+async function sendTaskbarIcon({ name, color, icon }, many) {
+    const mark = many ? JSON.stringify([name, color, icon]) : '';
+    if (mark === taskbarMark) return;
+    taskbarMark = mark;
+    if (!many) { pufu.profiles.icon([]); return; }
+    const logo = Object.assign(new Image(), { src: 'assets/logo.svg' });
+    await Promise.all([logo.decode(), document.fonts.load('700 20px Inter')]);
+    const canvas = document.createElement('canvas'), pen = canvas.getContext('2d');
+    pufu.profiles.icon([16, 20, 24, 32, 40, 48, 64, 256].map((size) => {
+        canvas.width = canvas.height = size;
+        const r = size * .31, at = size - r;
+        const circle = (radius) => { pen.beginPath(); pen.arc(at, at, radius, 0, 7); pen.fill(); };
+        pen.drawImage(logo, 0, 0, size * .9, size * .9);
+        pen.globalCompositeOperation = 'destination-out';
+        circle(r + Math.max(1, size * .04));
+        pen.globalCompositeOperation = 'source-over';
+        pen.fillStyle = PROFILE_COLORS[color] || PROFILE_COLORS[0];
+        circle(r);
+        pen.fillStyle = '#fff';
+        if (Object.hasOwn(PROFILE_ICONS, icon || '')) {
+            const wide = r * 1.24;
+            pen.setTransform(wide / 24, 0, 0, wide / 24, at - wide / 2, at - wide / 2);
+            pen.fill(new Path2D(PROFILE_ICONS[icon]), 'evenodd');
+        } else {
+            pen.font = `700 ${r * 1.35}px Inter, sans-serif`;
+            pen.textAlign = 'center';
+            const letter = Array.from(name)[0].toUpperCase(), box = pen.measureText(letter);
+            pen.fillText(letter, at, at + (box.actualBoundingBoxAscent - box.actualBoundingBoxDescent) / 2);
+        }
+        return [size, Array.from(atob(canvas.toDataURL().split(',')[1]), (byte) => byte.charCodeAt(0).toString(16).padStart(2, '0')).join('')];
+    }));
+}
+
+/** Warna login lain tidak pernah sama dengan warna profilnya. */
+const loginColor = (slot) => [1, 10, 3].filter((color) => color !== activeProfile.color)[LOGINS.indexOf(slot) - 1];
+const loginAvatar = (slot) => makeAvatar(slot ? { name: String(slot), color: loginColor(slot) } : App.isPrivate ? PRIVATE_PROFILE : activeProfile);
+
+/** Satu gambar untuk tiap login yang tabnya terbuka; milik tab aktif di depan. Dipanggil tiap kali tab berubah. */
+function paintLogins() {
+    if (!activeProfile || !App.settings) return; // applyLook memanggil lagi setelah setelan dimuat.
+    const button = $('profile-btn');
+    const used = new Set(allTabIds().map((id) => $(id)?.login));
+    const logins = App.settings.showLogins === false ? [0] : LOGINS.filter((slot) => !slot || used.has(slot));
+    const own = activeWebview()?.login || 0;
+    const state = `${logins} ${own}`;
+    if (button.childElementCount && button.dataset.logins === state) return;
+    button.dataset.logins = state;
+    document.body.classList.toggle('many-logins', logins.length > 1);
+    button.replaceChildren(...logins.map((slot) => {
+        const avatar = loginAvatar(slot);
+        avatar.classList.toggle('own', slot === own);
+        if (slot) avatar.title = `Login ke-${slot}, terpisah dari tab lain`;
+        return avatar;
+    }), Object.assign(document.createElement('span'), { className: 'profile-name', textContent: App.isPrivate ? 'Privat' : activeProfile.name }));
 }
 
 function closeProfilePanel() {
@@ -54,13 +113,15 @@ async function accountNodes() {
     const head = accountBanner(active, App.isPrivate ? 'Jendela privat' : App.isGuest ? 'Semua dihapus saat ditutup' : 'Sedang dipakai');
     if (!App.isGuest) head.append(Object.assign(document.createElement('button'), { type: 'button', textContent: 'Ubah', onclick: () => { closeProfilePanel(); closeToolbarMenu(); editProfile(active); } }));
     const others = items.filter((item) => item.id !== current).map((item) => profileMenuItem(item.name, () => pufu.profiles.open(item.id), makeAvatar(item), item.open ? 'Sedang terbuka' : item.locked ? 'Terkunci' : ''));
+    const webview = activeWebview();
+    const logins = canSwitchLogin(webview) ? LOGINS.filter((slot) => slot !== webview.login).map((slot) => profileMenuItem(loginName(slot), () => openLogin(App.activeId, slot), loginAvatar(slot))) : [];
     const modes = [
         ...(App.isPrivate ? [] : [profileMenuItem('Jendela privat', () => pufu.window.createNew({ private: true }), makeAvatar(PRIVATE_PROFILE))]),
         ...(App.isGuest ? [] : [profileMenuItem('Mode tamu', () => pufu.profiles.open('guest'), makeAvatar(GUEST_PROFILE))])];
     const ends = App.isGuest ? [profileMenuItem('Tutup mode tamu', () => pufu.window.close(), icon(ICONS.close, 16))] : [
         profileMenuItem('Tambah akun', addProfile, icon('<path d="M12 5v14M5 12h14"/>', 16)),
         profileMenuItem('Kelola akun', () => openPageView('profiles'), glyph('user', 16))];
-    return [head, ...(others.length ? [box('account-list', ...others)] : []), box('account-modes', ...modes), box('account-ends', ...ends)];
+    return [head, ...(logins.length ? [box('account-list', ...logins)] : []), ...(others.length ? [box('account-list', ...others)] : []), box('account-modes', ...modes), box('account-ends', ...ends)];
 }
 
 async function toggleProfilePanel() {

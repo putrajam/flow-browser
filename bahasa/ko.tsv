@@ -1282,7 +1282,15 @@ Papan klip kosong.	클립보드가 비어 있습니다.
 Potong	잘라내기
 Tempel	붙여넣기
 Pilih semua	모두 선택
-Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	이제 떠나는 탭은 30분이 아닌 5분 후에 잠자기 상태가 됩니다. 창이 최소화되면 마지막으로 본 탭도 잠자기 상태가 됩니다.
-Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	사이트 아이콘은 더 이상 Google을 통하지 않고 사이트 자체에서 제공되며 컴퓨터에 유지됩니다. 북마크는 사이트를 다시 열 때까지 첫 글자를 표시합니다.
-Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	붙여넣기 및 이동은 주소 표시줄을 마우스 오른쪽 버튼으로 클릭하거나 Ctrl+Shift+V를 누르세요.
-Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	한 단어를 입력하고 Ctrl+Enter를 누르면 tokopedia가 www.tokopedia.com이 됩니다. 탭을 마우스 오른쪽 버튼으로 클릭하면 왼쪽에 있는 모든 탭이 닫힙니다.
+Buka dengan login utama	기본 계정을 사용하여 개설
+Buka dengan login ke-{0}	계정 {0}(으)로 열기
+Login ke-{0}, terpisah dari tab lain	계정 {0}, 다른 탭과 분리됨
+Buka situs ini dengan login lain	다른 계정을 사용하여 이 웹사이트 열기
+Ikon tiap login	로그인별 아이콘
+Muncul di samping menu saat satu situs dibuka dengan beberapa login.	두 번 이상의 로그인으로 사이트가 열려 있을 때 메뉴 옆에 나타납니다.
+Buka dulu situsnya di tab biasa.	먼저 일반 탭에서 사이트를 엽니다.
+Login di tab ini	이 탭에서 사용되는 계정
+Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	하나의 사이트, 여러 계정: 탭을 마우스 오른쪽 버튼으로 클릭하고 로그인으로 열기를 선택합니다. 2. 하나의 프로필에 최대 3개의 로그인이 가능하며 각 탭에는 고유한 로그인이 있습니다. 확장은 기본 로그인에서만 실행됩니다.
+Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	열려 있는 각 로그인에는 메뉴 옆에 해당 탭의 숫자와 일치하는 고유한 색상의 아이콘이 있습니다.
+Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	프로필이 두 개 이상인 경우 각 프로필에는 프로필 사진이 포함된 작업 표시줄 버튼이 있습니다.
+Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	점 3개 메뉴의 버튼은 이제 정사각형 모양이 되었으며 북마크 버튼이 있습니다.

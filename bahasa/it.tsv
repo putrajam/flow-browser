@@ -1282,7 +1282,15 @@ Papan klip kosong.	Gli appunti sono vuoti.
 Potong	Taglia
 Tempel	Incolla
 Pilih semua	Seleziona tutto
-Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	Le schede che lasci ora vanno in stop dopo 5 minuti anziché 30. Quando la finestra è ridotta a icona, anche l'ultima scheda che hai guardato va in stop.
-Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Le icone del sito provengono dal sito stesso e rimangono sul tuo computer, non più tramite Google. I segnalibri mostrano la loro prima lettera finché non riapri il sito.
-Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	Fai clic con il pulsante destro del mouse sulla barra degli indirizzi per Incolla e vai oppure premi Ctrl+Shift+V lì.
-Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Digita una parola e premi Ctrl+Invio: tokopedia diventa www.tokopedia.com. Fare clic con il pulsante destro del mouse su una scheda per chiudere tutte le schede alla sua sinistra.
+Buka dengan login utama	Apri utilizzando l'account principale
+Buka dengan login ke-{0}	Apri con l’account {0}
+Login ke-{0}, terpisah dari tab lain	Account {0}, separato dalle altre schede
+Buka situs ini dengan login lain	Apri questo sito Web utilizzando un altro account
+Ikon tiap login	Icona per ogni accesso
+Muncul di samping menu saat satu situs dibuka dengan beberapa login.	Appare accanto al menu quando un sito è aperto con più di un accesso.
+Buka dulu situsnya di tab biasa.	Apri prima il sito in una scheda normale.
+Login di tab ini	Account utilizzato in questa scheda
+Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	Un sito, più account: fai clic con il pulsante destro del mouse su una scheda e scegli Apri con login 2. Fino a tre accessi in un profilo, ciascuna scheda con il proprio. Le estensioni vengono eseguite solo nell'accesso principale.
+Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	Ogni login aperto ha la propria icona colorata accanto al menu, che corrisponde al numero sulla sua scheda.
+Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	Se hai più di un profilo, ognuno ora ha il proprio pulsante sulla barra delle applicazioni con la propria immagine del profilo.
+Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	I pulsanti nel menu a tre punti ora sono quadrati e c'è un pulsante Segnalibro.

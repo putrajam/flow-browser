@@ -1282,7 +1282,15 @@ Papan klip kosong.	Het klembord is leeg.
 Potong	Knippen
 Tempel	Plakken
 Pilih semua	Selecteer alles
-Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	Tabbladen die u verlaat, slapen nu na 5 minuten in plaats van na 30 minuten. Wanneer het venster is geminimaliseerd, slaapt het tabblad dat u het laatst hebt bekeken ook.
-Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	Sitepictogrammen komen van de site zelf en blijven op uw computer staan, niet langer via Google. Bladwijzers tonen hun eerste letter totdat u de site opnieuw opent.
-Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	Klik met de rechtermuisknop op de adresbalk voor Plakken en gaan, of druk daar op Ctrl+Shift+V.
-Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	Typ één woord en druk op Ctrl+Enter: tokopedia wordt www.tokopedia.com. Klik met de rechtermuisknop op een tabblad om elk tabblad aan de linkerkant te sluiten.
+Buka dengan login utama	Open met het hoofdaccount
+Buka dengan login ke-{0}	Openen met account {0}
+Login ke-{0}, terpisah dari tab lain	Account {0}, los van andere tabbladen
+Buka situs ini dengan login lain	Open deze website met een ander account
+Ikon tiap login	Pictogram voor elke login
+Muncul di samping menu saat satu situs dibuka dengan beberapa login.	Verschijnt naast het menu wanneer een site geopend is met meer dan één login.
+Buka dulu situsnya di tab biasa.	Open de site eerst op een normaal tabblad.
+Login di tab ini	Account gebruikt op dit tabblad
+Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	Eén site, meerdere accounts: klik met de rechtermuisknop op een tabblad en kies Openen met login 2. Maximaal drie logins in één profiel, elk tabblad zijn eigen. Extensies werken alleen in de hoofdaanmelding.
+Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	Elke open login heeft een eigen gekleurd pictogram naast het menu, overeenkomend met het nummer op het bijbehorende tabblad.
+Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	Als u meer dan één profiel heeft, heeft elk profiel nu een eigen taakbalkknop met een eigen profielfoto.
+Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	De knoppen in het menu met drie stippen zijn nu vierkant en er is een bladwijzerknop.

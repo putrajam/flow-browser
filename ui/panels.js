@@ -581,6 +581,7 @@ function handleContextMenuCommand(payload = {}) {
             return;
         }
         case 'tab-duplicate': duplicateTab(payload.id); return;
+        case 'tab-login': openLogin(payload.id, payload.slot); return;
         case 'tab-toggle-pin': togglePinTab(payload.id); return;
         case 'tab-toggle-mute': toggleMuteTab(payload.id); return;
         case 'tab-new-beside': createTab(HOME_PAGE, { opener: payload.id }); return;
@@ -630,7 +631,7 @@ function toolbarEntries(id) {
     }[id] || (id && id !== 'site-info-btn' ? [['Buka', () => $(id).click()]] : [run('Tab baru', 'new-tab'), run('Muat ulang', 'reload'), run('Buka lagi tab yang ditutup', 'reopen-tab')]);
     const hide = TOOLBAR_SWITCHES[id];
     return [...own, null,
-        ...(hide ? [['Sembunyikan tombol ini', () => { setSetting(hide, false); toast('Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.', 5000); }]] : []),
+        ...(hide ? [['Sembunyikan tombol ini', () => { setSetting(hide, false); if (id === 'profile-btn') setSetting('showLogins', false); toast('Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.', 5000); }]] : []),
         ['Atur tombol toolbar', () => openSettingsAt('tombol')], null,
         ['Buka ulang Flow', restartForUpdate], run('Tutup jendela ini', 'exit')];
 }

@@ -1282,7 +1282,15 @@ Papan klip kosong.	クリップボードが空です。
 Potong	切り取り
 Tempel	貼り付け
 Pilih semua	すべて選択
-Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	放置したタブは、30 分ではなく 5 分後にスリープするようになりました。ウィンドウが最小化されると、最後に表示していたタブもスリープします。
-Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	サイト アイコンはサイト自体から取得され、Google を介さずにコンピューター上に残ります。ブックマークには、サイトを再度開くまで最初の文字が表示されます。
-Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	アドレスバーを右クリックして「貼り付けて移動」するか、そこで Ctrl+Shift+V を押します。
-Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	単語を 1 つ入力して Ctrl+Enter を押します。tokopedia は www.tokopedia.com になります。タブを右クリックして、その左側にあるすべてのタブを閉じます。
+Buka dengan login utama	メイン口座を使用して開設する
+Buka dengan login ke-{0}	アカウント {0} で開く
+Login ke-{0}, terpisah dari tab lain	アカウント {0}、他のタブとは別
+Buka situs ini dengan login lain	別のアカウントを使用してこの Web サイトを開く
+Ikon tiap login	各ログインのアイコン
+Muncul di samping menu saat satu situs dibuka dengan beberapa login.	サイトが複数のログインで開かれている場合、メニューの横に表示されます。
+Buka dulu situsnya di tab biasa.	まず通常のタブでサイトを開きます。
+Login di tab ini	このタブで使用されるアカウント
+Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	1 つのサイト、複数のアカウント: タブを右クリックし、[ログインで開く] を選択します。 2. 1 つのプロファイルに最大 3 つのログインがあり、各タブに独自の情報が含まれます。拡張機能はメインログインでのみ実行されます。
+Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	開いている各ログインのメニューの横には、タブの番号と一致する独自の色のアイコンが表示されます。
+Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	複数のプロファイルがある場合、それぞれにプロファイル画像が付いた独自のタスク バー ボタンが表示されます。
+Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	3 点メニューのボタンが正方形になり、ブックマーク ボタンが追加されました。

@@ -1282,7 +1282,15 @@ Papan klip kosong.	الحافظة فارغة.
 Potong	قص
 Tempel	لصق
 Pilih semua	حدد الكل
-Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	علامات التبويب التي تتركها الآن تنام بعد 5 دقائق بدلاً من 30. عند تصغير النافذة، تدخل علامة التبويب التي نظرت إليها آخر مرة في وضع السكون أيضًا.
-Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	تأتي أيقونات الموقع من الموقع نفسه وتبقى على جهاز الكمبيوتر الخاص بك، وليس من خلال Google بعد الآن. تظهر الإشارات المرجعية الحرف الأول منها حتى تفتح الموقع مرة أخرى.
-Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	انقر بزر الماوس الأيمن فوق شريط العناوين للصق وانطلق، أو اضغط على Ctrl+Shift+V هناك.
-Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	اكتب كلمة واحدة واضغط على Ctrl+Enter: يصبح tokopedia www.tokopedia.com. انقر بزر الماوس الأيمن فوق علامة التبويب لإغلاق كل علامة تبويب على يسارها.
+Buka dengan login utama	افتح باستخدام الحساب الرئيسي
+Buka dengan login ke-{0}	الفتح بالحساب {0}
+Login ke-{0}, terpisah dari tab lain	الحساب {0}، منفصل عن علامات التبويب الأخرى
+Buka situs ini dengan login lain	افتح هذا الموقع باستخدام حساب آخر
+Ikon tiap login	رمز لكل تسجيل الدخول
+Muncul di samping menu saat satu situs dibuka dengan beberapa login.	يظهر بجوار القائمة عندما يكون الموقع مفتوحًا بأكثر من تسجيل دخول واحد.
+Buka dulu situsnya di tab biasa.	افتح الموقع في علامة تبويب عادية أولاً.
+Login di tab ini	الحساب المستخدم في علامة التبويب هذه
+Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	موقع واحد، عدة حسابات: انقر بزر الماوس الأيمن فوق علامة التبويب واختر فتح باستخدام تسجيل الدخول 2. ما يصل إلى ثلاث عمليات تسجيل دخول في ملف تعريف واحد، كل علامة تبويب خاصة بها. تعمل الإضافات فقط في تسجيل الدخول الرئيسي.
+Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	كل تسجيل دخول مفتوح له رمز ملون خاص به بجوار القائمة، يطابق الرقم الموجود في علامة التبويب الخاصة به.
+Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	إذا كان لديك أكثر من ملف تعريف واحد، فكل ملف شخصي لديه الآن زر شريط المهام الخاص به مع صورة الملف الشخصي الخاصة به.
+Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	أصبحت الأزرار الموجودة في قائمة النقاط الثلاث الآن مربعة، ويوجد زر الإشارة المرجعية.

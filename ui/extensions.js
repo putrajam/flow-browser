@@ -236,7 +236,7 @@ async function reloadFor(extension) {
         const { webview } = tabEntry(id) || {};
         const url = webview ? safeUrl(webview) : '';
         // Extension untuk semua situs cukup di tab yang sedang dilihat, supaya puluhan tab tidak dimuat bersamaan.
-        if (!isHttp(url) || webview.wind || !webview.pufuState.made || tabScreens.has(id) || (everywhere && id !== App.activeId) || !item.matches.some((pattern) => matchesPattern(pattern, url))) continue;
+        if (!isHttp(url) || webview.wind || webview.login || !webview.pufuState.made || tabScreens.has(id) || (everywhere && id !== App.activeId) || !item.matches.some((pattern) => matchesPattern(pattern, url))) continue;
         const draft = webview.pufuState.playing || await Promise.race([webview.executeJavaScript(`(${hasDraft})()`).catch(() => true), new Promise((done) => setTimeout(done, 1500, true))]);
         if (draft) held++; else webview.reload();
     }

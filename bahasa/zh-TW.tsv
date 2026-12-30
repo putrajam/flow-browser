@@ -1282,7 +1282,15 @@ Papan klip kosong.	剪貼簿是空的。
 Potong	剪下
 Tempel	貼上
 Pilih semua	選擇全部
-Tab yang ditinggal 5 menit sekarang tidur, dulu 30 menit. Saat jendela diminimalkan, tab yang terakhir kamu lihat ikut tidur.	您離開的分頁現在會在 5 分鐘後休眠，而不是 30 分鐘。當視窗最小化時，您上次查看的分頁也會休眠。
-Ikon situs diambil dari situsnya sendiri dan disimpan di komputermu, tidak lagi lewat Google. Bookmark menampilkan huruf depannya sampai situsnya dibuka lagi.	網站圖示來自網站本身並保留在您的電腦上，不再透過 Google。書籤會顯示其第一個字母，直到您再次開啟網站為止。
-Klik kanan kotak alamat untuk Tempel dan buka, atau tekan Ctrl+Shift+V di sana.	右鍵單擊網址列以進行“貼上並執行”，或按 Ctrl+Shift+V。
-Ketik satu kata lalu Ctrl+Enter: tokopedia menjadi www.tokopedia.com. Klik kanan tab untuk menutup semua tab di sebelah kirinya.	輸入一個單字並按 Ctrl+Enter：tokopedia 變成 www.tokopedia.com。右鍵單擊分頁可關閉其左側的所有分頁。
+Buka dengan login utama	使用主帳戶開設
+Buka dengan login ke-{0}	用帳號 {0} 開啟
+Login ke-{0}, terpisah dari tab lain	帳號 {0}，與其他分頁分開
+Buka situs ini dengan login lain	使用其他帳戶開啟此網站
+Ikon tiap login	每次登入的圖標
+Muncul di samping menu saat satu situs dibuka dengan beberapa login.	當使用多個登入名稱開啟網站時，將顯示在選單旁邊。
+Buka dulu situsnya di tab biasa.	首先在常規分頁中開啟該網站。
+Login di tab ini	此分頁中使用的帳戶
+Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	一個站點，多個帳戶：右鍵單擊一個分頁，然後選擇「透過登入名稱開啟」 2. 一個設定檔中最多三個登入名，每個分頁都有自己的登入名稱。擴充功能僅在主登入中運行。
+Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	每個開啟的登入名稱在選單旁邊都有自己的彩色圖標，與其分頁上的數字相符。
+Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	如果您有多個個人資料，則每個個人資料現在都有自己的工作列按鈕及其個人資料圖片。
+Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	三點選單中的按鈕現在是方形的，並且有一個書籤按鈕。

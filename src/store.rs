@@ -16,7 +16,7 @@ fn defaults() -> Value {
     json!({
         "language": "", "translateTo": "", "theme": "system", "accent": "", "tint": "", "radius": "bulat", "density": "lega", "font": "inter", "uiScale": 100,
         "tabPosition": "atas", "tabWidth": 190, "sideWidth": 210, "sideAuto": true, "bookmarkBarVisible": true, "bookmarkIconsOnly": false,
-        "showHome": false, "showProfile": false, "showDownloads": true, "showName": false, "showMemory": false, "showExtensions": true, "showVideo": true, "showReload": true, "showForward": true, "showStar": true, "showTranslate": true, "showTools": true, "addressStyle": "sorot",
+        "showHome": false, "showProfile": false, "showLogins": true, "showDownloads": true, "showName": false, "showMemory": false, "showExtensions": true, "showVideo": true, "showReload": true, "showForward": true, "showStar": true, "showTranslate": true, "showTools": true, "addressStyle": "sorot",
         "tabShape": "kapsul", "newTabPlace": "akhir", "addressAlign": "tengah", "tabClose": "sentuh",
         "searchEngine": "google", "customSearch": "", "suggestEngine": "", "suggestHistory": true, "suggestBookmarks": true, "suggestTabs": true, "autofill": true, "askDefault": true, "askDefaultAfter": 0, "showTabList": true, "homepage": "", "searchSuggest": true, "seenVersion": "", "bangs": true, "customBangs": [], "aiProvider": "gemini", "customAi": "",
         "homeGreeting": "", "homeClock": true, "homeClock24": true, "homeNote": true, "homeSites": true, "homeTitle": true,
@@ -195,7 +195,7 @@ impl Store {
 
     pub fn save_session(&self, tabs: &Value) {
         let tabs: Vec<Value> = tabs.as_array().into_iter().flatten().filter(|tab| ["flow://", "pufutara://"].iter().any(|scheme| text(tab, "url").starts_with(scheme)) || is_http(text(tab, "url")) && !text(tab, "url").starts_with("http://pufu.localhost/"))
-            .map(|tab| json!({"url": tab["url"], "title": if text(tab, "title").is_empty() { &tab["url"] } else { &tab["title"] }, "pinned": tab["pinned"] == true, "active": tab["active"] == true, "group": tab["group"]}))
+            .map(|tab| json!({"url": tab["url"], "title": if text(tab, "title").is_empty() { &tab["url"] } else { &tab["title"] }, "pinned": tab["pinned"] == true, "active": tab["active"] == true, "group": tab["group"], "slot": tab["slot"]}))
             .collect();
         self.save("session.json", &json!({"savedAt": now_ms(), "tabs": tabs}));
     }
