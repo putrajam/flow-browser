@@ -1,0 +1,1280 @@
+Tab {0} terbuka: {1}	Tab {0} đã mở: {1}
+Agen AI	Tác nhân AI
+Izinkan agen AI	Cho phép tác nhân AI
+Claude, Cursor, dan aplikasi AI lain di komputer ini bisa membuka dan memakai situs lewat Flow, termasuk situs tempat kamu sudah masuk.	Claude, Cursor và các ứng dụng AI khác trên máy tính này có thể mở và sử dụng các trang web thông qua Flow, bao gồm cả các trang web bạn đã đăng nhập.
+Sambungkan	Kết nối
+Salin, lalu jalankan sekali di terminal.	Sao chép nó, sau đó chạy nó một lần trong terminal.
+Salin perintah	Sao chép lệnh
+Perintah disalin. Tempel di terminal.	Đã sao chép lệnh. Dán nó vào một thiết bị đầu cuối.
+Claude Desktop, Cursor, dan lainnya	Claude Desktop, Con trỏ và những thứ khác
+Tempel ke berkas pengaturan MCP aplikasinya.	Dán nó vào tệp cài đặt MCP của ứng dụng.
+Salin setelan	Sao chép cài đặt
+Setelan MCP disalin.	Đã sao chép cài đặt MCP.
+Batasnya	Hạn chế
+Tab sendiri	Các tab riêng của nó
+Agen hanya melihat tab di grup "Agen AI" yang ia buka. Tab lain milikmu tidak terlihat.	Tác nhân chỉ nhìn thấy các tab mà nó đã mở trong nhóm “Tác nhân AI”. Các tab khác của bạn vẫn bị ẩn khỏi nó.
+Sandi dan kartu	Mật khẩu và thẻ
+Kolom sandi dan kartu tidak bisa diisi agen. Situs yang kamu kunci atau blokir tetap tertutup.	Đại lý không thể điền vào các trường mật khẩu hoặc thẻ. Các trang web bạn đã khóa hoặc chặn vẫn đóng.
+Tetap awasi	Hãy để mắt tới nó
+Situs bisa menyelipkan perintah palsu untuk agen. Matikan kalau sedang tidak dipakai.	Các trang web có thể đưa ra các hướng dẫn giả mạo cho đại lý. Hãy tắt tính năng này khi bạn không sử dụng.
+Buka profil {0}{1}	Mở hồ sơ {0}{1}
+Mesin pencari utama	Công cụ tìm kiếm mặc định
+Dipakai di kotak alamat dan beranda.	Được sử dụng trong thanh địa chỉ và trên trang chủ.
+Jadikan utama	Đặt làm mặc định
+Ubah	Sửa
+Hapus	Xóa
+Mesin pencari sendiri	Công cụ tìm kiếm của riêng bạn
+Situs apa saja yang punya pencarian. Kodenya bisa langsung dipakai, misalnya !toko sepatu.	Bất kỳ trang web nào có trang tìm kiếm. Mã này hoạt động ngay lập tức, chẳng hạn như !shop giày.
+Tambah	Thêm
+Tokoku	Cửa hàng của tôi
+toko	cửa hàng
+https://tokoku.id/cari?q=%s	https://myshop.com/search?q=%s
+Simpan	Lưu
+Batal	Hủy
+Nama	Tên
+Kode	Mã số
+Alamat pencarian, dengan %s di tempat kata kunci	Địa chỉ tìm kiếm, với %s nơi chứa các từ tìm kiếm
+Kode hanya boleh huruf, angka, titik, atau garis, tanpa spasi.	Mã chỉ có thể sử dụng chữ cái, số, dấu chấm hoặc dấu gạch ngang, không có dấu cách.
+Kode !{0} sudah dipakai.	Mã! {0} đã được sử dụng.
+Cari sesuatu di situsnya, salin alamat hasilnya, lalu ganti kata kuncinya dengan %s.	Tìm kiếm nội dung nào đó trên trang web, sao chép địa chỉ kết quả, sau đó thay thế từ tìm kiếm bằng %s.
+Alamat harus diawali https:// dan nama situs yang benar.	Địa chỉ phải bắt đầu bằng https:// và tên trang web hợp lệ.
+Di jendela Setelan Windows, pilih Flow Browser, lalu tekan "Atur default".	Trong Cài đặt Windows, chọn Flow Browser, sau đó nhấn “Đặt mặc định”.
+Windows menolak pendaftarannya. Coba pasang ulang Flow.	Windows từ chối đăng ký. Hãy thử cài đặt lại Flow.
+Browser utama Windows	Trình duyệt Windows mặc định
+Memeriksa.	Đang kiểm tra.
+Tautan dari program lain sudah terbuka di Flow.	Liên kết từ các chương trình khác đã mở trong Flow.
+Tautan dari WhatsApp, email, dan program lain belum terbuka di Flow.	Các liên kết từ WhatsApp, email và các chương trình khác chưa mở trong Flow.
+Jadikan Flow browser utama?	Đặt Flow làm trình duyệt mặc định của bạn?
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di sini.	Các liên kết từ WhatsApp, email và các chương trình khác sẽ mở ngay tại đây.
+Jangan tanya lagi	Đừng hỏi tôi nữa
+Nanti	Để sau
+Melihat alamat dan judul semua tab	Xem địa chỉ và tiêu đề của mỗi tab
+Membaca dan mengubah riwayat	Đọc và thay đổi lịch sử của bạn
+Membaca dan mengubah bookmark	Đọc và thay đổi dấu trang của bạn
+Mengatur unduhan	Quản lý tải xuống
+Membaca dan mengubah cookie	Đọc và thay đổi cookie
+Membaca papan klip	Đọc bảng nhớ tạm
+Mengisi papan klip	Viết vào clipboard
+Melihat lalu lintas jaringan	Xem lưu lượng mạng
+Menahan atau mengubah lalu lintas jaringan	Chặn hoặc thay đổi lưu lượng mạng
+Memblokir alamat tertentu	Chặn một số địa chỉ nhất định
+Memblokir atau mengubah permintaan situs	Chặn hoặc thay đổi yêu cầu trang web
+Menjalankan kode di halaman	Chạy mã trên các trang
+Menjalankan skrip buatan pengguna	Chạy tập lệnh người dùng
+Mengetahui lokasimu	Biết vị trí của bạn
+Mengirim notifikasi	Gửi thông báo
+Berbicara dengan program di komputermu	Nói chuyện với các chương trình trên máy tính của bạn
+Mengatur proxy internet	Kiểm soát proxy internet của bạn
+Mengelola extension lain	Quản lý các tiện ích mở rộng khác
+Mengubah setelan privasi	Thay đổi cài đặt quyền riêng tư
+Mengendalikan halaman lewat alat pengembang	Kiểm soát các trang thông qua các công cụ dành cho nhà phát triển
+Melihat perpindahan halaman	Xem bạn di chuyển giữa những trang nào
+Merekam layar	Ghi lại màn hình
+Merekam isi tab	Ghi lại nội dung tab
+Meminta login akun	Yêu cầu đăng nhập tài khoản
+Menambah menu klik kanan	Thêm các mục menu chuột phải
+Membaca tab saat kamu mengkliknya	Đọc một tab khi bạn nhấp vào nó
+Menyimpan data	Lưu trữ dữ liệu trên máy tính
+Hanya di {0}	Chỉ trên trang web {0}
+Membaca dan mengubah semua situs	Đọc và thay đổi tất cả các trang web
+dan {0} lainnya	và {0} người khác
+Membaca dan mengubah {0}{1}	Đọc và thay đổi {0}{1}
+Tidak membaca situs mana pun	Không đọc bất kỳ trang web nào
+Aktifkan {0}?	Bật {0}?
+Extension ini bisa:	Tiện ích mở rộng này có thể:
+Aktifkan	Bật
+Jangan pasang	Không cài đặt
+Terpasang, tetapi mesin WebView2 tidak menyediakan izin skrip untuk extension. Pasang skripnya lewat bagian Skrip pengguna.	Đã cài đặt nhưng công cụ WebView2 không cung cấp quyền tập lệnh cho tiện ích mở rộng. Thay vào đó hãy cài đặt tập lệnh trong Tập lệnh người dùng.
+{0} terpasang. Pakai dari tombol Alat, Extension, atau sematkan di toolbar.	{0} đã được cài đặt. Sử dụng nó từ nút Công cụ, Tiện ích mở rộng hoặc ghim nó vào thanh công cụ.
+Pasang dari Chrome Web Store	Cài đặt từ Cửa hàng Chrome trực tuyến
+Tempel tautan halaman extension di Chrome Web Store.	Dán liên kết tới trang tiện ích mở rộng trên Cửa hàng Chrome trực tuyến.
+Pasang	Cài đặt
+Mengunduh extension.	Đang tải xuống phần mở rộng.
+Situs untuk {0}	Trang web cho {0}
+Tulis situs yang boleh dibaca, pisahkan dengan koma. Kosongkan untuk kembali ke izin aslinya.	Liệt kê các trang web nó có thể đọc, cách nhau bằng dấu phẩy. Để trống để quay lại quyền ban đầu của nó.
+"{0}" bukan alamat situs, jadi tidak ada yang diubah.	“{0}” không phải là địa chỉ trang web nên không có gì thay đổi.
+Izin situs disimpan. Muat ulang tab untuk menerapkan.	Đã lưu quyền truy cập trang web. Tải lại các tab của bạn để áp dụng nó.
+tidak ada situs	không có trang web
+Berjalan di: {0}	Chạy trên: {0}
+situs yang sedang dibuka, selain itu bertanya dulu	trang web bạn đã mở; đầu tiên nó hỏi cái khác
+Menghubungi: {0}	Kết nối với: {0}
+Menyimpan data di komputer ini	Lưu trữ dữ liệu trên máy tính này
+Skrip bisa membaca dan mengubah halaman di situs itu, termasuk yang kamu ketik. Pasang hanya dari pembuat yang kamu percaya.	Tập lệnh có thể đọc và thay đổi các trang trên các trang đó, bao gồm cả nội dung bạn nhập. Chỉ cài đặt các tập lệnh từ tác giả mà bạn tin tưởng.
+Perbarui	Cập nhật
+{0} skrip {1}?	{0} tập lệnh {1}?
+{0} terpasang. Muat ulang tab untuk menjalankannya.	{0} đã được cài đặt. Tải lại các tab của bạn để chạy nó.
+Skrip dipasang dari jendela biasa, karena jendela privat tidak menjalankannya.	Cài đặt tập lệnh từ cửa sổ bình thường vì cửa sổ riêng tư không chạy chúng.
+Membaca skrip.	Đọc kịch bản.
+Isi skrip	Mã kịch bản
+Skrip baru	Tập lệnh người dùng mới
+Buka Web Store	Mở Cửa hàng trực tuyến
+Dari tautan	Từ một liên kết
+Dari .crx	Từ .crx
+Dari folder	Từ một thư mục
+Extension Chrome jalan di Flow, kecuali yang butuh fitur milik Google Chrome seperti sinkronisasi akun. Extension dan skrip tidak jalan di jendela privat.	Tiện ích mở rộng của Chrome hoạt động trong Flow, ngoại trừ những tiện ích cần các tính năng riêng của Google Chrome như đồng bộ hóa tài khoản. Tiện ích mở rộng và tập lệnh không chạy trong cửa sổ riêng tư.
+Belum ada extension. Buka Web Store, salin tautan halaman extension-nya, lalu pilih Dari tautan.	Chưa có tiện ích mở rộng nào. Mở Cửa hàng trực tuyến, sao chép liên kết đến trang tiện ích mở rộng, sau đó chọn Từ liên kết.
+Opsi	Tùy chọn
+Hapus {0}?	Xóa {0}?
+Berkas extension ini dihapus dari Flow.	Các tệp của tiện ích mở rộng này sẽ bị xóa khỏi Flow.
+Extension dihapus. Muat ulang tab.	Đã xóa tiện ích mở rộng. Tải lại các tab của bạn.
+Muat ulang tab untuk menerapkan.	Tải lại các tab của bạn để áp dụng nó.
+Aktifkan {0}	Bật {0}
+Sematkan di toolbar	Ghim vào thanh công cụ
+Kalau tidak, tetap bisa dibuka dari tombol Alat, Extension.	Nếu không, bạn vẫn có thể mở nó từ nút Công cụ, Tiện ích mở rộng.
+Extension ini tidak punya jendela kecil, jadi jalan sendiri.	Tiện ích mở rộng này không có cửa sổ bật lên nên nó tự hoạt động.
+Izin situs	Truy cập trang web
+Semua situs	Tất cả các trang web
+Atur situs	Chọn trang web
+Izin lain	Các quyền khác
+Skrip di extension ini tidak jalan	Các tập lệnh trong tiện ích mở rộng này không chạy
+Mesin WebView2 tidak memberi izin itu ke extension. Pasang skripnya di Skrip pengguna, di bawah.	Công cụ WebView2 không cấp quyền đó cho tiện ích mở rộng. Cài đặt tập lệnh trong Tập lệnh người dùng bên dưới.
+Skrip pengguna	Tập lệnh người dùng
+Skrip .user.js dari Greasy Fork dan sejenisnya, format yang sama dengan Tampermonkey. Klik tombol pasang di situsnya, dan Flow menawarkan untuk memasangnya.	Các tập lệnh .user.js từ Greasy Fork và các trang tương tự, có cùng định dạng với Tampermonkey. Nhấp vào cài đặt trên trang web và Flow sẽ đề nghị cài đặt nó.
+Cari di Greasy Fork	Duyệt qua ngã ba nhờn
+Tulis skrip	Viết kịch bản
+Cabut izin	Thu hồi quyền truy cập
+Izin situs tambahan dicabut.	Quyền truy cập trang web bổ sung bị thu hồi.
+Hapus skrip {0}?	Xóa tập lệnh {0}?
+Skrip dan data yang disimpannya dihapus.	Tập lệnh và dữ liệu được lưu trữ sẽ bị xóa.
+Ikon extension disembunyikan. Extension tetap jalan, dan ikonnya bisa dimunculkan lagi di Pengaturan.	Biểu tượng tiện ích mở rộng bị ẩn. Các tiện ích mở rộng tiếp tục chạy và bạn có thể hiển thị lại các biểu tượng trong Cài đặt.
+{0} dilepas dari toolbar. Buka lagi dari tombol Alat, Extension.	{0} đã được bỏ ghim. Mở nó từ nút Công cụ, Tiện ích mở rộng.
+Muat ulang tab yang sedang dipakai supaya {0} jalan di sana.	Tải lại tab bạn đang sử dụng để {0} hoạt động ở đó.
+Lepas {0} dari toolbar	Bỏ ghim {0} khỏi thanh công cụ
+Sematkan {0} di toolbar	Ghim {0} vào thanh công cụ
+Panel samping {0}	Bảng điều khiển bên: {0}
+Kelola extension	Quản lý tiện ích mở rộng
+Sembunyikan ikon extension	Ẩn biểu tượng tiện ích mở rộng
+Tautan video	Liên kết video
+Isi tautan videonya dulu.	Nhập liên kết video đầu tiên.
+Unduh alat yt-dlp?	Tải xuống công cụ yt-dlp?
+Flow memakai yt-dlp, program sumber terbuka, untuk mengambil video. Ukurannya sekitar 23 MB, diunduh sekali dari github.com/yt-dlp dan isinya dicek sebelum dipakai. Setelah itu diperbarui sendiri.	Flow sử dụng yt-dlp, một chương trình nguồn mở, để tìm nạp video. Nó có dung lượng khoảng 23 MB, được tải xuống một lần từ github.com/yt-dlp và được kiểm tra trước khi sử dụng. Sau đó nó tự cập nhật.
+Unduh alatnya	Tải xuống công cụ
+Unduh video	Tải video xuống
+Tunjuk video di halaman	Trỏ tới một video trên trang
+Pemakaian pertama mengunduh alat 23 MB.	Lần đầu tiên sử dụng tải xuống một công cụ 23 MB.
+Unduh hanya yang boleh kamu simpan. Sebagian situs, termasuk YouTube, melarangnya di aturan mereka.{0}	Chỉ tải xuống những gì bạn được phép giữ. Một số trang web, bao gồm cả YouTube, cấm điều đó trong các điều khoản của họ. {0}
+15 menit	15 phút
+25 menit	25 phút
+50 menit	50 phút
+1,5 jam	1,5 giờ
+3 jam	3 giờ
+Kunci ini menahan orang yang memakai browsermu. Berkas profil di komputer tidak ikut dienkripsi; untuk sandi, pakai brankas.	Khóa này ngăn chặn những người sử dụng trình duyệt của bạn. Các file hồ sơ trên máy tính không được mã hóa; đối với mật khẩu, hãy sử dụng vault.
+{0} detik	{0} giây
+{0} menit	{0} phút
+Terlalu banyak percobaan. Coba lagi {0} lagi.	Quá nhiều nỗ lực. Hãy thử lại sau {0}.
+Kata sandinya salah.	Mật khẩu sai.
+Profil terkunci	Hồ sơ đã bị khóa
+Minimalkan	Giảm thiểu
+Tutup	Đóng
+Kata sandi kunci	Mật khẩu cho khóa
+Buka	Mở
+Profil ini terkunci.	Hồ sơ này đã bị khóa.
+Mode tamu	Chế độ khách
+Profil lain	Hồ sơ người dùng khác
+Profil {0} terkunci.	Hồ sơ {0} đã bị khóa.
+Situs terkunci sudah dikunci lagi.	Các trang web bị khóa lại bị khóa.
+Nyalakan dulu kunci profil, atau tambahkan situs.	Trước tiên hãy bật khóa hồ sơ hoặc thêm trang web.
+Buat dulu kata sandi kuncinya.	Tạo mật khẩu khóa đầu tiên.
+Beranda	Trang chủ
+Ke halaman lain	Chuyển đến trang khác
+Hentikan fokus	Dừng chế độ lấy nét
+Buka blokirnya	Loại bỏ khối
+Buka situs	Mở trang web
+Sesi fokus selesai.	Phiên tập trung đã kết thúc.
+Fokus {0} mnt	Chế độ lấy nét, {0} phút
+Mode fokus sampai {0}	Chế độ lấy nét cho đến {0}
+Fokus ketat {0}?	Tập trung nghiêm ngặt cho {0}?
+Sesi ini tidak bisa dihentikan sebelum waktunya habis, juga dengan membuka ulang Flow.	Không thể dừng phiên này trước khi hết thời gian, thậm chí không thể dừng bằng cách khởi động lại Flow.
+Mulai	Bắt đầu
+Fokus dimulai, sampai {0}.	Đã bắt đầu tập trung cho đến {0}.
+Isi dulu situs yang mau ditahan.	Nhập các trang web để giữ lại đầu tiên.
+Fokus ketat berjalan sampai {0}.	Tiêu điểm nghiêm ngặt được bật cho đến {0}.
+Hentikan fokus sekarang?	Dừng chế độ lấy nét ngay bây giờ?
+Masih ada {0} menit lagi.	Còn lại {0} phút.
+Hentikan	Dừng lại
+Lanjut fokus	Tiếp tục chế độ lấy nét
+Ganti kata sandi kunci	Thay đổi mật khẩu khóa
+Tulis kata sandi yang sekarang.	Nhập mật khẩu hiện tại.
+Lanjut	Tiếp
+Kata sandi baru	Mật khẩu mới
+Minimal 4 karakter.	Ít nhất 4 ký tự.
+Kata sandi baru minimal 4 karakter.	Mật khẩu mới cần ít nhất 4 ký tự.
+Ulangi kata sandi baru	Lặp lại mật khẩu mới
+Ganti	Thay đổi
+Dua isian tidak sama, jadi tidak diganti.	Hai mục không khớp nhau nên không có gì thay đổi.
+Kata sandi kunci diganti.	Mật khẩu khóa đã thay đổi.
+Minimal 4 karakter	Ít nhất 4 ký tự
+Ketik ulang	Nhập lại mật khẩu
+Ulangi	Lặp lại mật khẩu
+Dua isian tidak sama.	Hai mục không khớp.
+Kunci gagal dibuat.	Không thể tạo khóa.
+contoh.com	example.com
+Situs yang mau dikunci	Trang web cần khóa
+Kunci situs	Khóa trang web
+Tulis alamat situsnya, misalnya contoh.com.	Nhập địa chỉ trang web, ví dụ example.com.
+Lepas	Gỡ
+Lepas kunci {0}?	Tháo khóa trên {0}?
+Situs ini bisa dibuka lagi tanpa kata sandi.	Trang web này có thể được mở lại mà không cần mật khẩu.
+Fokus sampai {0}	Chế độ lấy nét cho đến {0}
+Sesi ketat, jadi tidak bisa dihentikan.	Phiên nghiêm ngặt, vì vậy nó không thể dừng lại.
+{0} situs ditahan. {1}	{0} trang web bị giữ lại. {1}
+Lama sesi	Thời lượng phiên
+Situs yang ditahan	Các trang web cần giữ lại
+Satu alamat per baris. Subdomainnya ikut tertahan.	Một địa chỉ trên mỗi dòng. Tên miền phụ cũng được giữ lại.
+Ketat	Nghiêm ngặt
+Sesi tidak bisa dihentikan sebelum waktunya habis.	Phiên không thể dừng lại trước khi hết thời gian.
+Mulai fokus	Bắt đầu chế độ lấy nét
+Tab yang sudah terbuka ikut ditutup layar, tapi isinya tidak hilang.	Các tab đã mở cũng bị che đi nhưng không có gì bị mất trong đó.
+Mode fokus	Chế độ lấy nét
+Kunci	Khóa
+{0} Lupa kata sandinya berarti kamu tidak bisa membukanya dari Flow.	{0} Nếu quên mật khẩu, bạn không thể mở mật khẩu từ Flow.
+Buat kata sandi	Tạo mật khẩu
+Kunci profil ini	Khóa hồ sơ này
+Kata sandi diminta tiap kali profil ini dibuka.	Mật khẩu được yêu cầu mỗi khi hồ sơ này mở ra.
+Matikan kunci profil?	Tắt khóa hồ sơ?
+Siapa pun yang memakai komputer ini bisa membuka profil ini.	Bất kỳ ai sử dụng máy tính này đều có thể mở hồ sơ này.
+Kunci otomatis	Khóa tự động
+Saat komputer tidak disentuh. Tidak berlaku selama ada tab yang bersuara.	Khi máy tính bị bỏ lại một mình. Không áp dụng khi tab đang phát âm thanh.
+Jangan	Không bao giờ
+Setelah 1 menit	Sau 1 phút
+Setelah 5 menit	Sau 5 phút
+Setelah 15 menit	Sau 15 phút
+Setelah 30 menit	Sau 30 phút
+Longgarkan kunci otomatis?	Nới lỏng khóa tự động?
+Kunci sekarang	Khóa ngay
+Hapus kunci	Tháo khóa
+Melepas kunci profil dan semua situs.	Xóa khóa khỏi hồ sơ và tất cả các trang web.
+Hapus semua kunci?	Xóa tất cả các khóa?
+Profil dan situsmu bisa dibuka lagi tanpa kata sandi.	Hồ sơ và trang web của bạn có thể được mở lại mà không cần mật khẩu.
+Situs terkunci	Trang web bị khóa
+Kata sandi diminta sekali, lalu situsnya terbuka sampai Flow ditutup atau dikunci lagi. Berlaku di profil ini, bukan di mode tamu atau browser lain.	Mật khẩu được yêu cầu một lần, sau đó trang web vẫn mở cho đến khi Flow đóng hoặc bị khóa lại. Áp dụng cho hồ sơ này, không áp dụng cho chế độ khách hoặc các trình duyệt khác.
+id-ID	vi-VN
+Ganti latar	Thay đổi nền
+Latar tab baru	Nền tab mới
+Redupkan	Làm mờ hình ảnh
+Isi di tengah	Nội dung tập trung
+Isi di kiri	Nội dung bên trái
+Aplikasi	Ứng dụng
+Aplikasi Google dan Pufutara	Ứng dụng Google và Pufutara
+Ganti profil	Chuyển hồ sơ
+Cari, ketik alamat, atau !yt lagu	Tìm kiếm, nhập địa chỉ hoặc nhạc !yt
+Cari atau ketik alamat	Tìm kiếm hoặc nhập địa chỉ
+Saran	Gợi ý
+Riwayat, cookie, dan tab di jendela ini tidak disimpan setelah ditutup. Berkas yang kamu unduh dan bookmark yang kamu buat tetap ada. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	Lịch sử, cookie và tab trong cửa sổ này không được lưu giữ sau khi bạn đóng nó. Các tập tin bạn tải xuống và các dấu trang bạn lưu giữ. Nhà cung cấp Internet của bạn và các trang web bạn mở vẫn có thể thấy các lượt truy cập của bạn.
+Sering dibuka	Thường xuyên ghé thăm
+Catatan	Ghi chú
+Tersimpan otomatis di komputer ini	Được lưu tự động trên máy tính này
+Tambah situs	Thêm trang web
+Alamat	Địa chỉ web
+Dokumen	Tài liệu
+Slide	Trang trình bày
+Kalender	Lịch
+Foto	Ảnh
+Terjemahan	Dịch
+Formulir	Biểu mẫu
+Kelola akun Google	Quản lý tài khoản Google
+Lihat Ekosistem Pufutara	Xem hệ sinh thái Pufutara
+Tanya {0}	Hỏi trợ lý {0}
+Mode tamu. Semua dihapus saat ditutup.	Chế độ khách. Mọi thứ đều bị xóa khi đóng.
+Profil: {0}. Klik untuk ganti.	Hồ sơ: {0}. Bấm để chuyển đổi.
+Ubah situs	Chỉnh sửa trang web
+Ubah atau hapus {0}	Chỉnh sửa hoặc xóa {0}
+Selamat pagi.	Chào buổi sáng.
+Selamat siang.	Chào buổi trưa.
+Selamat sore.	Chào buổi chiều.
+Selamat malam.	Chào buổi tối.
+Cari di web	Tìm kiếm trên web
+Isi nama dan alamat yang benar, misalnya youtube.com.	Nhập tên và địa chỉ hợp lệ, ví dụ youtube.com.
+Nama itu sudah dipakai. Pilih nama lain.	Tên đó đã được sử dụng. Chọn cái khác.
+Jendela privat	Cửa sổ riêng tư
+Tab Angin	Thẻ Gió
+Lewat, lalu hilang. Tab ini tidak menulis riwayat, dan menutup dirinya sendiri saat waktunya habis; sisa menitnya ada di tabnya. Cookie dan login di sini terpisah dari tab lain dan ikut hilang. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	Đi ngang qua rồi biến mất. Tab này không ghi lịch sử và tự đóng khi hết thời gian; số phút còn lại hiển thị trên tab. Cookie và thông tin đăng nhập ở đây tách biệt với các tab khác và biến mất cùng với nó. Nhà cung cấp Internet của bạn và các trang web bạn mở vẫn có thể thấy các lượt truy cập của bạn.
+Tab baru (Ctrl+T)	Tab mới (Ctrl+T)
+Tab baru	Thẻ mới
+Daftar tab	Danh sách tab
+Perbesar / Pulihkan	Tối đa hóa/Khôi phục
+Kembali (Alt+Kiri)	Quay lại (Alt+Left)
+Kembali	Quay lại
+Maju (Alt+Kanan)	Chuyển tiếp (Alt+Right)
+Maju	Tiến
+Muat ulang (Ctrl+R)	Tải lại (Ctrl+R)
+Muat ulang	Tải lại
+Beranda (Alt+Home)	Trang chủ (Alt+Home)
+Informasi situs	Thông tin trang web
+Unduh video di halaman ini	Tải xuống video trên trang này
+Unduhan (Ctrl+J)	Tải xuống (Ctrl+J)
+Unduhan	Tải xuống
+Versi baru sudah siap	Phiên bản mới đã sẵn sàng
+Pemakaian memori. Klik untuk melepas tab lain	Sử dụng bộ nhớ. Bấm để dỡ bỏ các tab khác
+Memori	Bộ nhớ máy tính
+Profil (Ctrl+Shift+M)	Hồ sơ (Ctrl+Shift+M)
+Profil	Hồ sơ
+Menu Flow	Menu Flow
+Buka ulang untuk memperbarui	Khởi động lại để cập nhật
+Jendela baru	Cửa sổ mới
+Riwayat	Lịch sử
+Kata sandi	Mật khẩu
+Kunci dan fokus	Khóa và tập trung
+Perkecil zoom	Thu nhỏ
+Perbesar zoom	Phóng to
+Layar penuh	Toàn màn hình
+Bar bookmark	Thanh dấu trang
+Layar terbagi	Chia đôi màn hình
+Mode baca	Chế độ đọc
+Tangkap layar	Chụp màn hình
+Video mengambang	Video nổi
+Temukan di halaman	Tìm trong trang
+Cetak	In
+Simpan halaman	Lưu trang
+Cari tab dan perintah	Tìm kiếm tab và lệnh
+Pengelola tab	Trình quản lý tab
+Pintasan keyboard	Phím tắt
+Alat pengembang	Công cụ dành cho nhà phát triển
+Hapus data penjelajahan	Xóa dữ liệu duyệt web
+Pengaturan	Cài đặt
+Keluar	Thoát
+Alat	Công cụ
+Info situs	Thông tin trang web
+Buka folder	Mở thư mục
+Kelola bookmark	Quản lý dấu trang
+Sebelumnya (Shift+Enter)	Trước đó (Shift+Enter)
+Berikutnya (Enter)	Tiếp theo (Nhập)
+Tutup (Esc)	Đóng (Esc)
+Geser batas layar terbagi	Kéo để thay đổi kích thước phần tách
+Geser lebar panel samping	Kéo để thay đổi kích thước bảng điều khiển bên
+Tutup panel samping	Đóng bảng điều khiển bên
+Izinkan akses?	Cho phép truy cập?
+Blokir	Chặn
+Sekali saja	Chỉ lần này
+Selalu izinkan	Luôn cho phép
+Konfirmasi	Xác nhận
+Blokir dialog halaman ini	Chặn hộp thoại từ trang này
+Lanjutkan	Tiếp tục
+Cari tab, bookmark, atau perintah	Tìm kiếm tab, dấu trang hoặc lệnh
+Polos	Màu đặc
+Laut	Đại dương
+Hutan	Rừng
+Senja	Chạng vạng tối
+Anggur	Quả nho
+Tinta	Mực
+Langit	Bầu trời
+Bata	Gạch
+Zaitun	Ôliu
+Mawar	Hoa hồng
+Madu	Em yêu
+Batu	Cục đá
+Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	Bộ nhớ là {0}, bây giờ là {1}. Các tab đang phát âm thanh hoặc đang được điền đều được giữ nguyên.
+Hemat	Tiết kiệm
+Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	Các tab sẽ chuyển sang chế độ ngủ sau 5 phút, bộ nhớ bị giới hạn ở mức 1 GB.
+Seimbang	Cân bằng
+Tab ditinggal 30 menit tidur, memori tidak dibatasi.	Tab ngủ sau 30 phút, bộ nhớ không bị giới hạn.
+Kencang	Hết tốc lực
+Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	Các tab không bao giờ ngủ, các trang được vẽ bởi card đồ họa. Dành cho máy tính và game mạnh.
+Cara menggambar halaman berubah setelah Flow dibuka ulang.	Cách vẽ các trang sẽ thay đổi sau khi Flow khởi động lại.
+WebGL mati, jadi game 3D tidak jalan. Coba perbarui driver kartu grafismu.	WebGL bị tắt nên trò chơi 3D sẽ không chạy. Hãy thử cập nhật trình điều khiển đồ họa của bạn.
+Digambar prosesor ({0}), jadi game 3D akan berat. Coba perbarui driver kartu grafismu.	Được vẽ bởi bộ xử lý ({0}), nên trò chơi 3D sẽ chậm. Hãy thử cập nhật trình điều khiển đồ họa của bạn.
+, WebGPU menyala	, WebGPU đang bật
+{0}. WebGL 2 menyala{1}. Siap untuk game 3D.	{0}. WebGL 2 đã có trên {1}. Sẵn sàng cho trò chơi 3D.
+Tab Angin: hilang sendiri dalam {0} menit, tanpa riwayat	Thẻ Gió: biến mất sau {0} phút, không để lại lịch sử
+Tab Angin sudah berlalu. Riwayat dan cookie-nya ikut hilang.	Thẻ Gió đã qua. Lịch sử và cookie của nó cũng không còn nữa.
+Gambar latar dipasang.	Bộ ảnh nền.
+baru	mới
+Versi {0} sudah terpasang. Dipakai saat Flow dibuka lagi.	Phiên bản {0} đã được cài đặt. Nó sẽ được sử dụng vào lần mở Flow tiếp theo.
+Versi {0} sudah terpasang. Buka ulang untuk memakainya.	Phiên bản {0} đã được cài đặt. Khởi động lại để sử dụng nó.
+Versi {0} sudah yang terbaru.	Phiên bản {0} là phiên bản mới nhất.
+Memeriksa pembaruan.	Đang kiểm tra các bản cập nhật.
+Versi {0}.	Phiên bản {0}.
+Flow diperbarui ke {0}	Flow đã được cập nhật thành {0}
+{0}\n\nLogin, bookmark, dan sandimu tidak berubah.	{0}\n \n Thông tin đăng nhập, dấu trang và mật khẩu của bạn không thay đổi.
+Lihat panduan	Hiển thị hướng dẫn
+Pasang versi {0} sekarang?	Cài đặt phiên bản {0} ngay bây giờ?
+Flow ditutup sebentar lalu terbuka lagi dengan tab yang sama. Login tetap ada. Kalau ada formulir yang belum dikirim, kirim dulu.	Flow sẽ đóng lại trong giây lát rồi mở lại với cùng các tab đó. Bạn vẫn đăng nhập. Nếu bạn có biểu mẫu chưa gửi, hãy gửi biểu mẫu đó trước.
+Buka ulang	Khởi động lại
+resep nasi goreng	công thức cơm chiên
+Jelaskan inflasi pakai contoh warung	Giải thích lạm phát bằng gian hàng thực phẩm
+Kemarin gorengan 1.000, sekarang 1.500. Uangnya sama, dapatnya lebih sedikit.	Hôm qua một bữa ăn nhẹ có giá 1.000, hôm nay là 1.500. Cùng một số tiền, ít đồ ăn nhẹ hơn.
+{1}Tab Angin	{1}Thẻ Gió
+Selamat datang di Flow.	Chào mừng đến với Flow.
+Beberapa langkah pendek, satu hal di tiap langkah. Semuanya bisa diubah lagi di Pengaturan.	Một vài bước ngắn, từng việc một. Bạn có thể thay đổi tất cả sau trong Cài đặt.
+Terang atau gelap?	Chủ đề sáng hay chủ đề tối?
+Jendela ini langsung ikut berubah.	Cửa sổ này thay đổi ngay lập tức.
+Pilih warnanya.	Chọn màu sắc.
+Warna tombol dan jendela. Warna lain bisa dibuat sendiri nanti.	Màu sắc của các nút và cửa sổ. Bạn có thể tự làm sau này.
+Tab di mana?	Các tab nên đi đâu?
+Di samping lebih lega kalau tabmu banyak.	Bên có nhiều chỗ hơn nếu bạn giữ nhiều tab.
+Bar bookmark: {0}	Thanh dấu trang: {0}
+tampil	dễ thấy
+sembunyi	ẩn giấu
+Seberapa kencang kipasnya?	Quạt nên quay với tốc độ bao nhiêu?
+Hemat untuk RAM kecil, Kencang untuk game dan komputer kuat.	Tiết kiệm RAM ít, Tốc độ tối đa cho game và máy tính mạnh.
+Mencari lewat apa?	Công cụ tìm kiếm nào?
+Mesin pencari	Công cụ tìm kiếm
+Bertanya ke AI mana?	Bạn hỏi AI nào?
+Jadi tombol di beranda. Akunnya tetap akunmu sendiri di situs itu.	Nó trở thành một nút trên trang chủ. Bạn sử dụng tài khoản của riêng bạn trên trang web đó.
+Tombol Tanya AI membuka	Nút Hỏi AI sẽ mở ra
+Ketik !yt, langsung ke YouTube.	Nhập !yt, truy cập thẳng vào YouTube.
+Tanda seru dan kode situs, namanya bang. Coba di sini.	Một dấu chấm than và mã trang web: đó là một tiếng nổ. Hãy thử nó ở đây.
+!yt lagu tidur	!yt sleep music
+Coba bang	Thử bang
+Mencari "{0}" di {1}.	Đang tìm kiếm “{0}” trên {1}.
+Membuka pengunduh video untuk tautan itu.	Mở trình tải xuống video cho liên kết đó.
+Membuka {0}.	Mở {0}.
+!ig kucing	!ig cats
+!shopee sepatu	!shopee shoes
+!ai jelaskan inflasi	!ai explain inflation
+AI pilihanmu	AI bạn đã chọn
+Unduh video dari halamannya.	Tải xuống video từ trang.
+Di YouTube, Instagram, TikTok, dan situs video lain, tombol unduh muncul di kotak alamat. Pemakaian pertama mengunduh alatnya, 23 MB.	Trên YouTube, Instagram, TikTok và các trang video khác, nút tải xuống sẽ xuất hiện trên thanh địa chỉ. Lần đầu tiên sử dụng tải xuống công cụ, 23 MB.
+Tab Angin: lewat, lalu hilang.	Thẻ Gió: đi ngang qua rồi đi.
+Ctrl+Shift+K membuka tab privat yang menutup dirinya sendiri setelah 10 menit. Riwayat dan cookie-nya tidak tersisa.	Ctrl+Shift+K mở tab riêng tư và tự đóng sau 10 phút. Không có lịch sử hoặc cookie nào còn lại.
+Extension Chrome bisa dipasang.	Tiện ích mở rộng của Chrome hoạt động ở đây.
+Salin alamatnya dari Chrome Web Store, lalu buka menu, Extension, Dari tautan. Baca izin yang diminta sebelum mengaktifkan.	Sao chép địa chỉ từ Cửa hàng Chrome trực tuyến, sau đó mở menu Tiện ích mở rộng Từ liên kết. Đọc các quyền trước khi bật nó lên.
+Jadikan browser utama?	Đặt nó làm trình duyệt mặc định của bạn?
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di Flow. Windows membuka halamannya, kamu yang memilih di sana.	Các liên kết từ WhatsApp, email và các chương trình khác sẽ mở trong Flow. Windows mở trang và bạn thực hiện lựa chọn ở đó.
+Buka Setelan Windows	Mở cài đặt Windows
+Profil dan situs bisa dikunci.	Hồ sơ và trang web có thể bị khóa.
+Kata sandi diminta sebelum profil atau situs pilihanmu terbuka. Kalau mau memakainya, atur nanti di Pengaturan, Kunci dan fokus.	Mật khẩu được yêu cầu trước khi hồ sơ hoặc trang web bạn chọn mở ra. Thiết lập nó sau trong Cài đặt, Khóa và tập trung.
+Langkah {0} dari {1}	Bước {0} của {1}
+Mulai menjelajah	Bắt đầu duyệt web
+Sambutan	Chào mừng
+Lewati	Bỏ qua
+Permainan Orbit Dodge	Trò chơi quỹ đạo Dodge
+Main Orbit Dodge	Chơi quỹ đạo Dodge
+Terbaik {0}	Điểm tốt nhất {0}
+Main lagi	Chơi lại trò chơi
+Setelan situs	Cài đặt trang web
+Tentang	Giới thiệu
+Halaman tidak ada	Không tìm thấy trang
+Hari ini	Hôm nay
+Kemarin	Hôm qua
+Cari di riwayat...	Lịch sử tìm kiếm...
+Hapus semua	Xóa mọi thứ
+Hapus semua riwayat?	Xóa tất cả lịch sử?
+Seluruh riwayat penjelajahan akan dihapus permanen.	Toàn bộ lịch sử duyệt web của bạn sẽ bị xóa vĩnh viễn.
+Riwayat dibersihkan.	Đã xóa lịch sử.
+Belum ada riwayat yang cocok.	Chưa có lịch sử phù hợp.
+Belum ada berkas yang diunduh.	Chưa có tập tin nào được tải xuống.
+Jeda	Tạm dừng
+Tampilkan	Hiện
+Berkas tanpa nama	Tệp chưa đặt tên
+{0} detik lagi	Còn lại {0} giây
+{0} menit lagi	Còn lại {0} phút
+{0} jam {1} menit lagi	Còn lại {0} giờ {1} phút
+Selesai	Xong
+Selesai • {0}	Xong • {0}
+Dibatalkan	Đã hủy tải xuống
+Terganggu	Tải xuống bị gián đoạn
+lewat {0} jalur	trên {0} kết nối
+, {0}/dtk{1}	, {0}/s{1}
+{0} dari {1}{2}{3}	{0} trong số {1}{2}{3}
+{0} diunduh	{0} đã tải xuống
+Belum ada unduhan	Chưa có lượt tải xuống nào
+Ya	Có
+Oke	OK
+Tidak	Không
+Izinkan skrip menghubungi situs ini?	Hãy để kịch bản liên hệ với trang web này?
+Sebuah skrip pengguna ingin mengambil atau mengirim data ke situs yang tidak ada di daftarnya.	Tập lệnh người dùng muốn nhận hoặc gửi dữ liệu đến một trang web không có trong danh sách của nó.
+Izinkan akses kamera?	Cho phép truy cập máy ảnh?
+Situs ini ingin menggunakan kamera kamu untuk mengambil gambar atau video.	Trang web này muốn sử dụng máy ảnh của bạn để chụp ảnh hoặc quay video.
+Izinkan akses mikrofon?	Cho phép truy cập micrô?
+Situs ini ingin menggunakan mikrofon kamu untuk merekam suara.	Trang web này muốn sử dụng micrô của bạn để ghi lại âm thanh.
+Izinkan kamera & mikrofon?	Cho phép máy ảnh và micrô?
+Situs ini ingin menggunakan kamera dan mikrofon kamu.	Trang web này muốn sử dụng máy ảnh và micrô của bạn.
+Izinkan lokasi kamu?	Cho phép vị trí của bạn?
+Situs ini ingin mengetahui lokasi kamu saat ini.	Trang web này muốn biết vị trí hiện tại của bạn.
+Izinkan notifikasi?	Cho phép thông báo?
+Situs ini ingin mengirim notifikasi ke perangkat kamu.	Trang web này muốn gửi thông báo tới thiết bị của bạn.
+Izinkan membaca papan klip?	Cho phép đọc clipboard?
+Situs ini ingin membaca isi papan klip kamu.	Trang web này muốn đọc clipboard của bạn.
+Izinkan perangkat MIDI?	Cho phép thiết bị MIDI?
+Situs ini ingin mengakses perangkat MIDI.	Trang web này muốn truy cập các thiết bị MIDI.
+Izinkan mode layar penuh?	Cho phép toàn màn hình?
+Situs ini ingin ditampilkan dalam mode layar penuh.	Trang web này muốn được hiển thị ở chế độ toàn màn hình.
+Izinkan kunci penunjuk?	Cho phép khóa con trỏ?
+Situs ini ingin mengunci penunjuk tetikus kamu.	Trang web này muốn khóa con trỏ chuột của bạn.
+Izinkan berbagi layar?	Cho phép chia sẻ màn hình?
+Situs ini ingin menampilkan atau merekam layar kamu.	Trang web này muốn hiển thị hoặc ghi lại màn hình của bạn.
+Izinkan membuka aplikasi?	Cho phép mở một ứng dụng?
+Situs ini ingin membuka aplikasi eksternal.	Trang web này muốn mở một ứng dụng bên ngoài.
+Situs ini meminta izin "{0}".	Trang web này yêu cầu quyền “{0}”.
+Skrip {0} ke {1}	Tập lệnh {0} tới {1}
+Permintaan dari: {0}	Yêu cầu từ: {0}
+Permintaan dari situs ini	Yêu cầu từ trang web này
+Ubah bookmark	Chỉnh sửa dấu trang
+Bookmark dihapus.	Đã xóa dấu trang.
+Riwayat dihapus.	Mục nhập lịch sử đã bị xóa.
+Buat kata sandi utama. Semua sandi dikunci dengannya dan tak bisa dibuka tanpa itu, bahkan oleh program lain di komputer ini. Lupa kata sandi utama = semua sandi hilang dan tidak bisa dipulihkan.	Tạo mật khẩu chính. Tất cả mật khẩu đều bị khóa bằng nó và không thể mở được nếu không có nó, kể cả các chương trình khác trên máy tính này. Quên mật khẩu chính = tất cả mật khẩu bị mất và không thể lấy lại được.
+Minimal 8 karakter	Ít nhất 8 ký tự
+Buat kata sandi utama	Tạo mật khẩu chính
+Kata sandi utama minimal 8 karakter.	Mật khẩu chính cần ít nhất 8 ký tự.
+Brankas sandi dibuat.	Đã tạo kho mật khẩu.
+Gagal membuat brankas.	Không thể tạo vault.
+Kata sandi utama	Mật khẩu chính
+Masukkan kata sandi utama untuk membuka brankas.	Nhập mật khẩu chính để mở vault.
+Brankas terbuka.	Vault đã được mở khóa.
+Kata sandi utama salah.	Sai mật khẩu chính.
+Ubah sandi	Chỉnh sửa mật khẩu
+Tambah sandi	Thêm mật khẩu
+Nama pengguna atau email	Tên người dùng hoặc email
+Sandi	Mật khẩu
+Lihat	Hiện
+Sembunyikan	Ẩn
+Sandi tidak boleh kosong.	Mật khẩu không được để trống.
+Sandi disimpan.	Đã lưu mật khẩu.
+Alamat situs	Địa chỉ trang web
+Nama pengguna	Tên người dùng
+Berkas itu bukan ekspor sandi yang dikenal. Kolomnya harus memuat url, username, dan password.	Tệp đó không phải là tệp xuất mật khẩu đã biết. Các cột của nó phải bao gồm url, tên người dùng và mật khẩu.
+{0} sandi diimpor	{0} mật khẩu đã được nhập
+{0} dilewati karena sudah ada. Hapus berkas CSV-nya sekarang: isinya sandi yang bisa dibaca siapa saja.	{0} bị bỏ qua vì chúng đã tồn tại. Hãy xóa tệp CSV ngay bây giờ: nó chứa mật khẩu mà bất kỳ ai cũng có thể đọc được.
+Mengerti	Đã hiểu
+Impor CSV	Nhập CSV
+Sandi tersimpan terenkripsi. Saat kamu login di sebuah situs, Flow menawarkan menyimpannya, lalu mengisinya otomatis saat kamu kembali.	Mật khẩu được lưu trữ được mã hóa. Khi bạn đăng nhập vào một trang web, Flow sẽ đề xuất lưu mật khẩu rồi điền mật khẩu đó khi bạn quay lại.
+Belum ada sandi tersimpan.	Chưa lưu mật khẩu nào.
+Salin	Sao chép
+Sandi disalin. Tempel segera; papan klip bisa dibaca aplikasi lain.	Đã sao chép mật khẩu. Dán nó sớm; các ứng dụng khác có thể đọc clipboard.
+Hapus sandi {0}?	Xóa mật khẩu cho {0}?
+Sandi ini dihapus permanen dari brankas.	Mật khẩu này sẽ bị xóa vĩnh viễn khỏi vault.
+Ganti kata sandi utama	Thay đổi mật khẩu chính
+Masukkan kata sandi utama sekarang.	Nhập mật khẩu chính hiện tại.
+Kata sandi utama baru	Mật khẩu chính mới
+Minimal 8 karakter. Catat baik-baik; lupa = semua sandi hilang.	Ít nhất 8 ký tự. Viết nó ra; quên nó đi = tất cả mật khẩu đều bị mất.
+Gagal: kata sandi baru minimal 8 karakter.	Không thành công: mật khẩu mới cần ít nhất 8 ký tự.
+Kata sandi utama diganti.	Mật khẩu chính đã thay đổi.
+Gagal: kata sandi utama sekarang salah.	Không thành công: mật khẩu chính hiện tại sai.
+Perbarui sandi {0}?	Cập nhật mật khẩu cho {0}?
+Simpan sandi {0}?	Lưu mật khẩu cho {0}?
+Sandi disimpan di brankas.	Mật khẩu được lưu trong vault.
+foto yang hilang	một bức ảnh bị thiếu
+papan jalannya kosong	biển chỉ dẫn trống
+pintunya ditutup	cánh cửa đã đóng
+nunggunya kelamaan	đã chờ đợi quá lâu
+gemboknya nggak cocok	ổ khóa không vừa
+servernya lagi pusing	máy chủ cảm thấy chóng mặt
+nggak boleh lewat	không được vào
+digembok pemiliknya	bị chủ nhân của nó khóa móc
+sebentar lagi kok	gần như ở đó
+Aduh	Ối
+yah, sobek	ồ không, rách rồi
+kabelnya lepas	cáp bị lỏng
+Pilih profil	Chọn một hồ sơ
+Buka sebagai siapa?	Ai đang sử dụng trình duyệt?
+Nama, misalnya Sekolah	Tên, ví dụ Trường học
+Nama profil	Tên hồ sơ
+Buat dan buka	Tạo và mở
+Tambah profil	Thêm hồ sơ
+Semua jejaknya dihapus saat ditutup	Mọi dấu vết đều bị xóa khi đóng
+Tanyakan setiap kali dibuka	Hỏi mỗi khi nó mở ra
+Sedang terbuka	Đã mở rồi
+Terkunci	Đã khóa
+Tekan Enter untuk membuka	Nhấn Enter để mở
+Tamu	Khách
+Privat	Riêng tư
+Profil: {0} (Ctrl+Shift+M)	Hồ sơ: {0} (Ctrl+Shift+M)
+Semua dihapus saat ditutup	Mọi thứ đều bị xóa khi đóng
+Tutup mode tamu	Rời khỏi chế độ khách
+Kelola profil	Quản lý hồ sơ
+Ubah profil	Chỉnh sửa hồ sơ
+Warna	Màu sắc
+Gambar	Hình ảnh
+Profil baru	Hồ sơ mới
+Isi dulu nama profilnya.	Nhập tên hồ sơ đầu tiên.
+Profil gagal disimpan.	Không thể lưu hồ sơ.
+Hapus profil {0}?	Xóa hồ sơ {0}?
+Login, bookmark, riwayat, dan pengaturan profil ini dihapus permanen. Berkas di folder unduhan tetap ada.	Thông tin đăng nhập, dấu trang, lịch sử và cài đặt của hồ sơ này sẽ bị xóa vĩnh viễn. Các tập tin trong thư mục tải xuống vẫn ở đó.
+Profil {0} dihapus.	Hồ sơ {0} đã bị xóa.
+{0} terkunci. Buka profil itu dan hapus kuncinya dulu.	{0} bị khóa. Mở hồ sơ đó và tháo khóa của nó trước.
+Tutup dulu semua jendela {0}, lalu hapus lagi.	Trước tiên hãy đóng tất cả các cửa sổ của {0}, sau đó xóa lại.
+Profil ini tidak bisa dihapus.	Hồ sơ này không thể bị xóa.
+Pakai profil berbeda untuk sekolah, pribadi, atau orang lain di komputer ini. Klik namanya untuk membuka. Profil bisa dikunci dengan kata sandi lewat menu, Kunci dan fokus.	Sử dụng các hồ sơ khác nhau cho trường học, mục đích sử dụng cá nhân hoặc cho người khác trên máy tính này. Bấm vào một tên để mở nó. Hồ sơ có thể bị khóa bằng mật khẩu từ menu Khóa và lấy nét.
+Tanyakan profil saat dibuka	Yêu cầu một hồ sơ khi bắt đầu
+Pemilih profil muncul kalau ada lebih dari satu profil.	Bộ chọn hồ sơ xuất hiện khi có nhiều hơn một hồ sơ.
+Sedang dipakai di jendela ini	Đang sử dụng trong cửa sổ này
+Ubah nama dan warna	Thay đổi tên và màu sắc
+Tidak ada internet	Không có kết nối internet
+Periksa Wi-Fi atau kabel jaringan. Halaman dimuat ulang sendiri begitu koneksi kembali.	Kiểm tra Wi-Fi hoặc cáp mạng của bạn. Trang sẽ tự tải lại sau khi bạn trực tuyến trở lại.
+Alamat ini tidak ditemukan	Địa chỉ này không được tìm thấy
+Tidak ada situs di {0}. Periksa ejaannya, atau cari namanya.	Không có trang web nào tại {0}. Kiểm tra chính tả hoặc tìm kiếm tên của nó.
+Situs menolak tersambung	Trang web từ chối kết nối
+{0} ada, tapi tidak menerima sambungan. Coba lagi beberapa saat lagi.	{0} tồn tại nhưng không chấp nhận kết nối. Hãy thử lại sau một thời gian.
+Situs terlalu lama menjawab	Trang web mất quá nhiều thời gian để trả lời
+{0} tidak merespons. Situsnya mungkin sedang ramai, atau koneksimu lambat.	{0} không phản hồi. Trang web có thể đang bận hoặc kết nối của bạn chậm.
+Koneksi ke situs ini tidak aman	Kết nối tới trang này không an toàn
+Sertifikat {0} tidak bisa diverifikasi. Sandi atau data yang kamu kirim bisa dibaca orang lain.	Không thể xác minh chứng chỉ của {0}. Những người khác có thể đọc mật khẩu hoặc dữ liệu bạn gửi.
+Halaman ini diblokir	Trang này bị chặn
+Pemblokir iklan menahan {0}. Matikan di Pengaturan kalau kamu memang ingin membukanya.	Trình chặn quảng cáo đã dừng {0}. Hãy tắt nó trong Cài đặt nếu bạn thực sự muốn mở nó.
+Halaman ini tidak ada	Trang này không tồn tại
+Mungkin alamatnya salah ketik, atau {0} sudah memindahkan halamannya.	Địa chỉ có thể bị nhập sai hoặc {0} đã di chuyển trang.
+Situs sedang bermasalah	Trang web đang gặp sự cố
+Server {0} gagal memproses permintaan. Masalahnya bukan di komputermu.	Máy chủ của {0} không xử lý được yêu cầu. Vấn đề không phải là máy tính của bạn.
+Kamu tidak punya akses	Bạn không có quyền truy cập
+{0} tidak mengizinkan halaman ini dibuka. Mungkin kamu perlu masuk dulu.	{0} không cho phép mở trang này. Bạn có thể cần phải đăng nhập trước.
+Halaman ini berhenti	Trang này đã dừng
+Prosesnya kehabisan memori atau mengalami gangguan. Tab lain tidak terpengaruh.	Quá trình của nó hết bộ nhớ hoặc bị lỗi. Các tab khác không bị ảnh hưởng.
+Situs ini terkunci	Trang web này đã bị khóa
+Masukkan kata sandi kunci untuk membuka {0}.	Nhập mật khẩu khóa để mở {0}.
+Nanti dulu, kamu sedang fokus	Không phải bây giờ, bạn đang tập trung
+{0} ditahan sampai {1}.	{0} được giữ lại cho đến {1}.
+Kamu memblokir situs ini	Bạn đã chặn trang web này
+{0} tidak dibuka karena ada di daftar blokirmu.	{0} chưa được mở vì nó nằm trong danh sách chặn của bạn.
+Halaman tidak bisa dibuka	Trang này không thể mở được
+Sambungan ke {0} terputus sebelum halaman selesai dimuat.	Kết nối tới {0} đã bị mất trước khi tải xong trang.
+spasi atau klik untuk balik arah	dấu cách hoặc nhấp để thay đổi hướng
+situs ini	trang web này
+Kembali ke aman	Trở về an toàn
+Tetap lanjutkan	Vẫn tiếp tục
+Sertifikat tidak bisa diizinkan. Muat ulang halamannya dulu.	Giấy chứng nhận không thể được phép. Tải lại trang đầu tiên.
+Coba lagi	Thử lại
+Cari namanya	Tìm kiếm tên của nó
+Cari versi arsip	Tìm kiếm một bản sao lưu trữ
+Buka pengaturan	Mở cài đặt
+Ke beranda	Tới trang chủ
+Tab dan jendela	Tab và cửa sổ
+Tab Angin, privat dan hilang sendiri	Thẻ Gió, riêng tư và tự nó biến mất
+Tutup tab	Đóng thẻ
+Buka lagi tab yang ditutup	Mở lại tab đã đóng
+Tutup tab kembar	Đóng các tab trùng lặp
+Grupkan tab per situs	Nhóm các tab theo trang web
+Tab berikutnya	Tab tiếp theo
+Tab sebelumnya	Tab trước
+Lepas tab ke jendela baru	Di chuyển tab sang cửa sổ mới
+Kembalikan tab ke jendela utama	Đưa tab trở lại cửa sổ chính
+Lepas tab lain dari memori	Gỡ bỏ các tab khác khỏi bộ nhớ
+Navigasi	Điều hướng
+Ke address bar	Đi đến thanh địa chỉ
+Tunjuk video yang mau diunduh	Trỏ tới video để tải xuống
+Buat kode QR	Tạo mã QR
+Salin tautan bersih	Sao chép liên kết sạch
+Alt+Kiri	Alt+Left
+Alt+Kanan	Alt+Right
+Muat ulang tanpa cache	Tải lại mà không cần bộ đệm
+Halaman	Trang
+Terjemahkan halaman, atau kembalikan aslinya	Dịch trang hoặc khôi phục bản gốc
+Tangkap layar halaman	Chụp ảnh màn hình của trang
+Simpan atau hapus bookmark	Thêm hoặc xóa dấu trang
+Lihat kode sumber	Xem mã nguồn trang
+Perbesar	Phóng to
+Perkecil	Thu nhỏ
+Ukuran normal	Kích thước bình thường
+Ganti tema terang atau gelap	Chuyển đổi giữa ánh sáng và bóng tối
+Tentang Flow	Giới thiệu Flow
+Tab ini	Thẻ này
+Tidak ada yang cocok. Coba kata lain.	Không có trận đấu nào. Hãy thử một từ khác.
+Buka artikel dulu, lalu nyalakan mode baca.	Trước tiên hãy mở một bài viết, sau đó bật chế độ đọc.
+Halaman ini tidak punya artikel yang cukup panjang untuk mode baca.	Trang này không có bài viết đủ dài cho chế độ đọc.
+Kecilkan teks	Văn bản nhỏ hơn
+Besarkan teks	Văn bản lớn hơn
+Dari {0}, sekitar {1} menit baca	Từ {0}, khoảng {1} phút để đọc
+Disimpan ke folder unduhan: {0}	Đã lưu vào thư mục tải xuống: {0}
+Tangkapan layar gagal disimpan. Periksa folder unduhan.	Không thể lưu ảnh chụp màn hình. Kiểm tra thư mục tải xuống.
+Tidak ada video di halaman ini.	Không có video trên trang này.
+Video ini tidak bisa dibuat mengambang.	Video này không thể nổi.
+Flow memakai {0} memori untuk semua jendela. Tutup tab yang berat untuk meringankan komputer.	Flow sử dụng {0} bộ nhớ cho tất cả các cửa sổ. Đóng các tab nặng để giảm tải.
+Tidak aktif	Không hoạt động
+Namanya dari udara yang mengalir, logonya kipas dengan empat bilah. Kipas yang baik terasa anginnya, bukan bunyinya; browser ini maunya begitu juga. Dulu namanya Pufutara Browser.	Cái tên bắt nguồn từ luồng không khí đang chảy, logo là chiếc quạt có 4 cánh. Với một chiếc quạt tốt, bạn sẽ cảm nhận được làn gió nhẹ chứ không phải tiếng ồn; trình duyệt này muốn giống nhau. Nó từng được gọi là Trình duyệt Pufutara.
+Versi {0}. Dibuat oleh Putra Azzam Elfathin, ditulis dengan Rust dan berjalan di atas mesin Chromium milik Windows (WebView2). Lisensi MIT.	Phiên bản {0}. Được tạo bởi Putra Azzam Elfathin, viết bằng Rust và chạy trên công cụ Chrome đi kèm với Windows (WebView2). Giấy phép MIT.
+Lihat pintasan	Hiển thị phím tắt
+Periksa pembaruan	Kiểm tra các bản cập nhật
+Putar kipas	Quay quạt
+Halaman Flow ini tidak ada	Trang Flow này không tồn tại
+Yang tersedia: pengaturan, riwayat, bookmark, unduhan, extension, pintasan, tugas, profil, sambutan, game, dan tentang. Tulis setelah flow://	Có sẵn: cài đặt, lịch sử, dấu trang, tải xuống, tiện ích mở rộng, phím tắt, tác vụ, hồ sơ, chào mừng, trò chơi và thông tin khác. Nhập chúng sau flow://
+Tanpa judul	Không có tiêu đề
+Tidak ada tab yang bisa dibuka kembali.	Không có tab để mở lại.
+Bunyikan tab	Bật tiếng thẻ
+Bisukan tab	Tắt tiếng thẻ
+Tab dibisukan.	Tab bị tắt tiếng.
+Suara tab diaktifkan.	Âm thanh của tab đang bật.
+Belum ada bookmark. Tekan Ctrl+D untuk menambahkan halaman ini.	Chưa có dấu trang nào. Nhấn Ctrl+D để thêm trang này.
+Hapus bookmark (Ctrl+D)	Xóa dấu trang (Ctrl+D)
+Bookmark halaman ini (Ctrl+D)	Đánh dấu trang này (Ctrl+D)
+Halaman ini tidak bisa di-bookmark.	Trang này không thể được đánh dấu.
+Bookmark ditambahkan.	Đã thêm dấu trang.
+Kembalikan {0} tab sebelumnya?	Khôi phục {0} tab trước đó?
+, dan {0} lainnya	, và {0} người khác
+Kembalikan	Khôi phục
+Ini hanya untuk halaman web.	Điều này chỉ hoạt động trên các trang web.
+Halaman ini tidak punya pencarian.	Trang này không có tìm kiếm.
+Gagal membuka dialog cetak.	Không thể mở hộp thoại in.
+Halaman disimpan.	Đã lưu trang.
+Situs ini	Trang web này
+{0} mau membuka jendela baru	{0} muốn mở một cửa sổ mới
+Ditahan karena muncul tanpa kamu klik.	Bị giữ lại vì nó xuất hiện mà không cần nhấp chuột.
+Abaikan	Bỏ qua
+Bawaan	Mặc định
+Isian itu belum benar, jadi tidak disimpan.	Mục nhập đó không hợp lệ nên không được lưu.
+Terang, gelap, atau mengikuti Windows.	Sáng, tối, hoặc giống như Windows.
+Ikuti Windows	Theo Windows
+Terang	Sáng
+Gelap	Tối
+Hapus data penjelajahan?	Xóa dữ liệu duyệt web?
+Riwayat, cache, cookie, dan data situs akan dihapus. Tindakan ini tidak bisa dibatalkan.	Lịch sử, bộ đệm, cookie và dữ liệu trang web sẽ bị xóa. Điều này không thể hoàn tác được.
+Data penjelajahan dihapus.	Đã xóa dữ liệu duyệt web.
+Kembalikan tampilan bawaan?	Khôi phục giao diện mặc định?
+Warna, bentuk, dan tata letak kembali seperti awal. Data dan akunmu tidak berubah.	Màu sắc, hình dạng và bố cục quay trở lại như ban đầu. Dữ liệu và tài khoản của bạn không thay đổi.
+DNS Windows	DNS của Windows
+Cloudflare Keluarga	Gia đình đám mây
+AdGuard (tahan iklan)	AdGuard (chặn quảng cáo)
+AdGuard Keluarga	Gia đình AdGuard
+Buka ulang Flow?	Khởi động lại Flow?
+DNS baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	DNS mới được sử dụng sau khi Flow khởi động lại. Các tab tương tự sẽ mở lại.
+Memeriksa server DNS...	Đang kiểm tra máy chủ DNS...
+Server itu tidak menjawab, jadi tidak dipakai. {0}	Máy chủ đó không trả lời nên không được sử dụng. {0}
+Server DNS menjawab dalam {0} ms.	Máy chủ DNS đã trả lời sau {0} mili giây.
+Alamat sendiri	Địa chỉ tùy chỉnh
+Alamat server DNS	Địa chỉ máy chủ DNS
+Alamat DNS lewat HTTPS dari penyediamu, misalnya NextDNS.	Địa chỉ DNS qua HTTPS từ nhà cung cấp của bạn, ví dụ NextDNS.
+Periksa dan pakai	Kiểm tra và sử dụng
+DNS terenkripsi	DNS được mã hóa
+Nama situs yang kamu buka tidak terbaca oleh penyedia internet, tapi terlihat oleh penyedia DNS pilihanmu.	Nhà cung cấp dịch vụ Internet của bạn không thể đọc tên các trang bạn mở nhưng nhà cung cấp DNS bạn chọn thì có thể.
+Letak tab	Vị trí tab
+Di atas	Ở trên cùng
+Di samping kiri	Ở phía bên trái
+Mode performa	Chế độ hiệu suất
+Versi	Phiên bản
+Periksa	Kiểm tra
+Dipakai sekarang	Hiện đang được sử dụng
+Menghitung...	Đang tính...
+Ringankan	Giải phóng bộ nhớ
+{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	{0} cho tất cả cửa sổ và tab. Làm sáng các tab khác mà không đóng chúng.
+Belum bisa dihitung.	Chưa thể đo được.
+Grafis dan game 3D	Đồ họa và trò chơi 3D
+Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	Xem card đồ họa nào được sử dụng và trò chơi 3D có thể chạy được hay không.
+Utama	Chung
+Yang paling sering dicari: browser utama, saat dibuka, dan pembaruan.	Điều mọi người tìm kiếm nhiều nhất: trình duyệt mặc định, quá trình khởi động và các bản cập nhật.
+Tab terakhir	Tab từ lần trước
+Yang dilakukan dengan tab sebelumnya saat Flow dibuka.	Việc cần làm với các tab trước đó khi Flow mở ra.
+Tanya dulu	Hỏi trước
+Langsung buka	Mở các tab
+Jangan buka	Không mở các tab
+Ukuran halaman	Kích thước trang
+Zoom untuk situs yang belum kamu ubah sendiri.	Thu phóng các trang web mà bạn chưa tự thay đổi.
+Perbarui otomatis	Cập nhật tự động
+Versi baru dipasang diam-diam dan dipakai saat Flow dibuka lagi.	Các phiên bản mới cài đặt lặng lẽ và được sử dụng vào lần mở Flow tiếp theo.
+Ulangi langkah awal dan pengenalan fiturnya.	Lặp lại các bước đầu tiên và chuyến tham quan tính năng.
+Putar	Phát
+Versi {0}, pembuat, dan mesin web.	Phiên bản {0}, nhà sản xuất và công cụ web.
+Tampilan	Giao diện
+Terang atau gelap, warna, huruf, dan bentuk.	Sáng hay tối, màu sắc, phông chữ và hình dạng.
+Warna tombol	Màu nút
+Untuk tombol utama, saklar, dan penanda.	Đối với các nút chính, công tắc và điểm đánh dấu.
+Warna jendela	Màu cửa sổ
+Mewarnai bar judul, tab, dan toolbar.	Tô màu thanh tiêu đề, tab và thanh công cụ.
+Gelapkan semua situs	Chế độ tối cho tất cả các trang web
+Situs tanpa mode gelap ikut digelapkan. Beberapa gambar bisa tampak aneh.	Các trang web không có chế độ tối cũng bị tối. Một số hình ảnh có thể trông kỳ lạ.
+Sudut	Góc
+Bentuk sudut tombol, kartu, dan menu.	Hình dạng góc của các nút, thẻ và menu.
+Bulat	Tròn
+Sedang	Vừa
+Kotak	Vuông
+Kerapatan	Mật độ giao diện
+Rapat memberi ruang lebih untuk halaman.	Nhỏ gọn mang lại nhiều không gian hơn cho trang.
+Lega	Thoáng
+Rapat	Gọn
+Huruf	Phông chữ
+Huruf untuk Flow, bukan untuk situs.	Phông chữ dành cho Flow, không phải dành cho trang web.
+Tulisan tangan	Chữ viết tay
+Ukuran tampilan	Kích thước giao diện
+Memperbesar tab, tombol, dan menu.	Làm cho các tab, nút và menu lớn hơn.
+Tampilan bawaan	Giao diện mặc định
+Mengembalikan semua warna, bentuk, dan tata letak.	Khôi phục tất cả màu sắc, hình dạng và bố cục.
+Letak dan bentuk tab, serta Tab Angin.	Vị trí và hình dạng tab và Thẻ Gió.
+Bentuk tab	Hình dạng tab
+Hanya untuk tab di atas.	Chỉ dành cho các tab ở trên cùng.
+Menyatu dengan toolbar	Đã tham gia vào thanh công cụ
+Pil terpisah	Hình tròn riêng biệt
+Garis bawah	Gạch chân
+Tombol tutup tab	Nút đóng một tab
+Tanda silang di tiap tab.	Dấu chéo trên mỗi tab.
+Selalu tampil	Luôn hiển thị
+Saat disentuh kursor	Khi con trỏ chuột ở trên nó
+Tab baru dibuka	Nơi mở tab mới
+Tautan selalu dibuka di sebelah halaman asalnya.	Các liên kết luôn mở bên cạnh trang mà chúng đến từ đó.
+Di paling ujung	Vào cuối cùng
+Di sebelah tab ini	Bên cạnh tab này
+Lebar tab di atas	Chiều rộng của các tab trên cùng
+Tab mengecil sendiri kalau banyak.	Các tab tự co lại khi có nhiều.
+Lebar tab di samping	Chiều rộng của các tab bên
+Dipakai kalau tab di samping kiri.	Được sử dụng khi các tab ở phía bên trái.
+Lewat, lalu hilang	Đi ngang qua rồi biến mất
+Tab privat di jendela biasa. Menutup dirinya sendiri, tanpa riwayat dan cookie. Ctrl+Shift+K.	Một tab riêng tư trong một cửa sổ bình thường. Tự đóng, không có lịch sử hoặc cookie. Ctrl+Shift+K.
+Buka Tab Angin	Mở Thẻ Gió
+Hilang setelah	Biến mất sau thời gian này
+Berlaku untuk Tab Angin berikutnya.	Áp dụng cho Thẻ Gió tiếp theo.
+5 menit	5 phút
+10 menit	10 phút
+30 menit	30 phút
+1 jam	1 giờ
+Tombol dan alamat	Các nút và địa chỉ
+Pilih tombol yang tampil di atas. Yang disembunyikan tetap bisa dipakai dari menu.	Chọn nút nào hiển thị trên cùng. Những cái ẩn vẫn hoạt động từ menu.
+Kembali ke halaman awal. Alt+Home tetap jalan.	Đi đến trang chủ. Alt+Home vẫn hoạt động.
+Alt+Kanan tetap jalan.	Alt+Right vẫn hoạt động.
+Ctrl+R tetap jalan.	Ctrl + R vẫn hoạt động.
+Bintang di kotak alamat. Ctrl+D tetap jalan.	Ngôi sao trên thanh địa chỉ. Ctrl + D vẫn hoạt động.
+Blokir situs, kunci, kode QR, layar terbagi, dan lainnya.	Chặn trang web, khóa, mã QR, chia đôi màn hình, v.v.
+Muncul di situs video yang dikenal.	Xuất hiện trên các trang video nổi tiếng.
+Daftar berkas yang diunduh. Ctrl+J tetap jalan.	Danh sách các tập tin đã tải xuống. Ctrl + J vẫn hoạt động.
+Hanya yang kamu sematkan di halaman Extension.	Chỉ những cái bạn ghim trên trang Tiện ích mở rộng.
+Jumlah tab di pojok kanan atas, untuk mencari dan mengelompokkan.	Số lượng tab ở góc trên bên phải, để tìm kiếm và nhóm.
+Pemakaian memori saat ini. Klik untuk melepas tab lain.	Sử dụng bộ nhớ hiện tại. Bấm để dỡ bỏ các tab khác.
+Tampil di samping gambar profil.	Hiển thị bên cạnh ảnh hồ sơ.
+Kotak alamat	Thanh địa chỉ
+Isi kotak alamat	Nội dung thanh địa chỉ
+Alamat lengkap muncul lagi saat kotaknya diklik.	Địa chỉ đầy đủ sẽ trở lại khi bạn nhấp vào thanh.
+Nama situs jelas, sisanya abu-abu	Tên trang web rõ ràng, phần còn lại màu xám
+Bersih, hanya nama situs	Sạch sẽ, chỉ có tên trang web
+Alamat lengkap	Địa chỉ web đầy đủ
+Letak tulisan	Vị trí văn bản
+Saat kotaknya tidak sedang diketik.	Trong khi bạn không gõ vào nó.
+Rata kiri	Căn trái
+Di tengah	Ở trung tâm
+Deretan bookmark di bawah kotak alamat. Ctrl+Shift+B.	Hàng dấu trang bên dưới thanh địa chỉ. Ctrl+Shift+B.
+Ikon saja	Chỉ biểu tượng
+Nama disembunyikan supaya muat lebih banyak.	Ẩn tên để nhiều hơn sẽ phù hợp.
+Latar dan isi halaman yang muncul saat membuka tab baru.	Bối cảnh và nội dung của trang được hiển thị trong tab mới.
+Redupkan latar	Làm mờ nền
+Supaya tulisan tetap terbaca.	Giữ cho văn bản có thể đọc được.
+Tata letak	Cách trình bày
+Letak jam, pencarian, dan pintasan.	Đồng hồ, tìm kiếm và phím tắt đi đâu.
+Menu titik tiga	Menu ba chấm
+Aplikasi yang tampil duluan di pojok kanan atas.	Các ứng dụng hiển thị đầu tiên ở góc trên bên phải.
+Aplikasi Google	Ứng dụng Google
+Ekosistem Pufutara	Hệ sinh thái Pufutara
+Jam	Đồng hồ
+Jam besar di atas kotak pencarian.	Đồng hồ lớn phía trên hộp tìm kiếm.
+Format 24 jam	định dạng 24 giờ
+Matikan untuk 1 sampai 12.	Tắt từ 1 đến 12.
+Sapaan	Lời chào
+Selamat pagi, siang, sore, atau malam.	Chào buổi sáng, buổi chiều hoặc buổi tối.
+Sapaan sendiri	Lời chào của riêng bạn
+Kosongkan untuk sapaan sesuai jam.	Để trống cho lời chào theo thời gian.
+Semangat hari ini.	Chúc một ngày tốt lành.
+Pintasan situs	Phím tắt trang web
+Deretan ikon situs favorit.	Hàng biểu tượng trang web yêu thích.
+Diambil dari riwayat di komputer ini.	Lấy từ lịch sử trên máy tính này.
+Kotak catatan yang tersimpan sendiri.	Một hộp ghi chú tự lưu.
+Bentuk pencarian	Hình dạng hộp tìm kiếm
+Sudut kotak pencarian.	Các góc của hộp tìm kiếm.
+Ukuran pintasan	Kích thước phím tắt
+Besar ikon situs.	Kích thước của các biểu tượng trang web.
+Kecil	Nhỏ
+Besar	Lớn
+Pakai situs lain	Sử dụng một trang web khác
+Isi alamat kalau tab baru mau langsung membuka situs tertentu.	Nhập địa chỉ nếu các tab mới sẽ mở ra một trang web nhất định.
+Pencarian dan saran	Tìm kiếm và đề xuất
+Mesin pencari, saran saat mengetik, dan AI.	Công cụ tìm kiếm, đề xuất khi bạn nhập và AI.
+Dari mesin pencari	Từ công cụ tìm kiếm
+Yang kamu ketik dikirim ke mesin pencari pilihanmu. Jendela privat tidak pernah mengirimnya.	Nội dung bạn nhập sẽ được gửi đến công cụ tìm kiếm bạn đã chọn. Cửa sổ riêng không bao giờ gửi nó.
+Sumber saran	Nguồn gợi ý
+Mesin pencari buatan sendiri tidak punya saran, jadi pilih sumbernya di sini.	Công cụ tìm kiếm của riêng bạn không có gợi ý nên hãy chọn nguồn ở đây.
+Ikuti mesin pencari	Tương tự như công cụ tìm kiếm
+Dari riwayat	Từ lịch sử duyệt web
+Satu baris bisa dihapus langsung dari daftar saran, atau dengan Shift+Delete.	Bạn có thể xóa một dòng ngay trong danh sách gợi ý hoặc bằng Shift+Delete.
+Dari bookmark	Từ dấu trang
+Bookmark yang cocok muncul paling atas.	Dấu trang phù hợp xuất hiện ở trên cùng.
+Pindah ke tab	Chuyển sang tab này
+Tab yang sudah terbuka muncul di saran, jadi tidak dibuka dua kali.	Các tab đã mở sẽ xuất hiện trong đề xuất nên chúng không được mở hai lần.
+Lengkapi alamat	Địa chỉ đầy đủ
+Ketik "you", Enter, langsung ke YouTube kalau kamu sering membukanya.	Nhập “bạn”, Enter và truy cập thẳng vào YouTube nếu bạn mở nó thường xuyên.
+AI dan jalan pintas	AI và phím tắt
+Tombol Tanya AI	Nút “Hỏi AI”
+Dipakai di tab baru dan saat mengetik !ai.	Được sử dụng trong các tab mới và khi bạn gõ !ai.
+Alamat AI	Địa chỉ web AI
+Tulis %s di tempat pertanyaan kalau situsnya mendukung.	Đặt %s vào vị trí đặt câu hỏi nếu trang web hỗ trợ nó.
+Jalan pintas tanda seru	Phím tắt dấu chấm than
+!yt untuk YouTube, !ig, !w, dan ribuan lain. Kode yang tidak dikenal diteruskan ke Brave Search.	!yt for YouTube, !ig, !w, and thousands more. Unknown codes are passed on to Brave Search.
+Performa	Hiệu năng
+Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	Tốc độ quay của quạt: tiết kiệm bộ nhớ, cân bằng hay hết công suất.
+Kecepatan kipas	Tốc độ quạt
+Keadaan sekarang	Tình trạng hiện tại
+Tab paling berat	Các tab sử dụng nhiều bộ nhớ nhất
+Memori tiap tab, dari yang terbesar.	Bộ nhớ trên mỗi tab, lớn nhất trước tiên.
+Atur sendiri	Cài đặt thủ công
+Tidurkan tab	Đặt các tab vào chế độ ngủ
+Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	Các tab bạn chưa mở trong một thời gian sẽ ngừng sử dụng bộ xử lý. Các tab phát âm thanh luôn hoạt động.
+Setelah 1 jam	Sau 1 giờ
+Batas memori	Giới hạn bộ nhớ
+Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	Khi vượt quá mức này, các tab bạn không xem lâu nhất sẽ được dỡ bỏ và tải lại khi mở. Các tab được ghim, các tab phát âm thanh hoặc các tab đang được điền đều an toàn.
+Tanpa batas	Không giới hạn
+1,5 GB	1,5GB
+Hemat memori kartu grafis	Tiết kiệm bộ nhớ đồ họa
+Matikan kalau gulir terasa berat di layar 4K. Game 3D tetap memakai kartu grafis. Berlaku setelah dibuka ulang.	Tắt nếu cảm thấy cuộn nặng trên màn hình 4K. Game 3D vẫn sử dụng card đồ họa. Áp dụng sau khi khởi động lại.
+Tahan putar otomatis	Dừng tự động phát
+Video dan suara menunggu sampai halamannya kamu klik. Berlaku setelah dibuka ulang.	Video và âm thanh chờ cho đến khi bạn nhấp vào trang. Áp dụng sau khi khởi động lại.
+Situs yang tidak pernah tidur	Những trang web không bao giờ ngủ
+Satu alamat per baris. Untuk musik, chat, atau halaman yang harus tetap jalan.	Một địa chỉ trên mỗi dòng. Dành cho âm nhạc, trò chuyện hoặc các trang phải tiếp tục chạy.
+Privasi	Quyền riêng tư
+Iklan, pelacak, DNS, dan jejak penjelajahan.	Quảng cáo, trình theo dõi, DNS và dấu vết duyệt web.
+Iklan dan pelacak	Quảng cáo và trình theo dõi
+Blokir iklan dan pelacak	Chặn quảng cáo và trình theo dõi
+Situs yang boleh beriklan	Các trang web được phép hiển thị quảng cáo
+Satu alamat per baris.	Một địa chỉ trên mỗi dòng.
+Alamat iklan tambahan	Địa chỉ quảng cáo bổ sung
+Ikut disaring di semua situs. Satu alamat per baris.	Lọc trên tất cả các trang web quá. Một địa chỉ trên mỗi dòng.
+Situs dan jaringan	Trang web và mạng
+Situs yang diblokir	Trang web bị chặn
+Tidak bisa dibuka sama sekali. Satu alamat per baris, subdomainnya ikut.	Không thể mở được chút nào. Một địa chỉ trên mỗi dòng, bao gồm các tên miền phụ.
+Wajib lewat DNS ini	Luôn yêu cầu DNS này
+Kalau server DNS-nya mati, situs tidak bisa dibuka. Kalau dimatikan, DNS Windows dipakai sebagai cadangan.	Nếu máy chủ DNS ngừng hoạt động, các trang web sẽ không thể mở được. Khi tắt, Windows DNS được sử dụng làm dự phòng.
+Riwayat, cache, cookie, dan data situs.	Lịch sử, bộ đệm, cookie và dữ liệu trang web.
+Hapus data	Xóa dữ liệu duyệt web
+Kata sandi untuk profil dan situs, dan mode fokus untuk belajar.	Mật khẩu cho hồ sơ và trang web cũng như chế độ tập trung cho việc học tập.
+Kunci dan mode fokus	Chế độ khóa và lấy nét
+Kunci dengan kata sandi, atau tahan situs pengganggu selama belajar.	Khóa bằng mật khẩu hoặc chặn các trang web gây mất tập trung khi bạn học.
+Kata sandi tersimpan	Mật khẩu đã lưu
+Lihat, impor, dan ubah sandi yang disimpan Flow.	Xem, nhập và chỉnh sửa mật khẩu Flow đã lưu.
+Biarkan aplikasi AI menjelajah lewat Flow, bukan Chrome. Mati sampai kamu menyalakannya.	Cho phép ứng dụng AI duyệt qua Flow thay vì Chrome. Tắt cho đến khi bạn bật nó lên.
+Tempat simpan dan kecepatan unduhan.	Tải xuống đi đâu và chúng nhanh như thế nào.
+Folder unduhan	Thư mục tải xuống
+Folder Downloads milik Windows.	Thư mục Tải xuống Windows.
+Tanya lokasi	Hỏi nơi lưu
+Pilih tempat simpan setiap kali mengunduh.	Chọn một nơi cho mỗi lần tải xuống.
+Unduhan cepat	Tải xuống nhanh
+Berkas di atas 3 MB diambil lewat beberapa jalur sekaligus. Kalau servernya tidak mendukung, dipakai cara biasa.	Các tệp trên 3 MB được tải xuống qua nhiều kết nối cùng một lúc. Nếu máy chủ không hỗ trợ thì sử dụng cách thông thường.
+Mati	Tắt
+4 jalur	4 kết nối
+8 jalur	8 kết nối
+16 jalur	16 kết nối
+Bagian pengaturan	Phần cài đặt
+Cari pengaturan	Tìm trong cài đặt
+Tidak ada pengaturan yang cocok. Coba kata lain, misalnya "tab" atau "iklan".	Không có cài đặt phù hợp. Hãy thử một từ khác, ví dụ như “tab” hoặc “quảng cáo”.
+Pembaruan	Cập nhật
+Lainnya	Thêm
+Bentuk	Hình dạng
+Letak	Vị trí
+Tab gagal dibuka: {0}	Không thể mở tab: {0}
+Tab baru di sebelahnya	Tab mới bên cạnh nó
+Duplikat	Sao chép tab này
+Lepas sematan	Bỏ ghim
+Sematkan tab	Ghim thẻ
+Masukkan ke grup baru	Thêm vào nhóm mới
+grup tanpa nama	nhóm không tên
+Masukkan ke {0}	Thêm vào nhóm {0}
+Keluarkan dari grup	Xóa khỏi nhóm
+Tukar sisi	Hoán đổi hai bên
+Akhiri layar terbagi	Kết thúc chia màn hình
+Layar terbagi dengan tab baru	Chia màn hình bằng tab mới
+Layar terbagi dengan tab ini	Chia màn hình với tab này
+Lepas ke jendela baru	Di chuyển đến một cửa sổ mới
+Kembalikan ke jendela utama	Quay lại cửa sổ chính
+Tutup tab lain	Đóng các tab khác
+Tutup tab di sebelah kanan	Đóng các tab bên phải
+Buka di tab baru	Mở trong tab mới
+Buka di latar belakang	Mở ở chế độ nền
+{0}. Klik untuk membuka.	{0}. Bấm để mở.
+Tab Angin tidak bisa dipindah ke jendela lain.	Không thể chuyển Thẻ Gió sang cửa sổ khác.
+Jendela ini hanya punya satu tab.	Cửa sổ này chỉ có một tab.
+Google Gambar	Google Hình ảnh
+Google Berita	Google Tin tức
+Google Terjemahan	Google Dịch
+Wikipedia Indonesia	Wikipedia tiếng Indonesia
+Wikipedia Inggris	Wikipedia tiếng Anh
+https://translate.google.com/?sl=auto&tl=id&text=%s	https://translate.google.com/?sl=auto&tl=vi&text=%s
+Taruh di kotak untuk diubah	Đặt nó vào thanh để chỉnh sửa
+Hapus dari riwayat	Xóa khỏi lịch sử
+Grup	Nhóm
+{0}: {1} tab. Klik untuk {2}, klik kanan untuk mengubah.	{0}: {1} tab. Nhấp vào {2}, nhấp chuột phải để chỉnh sửa.
+membuka	mở rộng
+melipat	nếp gấp
+Nama grup	Tên nhóm
+Warna {0}	Màu {0}
+Grup tab	Nhóm tab
+Tab baru di grup ini	Tab mới trong nhóm này
+Bubarkan grup	Xóa tab khỏi nhóm
+Tutup grup	Đóng nhóm này
+{0} tab kembar ditutup. Ctrl+Shift+T untuk membukanya lagi.	Đã đóng {0} tab trùng lặp. Ctrl+Shift+T để mở lại chúng.
+Tidak ada tab kembar.	Không có tab trùng lặp.
+{0} grup dibuat.	{0} nhóm đã được tạo.
+Belum ada dua tab dari situs yang sama di luar grup.	Chưa có hai tab từ cùng một trang bên ngoài một nhóm.
+Cari tab	Tìm thẻ
+Tidak ada tab yang cocok.	Không có tab phù hợp.
+Baru ditutup	Các tab đã đóng gần đây
+{0} tab terbuka	{0} tab đang mở
+Grupkan per situs	Nhóm các tab theo trang web
+Tutup yang kembar	Đóng các tab trùng lặp
+Lepas dari memori	Dỡ bỏ khỏi bộ nhớ
+Bisukan atau bunyikan	Bật hoặc tắt âm thanh
+Tegel	Gạch lát sàn
+Kertas	Giấy
+Kipas	Quạt
+Bukit	Đồi
+Kota	Đường chân trời thành phố
+Fajar	Bình minh
+Laguna	Đầm phá
+Malam	Đêm
+Gambar sendiri	Hình ảnh của riêng bạn
+Halaman Flow	Trang của trình duyệt Flow
+Ini bagian dari browsernya, bukan situs web. Isinya ada di komputermu.	Đây là một phần của trình duyệt, không phải trang web. Nội dung của nó có trên máy tính của bạn.
+Koneksi aman	Kết nối an toàn
+Yang kamu kirim ke situs ini, seperti kata sandi, dienkripsi di perjalanan. Ini tidak menjamin pemilik situsnya jujur.	Những gì bạn gửi đến trang web này, chẳng hạn như mật khẩu, sẽ được mã hóa trên đường đi. Điều đó không đảm bảo chủ sở hữu trang web là trung thực.
+Komputer ini	Máy tính này
+Server di komputer ini	Máy chủ trên máy tính này
+Halaman ini datang dari komputermu sendiri dan tidak lewat internet. Isi kata sandi hanya kalau kamu tahu program yang menjalankannya.	Trang này đến từ máy tính của bạn, không phải qua internet. Chỉ nhập mật khẩu nếu bạn biết chương trình đằng sau nó.
+Jaringan lokal	Mạng cục bộ
+Jaringan lokal, jangan isi sandi penting	Mạng cục bộ, không nhập mật khẩu quan trọng
+Koneksi jaringan lokal, tidak dienkripsi	Kết nối mạng cục bộ, không được mã hóa
+Orang lain di Wi-Fi yang sama bisa membaca yang kamu ketik. Jangan isi kata sandi yang kamu pakai di tempat lain.	Những người khác sử dụng cùng Wi-Fi có thể đọc nội dung bạn nhập. Không nhập mật khẩu bạn sử dụng ở nơi khác.
+Tidak aman	Kết nối không an toàn
+Tidak aman, jangan isi sandi	Không an toàn, không nhập mật khẩu
+Koneksi tidak aman	Kết nối không an toàn
+Situs ini tidak mengenkripsi data. Kata sandi atau nomor kartu yang kamu kirim bisa dibaca orang lain.	Trang web này không mã hóa dữ liệu. Người khác có thể đọc được mật khẩu hoặc số thẻ bạn gửi.
+Sertifikat tidak dikenal	Chứng chỉ không xác định
+Kamu memilih tetap membuka situs ini walau sertifikatnya tidak bisa diverifikasi. Bisa jadi yang menjawab bukan situs aslinya.	Bạn đã chọn mở trang web này mặc dù không thể xác minh chứng chỉ của nó. Bạn có thể không nói chuyện với trang web thực sự.
+Diizinkan	Được phép
+Ditolak	Bị từ chối
+{0}: {1}. Klik untuk mengganti.	{0}: {1}. Nhấn vào đây để thay đổi.
+Hapus cookie dan data yang disimpan situs ini	Xóa cookie và dữ liệu trang này được lưu trữ
+Semua setelan situs ini	Tất cả cài đặt cho trang web này
+Blokir iklan di sini	Chặn quảng cáo tại đây
+Cookie	Cookie
+{0} cookie tersimpan	{0} cookie được lưu trữ
+Tidak ada cookie	Không có cookie
+Hapus data {0}?	Xóa dữ liệu của {0}?
+Kamu akan keluar dari akun di situs ini, dan data yang disimpannya di komputer ini hilang.	Bạn sẽ đăng xuất khỏi trang web này và dữ liệu được lưu trữ trên máy tính này sẽ biến mất.
+Data situs dihapus.	Đã xóa dữ liệu trang web.
+Kamera	Máy ảnh
+Mikrofon	Micrô
+Lokasi	Quyền truy cập vị trí
+Notifikasi	Thông báo
+Papan klip	Bảng nhớ tạm
+Banyak unduhan	Nhiều lượt tải xuống
+Ubah berkas	Chỉnh sửa tập tin
+Atur jendela	Quản lý cửa sổ ứng dụng
+Daftar huruf	Danh sách phông chữ
+Alat MIDI	Thiết bị MIDI
+Sensor gerak	Cảm biến chuyển động
+Mode tamu tidak punya kunci situs.	Chế độ khách không có khóa trang web.
+Buat dulu kata sandi kuncinya, lalu kunci situs ini.	Tạo mật khẩu khóa trước, sau đó khóa trang này.
+{0} terkunci. Buka dengan kata sandi kunci.	{0} bị khóa. Mở nó bằng mật khẩu khóa.
+Situs yang diatur	Các trang web có cài đặt
+Diblokir	Bị chặn
+{0} izin diatur	Đã đặt quyền cho {0}
+Belum diatur	Chưa được định cấu hình
+Blokir situs ini	Chặn trang web này
+Tidak bisa dibuka sampai blokirnya dilepas.	Không thể mở được cho đến khi bạn bỏ chặn nó.
+Kunci dengan kata sandi	Khóa bằng mật khẩu
+Lepas lewat halaman Kunci dan fokus.	Xóa nó trên trang Khóa và lấy nét.
+Kata sandi kunci diminta sebelum situs terbuka.	Mật khẩu khóa được yêu cầu trước khi trang web mở ra.
+Atur	Cấu hình
+Jangan pernah tidurkan	Không bao giờ đưa vào giấc ngủ
+Tabnya tetap jalan di latar, untuk musik, chat, atau halaman yang lama.	Các tab của nó tiếp tục chạy ở chế độ nền, dành cho âm nhạc, trò chuyện hoặc các trang chậm.
+Boleh beriklan	Cho phép quảng cáo trên trang web này
+Pemblokir iklan dimatikan khusus di situs ini.	Trình chặn quảng cáo chỉ bị tắt trên trang này.
+Klik sebuah izin untuk menggantinya: tanya dulu, diizinkan, atau ditolak.	Bấm vào một quyền để thay đổi quyền đó: hỏi trước, được phép hoặc bị từ chối.
+Tautan disalin tanpa penanda pelacak.	Liên kết được sao chép mà không có thẻ theo dõi.
+{0} diblokir.	{0} bị chặn.
+{0} bisa dibuka lagi.	{0} có thể được mở lại.
+Buka blokir situs	Bỏ chặn trang web
+Kunci situs ini	Khóa trang web này bằng mật khẩu
+Terjemahkan	Dịch
+Sembunyikan tombol Alat	Ẩn nút Công cụ
+Tombol Alat disembunyikan. Alatnya tetap ada di menu titik tiga, dan tombolnya bisa dimunculkan lagi di Pengaturan.	Nút công cụ bị ẩn. Các công cụ vẫn nằm trong menu ba chấm và bạn có thể hiển thị lại nút này trong Cài đặt.
+Tautan atau tulisan	Liên kết hoặc văn bản
+Isi kode QR	Nội dung mã QR
+Kode QR	Mã QR
+Salin gambar	Sao chép hình ảnh
+Gambar kode QR disalin.	Đã sao chép hình ảnh mã QR.
+Gambar tidak bisa disalin.	Không thể sao chép hình ảnh.
+Buka dulu halaman yang mau diterjemahkan.	Mở trang bạn muốn dịch trước.
+Teks asli dikembalikan.	Văn bản gốc được khôi phục.
+Menerjemahkan. Teks halaman ini dikirim ke Google Translate.	Đang dịch. Văn bản của trang này được gửi tới Google Dịch.
+Penerjemah tidak menjawab. Coba lagi nanti.	Người phiên dịch không trả lời. Hãy thử lại sau.
+Halaman ini tidak bisa diterjemahkan.	Trang này không thể dịch được.
+Buka dulu halaman yang ada videonya.	Trước tiên hãy mở một trang có video.
+Klik video yang mau diunduh. Esc untuk batal.	Nhấp vào video bạn muốn tải xuống. Esc để hủy.
+Buka link di tab baru	Mở liên kết trong tab mới
+Cari	Tìm kiếm
+Terjemahkan halaman	Dịch trang
+Lihat sumber halaman	Xem mã nguồn trang
+Tinggalkan halaman ini?	Rời khỏi trang này?
+Perubahan yang belum disimpan bisa hilang.	Những thay đổi chưa được lưu có thể bị mất.
+Pilih gambar latar beranda	Chọn ảnh nền nhà
+Pilih folder extension (berisi manifest.json)	Chọn thư mục tiện ích mở rộng (có tệp kê khai.json)
+Pilih berkas extension	Chọn tệp mở rộng
+Flow tidak bisa dibuka. Pastikan Microsoft Edge WebView2 Runtime terpasang.	Flow không thể bắt đầu. Đảm bảo Microsoft Edge WebView2 Runtime đã được cài đặt.
+Sambungan terputus.	Mất kết nối.
+Server menjawab {0}.	Máy chủ đã trả lời {0}.
+server menjawab {0}	máy chủ đã trả lời {0}
+Berkas di server berubah.	Tệp trên máy chủ đã thay đổi.
+Berkas ini ditolak oleh pemindai Windows.	Máy quét Windows đã từ chối tệp này.
+Daftar isi alat tidak terbaca.	Không thể đọc được danh sách tập tin của công cụ.
+Isi alat pengunduh tidak cocok, jadi tidak dipasang.	Công cụ tải xuống không khớp với tổng kiểm tra của nó nên chưa được cài đặt.
+Alat pengunduh tidak bisa disimpan.	Không thể lưu công cụ tải xuống.
+Situsnya meminta login, jadi video ini tidak bisa diambil.	Trang web yêu cầu đăng nhập nên không thể tìm nạp video này.
+Tidak ada video yang bisa diunduh di halaman itu.	Không có video để tải về trên trang đó.
+Halaman itu tidak bisa dibuka. Periksa tautan dan internetmu.	Trang đó không thể mở được. Kiểm tra liên kết và internet của bạn.
+Video ini dilindungi DRM dan tidak bisa diunduh.	Video này được bảo vệ bởi DRM và không thể tải xuống.
+Unduhan gagal.	Tải xuống không thành công.
+Alat pengunduh tidak bisa dijalankan.	Không thể khởi động công cụ tải xuống.
+Menyiapkan alat pengunduh	Chuẩn bị công cụ tải xuống
+Folder unduhan tidak bisa ditulis.	Không thể ghi vào thư mục tải xuống.
+Menggabungkan gambar dan suara	Kết hợp hình ảnh và âm thanh
+Gambar dan suara gagal digabung ({0}).	Không thể kết hợp hình ảnh và âm thanh ({0}).
+Berkas tidak bisa dipindah ke folder unduhan.	Không thể di chuyển tập tin vào thư mục tải xuống.
+Mencari video	Đang tìm kiếm video
+berkas .crx rusak	tệp .crx bị hỏng
+isinya terlalu besar	nội dung của nó quá lớn
+tidak ada manifest.json yang sah	không có tệp kê khai hợp lệ nào
+Extension tidak bisa dipasang: {0}.	Không thể cài đặt tiện ích mở rộng: {0}.
+Folder itu bukan extension: manifest.json tidak ada.	Thư mục đó không phải là tiện ích mở rộng: thiếu tệp kê khai.json.
+Tautan itu bukan alamat web.	Liên kết đó không phải là một địa chỉ web.
+Alamat harus diawali https://.	Địa chỉ phải bắt đầu bằng https://.
+Berkas itu bukan skrip pengguna.	Tệp đó không phải là tập lệnh người dùng.
+Unduhan dari Web Store gagal: {0}	Tải xuống từ Cửa hàng trực tuyến không thành công: {0}
+Mesin web menolak extension ini ({0}).	Công cụ web đã từ chối tiện ích mở rộng này ({0}).
+Tautan itu bukan halaman extension Chrome Web Store.	Liên kết đó không phải là trang tiện ích mở rộng của Cửa hàng Chrome trực tuyến.
+alamat tidak sah	địa chỉ không hợp lệ
+tidak diizinkan: {0}	không được phép: {0}
+pengalihan tidak sah	chuyển hướng không hợp lệ
+pengalihan ke http ditolak	chuyển hướng đến http bị từ chối
+pengalihan ke situs lain ditolak	chuyển hướng đến một trang web khác bị từ chối
+terlalu banyak pengalihan	quá nhiều chuyển hướng
+jawaban terlalu besar	câu trả lời quá lớn
+Alamat DNS tidak sah.	Địa chỉ DNS không hợp lệ.
+Server DNS tidak memberi alamat.	Máy chủ DNS không có địa chỉ.
+Ini bukan skrip pengguna: blok ==UserScript== dan @name tidak ada.	Đây không phải là tập lệnh người dùng: khối ==UserScript== và @name bị thiếu.
+Skrip tidak bisa disimpan.	Không thể lưu tập lệnh.
+isi skrip bukan teks	kịch bản không phải là văn bản
+Tidak bisa menghubungi server pembaruan.	Không thể truy cập máy chủ cập nhật.
+Berkas pembaruan terlalu besar.	Tệp cập nhật quá lớn.
+Folder aplikasi tidak bisa ditulis.	Thư mục ứng dụng không thể được ghi vào.
+Aplikasi sedang dipakai program lain.	Ứng dụng này đang được sử dụng bởi một chương trình khác.
+Berkas baru gagal dipasang; versi lama tetap dipakai.	Không thể cài đặt tệp mới; phiên bản cũ vẫn được sử dụng.
+Pembaruan sedang dipasang oleh profil lain.	Một hồ sơ khác đang cài đặt bản cập nhật.
+Info pembaruan tidak terbaca.	Không thể đọc được thông tin cập nhật.
+Alamat pembaruan tidak sah.	Địa chỉ cập nhật không hợp lệ.
+Isi pembaruan tidak cocok, jadi tidak dipasang.	Bản cập nhật không khớp với tổng kiểm tra của nó nên nó chưa được cài đặt.
+Bahasa baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	Ngôn ngữ mới được sử dụng sau khi Flow khởi động lại. Các tab tương tự sẽ mở lại.
+Bahasa (Language)	Ngôn ngữ (Language)
+Untuk menu, pengaturan, dan pesan Flow. Isi situs tidak berubah.	Đối với các menu, cài đặt và thông báo của Flow. Nội dung trang web không thay đổi.
+Gagal memuat	Không tải được
+Tombol	Nút
+Latar	Nền
+Isi	Nội dung
+Jejak	Dấu vết duyệt web
+Halaman diterjemahkan, termasuk halaman lain di situs ini. Alt+T untuk kembali ke aslinya.	Trang được dịch, bao gồm các trang khác trên trang này. Nhấn Alt+T để quay lại bản gốc.
+Halaman ini sudah berbahasa {0}.	Trang này đã có trong {0}.
+Terjemahkan halaman ke	Dịch trang sang
+Dipakai saat menekan Alt+T di situs berbahasa asing.	Được sử dụng khi bạn nhấn Alt+T trên một trang web bằng ngôn ngữ khác.
+Gambar profil di samping menu. Ctrl+Shift+M tetap jalan.	Ảnh hồ sơ bên cạnh menu. Ctrl+Shift+M vẫn hoạt động.
+Tampilkan teks asli	Hiển thị văn bản gốc
+Tampilkan semua	Hiển thị tất cả
+Buka gambar di tab baru	Mở hình ảnh trong tab mới
+Bahasa ini belum bisa diunduh. Periksa internet, lalu coba lagi.	Không thể tải xuống ngôn ngữ này. Hãy kiểm tra Internet của bạn rồi thử lại.
+Bahasa ini tidak dikenal.	Ngôn ngữ không xác định.
+Folder bookmark	Thư mục đánh dấu
+Tambah bookmark	Thêm dấu trang
+Impor	Nhập khẩu
+Ekspor	Xuất khẩu
+Judul	Tiêu đề
+Folder	Thư mục
+Tanpa folder	Không có thư mục
+Buka semua	Mở tất cả
+Ubah nama	Đổi tên
+Ubah nama folder	Đổi tên thư mục
+Kosongkan untuk membubarkan foldernya. Bookmark di dalamnya tetap ada.	Để trống để xóa thư mục. Các dấu trang bên trong được giữ lại.
+Seret bookmark untuk mengurutkan atau memindahkannya ke folder lain.	Kéo dấu trang để sắp xếp lại chúng hoặc di chuyển chúng sang thư mục khác.
+Belum ada bookmark. Tekan Ctrl+D pada halaman yang ingin disimpan, atau impor dari browser lama.	Chưa có dấu trang nào. Nhấn Ctrl+D trên trang bạn muốn giữ lại hoặc nhập chúng từ trình duyệt cũ của bạn.
+Alamatnya harus alamat web, misalnya https://contoh.com.	Địa chỉ phải là địa chỉ web, chẳng hạn như https://example.com.
+Alamat ini sudah ada di bookmark.	Địa chỉ này đã được đánh dấu.
+Bookmark disimpan.	Đã lưu dấu trang.
+Tidak ada bookmark di berkas itu. Pakai berkas HTML hasil ekspor bookmark dari browser lama.	Tập tin đó không có dấu trang. Sử dụng tệp HTML được xuất bởi trình duyệt cũ của bạn.
+{0} bookmark diimpor, {1} dilewati karena sudah ada.	{0} dấu trang đã được nhập, {1} bị bỏ qua vì bạn đã có chúng.
+Bookmark diekspor. Berkasnya bisa dibuka browser lain.	Đã xuất dấu trang. Các trình duyệt khác có thể mở tệp.
+Berkasnya tidak bisa ditulis di sana.	Không thể lưu tập tin ở đó.
+Spasi	Không gian
+Kiri	Bên trái
+Atas	Hướng lên
+Kanan	Phải
+Bawah	Xuống
+Tekan tombolnya	Nhấn các phím
+Pakai Ctrl atau Alt, supaya tidak bentrok dengan mengetik.	Dùng Ctrl hoặc Alt để không bị vướng khi gõ.
+Ctrl+Alt dipakai untuk mengetik simbol. Pilih yang lain.	Ctrl + Alt được sử dụng để gõ ký hiệu. Chọn một cái khác.
+Tombol itu dipakai untuk menyalin dan menempel. Pilih yang lain.	Những phím đó được sử dụng để sao chép và dán. Chọn những người khác.
+{0} sudah dipakai untuk "{1}".	{0} đã được sử dụng cho “{1}”.
+{0} sudah dipakai Flow.	{0} đã được Flow sử dụng.
+Kembalikan bawaan	Khôi phục mặc định
+Klik sebuah tombol, lalu tekan kombinasi barunya. Backspace mematikannya, Esc membatalkan.	Bấm vào một phím, sau đó nhấn tổ hợp mới. Backspace tắt nó đi, Esc hủy bỏ.
+belum ada pintasan	chưa có phím tắt
+Pakai EasyList dan EasyPrivacy	Sử dụng EasyList và EasyPrivacy
+Daftar iklan dan pelacak buatan komunitas, diperbarui sendiri tiap 4 hari dari easylist.to. Ukurannya sekitar 4 MB. Kalau dimatikan, daftar pendek bawaan Flow yang dipakai.	Danh sách quảng cáo và trình theo dõi do cộng đồng tạo ra, được cập nhật tự động 4 ngày một lần từ easylist.to. Khoảng 4 MB. Khi tắt, Flow sử dụng danh sách ngắn của riêng nó.
+Tab samping saat tidak dipakai	Tab bên khi không sử dụng
+Muncul lagi saat kursor menyentuh tepi jendela di sisi tab.	Chúng quay trở lại khi con trỏ chạm vào cạnh cửa sổ ở phía tab.
+Mengecil jadi ikon	Thu nhỏ thành biểu tượng
+Hilang sepenuhnya	Ẩn hoàn toàn
+Selalu terbuka	Luôn mở
+Bookmark, riwayat, dan setelan disimpan di folder khusus Flow di Google Drive-mu. Flow tidak bisa membuka berkas Drive yang lain, dan sandi tidak ikut.	Dấu trang, lịch sử và cài đặt được lưu trữ trong thư mục Flow riêng tư trên Google Drive của bạn. Flow không thể mở bất kỳ tệp Drive nào khác và không bao gồm mật khẩu.
+{0}, terakhir {1}	{0}, được đồng bộ hóa lần cuối {1}
+Menyinkronkan...	Đang đồng bộ hóa...
+Pilih akunmu di tab Google yang terbuka.	Chọn tài khoản của bạn trong tab Google đã mở.
+Sinkronisasi menyala. Masuk dengan akun yang sama di komputer lain.	Đồng bộ hóa đang bật. Đăng nhập bằng cùng một tài khoản trên các máy tính khác của bạn.
+Berhenti menyinkronkan?	Dừng đồng bộ hóa?
+Bookmark, riwayat, dan setelan di komputer ini tetap ada. Salinannya di Google Drive juga tetap ada untuk komputer lain.	Dấu trang, lịch sử và cài đặt trên máy tính này sẽ được lưu giữ. Bản sao trong Google Drive cũng được giữ nguyên trên các máy tính khác của bạn.
+Berhenti	Dừng lại
+Hapus salinan di Google Drive?	Xóa bản sao trong Google Drive?
+Salinan di Drive dihapus permanen dan sinkronisasi di komputer ini berhenti. Isi di komputer ini tetap ada.	Bản sao Drive sẽ bị xóa vĩnh viễn và quá trình đồng bộ hóa sẽ dừng trên máy tính này. Mọi thứ trên máy tính này đều được lưu giữ.
+Hapus salinan	Xóa bản sao
+Sinkronkan	Đồng bộ hóa ngay bây giờ
+Masuk dengan Google	Đăng nhập bằng Google
+Sinkronisasi	Đồng bộ hóa
+Salinan di Google Drive	Sao chép trong Google Drive
+Hapus kalau tidak ingin memakai sinkronisasi lagi.	Hãy xóa nó nếu bạn không muốn sử dụng đồng bộ hóa nữa.
+Akun	Tài khoản
+Google tidak bisa dihubungi. Periksa internet.	Không thể liên lạc được với Google. Kiểm tra kết nối internet của bạn.
+Login Google sudah tidak berlaku. Masuk lagi.	Đăng nhập Google của bạn không còn hợp lệ. Đăng nhập lại.
+Google menolak permintaan ini. Coba lagi nanti.	Google đã từ chối yêu cầu này. Hãy thử lại sau.
+Sinkronisasi belum tersedia di versi ini.	Đồng bộ hóa chưa có sẵn trong phiên bản này.
+Google tidak memberi kunci masuk. Coba lagi.	Google đã không trả lại khóa đăng nhập. Hãy thử lại.
+Login Google tidak diselesaikan.	Đăng nhập bằng Google chưa hoàn tất.
+Login Google dibatalkan.	Đăng nhập bằng Google đã bị hủy.
+Flow sudah tersambung. Tab ini boleh ditutup.	Flow được kết nối. Bạn có thể đóng tab này.
+Salinan di Google Drive dibuat Flow yang lebih baru. Perbarui Flow dulu.	Bản sao Google Drive được tạo bởi Flow mới hơn. Cập nhật Flow đầu tiên.
+Agen AI bisa memakai Flow.	Tác nhân AI có thể sử dụng Flow.
+Lewat MCP, Claude, Cursor, dan aplikasi AI lain bisa membuka situs, membaca, mengeklik, dan mengetik di tabnya sendiri. Sandi dan kartu tidak bisa diisinya.	Thông qua MCP, Claude, Cursor và các ứng dụng AI khác có thể mở các trang web, đọc, nhấp và nhập các tab của riêng họ. Họ không thể điền mật khẩu hoặc thẻ.
+Agen AI: diizinkan	Tác nhân AI: được phép
+Agen AI: mati	Tác nhân AI: tắt
+Salin perintah Claude Code	Sao chép lệnh Mã Claude
+Satu tombol, banyak alat.	Một nút bấm, nhiều công cụ.
+Jadikan Flow browser utama	Đặt Flow làm trình duyệt mặc định của bạn
+Terjemahkan halaman ini (Alt+T)	Dịch trang này (Alt+T)
+Terjemahkan halaman ini	Dịch trang này
+Tampilkan teks asli (Alt+T)	Hiển thị văn bản gốc (Alt+T)
+Di ujung kotak alamat. Alt+T tetap jalan.	Ở cuối thanh địa chỉ. Alt+T vẫn hoạt động.
+Sehari-hari	Hàng ngày
+Perlindungan	Sự bảo vệ
+Alat untuk situs ini	Công cụ cho trang web này
+Alat untuk situs ini (Alt+A)	Công cụ dành cho trang web này (Alt+A)
+Halaman ini	Trang này
+Ganti akun	Chuyển đổi tài khoản
+Tambah akun	Thêm tài khoản
+Kelola akun	Quản lý tài khoản
+Sedang dipakai	Hiện đang được sử dụng
+Begini tampilnya nanti	Nó sẽ trông như thế này
+Semua unduhan	Tất cả các lượt tải xuống
+Berkas dan video yang kamu unduh muncul di sini.	Các tệp và video bạn tải xuống sẽ hiển thị ở đây.
+Video dan tautan	Video và liên kết
+Atur situs dan fokus	Kiểm soát trang web và tập trung
+Paling jelas	Hình ảnh sắc nét nhất
+Pas untuk laptop	Phù hợp với màn hình laptop
+Hemat kuota	Tiết kiệm dữ liệu di động
+Suara	Âm thanh
+Tanpa gambar	Không có video
+Tempel tautan videonya di bawah	Dán liên kết video bên dưới
+Menyaring alamat pengiklan dan pelacak yang dikenal. {0} diblokir sejak Flow dibuka.	Lọc các địa chỉ quảng cáo và theo dõi đã biết. {0} bị chặn kể từ khi Flow được mở.
+Tekan Alt+A di halaman mana pun, atau klik tombol Alat. Tanpa extension.	Nhấn Alt+A trên bất kỳ trang nào hoặc nhấp vào nút Công cụ. Không cần mở rộng.
+Unduhan lewat banyak jalur.	Tải xuống qua nhiều kết nối.
+Berkas di atas 3 MB dibagi ke beberapa sambungan sekaligus, seperti IDM. Sudah ada di dalam Flow, tanpa aplikasi tambahan.	Các tệp trên 3 MB được chia thành nhiều kết nối cùng một lúc, như IDM. Được tích hợp vào Flow, không cần thêm ứng dụng.
+Jumlah jalur unduhan	Số lượng kết nối tải xuống
+Mulai ulang	Khởi động lại
+{0} dimulai ulang.	{0} đã được khởi động lại.
+Matikan	Tắt
+{0} dimatikan. Nyalakan lagi dari tombol Alat, Extension.	{0} đã bị tắt. Bật lại từ nút Công cụ, Tiện ích mở rộng.
+Lepas dari toolbar	Bỏ ghim khỏi thanh công cụ
+Lepas tab yang tidak dilihat	Gỡ bỏ các tab bạn không xem
+Sembunyikan tombol ini	Ẩn nút này
+Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	Nút ẩn. Hiển thị lại trong Cài đặt, Nút và địa chỉ.
+Atur tombol toolbar	Tùy chỉnh các nút trên thanh công cụ
+Buka ulang Flow	Khởi động lại Flow
+Tutup jendela ini	Đóng cửa sổ này
+Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Nhấp chuột phải vào nút thanh công cụ bây giờ sẽ mở menu thay vì ẩn nó ngay lập tức.
+Klik kanan ikon extension untuk membuka, memulai ulang, mematikan, atau melepasnya.	Nhấp chuột phải vào biểu tượng tiện ích mở rộng để mở, khởi động lại, tắt hoặc gỡ nó khỏi thanh công cụ.
+Mematikan extension tidak lagi menghapus datanya.	Việc tắt tiện ích mở rộng sẽ không xóa dữ liệu của tiện ích đó nữa.
+Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	Các tab mới nhẹ hơn: chúng sử dụng ít thời gian xử lý hơn khi không hoạt động.

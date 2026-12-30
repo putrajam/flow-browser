@@ -1,0 +1,1280 @@
+Tab {0} terbuka: {1}	Вкладка {0} открыта: {1}
+Agen AI	ИИ-агент
+Izinkan agen AI	Разрешить агенты ИИ
+Claude, Cursor, dan aplikasi AI lain di komputer ini bisa membuka dan memakai situs lewat Flow, termasuk situs tempat kamu sudah masuk.	Claude, Cursor и другие приложения искусственного интеллекта на этом компьютере могут открывать и использовать сайты через Flow, включая сайты, на которые вы вошли.
+Sambungkan	Соединять
+Salin, lalu jalankan sekali di terminal.	Скопируйте его, затем запустите один раз в терминале.
+Salin perintah	Скопируйте команду
+Perintah disalin. Tempel di terminal.	Команда скопирована. Вставьте его в терминал.
+Claude Desktop, Cursor, dan lainnya	Claude Desktop, Cursor и другие
+Tempel ke berkas pengaturan MCP aplikasinya.	Вставьте его в файл настроек MCP приложения.
+Salin setelan	Копировать настройки
+Setelan MCP disalin.	Настройки MCP скопированы.
+Batasnya	Ограничения
+Tab sendiri	Свои вкладки
+Agen hanya melihat tab di grup "Agen AI" yang ia buka. Tab lain milikmu tidak terlihat.	Агент видит только открытые им вкладки в группе «Агент AI». Другие ваши вкладки остаются скрытыми от него.
+Sandi dan kartu	Пароли и карты
+Kolom sandi dan kartu tidak bisa diisi agen. Situs yang kamu kunci atau blokir tetap tertutup.	Агент не может заполнить поля пароля или карты. Сайты, которые вы заблокировали или заблокировали, остаются закрытыми.
+Tetap awasi	Следите за этим
+Situs bisa menyelipkan perintah palsu untuk agen. Matikan kalau sedang tidak dipakai.	На сайтах могут проскальзывать поддельные инструкции для агента. Выключите эту функцию, когда вы ее не используете.
+Buka profil {0}{1}	Открыть профиль {0}{1}
+Mesin pencari utama	Поисковая система по умолчанию
+Dipakai di kotak alamat dan beranda.	Используется в адресной строке и на главной странице.
+Jadikan utama	Установить по умолчанию
+Ubah	Изменить
+Hapus	Удалить
+Mesin pencari sendiri	Ваши собственные поисковые системы
+Situs apa saja yang punya pencarian. Kodenya bisa langsung dipakai, misalnya !toko sepatu.	Любой сайт со страницей поиска. Код работает сразу, например !shop Shoes.
+Tambah	Добавить
+Tokoku	Мой магазин
+toko	магазин
+https://tokoku.id/cari?q=%s	https://myshop.com/search?q=%s
+Simpan	Сохранить
+Batal	Отмена
+Nama	Имя
+Kode	Код
+Alamat pencarian, dengan %s di tempat kata kunci	Адрес поиска с %s, по которому идут искомые слова
+Kode hanya boleh huruf, angka, titik, atau garis, tanpa spasi.	В коде могут использоваться только буквы, цифры, точки или тире без пробелов.
+Kode !{0} sudah dipakai.	Код! {0} уже используется.
+Cari sesuatu di situsnya, salin alamat hasilnya, lalu ganti kata kuncinya dengan %s.	Найдите что-нибудь на сайте, скопируйте адрес результатов, затем замените искомые слова на %s.
+Alamat harus diawali https:// dan nama situs yang benar.	Адрес должен начинаться с https:// и иметь допустимое имя сайта.
+Di jendela Setelan Windows, pilih Flow Browser, lalu tekan "Atur default".	В настройках Windows выберите «Браузер Flow, затем нажмите «Установить по умолчанию».
+Windows menolak pendaftarannya. Coba pasang ulang Flow.	Windows отказала в регистрации. Попробуйте переустановить Flow.
+Browser utama Windows	Браузер Windows по умолчанию
+Memeriksa.	Проверка.
+Tautan dari program lain sudah terbuka di Flow.	Ссылки из других программ уже открываются во Flow.
+Tautan dari WhatsApp, email, dan program lain belum terbuka di Flow.	Ссылки из WhatsApp, электронной почты и других программ пока не открываются в Flow.
+Jadikan Flow browser utama?	Сделать Flow браузером по умолчанию?
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di sini.	Ссылки из WhatsApp, электронной почты и других программ откроются прямо здесь.
+Jangan tanya lagi	Не спрашивай меня больше
+Nanti	Позже
+Melihat alamat dan judul semua tab	Просматривайте адрес и заголовок каждой вкладки
+Membaca dan mengubah riwayat	Прочтите и измените свою историю
+Membaca dan mengubah bookmark	Читайте и меняйте закладки
+Mengatur unduhan	Управление загрузками
+Membaca dan mengubah cookie	Чтение и изменение файлов cookie
+Membaca papan klip	Прочтите буфер обмена
+Mengisi papan klip	Записать в буфер обмена
+Melihat lalu lintas jaringan	Посмотреть сетевой трафик
+Menahan atau mengubah lalu lintas jaringan	Блокировать или изменять сетевой трафик
+Memblokir alamat tertentu	Блокировать определенные адреса
+Memblokir atau mengubah permintaan situs	Блокировать или изменять запросы сайта
+Menjalankan kode di halaman	Запуск кода на страницах
+Menjalankan skrip buatan pengguna	Запуск пользовательских сценариев
+Mengetahui lokasimu	Знай свое местоположение
+Mengirim notifikasi	Отправлять уведомления
+Berbicara dengan program di komputermu	Общайтесь с программами на вашем компьютере
+Mengatur proxy internet	Управляйте своим интернет-прокси
+Mengelola extension lain	Управление другими расширениями
+Mengubah setelan privasi	Изменить настройки конфиденциальности
+Mengendalikan halaman lewat alat pengembang	Управляйте страницами с помощью инструментов разработчика
+Melihat perpindahan halaman	Посмотрите, между какими страницами вы перемещаетесь
+Merekam layar	Запись экрана
+Merekam isi tab	Запись содержимого вкладки
+Meminta login akun	Запросить вход в аккаунт
+Menambah menu klik kanan	Добавить пункты контекстного меню
+Membaca tab saat kamu mengkliknya	Чтение вкладки при нажатии на нее
+Menyimpan data	Храните данные на компьютере
+Hanya di {0}	Только на сайте {0}
+Membaca dan mengubah semua situs	Читать и менять все сайты
+dan {0} lainnya	и {0} другие
+Membaca dan mengubah {0}{1}	Прочтите и измените {0}{1}
+Tidak membaca situs mana pun	Не читает ни один сайт
+Aktifkan {0}?	Включить {0}?
+Extension ini bisa:	Это расширение может:
+Aktifkan	Включить
+Jangan pasang	Не устанавливать
+Terpasang, tetapi mesin WebView2 tidak menyediakan izin skrip untuk extension. Pasang skripnya lewat bagian Skrip pengguna.	Установлен, но движок WebView2 не предоставляет разрешения сценария расширениям. Вместо этого установите сценарий в разделе «Пользовательские сценарии».
+{0} terpasang. Pakai dari tombol Alat, Extension, atau sematkan di toolbar.	{0} установлен. Используйте его с помощью кнопки «Инструменты», «Расширения» или закрепите на панели инструментов.
+Pasang dari Chrome Web Store	Установите из Интернет-магазина Chrome
+Tempel tautan halaman extension di Chrome Web Store.	Вставьте ссылку на страницу расширения в Интернет-магазине Chrome.
+Pasang	Установить
+Mengunduh extension.	Скачиваем расширение.
+Situs untuk {0}	Веб-сайты для {0}
+Tulis situs yang boleh dibaca, pisahkan dengan koma. Kosongkan untuk kembali ke izin aslinya.	Перечислите сайты, которые он может читать, через запятую. Оставьте пустым, чтобы вернуться к исходным разрешениям.
+"{0}" bukan alamat situs, jadi tidak ada yang diubah.	“{0}” не является адресом сайта, поэтому ничего не менялось.
+Izin situs disimpan. Muat ulang tab untuk menerapkan.	Доступ к сайту сохранен. Перезагрузите вкладки, чтобы применить его.
+tidak ada situs	нет веб-сайтов
+Berjalan di: {0}	Работает: {0}
+situs yang sedang dibuka, selain itu bertanya dulu	сайт, который у вас открыт; сначала он запрашивает любые другие
+Menghubungi: {0}	Подключается к: {0}
+Menyimpan data di komputer ini	Хранит данные на этом компьютере
+Skrip bisa membaca dan mengubah halaman di situs itu, termasuk yang kamu ketik. Pasang hanya dari pembuat yang kamu percaya.	Скрипты могут читать и изменять страницы на этих сайтах, включая то, что вы вводите. Устанавливайте скрипты только от авторов, которым вы доверяете.
+Perbarui	Обновлять
+{0} skrip {1}?	{0} сценарий {1}?
+{0} terpasang. Muat ulang tab untuk menjalankannya.	{0} установлен. Перезагрузите вкладки, чтобы запустить его.
+Skrip dipasang dari jendela biasa, karena jendela privat tidak menjalankannya.	Устанавливайте скрипты из обычного окна, потому что приватные окна их не запускают.
+Membaca skrip.	Чтение сценария.
+Isi skrip	Код сценария
+Skrip baru	Новый пользовательский скрипт
+Buka Web Store	Откройте интернет-магазин
+Dari tautan	По ссылке
+Dari .crx	Из .crx
+Dari folder	Из папки
+Extension Chrome jalan di Flow, kecuali yang butuh fitur milik Google Chrome seperti sinkronisasi akun. Extension dan skrip tidak jalan di jendela privat.	Расширения Chrome работают в Flow, за исключением тех, которым нужны собственные функции Google Chrome, такие как синхронизация учетной записи. Расширения и сценарии не запускаются в частных окнах.
+Belum ada extension. Buka Web Store, salin tautan halaman extension-nya, lalu pilih Dari tautan.	Расширений пока нет. Откройте Интернет-магазин, скопируйте ссылку на страницу расширения, затем выберите «По ссылке».
+Opsi	Параметры
+Hapus {0}?	Удалить {0}?
+Berkas extension ini dihapus dari Flow.	Файлы этого расширения будут удалены из Flow.
+Extension dihapus. Muat ulang tab.	Расширение удалено. Перезагрузите вкладки.
+Muat ulang tab untuk menerapkan.	Перезагрузите вкладки, чтобы применить его.
+Aktifkan {0}	Включить {0}
+Sematkan di toolbar	Закрепить на панели инструментов
+Kalau tidak, tetap bisa dibuka dari tombol Alat, Extension.	Если нет, вы все равно можете открыть его с помощью кнопки «Инструменты» и «Расширения».
+Extension ini tidak punya jendela kecil, jadi jalan sendiri.	У этого расширения нет всплывающего окна, поэтому оно работает само по себе.
+Izin situs	Доступ к веб-сайту
+Semua situs	Все сайты
+Atur situs	Выбирайте сайты
+Izin lain	Другие разрешения
+Skrip di extension ini tidak jalan	Скрипты в этом расширении не запускаются
+Mesin WebView2 tidak memberi izin itu ke extension. Pasang skripnya di Skrip pengguna, di bawah.	Механизм WebView2 не дает расширениям такого разрешения. Установите сценарий в разделе «Пользовательские сценарии» ниже.
+Skrip pengguna	Пользовательские сценарии
+Skrip .user.js dari Greasy Fork dan sejenisnya, format yang sama dengan Tampermonkey. Klik tombol pasang di situsnya, dan Flow menawarkan untuk memasangnya.	Скрипты .user.js с Greasy Fork и подобных сайтов в том же формате, что и Tampermonkey. Нажмите «Установить» на сайте, и Flow предложит установить его.
+Cari di Greasy Fork	Обзор жирной вилки
+Tulis skrip	Написать сценарий
+Cabut izin	Отозвать доступ
+Izin situs tambahan dicabut.	Дополнительный доступ к сайту отозван.
+Hapus skrip {0}?	Удалить сценарий {0}?
+Skrip dan data yang disimpannya dihapus.	Скрипт и хранящиеся в нем данные будут удалены.
+Ikon extension disembunyikan. Extension tetap jalan, dan ikonnya bisa dimunculkan lagi di Pengaturan.	Значки расширений скрыты. Расширения продолжают работать, и вы можете снова отобразить значки в настройках.
+{0} dilepas dari toolbar. Buka lagi dari tombol Alat, Extension.	{0} был откреплен. Откройте его с помощью кнопки «Инструменты» и «Расширения».
+Muat ulang tab yang sedang dipakai supaya {0} jalan di sana.	Перезагрузите вкладку, которую вы используете, чтобы {0} работало там.
+Lepas {0} dari toolbar	Открепить {0} от панели инструментов
+Sematkan {0} di toolbar	Закрепите {0} на панели инструментов
+Panel samping {0}	Боковая панель: {0}
+Kelola extension	Управление расширениями
+Sembunyikan ikon extension	Скрыть значки расширений
+Tautan video	Ссылка на видео
+Isi tautan videonya dulu.	Сначала введите ссылку на видео.
+Unduh alat yt-dlp?	Загрузить инструмент yt-dlp?
+Flow memakai yt-dlp, program sumber terbuka, untuk mengambil video. Ukurannya sekitar 23 MB, diunduh sekali dari github.com/yt-dlp dan isinya dicek sebelum dipakai. Setelah itu diperbarui sendiri.	Flow использует yt-dlp, программу с открытым исходным кодом, для загрузки видео. Он весит около 23 МБ, скачан один раз с github.com/yt-dlp и проверен перед использованием. После этого он обновляется сам.
+Unduh alatnya	Загрузите инструмент
+Unduh video	Скачать видео
+Tunjuk video di halaman	Наведите указатель на видео на странице
+Pemakaian pertama mengunduh alat 23 MB.	При первом использовании загружается инструмент размером 23 МБ.
+Unduh hanya yang boleh kamu simpan. Sebagian situs, termasuk YouTube, melarangnya di aturan mereka.{0}	Скачивайте только то, что вам разрешено хранить. Некоторые сайты, в том числе YouTube, запрещают это своими условиями. {0}
+15 menit	15 минут
+25 menit	25 минут
+50 menit	50 минут
+1,5 jam	1,5 часа
+3 jam	3 часа
+Kunci ini menahan orang yang memakai browsermu. Berkas profil di komputer tidak ikut dienkripsi; untuk sandi, pakai brankas.	Эта блокировка останавливает людей, использующих ваш браузер. Файлы профиля на компьютере не шифруются; для паролей используйте хранилище.
+{0} detik	{0} секунд
+{0} menit	{0} минут
+Terlalu banyak percobaan. Coba lagi {0} lagi.	Слишком много попыток. Повторите попытку в {0}.
+Kata sandinya salah.	Неправильный пароль.
+Profil terkunci	Профиль заблокирован
+Minimalkan	Свернуть
+Tutup	Закрыть
+Kata sandi kunci	Пароль для замка
+Buka	Открыть
+Profil ini terkunci.	Этот профиль заблокирован.
+Mode tamu	Гостевой режим
+Profil lain	Другой профиль пользователя
+Profil {0} terkunci.	Профиль {0} заблокирован.
+Situs terkunci sudah dikunci lagi.	Заблокированные сайты снова блокируются.
+Nyalakan dulu kunci profil, atau tambahkan situs.	Сначала включите блокировку профиля или добавьте сайт.
+Buat dulu kata sandi kuncinya.	Сначала создайте пароль блокировки.
+Beranda	Главная
+Ke halaman lain	Перейти на другую страницу
+Hentikan fokus	Выключить режим фокусировки
+Buka blokirnya	Удалить блок
+Buka situs	Открыть сайт
+Sesi fokus selesai.	Фокус-сессия завершена.
+Fokus {0} mnt	Режим фокусировки, {0} мин
+Mode fokus sampai {0}	Режим фокусировки до {0}
+Fokus ketat {0}?	Строгий фокус для {0}?
+Sesi ini tidak bisa dihentikan sebelum waktunya habis, juga dengan membuka ulang Flow.	Этот сеанс нельзя остановить до истечения времени, даже перезапустив Flow.
+Mulai	Начать
+Fokus dimulai, sampai {0}.	Фокус начался до {0}.
+Isi dulu situs yang mau ditahan.	Сначала войдите на сайты, которые нужно сдержать.
+Fokus ketat berjalan sampai {0}.	Строгий фокус включен до {0}.
+Hentikan fokus sekarang?	Выключить режим фокусировки сейчас?
+Masih ada {0} menit lagi.	Осталось {0} минут.
+Hentikan	Останавливаться
+Lanjut fokus	Продолжить режим фокусировки
+Ganti kata sandi kunci	Изменить пароль блокировки
+Tulis kata sandi yang sekarang.	Введите текущий пароль.
+Lanjut	Далее
+Kata sandi baru	Новый пароль
+Minimal 4 karakter.	Минимум 4 символа.
+Kata sandi baru minimal 4 karakter.	Новый пароль должен состоять как минимум из 4 символов.
+Ulangi kata sandi baru	Повторите новый пароль
+Ganti	Сменить
+Dua isian tidak sama, jadi tidak diganti.	Две записи не совпадают, поэтому ничего не изменилось.
+Kata sandi kunci diganti.	Пароль блокировки изменен.
+Minimal 4 karakter	Минимум 4 символа
+Ketik ulang	Введите пароль еще раз
+Ulangi	Повторите пароль
+Dua isian tidak sama.	Две записи не совпадают.
+Kunci gagal dibuat.	Не удалось создать блокировку.
+contoh.com	example.com
+Situs yang mau dikunci	Сайт, который нужно заблокировать
+Kunci situs	Заблокировать сайт
+Tulis alamat situsnya, misalnya contoh.com.	Введите адрес сайта, например example.com.
+Lepas	Убрать
+Lepas kunci {0}?	Снять блокировку с {0}?
+Situs ini bisa dibuka lagi tanpa kata sandi.	Этот сайт снова можно открыть без пароля.
+Fokus sampai {0}	Режим фокусировки до {0}
+Sesi ketat, jadi tidak bisa dihentikan.	Сессия строгая, поэтому ее нельзя остановить.
+{0} situs ditahan. {1}	{0} сайтов заблокировано. {1}
+Lama sesi	Продолжительность сеанса
+Situs yang ditahan	Сайты, которые стоит сдерживать
+Satu alamat per baris. Subdomainnya ikut tertahan.	Один адрес в строке. Субдомены тоже сдерживаются.
+Ketat	Строгий
+Sesi tidak bisa dihentikan sebelum waktunya habis.	Сессию нельзя остановить до истечения времени.
+Mulai fokus	Запустить режим фокусировки
+Tab yang sudah terbuka ikut ditutup layar, tapi isinya tidak hilang.	Уже открытые вкладки тоже закрываются, но в них ничего не теряется.
+Mode fokus	Режим фокусировки
+Kunci	Блокировка
+{0} Lupa kata sandinya berarti kamu tidak bisa membukanya dari Flow.	{0} Если вы забудете пароль, вы не сможете открыть его из Flow.
+Buat kata sandi	Создать пароль
+Kunci profil ini	Заблокировать этот профиль
+Kata sandi diminta tiap kali profil ini dibuka.	Пароль запрашивается каждый раз при открытии этого профиля.
+Matikan kunci profil?	Отключить блокировку профиля?
+Siapa pun yang memakai komputer ini bisa membuka profil ini.	Любой, кто использует этот компьютер, сможет открыть этот профиль.
+Kunci otomatis	Блокировать автоматически
+Saat komputer tidak disentuh. Tidak berlaku selama ada tab yang bersuara.	Когда компьютер остался один. Не применяется, пока вкладка воспроизводит звук.
+Jangan	Никогда
+Setelah 1 menit	Через 1 минуту
+Setelah 5 menit	Через 5 минут
+Setelah 15 menit	Через 15 минут
+Setelah 30 menit	Через 30 минут
+Longgarkan kunci otomatis?	Ослабить автоматическую блокировку?
+Kunci sekarang	Заблокировать сейчас
+Hapus kunci	Снимите замок
+Melepas kunci profil dan semua situs.	Снимает блокировку с профиля и всех сайтов.
+Hapus semua kunci?	Снять все блокировки?
+Profil dan situsmu bisa dibuka lagi tanpa kata sandi.	Ваш профиль и сайты снова можно открыть без пароля.
+Situs terkunci	Заблокированные веб-сайты
+Kata sandi diminta sekali, lalu situsnya terbuka sampai Flow ditutup atau dikunci lagi. Berlaku di profil ini, bukan di mode tamu atau browser lain.	Пароль запрашивается один раз, затем сайт остается открытым до тех пор, пока Flow не закроется или не будет снова заблокирован. Применяется к этому профилю, а не к гостевому режиму или другим браузерам.
+id-ID	ru-RU
+Ganti latar	Изменить фон
+Latar tab baru	Фон новой вкладки
+Redupkan	Затемнить изображение
+Isi di tengah	Контент-центрированный
+Isi di kiri	Содержимое слева
+Aplikasi	Приложения
+Aplikasi Google dan Pufutara	Приложения Google и Pufutara
+Ganti profil	Переключить профиль
+Cari, ketik alamat, atau !yt lagu	Найдите, введите адрес или !yt музыку
+Cari atau ketik alamat	Найдите или введите адрес
+Saran	Подсказки
+Riwayat, cookie, dan tab di jendela ini tidak disimpan setelah ditutup. Berkas yang kamu unduh dan bookmark yang kamu buat tetap ada. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	История, файлы cookie и вкладки в этом окне не сохраняются после его закрытия. Загруженные вами файлы и сделанные вами закладки остаются. Ваш интернет-провайдер и сайты, которые вы открываете, по-прежнему смогут отслеживать ваши посещения.
+Sering dibuka	Часто посещаемые
+Catatan	Заметки
+Tersimpan otomatis di komputer ini	Сохраняется автоматически на этом компьютере
+Tambah situs	Добавить веб-сайт
+Alamat	Веб-адрес
+Dokumen	Документы
+Slide	Слайды
+Kalender	Календарь
+Foto	Фотографии
+Terjemahan	Переводить
+Formulir	Формы
+Kelola akun Google	Управление аккаунтом Google
+Lihat Ekosistem Pufutara	Посмотрите экосистему Pufutara
+Tanya {0}	Спросите помощника {0}
+Mode tamu. Semua dihapus saat ditutup.	Гостевой режим. При закрытии все удаляется.
+Profil: {0}. Klik untuk ganti.	Профиль: {0}. Нажмите, чтобы переключиться.
+Ubah situs	Редактировать сайт
+Ubah atau hapus {0}	Изменить или удалить {0}
+Selamat pagi.	Доброе утро.
+Selamat siang.	Добрый день.
+Selamat sore.	Добрый день.
+Selamat malam.	Добрый вечер.
+Cari di web	Поиск в Интернете
+Isi nama dan alamat yang benar, misalnya youtube.com.	Введите действительное имя и адрес, например youtube.com.
+Nama itu sudah dipakai. Pilih nama lain.	Это имя уже используется. Выберите другой.
+Jendela privat	Приватное окно
+Tab Angin	Вкладка «Бриз»
+Lewat, lalu hilang. Tab ini tidak menulis riwayat, dan menutup dirinya sendiri saat waktunya habis; sisa menitnya ada di tabnya. Cookie dan login di sini terpisah dari tab lain dan ikut hilang. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	Проходит мимо, потом его нет. Эта вкладка не записывает историю и закрывается, когда время истекает; оставшиеся минуты отображаются на вкладке. Файлы cookie и входы здесь отделены от других вкладок и исчезают вместе с ними. Ваш интернет-провайдер и сайты, которые вы открываете, по-прежнему смогут отслеживать ваши посещения.
+Tab baru (Ctrl+T)	Новая вкладка (Ctrl+T)
+Tab baru	Новая вкладка
+Daftar tab	Список вкладок
+Perbesar / Pulihkan	Развернуть/Восстановить
+Kembali (Alt+Kiri)	Назад (Alt+Left)
+Kembali	Назад
+Maju (Alt+Kanan)	Вперед (Alt+Right)
+Maju	Вперёд
+Muat ulang (Ctrl+R)	Перезагрузить (Ctrl+R)
+Muat ulang	Обновить
+Beranda (Alt+Home)	Главная (Alt+Home)
+Informasi situs	Информация о веб-сайте
+Unduh video di halaman ini	Загрузите видео на этой странице
+Unduhan (Ctrl+J)	Загрузки (Ctrl+J)
+Unduhan	Загрузки
+Versi baru sudah siap	Новая версия готова
+Pemakaian memori. Klik untuk melepas tab lain	Использование памяти. Нажмите, чтобы выгрузить другие вкладки
+Memori	Память компьютера
+Profil (Ctrl+Shift+M)	Профиль (Ctrl+Shift+M)
+Profil	Профиль
+Menu Flow	Меню Flow
+Buka ulang untuk memperbarui	Перезапустите, чтобы обновить
+Jendela baru	Новое окно
+Riwayat	История
+Kata sandi	Пароли
+Kunci dan fokus	Блокировка и фокус
+Perkecil zoom	Уменьшить
+Perbesar zoom	Увеличить
+Layar penuh	Во весь экран
+Bar bookmark	Панель закладок
+Layar terbagi	Разделённый экран
+Mode baca	Режим чтения
+Tangkap layar	Снимок экрана
+Video mengambang	Плавающее видео
+Temukan di halaman	Найти на странице
+Cetak	Печать
+Simpan halaman	Сохранить страницу
+Cari tab dan perintah	Поиск по вкладкам и командам
+Pengelola tab	Менеджер вкладок
+Pintasan keyboard	Сочетания клавиш
+Alat pengembang	Инструменты разработчика
+Hapus data penjelajahan	Очистить данные просмотра
+Pengaturan	Настройки
+Keluar	Выход
+Alat	Инструменты
+Info situs	Информация о веб-сайте
+Buka folder	Открыть папку
+Kelola bookmark	Управление закладками
+Sebelumnya (Shift+Enter)	Предыдущий (Shift+Enter)
+Berikutnya (Enter)	Далее (Ввод)
+Tutup (Esc)	Закрыть (Esc)
+Geser batas layar terbagi	Перетащите, чтобы изменить размер разделения
+Geser lebar panel samping	Перетащите, чтобы изменить размер боковой панели
+Tutup panel samping	Закрыть боковую панель
+Izinkan akses?	Разрешить доступ?
+Blokir	Заблокировать
+Sekali saja	Только сейчас
+Selalu izinkan	Всегда разрешать
+Konfirmasi	Подтверждение
+Blokir dialog halaman ini	Блокировать диалоги с этой страницы
+Lanjutkan	Продолжить
+Cari tab, bookmark, atau perintah	Поиск по вкладкам, закладкам или командам
+Polos	Сплошной цвет
+Laut	Океан
+Hutan	Лес
+Senja	Вечерние сумерки
+Anggur	Виноград
+Tinta	Чернила
+Langit	Небо
+Bata	Кирпич
+Zaitun	Оливковое
+Mawar	Роза
+Madu	Мед
+Batu	Камень
+Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	Память была {0}, теперь {1}. Вкладки, воспроизводящие звук или заполняющиеся, остались в покое.
+Hemat	Экономный
+Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	Вкладки переходят в режим сна через 5 минут, объем памяти ограничен 1 ГБ.
+Seimbang	Сбалансированный
+Tab ditinggal 30 menit tidur, memori tidak dibatasi.	Вкладки спят через 30 минут, память не ограничена.
+Kencang	На полную
+Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	Вкладки никогда не спят, страницы рисует видеокарта. Для мощных компьютеров и игр.
+Cara menggambar halaman berubah setelah Flow dibuka ulang.	Способ отрисовки страниц меняется после перезапуска Flow.
+WebGL mati, jadi game 3D tidak jalan. Coba perbarui driver kartu grafismu.	WebGL отключен, поэтому 3D-игры не запустятся. Попробуйте обновить графический драйвер.
+Digambar prosesor ({0}), jadi game 3D akan berat. Coba perbarui driver kartu grafismu.	Рисуется процессором ({0}), поэтому 3D-игры будут работать медленно. Попробуйте обновить графический драйвер.
+, WebGPU menyala	, WebGPU включен
+{0}. WebGL 2 menyala{1}. Siap untuk game 3D.	{0}. WebGL 2 находится на {1}. Готов к 3D-играм.
+Tab Angin: hilang sendiri dalam {0} menit, tanpa riwayat	Вкладка «Бриз»: исчезает через {0} минут, не оставляет истории
+Tab Angin sudah berlalu. Riwayat dan cookie-nya ikut hilang.	Вкладка «Бриз» прошла. Его история и файлы cookie также исчезли.
+Gambar latar dipasang.	Набор фоновых изображений.
+baru	новый
+Versi {0} sudah terpasang. Dipakai saat Flow dibuka lagi.	Версия {0} установлена. Он будет использован при следующем открытии Flow.
+Versi {0} sudah terpasang. Buka ulang untuk memakainya.	Версия {0} установлена. Перезапустите его, чтобы использовать.
+Versi {0} sudah yang terbaru.	Версия {0} является последней.
+Memeriksa pembaruan.	Проверяем наличие обновлений.
+Versi {0}.	Версия {0}.
+Flow diperbarui ke {0}	Flow обновлен до {0}
+{0}\n\nLogin, bookmark, dan sandimu tidak berubah.	{0}\n \n Ваши входы, закладки и пароли не изменились.
+Lihat panduan	Показать руководство
+Pasang versi {0} sekarang?	Установить версию {0} сейчас?
+Flow ditutup sebentar lalu terbuka lagi dengan tab yang sama. Login tetap ada. Kalau ada formulir yang belum dikirim, kirim dulu.	Flow ненадолго закрывается, а затем снова открывается с теми же вкладками. Вы остаетесь в системе. Если у вас есть неотправленная форма, сначала отправьте ее.
+Buka ulang	Перезапустить
+resep nasi goreng	рецепт жареного риса
+Jelaskan inflasi pakai contoh warung	Объясните инфляцию с помощью продуктового ларька
+Kemarin gorengan 1.000, sekarang 1.500. Uangnya sama, dapatnya lebih sedikit.	Вчера перекус стоил 1000, сегодня 1500. Те же деньги, меньше закусок.
+{1}Tab Angin	{1}Вкладка «Бриз»
+Selamat datang di Flow.	Добро пожаловать во Flow.
+Beberapa langkah pendek, satu hal di tiap langkah. Semuanya bisa diubah lagi di Pengaturan.	Несколько коротких шагов, одно за другим. Вы можете изменить все это позже в настройках.
+Terang atau gelap?	Светлая тема или темная тема?
+Jendela ini langsung ikut berubah.	Это окно сразу изменится.
+Pilih warnanya.	Выберите цвет.
+Warna tombol dan jendela. Warna lain bisa dibuat sendiri nanti.	Цвет кнопок и окон. Позже вы сможете сделать свой собственный.
+Tab di mana?	Куда должны идти вкладки?
+Di samping lebih lega kalau tabmu banyak.	На боковой стороне будет больше места, если вы будете вести много вкладок.
+Bar bookmark: {0}	Панель закладок: {0}
+tampil	видимый
+sembunyi	скрытый
+Seberapa kencang kipasnya?	С какой скоростью должен вращаться вентилятор?
+Hemat untuk RAM kecil, Kencang untuk game dan komputer kuat.	Экономия для небольшого объема оперативной памяти, Полная скорость для игр и мощных компьютеров.
+Mencari lewat apa?	Какая поисковая система?
+Mesin pencari	Поисковая система
+Bertanya ke AI mana?	Какой ИИ вы спрашиваете?
+Jadi tombol di beranda. Akunnya tetap akunmu sendiri di situs itu.	Она становится кнопкой на главной странице. Вы используете свою учетную запись на этом сайте.
+Tombol Tanya AI membuka	Откроется кнопка «Спросить AI»
+Ketik !yt, langsung ke YouTube.	Введите !yt и перейдите прямо на YouTube.
+Tanda seru dan kode situs, namanya bang. Coba di sini.	Восклицательный знак и код сайта: это ура. Попробуйте здесь.
+!yt lagu tidur	!yt sleep music
+Coba bang	Попробовать бэнг
+Mencari "{0}" di {1}.	Ищем “{0}” на {1}.
+Membuka pengunduh video untuk tautan itu.	Открывает загрузчик видео по этой ссылке.
+Membuka {0}.	Открывается {0}.
+!ig kucing	!ig cats
+!shopee sepatu	!shopee shoes
+!ai jelaskan inflasi	!ai explain inflation
+AI pilihanmu	ИИ, который вы выбрали
+Unduh video dari halamannya.	Загрузите видео со страницы.
+Di YouTube, Instagram, TikTok, dan situs video lain, tombol unduh muncul di kotak alamat. Pemakaian pertama mengunduh alatnya, 23 MB.	На YouTube, Instagram, TikTok и других видеосайтах в адресной строке появляется кнопка загрузки. При первом использовании загружается инструмент, 23 МБ.
+Tab Angin: lewat, lalu hilang.	Вкладка «Бриз»: проходит мимо, потом уходит.
+Ctrl+Shift+K membuka tab privat yang menutup dirinya sendiri setelah 10 menit. Riwayat dan cookie-nya tidak tersisa.	Ctrl+Shift+K открывает личную вкладку, которая закрывается через 10 минут. Никакой истории или файлов cookie не осталось.
+Extension Chrome bisa dipasang.	Расширения Chrome здесь работают.
+Salin alamatnya dari Chrome Web Store, lalu buka menu, Extension, Dari tautan. Baca izin yang diminta sebelum mengaktifkan.	Скопируйте адрес из Интернет-магазина Chrome, затем откройте меню «Расширение» — «По ссылке». Прежде чем включать его, прочтите разрешения.
+Jadikan browser utama?	Сделать его браузером по умолчанию?
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di Flow. Windows membuka halamannya, kamu yang memilih di sana.	Ссылки из WhatsApp, электронной почты и других программ открываются в Flow. Windows открывает страницу, и вы там делаете выбор.
+Buka Setelan Windows	Откройте настройки Windows
+Profil dan situs bisa dikunci.	Профили и сайты могут быть заблокированы.
+Kata sandi diminta sebelum profil atau situs pilihanmu terbuka. Kalau mau memakainya, atur nanti di Pengaturan, Kunci dan fokus.	Прежде чем откроется выбранный вами профиль или сайты, запрашивается пароль. Настройте его позже в «Настройки», «Блокировка и фокус».
+Langkah {0} dari {1}	Шаг {0} из {1}
+Mulai menjelajah	Начните просматривать веб-страницы
+Sambutan	Добро пожаловать
+Lewati	Пропустить
+Permainan Orbit Dodge	Игра Орбитальное уклонение
+Main Orbit Dodge	Играть в Орбитальный Додж
+Terbaik {0}	Лучший результат {0}
+Main lagi	Сыграй в игру еще раз
+Setelan situs	Настройки сайта
+Tentang	О программе
+Halaman tidak ada	Страница не найдена
+Hari ini	Сегодня
+Kemarin	Вчера
+Cari di riwayat...	История поиска...
+Hapus semua	Удалить все
+Hapus semua riwayat?	Удалить всю историю?
+Seluruh riwayat penjelajahan akan dihapus permanen.	Вся ваша история посещений будет удалена навсегда.
+Riwayat dibersihkan.	История очищена.
+Belum ada riwayat yang cocok.	Пока нет соответствующей истории.
+Belum ada berkas yang diunduh.	Файлы еще не загружены.
+Jeda	Пауза
+Tampilkan	Показать
+Berkas tanpa nama	Безымянный файл
+{0} detik lagi	Осталось {0} секунд
+{0} menit lagi	осталось {0} минут
+{0} jam {1} menit lagi	{0} часов осталось {1} минут
+Selesai	Готово
+Selesai • {0}	Готово • {0}
+Dibatalkan	Загрузка отменена
+Terganggu	Загрузка прервана
+lewat {0} jalur	более {0} подключений
+, {0}/dtk{1}	, {0}/s{1}
+{0} dari {1}{2}{3}	{0} из {1}{2}{3}
+{0} diunduh	{0} загружено
+Belum ada unduhan	Пока нет загрузок
+Ya	Да
+Oke	ОК
+Tidak	Нет
+Izinkan skrip menghubungi situs ini?	Разрешить сценарию связаться с этим сайтом?
+Sebuah skrip pengguna ingin mengambil atau mengirim data ke situs yang tidak ada di daftarnya.	Пользовательский скрипт хочет получить или отправить данные на сайт, которого нет в его списке.
+Izinkan akses kamera?	Разрешить доступ к камере?
+Situs ini ingin menggunakan kamera kamu untuk mengambil gambar atau video.	Этот сайт хочет использовать вашу камеру для съемки фотографий или видео.
+Izinkan akses mikrofon?	Разрешить доступ к микрофону?
+Situs ini ingin menggunakan mikrofon kamu untuk merekam suara.	Этот сайт хочет использовать ваш микрофон для записи звука.
+Izinkan kamera & mikrofon?	Разрешить камеру и микрофон?
+Situs ini ingin menggunakan kamera dan mikrofon kamu.	Этот сайт хочет использовать вашу камеру и микрофон.
+Izinkan lokasi kamu?	Разрешить ваше местоположение?
+Situs ini ingin mengetahui lokasi kamu saat ini.	Этот сайт хочет знать ваше текущее местоположение.
+Izinkan notifikasi?	Разрешить уведомления?
+Situs ini ingin mengirim notifikasi ke perangkat kamu.	Этот сайт хочет отправлять уведомления на ваше устройство.
+Izinkan membaca papan klip?	Разрешить чтение буфера обмена?
+Situs ini ingin membaca isi papan klip kamu.	Этот сайт хочет прочитать ваш буфер обмена.
+Izinkan perangkat MIDI?	Разрешить MIDI-устройства?
+Situs ini ingin mengakses perangkat MIDI.	Этот сайт хочет получить доступ к MIDI-устройствам.
+Izinkan mode layar penuh?	Разрешить полноэкранный режим?
+Situs ini ingin ditampilkan dalam mode layar penuh.	Этот сайт хочет быть показан в полноэкранном режиме.
+Izinkan kunci penunjuk?	Разрешить блокировку указателя?
+Situs ini ingin mengunci penunjuk tetikus kamu.	Этот сайт хочет заблокировать указатель мыши.
+Izinkan berbagi layar?	Разрешить демонстрацию экрана?
+Situs ini ingin menampilkan atau merekam layar kamu.	Этот сайт хочет показать или записать ваш экран.
+Izinkan membuka aplikasi?	Разрешить открыть приложение?
+Situs ini ingin membuka aplikasi eksternal.	Этот сайт хочет открыть внешнее приложение.
+Situs ini meminta izin "{0}".	Этот сайт запрашивает разрешение “{0}”.
+Skrip {0} ke {1}	Скрипт {0} для {1}
+Permintaan dari: {0}	Запрос от: {0}
+Permintaan dari situs ini	Запрос с этого сайта
+Ubah bookmark	Изменить закладку
+Bookmark dihapus.	Закладка удалена.
+Riwayat dihapus.	Запись в истории удалена.
+Buat kata sandi utama. Semua sandi dikunci dengannya dan tak bisa dibuka tanpa itu, bahkan oleh program lain di komputer ini. Lupa kata sandi utama = semua sandi hilang dan tidak bisa dipulihkan.	Создайте мастер-пароль. Все пароли блокируются с его помощью и не могут быть открыты без него, даже другими программами на этом компьютере. Забудьте главный пароль = все пароли утеряны и не подлежат восстановлению.
+Minimal 8 karakter	Минимум 8 символов
+Buat kata sandi utama	Создать мастер-пароль
+Kata sandi utama minimal 8 karakter.	Мастер-пароль должен состоять как минимум из 8 символов.
+Brankas sandi dibuat.	Хранилище паролей создано.
+Gagal membuat brankas.	Не удалось создать хранилище.
+Kata sandi utama	Мастер-пароль
+Masukkan kata sandi utama untuk membuka brankas.	Введите главный пароль, чтобы открыть хранилище.
+Brankas terbuka.	Хранилище разблокировано.
+Kata sandi utama salah.	Неправильный мастер-пароль.
+Ubah sandi	Изменить пароль
+Tambah sandi	Добавить пароль
+Nama pengguna atau email	Имя пользователя или адрес электронной почты
+Sandi	Пароль
+Lihat	Показать
+Sembunyikan	Скрыть
+Sandi tidak boleh kosong.	Пароль не может быть пустым.
+Sandi disimpan.	Пароль сохранен.
+Alamat situs	Адрес сайта
+Nama pengguna	Имя пользователя
+Berkas itu bukan ekspor sandi yang dikenal. Kolomnya harus memuat url, username, dan password.	Этот файл не является экспортированным известным паролем. Его столбцы должны содержать URL-адрес, имя пользователя и пароль.
+{0} sandi diimpor	Импортировано {0} паролей
+{0} dilewati karena sudah ada. Hapus berkas CSV-nya sekarang: isinya sandi yang bisa dibaca siapa saja.	{0} пропущены, поскольку они уже существуют. Удалите файл CSV сейчас: в нем хранятся пароли, которые может прочитать каждый.
+Mengerti	Понятно
+Impor CSV	Импортировать CSV-файл
+Sandi tersimpan terenkripsi. Saat kamu login di sebuah situs, Flow menawarkan menyimpannya, lalu mengisinya otomatis saat kamu kembali.	Пароли хранятся в зашифрованном виде. Когда вы входите на сайт, Flow предлагает сохранить пароль, а затем вводит его, когда вы вернетесь.
+Belum ada sandi tersimpan.	Сохраненных паролей пока нет.
+Salin	Копировать
+Sandi disalin. Tempel segera; papan klip bisa dibaca aplikasi lain.	Пароль скопирован. Вставьте его скорее; другие приложения могут читать буфер обмена.
+Hapus sandi {0}?	Удалить пароль для {0}?
+Sandi ini dihapus permanen dari brankas.	Этот пароль будет навсегда удален из хранилища.
+Ganti kata sandi utama	Изменить главный пароль
+Masukkan kata sandi utama sekarang.	Введите текущий мастер-пароль.
+Kata sandi utama baru	Новый мастер-пароль
+Minimal 8 karakter. Catat baik-baik; lupa = semua sandi hilang.	Минимум 8 символов. Запишите это; забудь = все пароли потеряны.
+Gagal: kata sandi baru minimal 8 karakter.	Не удалось: новый пароль должен содержать не менее 8 символов.
+Kata sandi utama diganti.	Мастер-пароль изменен.
+Gagal: kata sandi utama sekarang salah.	Ошибка: текущий мастер-пароль неверен.
+Perbarui sandi {0}?	Обновить пароль для {0}?
+Simpan sandi {0}?	Сохранить пароль для {0}?
+Sandi disimpan di brankas.	Пароль сохранен в хранилище.
+foto yang hilang	пропавшая фотография
+papan jalannya kosong	указатель пуст
+pintunya ditutup	дверь закрыта
+nunggunya kelamaan	ждал слишком долго
+gemboknya nggak cocok	замок не подходит
+servernya lagi pusing	у сервера кружится голова
+nggak boleh lewat	Въезд запрещен
+digembok pemiliknya	заперт его владельцем
+sebentar lagi kok	почти там
+Aduh	Ой
+yah, sobek	о нет, порван
+kabelnya lepas	кабель оторвался
+Pilih profil	Выберите профиль
+Buka sebagai siapa?	Кто использует браузер?
+Nama, misalnya Sekolah	Имя, например Школа
+Nama profil	Имя профиля
+Buat dan buka	Создать и открыть
+Tambah profil	Добавить профиль
+Semua jejaknya dihapus saat ditutup	Каждый след удаляется при закрытии
+Tanyakan setiap kali dibuka	Спрашивайте каждый раз, когда он открывается
+Sedang terbuka	Уже открыто
+Terkunci	Заблокировано
+Tekan Enter untuk membuka	Нажмите Enter, чтобы открыть
+Tamu	Гость
+Privat	Приватно
+Profil: {0} (Ctrl+Shift+M)	Профиль: {0} (Ctrl+Shift+M)
+Semua dihapus saat ditutup	Все удаляется при закрытии
+Tutup mode tamu	Выйти из гостевого режима
+Kelola profil	Управление профилями
+Ubah profil	Редактировать профиль
+Warna	Цвет
+Gambar	Картина
+Profil baru	Новый профиль
+Isi dulu nama profilnya.	Сначала введите имя профиля.
+Profil gagal disimpan.	Не удалось сохранить профиль.
+Hapus profil {0}?	Удалить профиль {0}?
+Login, bookmark, riwayat, dan pengaturan profil ini dihapus permanen. Berkas di folder unduhan tetap ada.	Входы, закладки, история и настройки этого профиля будут удалены без возможности восстановления. Файлы в папке загрузок остаются.
+Profil {0} dihapus.	Профиль {0} удален.
+{0} terkunci. Buka profil itu dan hapus kuncinya dulu.	{0} заблокирован. Откройте этот профиль и сначала снимите его блокировку.
+Tutup dulu semua jendela {0}, lalu hapus lagi.	Сначала закройте все окна {0}, а затем удалите его снова.
+Profil ini tidak bisa dihapus.	Этот профиль невозможно удалить.
+Pakai profil berbeda untuk sekolah, pribadi, atau orang lain di komputer ini. Klik namanya untuk membuka. Profil bisa dikunci dengan kata sandi lewat menu, Kunci dan fokus.	Используйте разные профили для школы, личного использования или других людей на этом компьютере. Нажмите на имя, чтобы открыть его. Профили можно заблокировать паролем из меню «Блокировка и фокусировка».
+Tanyakan profil saat dibuka	Запросить профиль при запуске
+Pemilih profil muncul kalau ada lebih dari satu profil.	Средство выбора профиля появляется, если имеется более одного профиля.
+Sedang dipakai di jendela ini	Используется в этом окне
+Ubah nama dan warna	Изменить имя и цвет
+Tidak ada internet	Нет подключения к Интернету
+Periksa Wi-Fi atau kabel jaringan. Halaman dimuat ulang sendiri begitu koneksi kembali.	Проверьте Wi-Fi или сетевой кабель. Страница перезагрузится сама, как только вы вернетесь в Интернет.
+Alamat ini tidak ditemukan	Этот адрес не найден
+Tidak ada situs di {0}. Periksa ejaannya, atau cari namanya.	Сайта по адресу {0} нет. Проверьте написание или найдите его название.
+Situs menolak tersambung	Сайт отказался подключаться
+{0} ada, tapi tidak menerima sambungan. Coba lagi beberapa saat lagi.	{0} существует, но не принимает соединения. Попробуйте еще раз через некоторое время.
+Situs terlalu lama menjawab	Сайт слишком долго отвечал
+{0} tidak merespons. Situsnya mungkin sedang ramai, atau koneksimu lambat.	{0} не отвечает. Возможно, сайт занят или у вас медленное соединение.
+Koneksi ke situs ini tidak aman	Соединение с этим сайтом не защищено
+Sertifikat {0} tidak bisa diverifikasi. Sandi atau data yang kamu kirim bisa dibaca orang lain.	Сертификат {0} не удалось проверить. Другие люди могут прочитать пароли или данные, которые вы отправляете.
+Halaman ini diblokir	Эта страница заблокирована
+Pemblokir iklan menahan {0}. Matikan di Pengaturan kalau kamu memang ingin membukanya.	Блокировщик рекламы остановлен {0}. Отключите его в настройках, если вы действительно хотите его открыть.
+Halaman ini tidak ada	Эта страница не существует
+Mungkin alamatnya salah ketik, atau {0} sudah memindahkan halamannya.	Возможно, адрес введен с ошибкой, или {0} переместил страницу.
+Situs sedang bermasalah	На сайте возникли проблемы
+Server {0} gagal memproses permintaan. Masalahnya bukan di komputermu.	Серверу {0} не удалось обработать запрос. Проблема не в вашем компьютере.
+Kamu tidak punya akses	У вас нет доступа
+{0} tidak mengizinkan halaman ini dibuka. Mungkin kamu perlu masuk dulu.	{0} не позволяет открыть эту страницу. Возможно, вам придется сначала войти в систему.
+Halaman ini berhenti	Эта страница остановлена
+Prosesnya kehabisan memori atau mengalami gangguan. Tab lain tidak terpengaruh.	Процессу не хватило памяти или произошел сбой. Другие вкладки не затрагиваются.
+Situs ini terkunci	Этот сайт заблокирован
+Masukkan kata sandi kunci untuk membuka {0}.	Введите пароль блокировки, чтобы открыть {0}.
+Nanti dulu, kamu sedang fokus	Не сейчас, ты сосредоточен
+{0} ditahan sampai {1}.	{0} задерживается до {1}.
+Kamu memblokir situs ini	Вы заблокировали этот сайт
+{0} tidak dibuka karena ada di daftar blokirmu.	{0} не был открыт, поскольку он находится в вашем черном списке.
+Halaman tidak bisa dibuka	Страница не может быть открыта
+Sambungan ke {0} terputus sebelum halaman selesai dimuat.	Соединение с {0} было потеряно до завершения загрузки страницы.
+spasi atau klik untuk balik arah	пробел или щелкните, чтобы изменить направление
+situs ini	этот сайт
+Kembali ke aman	Вернуться в безопасность
+Tetap lanjutkan	Продолжить в любом случае
+Sertifikat tidak bisa diizinkan. Muat ulang halamannya dulu.	Сертификат не может быть разрешен. Сначала перезагрузите страницу.
+Coba lagi	Попробуйте еще раз
+Cari namanya	Найдите его имя
+Cari versi arsip	Ищите архивную копию
+Buka pengaturan	Открыть настройки
+Ke beranda	Перейти на домашнюю страницу
+Tab dan jendela	Вкладки и окна
+Tab Angin, privat dan hilang sendiri	Вкладка «Бриз» приватная и ушла сама собой
+Tutup tab	Закрыть вкладку
+Buka lagi tab yang ditutup	Открыть закрытую вкладку заново
+Tutup tab kembar	Закрыть повторяющиеся вкладки
+Grupkan tab per situs	Группировать вкладки по сайтам
+Tab berikutnya	Следующая вкладка
+Tab sebelumnya	Предыдущая вкладка
+Lepas tab ke jendela baru	Переместить вкладку в новое окно
+Kembalikan tab ke jendela utama	Вернуть вкладку в главное окно
+Lepas tab lain dari memori	Выгрузить другие вкладки из памяти
+Navigasi	Навигация
+Ke address bar	Перейти в адресную строку
+Tunjuk video yang mau diunduh	Наведите курсор на видео для скачивания
+Buat kode QR	Сделать QR-код
+Salin tautan bersih	Скопировать чистую ссылку
+Alt+Kiri	Alt+Left
+Alt+Kanan	Alt+Right
+Muat ulang tanpa cache	Перезагрузить без кеша
+Halaman	Страница
+Terjemahkan halaman, atau kembalikan aslinya	Перевести страницу или восстановить оригинал
+Tangkap layar halaman	Сделайте скриншот страницы
+Simpan atau hapus bookmark	Добавить или удалить закладку
+Lihat kode sumber	Посмотреть исходный код страницы
+Perbesar	Увеличить
+Perkecil	Уменьшить
+Ukuran normal	Нормальный размер
+Ganti tema terang atau gelap	Переключение между светом и тьмой
+Tentang Flow	О Flow
+Tab ini	Эта вкладка
+Tidak ada yang cocok. Coba kata lain.	Никаких совпадений. Попробуйте другое слово.
+Buka artikel dulu, lalu nyalakan mode baca.	Сначала откройте статью, затем включите режим чтения.
+Halaman ini tidak punya artikel yang cukup panjang untuk mode baca.	На этой странице нет статей, достаточно длинных для режима чтения.
+Kecilkan teks	Меньший текст
+Besarkan teks	Текст большего размера
+Dari {0}, sekitar {1} menit baca	С {0}, около {1} минут на чтение
+Disimpan ke folder unduhan: {0}	Сохранено в папке загрузок: {0}
+Tangkapan layar gagal disimpan. Periksa folder unduhan.	Скриншот не удалось сохранить. Проверьте папку загрузок.
+Tidak ada video di halaman ini.	На этой странице нет видео.
+Video ini tidak bisa dibuat mengambang.	Это видео не может плавать.
+Flow memakai {0} memori untuk semua jendela. Tutup tab yang berat untuk meringankan komputer.	Flow использует {0} памяти для всех окон. Закройте тяжелые вкладки, чтобы облегчить нагрузку.
+Tidak aktif	Неактивный
+Namanya dari udara yang mengalir, logonya kipas dengan empat bilah. Kipas yang baik terasa anginnya, bukan bunyinya; browser ini maunya begitu juga. Dulu namanya Pufutara Browser.	Название происходит от струящегося воздуха, логотип представляет собой веер с четырьмя лопастями. С хорошим вентилятором вы чувствуете ветерок, а не шум; этот браузер хочет быть таким же. Раньше он назывался Pufutara Browser.
+Versi {0}. Dibuat oleh Putra Azzam Elfathin, ditulis dengan Rust dan berjalan di atas mesin Chromium milik Windows (WebView2). Lisensi MIT.	Версия {0}. Сделано Путра Аззамом Эльфатином, написано на Rust и работает на движке Chromium, входящем в состав Windows (WebView2). Лицензия МТИ.
+Lihat pintasan	Показать сочетания клавиш
+Periksa pembaruan	Проверьте наличие обновлений
+Putar kipas	Крутить вентилятор
+Halaman Flow ini tidak ada	Эта страница Flow не существует
+Yang tersedia: pengaturan, riwayat, bookmark, unduhan, extension, pintasan, tugas, profil, sambutan, game, dan tentang. Tulis setelah flow://	Доступны: настройки, история, закладки, загрузки, расширения, ярлыки, задачи, профили, приветствие, игра и о программе. Введите их после flow://
+Tanpa judul	Без названия
+Tidak ada tab yang bisa dibuka kembali.	Нет вкладки, которую можно было бы открыть повторно.
+Bunyikan tab	Включить звук вкладки
+Bisukan tab	Выключить звук вкладки
+Tab dibisukan.	Вкладка отключена.
+Suara tab diaktifkan.	Звук вкладки включен.
+Belum ada bookmark. Tekan Ctrl+D untuk menambahkan halaman ini.	Закладок пока нет. Нажмите Ctrl+D, чтобы добавить эту страницу.
+Hapus bookmark (Ctrl+D)	Удалить закладку (Ctrl+D)
+Bookmark halaman ini (Ctrl+D)	Добавить эту страницу в закладки (Ctrl+D)
+Halaman ini tidak bisa di-bookmark.	Эту страницу нельзя добавить в закладки.
+Bookmark ditambahkan.	Закладка добавлена.
+Kembalikan {0} tab sebelumnya?	Восстановить {0} предыдущие вкладки?
+, dan {0} lainnya	и еще {0} других
+Kembalikan	Восстановить
+Ini hanya untuk halaman web.	Это работает только на веб-страницах.
+Halaman ini tidak punya pencarian.	На этой странице нет поиска.
+Gagal membuka dialog cetak.	Не удалось открыть диалоговое окно печати.
+Halaman disimpan.	Страница сохранена.
+Situs ini	Этот сайт
+{0} mau membuka jendela baru	{0} хочет открыть новое окно
+Ditahan karena muncul tanpa kamu klik.	Сдержался, потому что появился без щелчка.
+Abaikan	Игнорировать
+Bawaan	По умолчанию
+Isian itu belum benar, jadi tidak disimpan.	Эта запись недействительна, поэтому она не была сохранена.
+Terang, gelap, atau mengikuti Windows.	Светлый, темный или такой же, как Windows.
+Ikuti Windows	Как в Windows
+Terang	Светлая
+Gelap	Тёмная
+Hapus data penjelajahan?	Очистить данные просмотра?
+Riwayat, cache, cookie, dan data situs akan dihapus. Tindakan ini tidak bisa dibatalkan.	История, кеш, файлы cookie и данные сайта будут удалены. Это невозможно отменить.
+Data penjelajahan dihapus.	Данные просмотра удалены.
+Kembalikan tampilan bawaan?	Восстановить внешний вид по умолчанию?
+Warna, bentuk, dan tata letak kembali seperti awal. Data dan akunmu tidak berubah.	Цвета, формы и расположение вернулись к тому состоянию, в котором они были изначально. Ваши данные и аккаунты не изменились.
+DNS Windows	Windows DNS
+Cloudflare Keluarga	Семья Клаудфлер
+AdGuard (tahan iklan)	AdGuard (блокирует рекламу)
+AdGuard Keluarga	Семья АдГард
+Buka ulang Flow?	Перезапустить Flow?
+DNS baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	Новый DNS используется после перезапуска Flow. Снова откроются те же вкладки.
+Memeriksa server DNS...	Проверка DNS-сервера...
+Server itu tidak menjawab, jadi tidak dipakai. {0}	Тот сервер не ответил, поэтому он не используется. {0}
+Server DNS menjawab dalam {0} ms.	DNS-сервер ответил через {0} мс.
+Alamat sendiri	Пользовательский адрес
+Alamat server DNS	Адрес DNS-сервера
+Alamat DNS lewat HTTPS dari penyediamu, misalnya NextDNS.	Адрес DNS через HTTPS от вашего провайдера, например NextDNS.
+Periksa dan pakai	Проверьте и используйте
+DNS terenkripsi	Зашифрованный DNS
+Nama situs yang kamu buka tidak terbaca oleh penyedia internet, tapi terlihat oleh penyedia DNS pilihanmu.	Ваш интернет-провайдер не может читать названия сайтов, которые вы открываете, но выбранный вами DNS-провайдер может.
+Letak tab	Положение вкладки
+Di atas	Наверху
+Di samping kiri	С левой стороны
+Mode performa	Режим производительности
+Versi	Версия
+Periksa	Проверить
+Dipakai sekarang	Используется сейчас
+Menghitung...	Расчет...
+Ringankan	Освободите память
+{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	{0} для всех окон и вкладок. Lighten выгружает другие вкладки, не закрывая их.
+Belum bisa dihitung.	Пока невозможно измерить.
+Grafis dan game 3D	Графика и 3D игры
+Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	Посмотрите, какая видеокарта используется и можно ли запускать 3D-игры.
+Utama	Основные
+Yang paling sering dicari: browser utama, saat dibuka, dan pembaruan.	Что люди ищут больше всего: браузер по умолчанию, запуск и обновления.
+Tab terakhir	Табы с прошлого раза
+Yang dilakukan dengan tab sebelumnya saat Flow dibuka.	Что делать с предыдущими вкладками, когда откроется Flow.
+Tanya dulu	Спрашивать
+Langsung buka	Открытие вкладок
+Jangan buka	Не открывайте вкладки
+Ukuran halaman	Размер страницы
+Zoom untuk situs yang belum kamu ubah sendiri.	Масштабирование для сайтов, которые вы не меняли сами.
+Perbarui otomatis	Обновлять автоматически
+Versi baru dipasang diam-diam dan dipakai saat Flow dibuka lagi.	Новые версии устанавливаются незаметно и используются при следующем открытии Flow.
+Ulangi langkah awal dan pengenalan fiturnya.	Повторите первые шаги и ознакомьтесь с функциями.
+Putar	Показать
+Versi {0}, pembuat, dan mesin web.	Версия {0}, создатель и веб-движок.
+Tampilan	Внешний вид
+Terang atau gelap, warna, huruf, dan bentuk.	Светлые или темные, цвета, шрифты и формы.
+Warna tombol	Цвет кнопки
+Untuk tombol utama, saklar, dan penanda.	Для основных кнопок, переключателей и маркеров.
+Warna jendela	Цвет окна
+Mewarnai bar judul, tab, dan toolbar.	Окрашивает строку заголовка, вкладки и панель инструментов.
+Gelapkan semua situs	Темный режим для всех веб-сайтов
+Situs tanpa mode gelap ikut digelapkan. Beberapa gambar bisa tampak aneh.	Сайты без темного режима тоже затемняются. Некоторые изображения могут показаться странными.
+Sudut	Углы
+Bentuk sudut tombol, kartu, dan menu.	Угловая форма кнопок, карточек и меню.
+Bulat	Круглые
+Sedang	Средний
+Kotak	Прямые
+Kerapatan	Плотность интерфейса
+Rapat memberi ruang lebih untuk halaman.	Компактный формат оставляет больше места на странице.
+Lega	Просторно
+Rapat	Компактно
+Huruf	Шрифт
+Huruf untuk Flow, bukan untuk situs.	Шрифт для Flow, а не для сайтов.
+Tulisan tangan	Почерк
+Ukuran tampilan	Размер интерфейса
+Memperbesar tab, tombol, dan menu.	Увеличивает вкладки, кнопки и меню.
+Tampilan bawaan	Внешний вид по умолчанию
+Mengembalikan semua warna, bentuk, dan tata letak.	Восстанавливает все цвета, формы и расположение.
+Letak dan bentuk tab, serta Tab Angin.	Положение и форма вкладок, а также Вкладка «Бриз».
+Bentuk tab	Форма вкладки
+Hanya untuk tab di atas.	Только для вкладок сверху.
+Menyatu dengan toolbar	Присоединен к панели инструментов
+Pil terpisah	Отдельная округлая форма
+Garis bawah	Подчеркнуто
+Tombol tutup tab	Кнопка закрытия вкладки
+Tanda silang di tiap tab.	Крестик на каждой вкладке.
+Selalu tampil	Всегда виден
+Saat disentuh kursor	Когда указатель мыши находится над ним
+Tab baru dibuka	Где открываются новые вкладки
+Tautan selalu dibuka di sebelah halaman asalnya.	Ссылки всегда открываются рядом со страницей, с которой они пришли.
+Di paling ujung	В самом конце
+Di sebelah tab ini	Рядом с этой вкладкой
+Lebar tab di atas	Ширина вкладок сверху
+Tab mengecil sendiri kalau banyak.	Когда их много, вкладки сжимаются сами по себе.
+Lebar tab di samping	Ширина боковых выступов
+Dipakai kalau tab di samping kiri.	Используется, когда вкладки находятся слева.
+Lewat, lalu hilang	Проходит мимо, затем уходит
+Tab privat di jendela biasa. Menutup dirinya sendiri, tanpa riwayat dan cookie. Ctrl+Shift+K.	Приватная вкладка в обычном окне. Закрывается сам, без истории и файлов cookie. Ctrl+Shift+K.
+Buka Tab Angin	Открыть вкладку «Бриз»
+Hilang setelah	Исчезает после этого времени
+Berlaku untuk Tab Angin berikutnya.	Применяется к следующей Вкладка «Бриз».
+5 menit	5 минут
+10 menit	10 минут
+30 menit	30 минут
+1 jam	1 час
+Tombol dan alamat	Кнопки и адрес
+Pilih tombol yang tampil di atas. Yang disembunyikan tetap bisa dipakai dari menu.	Выберите, какие кнопки будут отображаться сверху. Скрытые по-прежнему работают из меню.
+Kembali ke halaman awal. Alt+Home tetap jalan.	Переход на домашнюю страницу. Alt+Home все еще работает.
+Alt+Kanan tetap jalan.	Alt+Right все еще работает.
+Ctrl+R tetap jalan.	Ctrl+R все еще работает.
+Bintang di kotak alamat. Ctrl+D tetap jalan.	Звезда в адресной строке. Ctrl+D все еще работает.
+Blokir situs, kunci, kode QR, layar terbagi, dan lainnya.	Блокируйте сайты, блокировки, QR-коды, разделенный экран и многое другое.
+Muncul di situs video yang dikenal.	Появляется на известных видеосайтах.
+Daftar berkas yang diunduh. Ctrl+J tetap jalan.	Список загруженных файлов. Ctrl+J все еще работает.
+Hanya yang kamu sematkan di halaman Extension.	Только те, которые вы закрепите на странице «Расширения».
+Jumlah tab di pojok kanan atas, untuk mencari dan mengelompokkan.	Счетчик вкладок в правом верхнем углу для поиска и группировки.
+Pemakaian memori saat ini. Klik untuk melepas tab lain.	Текущее использование памяти. Нажмите, чтобы выгрузить другие вкладки.
+Tampil di samping gambar profil.	Отображается рядом с фотографией профиля.
+Kotak alamat	Адресная строка
+Isi kotak alamat	Содержимое адресной строки
+Alamat lengkap muncul lagi saat kotaknya diklik.	Полный адрес возвращается, когда вы нажимаете на панель.
+Nama situs jelas, sisanya abu-abu	Название сайта ясно, остальное серое
+Bersih, hanya nama situs	Чисто, только название сайта
+Alamat lengkap	Полный веб-адрес
+Letak tulisan	Позиция текста
+Saat kotaknya tidak sedang diketik.	Пока вы его не печатаете.
+Rata kiri	Выровнять по левому краю
+Di tengah	В центре
+Deretan bookmark di bawah kotak alamat. Ctrl+Shift+B.	Ряд закладок под адресной строкой. Ctrl+Shift+B.
+Ikon saja	Только значки
+Nama disembunyikan supaya muat lebih banyak.	Скрывает имена, чтобы поместилось больше.
+Latar dan isi halaman yang muncul saat membuka tab baru.	Фон и содержимое страницы отображаются в новой вкладке.
+Redupkan latar	Затемнение фона
+Supaya tulisan tetap terbaca.	Сохраняет текст читабельным.
+Tata letak	Макет
+Letak jam, pencarian, dan pintasan.	Куда идут часы, поиск и ярлыки.
+Menu titik tiga	Трехточечное меню
+Aplikasi yang tampil duluan di pojok kanan atas.	Приложения отображаются первыми в правом верхнем углу.
+Aplikasi Google	Приложения Google
+Ekosistem Pufutara	Экосистема Pufutara
+Jam	Часы
+Jam besar di atas kotak pencarian.	Большие часы над окном поиска.
+Format 24 jam	24-часовой формат
+Matikan untuk 1 sampai 12.	Выключите от 1 до 12.
+Sapaan	Текст приветствия
+Selamat pagi, siang, sore, atau malam.	Доброе утро, день или вечер.
+Sapaan sendiri	Ваше собственное приветствие
+Kosongkan untuk sapaan sesuai jam.	Оставьте пустым для приветствия, которое следует за временем.
+Semangat hari ini.	Хорошего дня.
+Pintasan situs	Ярлыки веб-сайта
+Deretan ikon situs favorit.	Ряд иконок любимых сайтов.
+Diambil dari riwayat di komputer ini.	Взято из истории этого компьютера.
+Kotak catatan yang tersimpan sendiri.	Ящик для заметок, который сохраняет себя.
+Bentuk pencarian	Форма окна поиска
+Sudut kotak pencarian.	Углы окна поиска.
+Ukuran pintasan	Размер ярлыка
+Besar ikon situs.	Размер иконок сайта.
+Kecil	Маленький
+Besar	Большой
+Pakai situs lain	Используйте другой сайт
+Isi alamat kalau tab baru mau langsung membuka situs tertentu.	Введите адрес, если на новых вкладках должен открываться определенный сайт.
+Pencarian dan saran	Поиск и предложения
+Mesin pencari, saran saat mengetik, dan AI.	Поисковая система, предложения по мере ввода и искусственный интеллект.
+Dari mesin pencari	Из поисковой системы
+Yang kamu ketik dikirim ke mesin pencari pilihanmu. Jendela privat tidak pernah mengirimnya.	То, что вы вводите, отправляется в выбранную вами поисковую систему. Частные окна никогда его не отправляют.
+Sumber saran	Источник предложения
+Mesin pencari buatan sendiri tidak punya saran, jadi pilih sumbernya di sini.	Ваши собственные поисковые системы не предлагают никаких предложений, поэтому выберите источник здесь.
+Ikuti mesin pencari	То же, что поисковая система
+Dari riwayat	Из истории посещений
+Satu baris bisa dihapus langsung dari daftar saran, atau dengan Shift+Delete.	Удалить строку можно прямо в списке предложений или с помощью Shift+Delete.
+Dari bookmark	Из закладок
+Bookmark yang cocok muncul paling atas.	Соответствующие закладки отображаются вверху.
+Pindah ke tab	Переключиться на эту вкладку
+Tab yang sudah terbuka muncul di saran, jadi tidak dibuka dua kali.	Уже открытые вкладки отображаются в предложениях, поэтому их нельзя открыть дважды.
+Lengkapi alamat	Полные адреса
+Ketik "you", Enter, langsung ke YouTube kalau kamu sering membukanya.	Введите «вы», Enter и перейдите прямо на YouTube, если вы часто его открываете.
+AI dan jalan pintas	ИИ и ярлыки
+Tombol Tanya AI	Кнопка «Спросить ИИ»
+Dipakai di tab baru dan saat mengetik !ai.	Используется на новых вкладках и при вводе !ai.
+Alamat AI	Веб-адрес ИИ
+Tulis %s di tempat pertanyaan kalau situsnya mendukung.	Поместите %s туда, где стоит вопрос, поддерживает ли это сайт.
+Jalan pintas tanda seru	Ярлыки с восклицательным знаком
+!yt untuk YouTube, !ig, !w, dan ribuan lain. Kode yang tidak dikenal diteruskan ke Brave Search.	!yt for YouTube, !ig, !w, and thousands more. Unknown codes are passed on to Brave Search.
+Performa	Производительность
+Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	Как быстро вращается вентилятор: экономия памяти, балансировка или полная мощность.
+Kecepatan kipas	Скорость вентилятора
+Keadaan sekarang	Текущий статус
+Tab paling berat	Вкладки, использующие больше всего памяти
+Memori tiap tab, dari yang terbesar.	Память на вкладку, сначала по величине.
+Atur sendiri	Ручные настройки
+Tidurkan tab	Усыпляйте вкладки
+Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	Вкладки, которые вы давно не открывали, перестают использовать процессор. Вкладки, воспроизводящие звук, не спят.
+Setelah 1 jam	Через 1 час
+Batas memori	Ограничение памяти
+Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	При превышении вкладки, которые вы не просматривали дольше всего, выгружаются и загружаются снова при открытии. Закрепленные вкладки, вкладки, воспроизводящие звук, или заполняемые вкладки безопасны.
+Tanpa batas	Без ограничений
+1,5 GB	1,5 ГБ
+Hemat memori kartu grafis	Экономьте графическую память
+Matikan kalau gulir terasa berat di layar 4K. Game 3D tetap memakai kartu grafis. Berlaku setelah dibuka ulang.	Выключите, если прокрутка кажется тяжелой на экране 4K. 3D-игры по-прежнему используют видеокарту. Применяется после перезагрузки.
+Tahan putar otomatis	Остановить автозапуск
+Video dan suara menunggu sampai halamannya kamu klik. Berlaku setelah dibuka ulang.	Видео и звук ждут, пока вы не нажмете на страницу. Применяется после перезагрузки.
+Situs yang tidak pernah tidur	Сайты, которые никогда не спят
+Satu alamat per baris. Untuk musik, chat, atau halaman yang harus tetap jalan.	Один адрес в строке. Для музыки, чата или страниц, которые должны продолжать работать.
+Privasi	Конфиденциальность
+Iklan, pelacak, DNS, dan jejak penjelajahan.	Реклама, трекеры, DNS и отслеживание просмотров.
+Iklan dan pelacak	Реклама и трекеры
+Blokir iklan dan pelacak	Блокируйте рекламу и трекеры
+Situs yang boleh beriklan	Сайты, которым разрешен показ рекламы
+Satu alamat per baris.	Один адрес в строке.
+Alamat iklan tambahan	Дополнительные рекламные адреса
+Ikut disaring di semua situs. Satu alamat per baris.	Фильтруется и на всех сайтах. Один адрес в строке.
+Situs dan jaringan	Сайты и сеть
+Situs yang diblokir	Заблокированные сайты
+Tidak bisa dibuka sama sekali. Satu alamat per baris, subdomainnya ikut.	Вообще невозможно открыть. Один адрес в строке, включая субдомены.
+Wajib lewat DNS ini	Всегда требовать этот DNS
+Kalau server DNS-nya mati, situs tidak bisa dibuka. Kalau dimatikan, DNS Windows dipakai sebagai cadangan.	Если DNS-сервер не работает, сайты невозможно открыть. Если этот параметр отключен, DNS Windows используется в качестве резервного варианта.
+Riwayat, cache, cookie, dan data situs.	История, кеш, файлы cookie и данные сайта.
+Hapus data	Удалить данные просмотра
+Kata sandi untuk profil dan situs, dan mode fokus untuk belajar.	Пароли для профилей и сайтов, а также режим фокусировки для учебы.
+Kunci dan mode fokus	Блокировки и режим фокусировки
+Kunci dengan kata sandi, atau tahan situs pengganggu selama belajar.	Заблокируйте пароль или не открывайте отвлекающие сайты во время учебы.
+Kata sandi tersimpan	Сохраненные пароли
+Lihat, impor, dan ubah sandi yang disimpan Flow.	Просматривайте, импортируйте и редактируйте пароли, сохраненные Flow.
+Biarkan aplikasi AI menjelajah lewat Flow, bukan Chrome. Mati sampai kamu menyalakannya.	Разрешите приложениям искусственного интеллекта просматривать данные через Flow, а не через Chrome. Выключен, пока не включишь.
+Tempat simpan dan kecepatan unduhan.	Куда идут загрузки и насколько они быстрые.
+Folder unduhan	Папка загрузок
+Folder Downloads milik Windows.	Папка «Загрузки Windows».
+Tanya lokasi	Спросите, где сохранить
+Pilih tempat simpan setiap kali mengunduh.	Выбирайте место для каждой загрузки.
+Unduhan cepat	Быстрая загрузка
+Berkas di atas 3 MB diambil lewat beberapa jalur sekaligus. Kalau servernya tidak mendukung, dipakai cara biasa.	Файлы размером более 3 МБ загружаются по нескольким соединениям одновременно. Если сервер это не поддерживает, используется обычный способ.
+Mati	Выкл.
+4 jalur	4 соединения
+8 jalur	8 соединений
+16 jalur	16 подключений
+Bagian pengaturan	Разделы настроек
+Cari pengaturan	Поиск настроек
+Tidak ada pengaturan yang cocok. Coba kata lain, misalnya "tab" atau "iklan".	Нет соответствующих настроек. Попробуйте другое слово, например «вкладка» или «объявления».
+Pembaruan	Обновления
+Lainnya	Ещё
+Bentuk	Форма
+Letak	Расположение
+Tab gagal dibuka: {0}	Не удалось открыть вкладку: {0}
+Tab baru di sebelahnya	Новая вкладка рядом с ним
+Duplikat	Дублировать эту вкладку
+Lepas sematan	Открепить
+Sematkan tab	Закрепить вкладку
+Masukkan ke grup baru	Добавить в новую группу
+grup tanpa nama	безымянная группа
+Masukkan ke {0}	Добавить в группу {0}
+Keluarkan dari grup	Удалить из группы
+Tukar sisi	Поменяйте местами две стороны
+Akhiri layar terbagi	Завершить разделение экрана
+Layar terbagi dengan tab baru	Разделенный экран с новой вкладкой
+Layar terbagi dengan tab ini	Разделение экрана с этой вкладкой
+Lepas ke jendela baru	Перейти в новое окно
+Kembalikan ke jendela utama	Вернуться в главное окно
+Tutup tab lain	Закрыть другие вкладки
+Tutup tab di sebelah kanan	Закрыть вкладки справа
+Buka di tab baru	Открыть в новой вкладке
+Buka di latar belakang	Открыть в фоновом режиме
+{0}. Klik untuk membuka.	{0}. Нажмите, чтобы открыть.
+Tab Angin tidak bisa dipindah ke jendela lain.	Вкладка «Бриз» нельзя переместить в другое окно.
+Jendela ini hanya punya satu tab.	В этом окне имеется только одна вкладка.
+Google Gambar	Картинки Google
+Google Berita	Новости Google
+Google Terjemahan	Гугл переводчик
+Wikipedia Indonesia	Индонезийская Википедия
+Wikipedia Inggris	Английская Википедия
+https://translate.google.com/?sl=auto&tl=id&text=%s	https://translate.google.com/?sl=auto&tl=ru&text=%s
+Taruh di kotak untuk diubah	Поместите это в панель для редактирования
+Hapus dari riwayat	Удалить из истории
+Grup	Группа
+{0}: {1} tab. Klik untuk {2}, klik kanan untuk mengubah.	{0}: {1} вкладок. Щелкните {2}, щелкните правой кнопкой мыши для редактирования.
+membuka	расширять
+melipat	складывать
+Nama grup	Название группы
+Warna {0}	Цвет {0}
+Grup tab	Группа вкладок
+Tab baru di grup ini	Новая вкладка в этой группе
+Bubarkan grup	Удалить вкладки из группы
+Tutup grup	Закрыть эту группу
+{0} tab kembar ditutup. Ctrl+Shift+T untuk membukanya lagi.	{0} повторяющихся вкладок закрыты. Ctrl+Shift+T, чтобы снова открыть их.
+Tidak ada tab kembar.	Никаких дублирующих вкладок.
+{0} grup dibuat.	Создано {0} групп.
+Belum ada dua tab dari situs yang sama di luar grup.	Двух вкладок с одного сайта вне группы пока нет.
+Cari tab	Поиск вкладок
+Tidak ada tab yang cocok.	Нет соответствующих вкладок.
+Baru ditutup	Недавно закрытые вкладки
+{0} tab terbuka	Открыто {0} вкладок
+Grupkan per situs	Группировать вкладки по веб-сайту
+Tutup yang kembar	Закрыть повторяющиеся вкладки
+Lepas dari memori	Выгрузить из памяти
+Bisukan atau bunyikan	Включить или выключить звук
+Tegel	Напольная плитка
+Kertas	Бумага
+Kipas	Вентилятор
+Bukit	Холмы
+Kota	Горизонт города
+Fajar	Восход
+Laguna	Лагуна
+Malam	Ночь
+Gambar sendiri	Ваша собственная фотография
+Halaman Flow	Страница браузера Flow
+Ini bagian dari browsernya, bukan situs web. Isinya ada di komputermu.	Это часть браузера, а не веб-сайта. Его содержимое находится на вашем компьютере.
+Koneksi aman	Безопасное соединение
+Yang kamu kirim ke situs ini, seperti kata sandi, dienkripsi di perjalanan. Ini tidak menjamin pemilik situsnya jujur.	То, что вы отправляете на этот сайт, например пароли, по пути шифруется. Это не гарантирует, что владелец сайта честен.
+Komputer ini	Этот компьютер
+Server di komputer ini	Сервер на этом компьютере
+Halaman ini datang dari komputermu sendiri dan tidak lewat internet. Isi kata sandi hanya kalau kamu tahu program yang menjalankannya.	Эта страница создается с вашего компьютера, а не через Интернет. Вводите пароли только в том случае, если вы знаете, какая программа за ними стоит.
+Jaringan lokal	Локальная сеть
+Jaringan lokal, jangan isi sandi penting	Локальная сеть, не вводите важные пароли
+Koneksi jaringan lokal, tidak dienkripsi	Подключение к локальной сети, не зашифрованное
+Orang lain di Wi-Fi yang sama bisa membaca yang kamu ketik. Jangan isi kata sandi yang kamu pakai di tempat lain.	Другие люди, подключенные к тому же Wi-Fi, могут читать то, что вы вводите. Не вводите пароли, которые вы используете где-то еще.
+Tidak aman	Соединение не защищено
+Tidak aman, jangan isi sandi	Небезопасно, не вводите пароли
+Koneksi tidak aman	Соединение не защищено
+Situs ini tidak mengenkripsi data. Kata sandi atau nomor kartu yang kamu kirim bisa dibaca orang lain.	Этот сайт не шифрует данные. Другие люди могут прочитать пароли или номера карт, которые вы отправляете.
+Sertifikat tidak dikenal	Неизвестный сертификат
+Kamu memilih tetap membuka situs ini walau sertifikatnya tidak bisa diverifikasi. Bisa jadi yang menjawab bukan situs aslinya.	Вы решили открыть этот сайт, хотя его сертификат не удалось проверить. Возможно, вы разговариваете не с реальным сайтом.
+Diizinkan	Разрешено
+Ditolak	Запрещено
+{0}: {1}. Klik untuk mengganti.	{0}: {1}. Нажмите, чтобы изменить.
+Hapus cookie dan data yang disimpan situs ini	Удалите файлы cookie и данные, хранящиеся на этом сайте
+Semua setelan situs ini	Все настройки для этого сайта
+Blokir iklan di sini	Заблокируйте рекламу здесь
+Cookie	Файлы cookie
+{0} cookie tersimpan	Сохранено {0} файлов cookie
+Tidak ada cookie	Нет файлов cookie
+Hapus data {0}?	Очистить данные {0}?
+Kamu akan keluar dari akun di situs ini, dan data yang disimpannya di komputer ini hilang.	Вы выйдете из этого сайта, и данные, хранящиеся на этом компьютере, исчезнут.
+Data situs dihapus.	Данные сайта удалены.
+Kamera	Камера
+Mikrofon	Микрофон
+Lokasi	Доступ к местоположению
+Notifikasi	Уведомления
+Papan klip	Буфер обмена
+Banyak unduhan	Несколько загрузок
+Ubah berkas	Редактировать файлы
+Atur jendela	Управление окнами приложений
+Daftar huruf	Список шрифтов
+Alat MIDI	MIDI-устройства
+Sensor gerak	Датчики движения
+Mode tamu tidak punya kunci situs.	Гостевой режим не имеет блокировки сайта.
+Buat dulu kata sandi kuncinya, lalu kunci situs ini.	Сначала создайте пароль блокировки, а затем заблокируйте этот сайт.
+{0} terkunci. Buka dengan kata sandi kunci.	{0} заблокирован. Откройте его с помощью пароля блокировки.
+Situs yang diatur	Сайты с настройками
+Diblokir	Заблокировано
+{0} izin diatur	Установлены разрешения {0}
+Belum diatur	Не настроено
+Blokir situs ini	Заблокировать этот сайт
+Tidak bisa dibuka sampai blokirnya dilepas.	Невозможно открыть, пока вы не разблокируете его.
+Kunci dengan kata sandi	Блокировка паролем
+Lepas lewat halaman Kunci dan fokus.	Удалите его на странице блокировки и фокусировки.
+Kata sandi kunci diminta sebelum situs terbuka.	Пароль блокировки запрашивается перед открытием сайта.
+Atur	Настроить
+Jangan pernah tidurkan	Никогда не усыпляйте
+Tabnya tetap jalan di latar, untuk musik, chat, atau halaman yang lama.	Его вкладки продолжают работать в фоновом режиме для музыки, чата или медленных страниц.
+Boleh beriklan	Разрешить рекламу на этом сайте
+Pemblokir iklan dimatikan khusus di situs ini.	Блокировщик рекламы отключен только на этом сайте.
+Klik sebuah izin untuk menggantinya: tanya dulu, diizinkan, atau ditolak.	Нажмите на разрешение, чтобы изменить его: сначала спросить, разрешено или запрещено.
+Tautan disalin tanpa penanda pelacak.	Ссылка скопирована без тегов отслеживания.
+{0} diblokir.	{0} заблокирован.
+{0} bisa dibuka lagi.	{0} можно открыть снова.
+Buka blokir situs	Разблокировать сайт
+Kunci situs ini	Заблокируйте этот сайт паролем
+Terjemahkan	Переводить
+Sembunyikan tombol Alat	Скрыть кнопку «Инструменты»
+Tombol Alat disembunyikan. Alatnya tetap ada di menu titik tiga, dan tombolnya bisa dimunculkan lagi di Pengaturan.	Кнопка «Инструменты» скрыта. Инструменты по-прежнему находятся в трехточечном меню, и вы можете снова отобразить кнопку в настройках.
+Tautan atau tulisan	Ссылка или текст
+Isi kode QR	Содержимое QR-кода
+Kode QR	QR-код
+Salin gambar	Копировать изображение
+Gambar kode QR disalin.	Изображение QR-кода скопировано.
+Gambar tidak bisa disalin.	Изображение не удалось скопировать.
+Buka dulu halaman yang mau diterjemahkan.	Сначала откройте страницу, которую хотите перевести.
+Teks asli dikembalikan.	Оригинальный текст восстановлен.
+Menerjemahkan. Teks halaman ini dikirim ke Google Translate.	Перевод. Текст этой страницы отправляется в Google Translate.
+Penerjemah tidak menjawab. Coba lagi nanti.	Переводчик не ответил. Повторите попытку позже.
+Halaman ini tidak bisa diterjemahkan.	Эту страницу невозможно перевести.
+Buka dulu halaman yang ada videonya.	Сначала откройте страницу с видео.
+Klik video yang mau diunduh. Esc untuk batal.	Нажмите на видео, которое хотите скачать. Esc для отмены.
+Buka link di tab baru	Открыть ссылку в новой вкладке
+Cari	Поиск
+Terjemahkan halaman	Перевести страницу
+Lihat sumber halaman	Посмотреть исходный код страницы
+Tinggalkan halaman ini?	Покинуть эту страницу?
+Perubahan yang belum disimpan bisa hilang.	Несохраненные изменения могут быть потеряны.
+Pilih gambar latar beranda	Выберите фоновое изображение для дома
+Pilih folder extension (berisi manifest.json)	Выберите папку расширения (с манифестом.json)
+Pilih berkas extension	Выберите файл расширения
+Flow tidak bisa dibuka. Pastikan Microsoft Edge WebView2 Runtime terpasang.	Не удалось запустить Flow. Убедитесь, что установлена среда выполнения Microsoft Edge WebView2.
+Sambungan terputus.	Соединение потеряно.
+Server menjawab {0}.	Сервер ответил {0}.
+server menjawab {0}	сервер ответил {0}
+Berkas di server berubah.	Файл на сервере изменился.
+Berkas ini ditolak oleh pemindai Windows.	Сканер Windows отклонил этот файл.
+Daftar isi alat tidak terbaca.	Не удалось прочитать список файлов инструмента.
+Isi alat pengunduh tidak cocok, jadi tidak dipasang.	Инструмент загрузки не соответствовал своей контрольной сумме, поэтому он не был установлен.
+Alat pengunduh tidak bisa disimpan.	Не удалось сохранить инструмент загрузки.
+Situsnya meminta login, jadi video ini tidak bisa diambil.	Сайт запрашивает вход в систему, поэтому загрузить это видео невозможно.
+Tidak ada video yang bisa diunduh di halaman itu.	На этой странице нет видео для скачивания.
+Halaman itu tidak bisa dibuka. Periksa tautan dan internetmu.	Эту страницу невозможно открыть. Проверьте ссылку и интернет.
+Video ini dilindungi DRM dan tidak bisa diunduh.	Это видео защищено DRM и не может быть загружено.
+Unduhan gagal.	Загрузка не удалась.
+Alat pengunduh tidak bisa dijalankan.	Не удалось запустить инструмент загрузки.
+Menyiapkan alat pengunduh	Подготовка инструмента загрузки
+Folder unduhan tidak bisa ditulis.	В папку загрузок запись невозможна.
+Menggabungkan gambar dan suara	Соединение изображения и звука
+Gambar dan suara gagal digabung ({0}).	Не удалось соединить изображение и звук ({0}).
+Berkas tidak bisa dipindah ke folder unduhan.	Не удалось переместить файл в папку загрузок.
+Mencari video	Ищу видео
+berkas .crx rusak	файл .crx поврежден
+isinya terlalu besar	его содержимое слишком велико
+tidak ada manifest.json yang sah	нет действительного файла манифеста.json
+Extension tidak bisa dipasang: {0}.	Не удалось установить расширение: {0}.
+Folder itu bukan extension: manifest.json tidak ada.	Эта папка не является расширением: файл манифеста.json отсутствует.
+Tautan itu bukan alamat web.	Эта ссылка не является веб-адресом.
+Alamat harus diawali https://.	Адрес должен начинаться с https://.
+Berkas itu bukan skrip pengguna.	Этот файл не является пользовательским скриптом.
+Unduhan dari Web Store gagal: {0}	Не удалось загрузить из Интернет-магазина: {0}
+Mesin web menolak extension ini ({0}).	Веб-движок отклонил это расширение ({0}).
+Tautan itu bukan halaman extension Chrome Web Store.	Эта ссылка не является страницей расширения Интернет-магазина Chrome.
+alamat tidak sah	недействительный адрес
+tidak diizinkan: {0}	запрещено: {0}
+pengalihan tidak sah	недействительное перенаправление
+pengalihan ke http ditolak	перенаправление на http отклонено
+pengalihan ke situs lain ditolak	перенаправление на другой сайт отклонено
+terlalu banyak pengalihan	слишком много перенаправлений
+jawaban terlalu besar	ответ слишком большой
+Alamat DNS tidak sah.	Неверный DNS-адрес.
+Server DNS tidak memberi alamat.	DNS-сервер не дал адреса.
+Ini bukan skrip pengguna: blok ==UserScript== dan @name tidak ada.	Это не пользовательский скрипт: блок ==UserScript== и @name отсутствуют.
+Skrip tidak bisa disimpan.	Скрипт не удалось сохранить.
+isi skrip bukan teks	сценарий не текстовый
+Tidak bisa menghubungi server pembaruan.	Не удалось связаться с сервером обновлений.
+Berkas pembaruan terlalu besar.	Файл обновления слишком велик.
+Folder aplikasi tidak bisa ditulis.	В папку приложения невозможно выполнить запись.
+Aplikasi sedang dipakai program lain.	Приложение используется другой программой.
+Berkas baru gagal dipasang; versi lama tetap dipakai.	Новый файл не удалось установить; старая версия остается в использовании.
+Pembaruan sedang dipasang oleh profil lain.	Другой профиль устанавливает обновление.
+Info pembaruan tidak terbaca.	Не удалось прочитать информацию об обновлении.
+Alamat pembaruan tidak sah.	Неверный адрес обновления.
+Isi pembaruan tidak cocok, jadi tidak dipasang.	Обновление не соответствовало своей контрольной сумме, поэтому оно не было установлено.
+Bahasa baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	Новый язык используется после перезапуска Flow. Снова откроются те же вкладки.
+Bahasa (Language)	Язык (Language)
+Untuk menu, pengaturan, dan pesan Flow. Isi situs tidak berubah.	Для меню, настроек и сообщений Flow. Содержимое сайта не меняется.
+Gagal memuat	Не удалось загрузить
+Tombol	Кнопки
+Latar	Фон
+Isi	Содержимое
+Jejak	Просмотр следов
+Halaman diterjemahkan, termasuk halaman lain di situs ini. Alt+T untuk kembali ke aslinya.	Переведена страница, включая другие страницы этого сайта. Нажмите Alt+T, чтобы вернуться к оригиналу.
+Halaman ini sudah berbahasa {0}.	Эта страница уже находится в {0}.
+Terjemahkan halaman ke	Перевести страницы на
+Dipakai saat menekan Alt+T di situs berbahasa asing.	Используется при нажатии Alt+T на сайте на другом языке.
+Gambar profil di samping menu. Ctrl+Shift+M tetap jalan.	Изображение профиля рядом с меню. Ctrl+Shift+M все еще работает.
+Tampilkan teks asli	Показать исходный текст
+Tampilkan semua	Показать все
+Buka gambar di tab baru	Открыть изображение в новой вкладке
+Bahasa ini belum bisa diunduh. Periksa internet, lalu coba lagi.	Не удалось загрузить этот язык. Проверьте подключение к Интернету и повторите попытку.
+Bahasa ini tidak dikenal.	Неизвестный язык.
+Folder bookmark	Папка закладок
+Tambah bookmark	Добавить закладку
+Impor	Импорт
+Ekspor	Экспорт
+Judul	Заголовок
+Folder	Папка
+Tanpa folder	Нет папки
+Buka semua	Открыть все
+Ubah nama	Переименовать
+Ubah nama folder	Переименовать папку
+Kosongkan untuk membubarkan foldernya. Bookmark di dalamnya tetap ada.	Оставьте это поле пустым, чтобы удалить папку. Закладки внутри сохраняются.
+Seret bookmark untuk mengurutkan atau memindahkannya ke folder lain.	Перетащите закладки, чтобы изменить их порядок или переместить в другую папку.
+Belum ada bookmark. Tekan Ctrl+D pada halaman yang ingin disimpan, atau impor dari browser lama.	Закладок пока нет. Нажмите Ctrl+D на странице, которую хотите сохранить, или импортируйте их из старого браузера.
+Alamatnya harus alamat web, misalnya https://contoh.com.	Адрес должен быть веб-адресом, например https://example.com.
+Alamat ini sudah ada di bookmark.	Этот адрес уже добавлен в закладки.
+Bookmark disimpan.	Закладка сохранена.
+Tidak ada bookmark di berkas itu. Pakai berkas HTML hasil ekspor bookmark dari browser lama.	В этом файле нет закладок. Используйте HTML-файл, экспортированный вашим старым браузером.
+{0} bookmark diimpor, {1} dilewati karena sudah ada.	Закладок: {0} импортировано, {1} пропущено, поскольку они у вас уже есть.
+Bookmark diekspor. Berkasnya bisa dibuka browser lain.	Закладки экспортированы. Другие браузеры могут открыть файл.
+Berkasnya tidak bisa ditulis di sana.	Файл не удалось сохранить там.
+Spasi	Космос
+Kiri	Левый
+Atas	Вверх
+Kanan	Верно
+Bawah	Вниз
+Tekan tombolnya	Нажмите клавиши
+Pakai Ctrl atau Alt, supaya tidak bentrok dengan mengetik.	Используйте Ctrl или Alt, чтобы они не мешали печатать.
+Ctrl+Alt dipakai untuk mengetik simbol. Pilih yang lain.	Ctrl+Alt используется для ввода символов. Выберите другой.
+Tombol itu dipakai untuk menyalin dan menempel. Pilih yang lain.	Эти клавиши используются для копирования и вставки. Выбирайте других.
+{0} sudah dipakai untuk "{1}".	{0} уже используется для “{1}”.
+{0} sudah dipakai Flow.	{0} уже используется Flow.
+Kembalikan bawaan	Восстановить настройки по умолчанию
+Klik sebuah tombol, lalu tekan kombinasi barunya. Backspace mematikannya, Esc membatalkan.	Нажмите клавишу, затем нажмите новую комбинацию. Backspace выключает его, Esc отменяет.
+belum ada pintasan	ярлыка пока нет
+Pakai EasyList dan EasyPrivacy	Используйте EasyList и EasyPrivacy
+Daftar iklan dan pelacak buatan komunitas, diperbarui sendiri tiap 4 hari dari easylist.to. Ukurannya sekitar 4 MB. Kalau dimatikan, daftar pendek bawaan Flow yang dipakai.	Списки рекламы и трекеров, созданные сообществом, автоматически обновляются каждые 4 дня на сайте easylist.to. Около 4 МБ. Если этот параметр отключен, Flow использует собственный короткий список.
+Tab samping saat tidak dipakai	Боковые вкладки, когда они не используются
+Muncul lagi saat kursor menyentuh tepi jendela di sisi tab.	Они возвращаются, когда указатель касается края окна со стороны вкладки.
+Mengecil jadi ikon	Сжиматься до значков
+Hilang sepenuhnya	Скрыть полностью
+Selalu terbuka	Всегда открыт
+Bookmark, riwayat, dan setelan disimpan di folder khusus Flow di Google Drive-mu. Flow tidak bisa membuka berkas Drive yang lain, dan sandi tidak ikut.	Закладки, история и настройки хранятся в частной папке Flow на вашем Google Диске. Flow не может открыть какой-либо другой файл на Диске, и пароли не включены.
+{0}, terakhir {1}	{0}, последняя синхронизация {1}
+Menyinkronkan...	Синхронизация...
+Pilih akunmu di tab Google yang terbuka.	Выберите свою учетную запись на открывшейся вкладке Google.
+Sinkronisasi menyala. Masuk dengan akun yang sama di komputer lain.	Синхронизация включена. Войдите в систему с той же учетной записью на других компьютерах.
+Berhenti menyinkronkan?	Остановить синхронизацию?
+Bookmark, riwayat, dan setelan di komputer ini tetap ada. Salinannya di Google Drive juga tetap ada untuk komputer lain.	Закладки, история и настройки на этом компьютере сохраняются. Копия на Google Диске также останется на других ваших компьютерах.
+Berhenti	Останавливаться
+Hapus salinan di Google Drive?	Удалить копию на Google Диске?
+Salinan di Drive dihapus permanen dan sinkronisasi di komputer ini berhenti. Isi di komputer ini tetap ada.	Копия Диска удаляется без возможности восстановления, и синхронизация на этом компьютере прекращается. Все на этом компьютере сохраняется.
+Hapus salinan	Удалить копию
+Sinkronkan	Синхронизировать сейчас
+Masuk dengan Google	Войти через Google
+Sinkronisasi	Синхронизировать
+Salinan di Google Drive	Скопировать на Google Диск
+Hapus kalau tidak ingin memakai sinkronisasi lagi.	Удалите его, если вы больше не хотите использовать синхронизацию.
+Akun	Счет
+Google tidak bisa dihubungi. Periksa internet.	Не удалось связаться с Google. Проверьте подключение к Интернету.
+Login Google sudah tidak berlaku. Masuk lagi.	Ваш вход в Google больше не действителен. Войдите снова.
+Google menolak permintaan ini. Coba lagi nanti.	Google отклонил этот запрос. Повторите попытку позже.
+Sinkronisasi belum tersedia di versi ini.	Синхронизация пока недоступна в этой версии.
+Google tidak memberi kunci masuk. Coba lagi.	Google не вернул ключ для входа. Попробуйте еще раз.
+Login Google tidak diselesaikan.	Вход в Google не был завершен.
+Login Google dibatalkan.	Вход в Google отменен.
+Flow sudah tersambung. Tab ini boleh ditutup.	Flow подключен. Вы можете закрыть эту вкладку.
+Salinan di Google Drive dibuat Flow yang lebih baru. Perbarui Flow dulu.	Копия Google Диска была сделана с помощью более новой версии Flow. Сначала обновите Flow.
+Agen AI bisa memakai Flow.	Агенты ИИ могут использовать Flow.
+Lewat MCP, Claude, Cursor, dan aplikasi AI lain bisa membuka situs, membaca, mengeklik, dan mengetik di tabnya sendiri. Sandi dan kartu tidak bisa diisinya.	С помощью MCP Claude, Cursor и другие приложения AI могут открывать сайты, читать, щелкать и вводить текст на своих вкладках. Они не могут вводить пароли или карты.
+Agen AI: diizinkan	Агенты ИИ: разрешено
+Agen AI: mati	Агенты ИИ: выключено
+Salin perintah Claude Code	Скопировать команду Клода Кода
+Satu tombol, banyak alat.	Одна кнопка, множество инструментов.
+Jadikan Flow browser utama	Сделайте Flow браузером по умолчанию
+Terjemahkan halaman ini (Alt+T)	Перевести эту страницу (Alt+T)
+Terjemahkan halaman ini	Перевести эту страницу
+Tampilkan teks asli (Alt+T)	Показать исходный текст (Alt+T)
+Di ujung kotak alamat. Alt+T tetap jalan.	В конце адресной строки. Alt+T все еще работает.
+Sehari-hari	Каждый день
+Perlindungan	Защита
+Alat untuk situs ini	Инструменты для этого сайта
+Alat untuk situs ini (Alt+A)	Инструменты для этого сайта (Alt+A)
+Halaman ini	Эта страница
+Ganti akun	Сменить аккаунт
+Tambah akun	Добавить аккаунт
+Kelola akun	Управление аккаунтами
+Sedang dipakai	В настоящее время используется
+Begini tampilnya nanti	Вот как это будет выглядеть
+Semua unduhan	Все загрузки
+Berkas dan video yang kamu unduh muncul di sini.	Здесь отображаются загруженные вами файлы и видео.
+Video dan tautan	Видео и ссылки
+Atur situs dan fokus	Элементы управления сайтом и фокус
+Paling jelas	Самая четкая картинка
+Pas untuk laptop	Подходит для экранов ноутбуков
+Hemat kuota	Сохраняет мобильные данные
+Suara	Аудио
+Tanpa gambar	Без видео
+Tempel tautan videonya di bawah	Вставьте ссылку на видео ниже
+Menyaring alamat pengiklan dan pelacak yang dikenal. {0} diblokir sejak Flow dibuka.	Фильтрует известные адреса рекламы и трекеров. {0} заблокирован с момента открытия Flow.
+Tekan Alt+A di halaman mana pun, atau klik tombol Alat. Tanpa extension.	Нажмите Alt+A на любой странице или нажмите кнопку «Инструменты». Расширение не требуется.
+Unduhan lewat banyak jalur.	Загрузки по нескольким соединениям.
+Berkas di atas 3 MB dibagi ke beberapa sambungan sekaligus, seperti IDM. Sudah ada di dalam Flow, tanpa aplikasi tambahan.	Файлы размером более 3 МБ распределяются по нескольким соединениям одновременно, как IDM. Встроено в Flow, никаких дополнительных приложений не требуется.
+Jumlah jalur unduhan	Количество подключений для скачивания
+Mulai ulang	Перезапуск
+{0} dimulai ulang.	{0} был перезапущен.
+Matikan	Выключать
+{0} dimatikan. Nyalakan lagi dari tombol Alat, Extension.	{0} был отключен. Включите его снова, нажав кнопку «Инструменты», «Расширения».
+Lepas dari toolbar	Открепить от панели инструментов
+Lepas tab yang tidak dilihat	Вкладки релизов, которые вы не просматриваете
+Sembunyikan tombol ini	Скрыть эту кнопку
+Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	Кнопка скрыта. Показать его еще раз в Настройках, Кнопках и адресе.
+Atur tombol toolbar	Настройка кнопок панели инструментов
+Buka ulang Flow	Перезапустить Flow
+Tutup jendela ini	Закрыть это окно
+Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Щелчок правой кнопкой мыши по кнопке на панели инструментов теперь открывает меню, а не сразу его скрывает.
+Klik kanan ikon extension untuk membuka, memulai ulang, mematikan, atau melepasnya.	Щелкните правой кнопкой мыши значок расширения, чтобы открыть его, перезапустить, отключить или убрать с панели инструментов.
+Mematikan extension tidak lagi menghapus datanya.	При отключении расширения его данные больше не удаляются.
+Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	Новые вкладки легче: во время простоя они используют гораздо меньше процессорного времени.

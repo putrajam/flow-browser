@@ -1,0 +1,1280 @@
+Tab {0} terbuka: {1}	分頁{0}開啟： {1}
+Agen AI	AI 代理程式
+Izinkan agen AI	允許 AI 代理
+Claude, Cursor, dan aplikasi AI lain di komputer ini bisa membuka dan memakai situs lewat Flow, termasuk situs tempat kamu sudah masuk.	此電腦上的 Claude、Cursor 和其他 AI 應用程式可以透過 Flow 開啟和使用網站，包括您登入的網站。
+Sambungkan	連接
+Salin, lalu jalankan sekali di terminal.	複製它，然後在終端中運行一次。
+Salin perintah	複製指令
+Perintah disalin. Tempel di terminal.	命令已複製。將其貼到終端中。
+Claude Desktop, Cursor, dan lainnya	克勞德桌面、遊標等
+Tempel ke berkas pengaturan MCP aplikasinya.	將其貼到應用程式的 MCP 設定檔中。
+Salin setelan	複製設定
+Setelan MCP disalin.	已複製 MCP 設定。
+Batasnya	限制
+Tab sendiri	它自己的分頁
+Agen hanya melihat tab di grup "Agen AI" yang ia buka. Tab lain milikmu tidak terlihat.	代理只能看到它在「AI 代理」群組中開啟的分頁。您的其他分頁對其隱藏。
+Sandi dan kartu	密碼和卡片
+Kolom sandi dan kartu tidak bisa diisi agen. Situs yang kamu kunci atau blokir tetap tertutup.	代理無法填寫密碼或卡片欄位。您锁定或阻止的网站将保持关闭状态。
+Tetap awasi	密切關注它
+Situs bisa menyelipkan perintah palsu untuk agen. Matikan kalau sedang tidak dipakai.	網站可能會向代理商提供虛假指示。不使用時將其關閉。
+Buka profil {0}{1}	開啟個人資料{0}{1}
+Mesin pencari utama	預設搜尋引擎
+Dipakai di kotak alamat dan beranda.	用於網址列和主頁。
+Jadikan utama	設定為預設值
+Ubah	編輯
+Hapus	刪除
+Mesin pencari sendiri	您自己的搜尋引擎
+Situs apa saja yang punya pencarian. Kodenya bisa langsung dipakai, misalnya !toko sepatu.	任何帶有搜尋頁面的網站。程式碼立即生效，例如!shop Shoes。
+Tambah	新增
+Tokoku	我的商店
+toko	店鋪
+https://tokoku.id/cari?q=%s	https://myshop.com/search?q=%s
+Simpan	儲存
+Batal	取消
+Nama	姓名
+Kode	程式碼
+Alamat pencarian, dengan %s di tempat kata kunci	搜尋地址， %s為搜尋字詞所在位置
+Kode hanya boleh huruf, angka, titik, atau garis, tanpa spasi.	代碼只能使用字母、數字、點或破折號，不能使用空格。
+Kode !{0} sudah dipakai.	代碼！ {0}已被使用。
+Cari sesuatu di situsnya, salin alamat hasilnya, lalu ganti kata kuncinya dengan %s.	在網站上搜尋某些內容，複製結果地址，然後將搜尋字詞替換為%s。
+Alamat harus diawali https:// dan nama situs yang benar.	位址必須以https://和有效的網站名稱開頭。
+Di jendela Setelan Windows, pilih Flow Browser, lalu tekan "Atur default".	在 Windows 設定中，選擇 Flow Browser，然後按下「設定預設值」。
+Windows menolak pendaftarannya. Coba pasang ulang Flow.	Windows 拒絕註冊。嘗試重新安裝 Flow。
+Browser utama Windows	預設 Windows 瀏覽器
+Memeriksa.	正在檢查。
+Tautan dari program lain sudah terbuka di Flow.	其他程式的連結已在 Flow 中開啟。
+Tautan dari WhatsApp, email, dan program lain belum terbuka di Flow.	來自 WhatsApp、電子郵件和其他程式的連結尚未在 Flow 中開啟。
+Jadikan Flow browser utama?	將 Flow 設定為預設瀏覽器？
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di sini.	來自 WhatsApp、電子郵件和其他程式的連結將在此處開啟。
+Jangan tanya lagi	不要再問我
+Nanti	稍後
+Melihat alamat dan judul semua tab	查看每個分頁的地址和標題
+Membaca dan mengubah riwayat	閱讀並改變你的歷史
+Membaca dan mengubah bookmark	閱讀並更改您的書籤
+Mengatur unduhan	管理下載
+Membaca dan mengubah cookie	讀取和更改cookie
+Membaca papan klip	讀取剪貼簿
+Mengisi papan klip	寫入剪貼簿
+Melihat lalu lintas jaringan	查看網路流量
+Menahan atau mengubah lalu lintas jaringan	阻止或更改網路流量
+Memblokir alamat tertentu	封鎖某些地址
+Memblokir atau mengubah permintaan situs	阻止或更改網站請求
+Menjalankan kode di halaman	在頁面上運行程式碼
+Menjalankan skrip buatan pengguna	運行用戶腳本
+Mengetahui lokasimu	了解您的位置
+Mengirim notifikasi	發送通知
+Berbicara dengan program di komputermu	與電腦上的程式對話
+Mengatur proxy internet	控制您的互聯網代理
+Mengelola extension lain	管理其他擴展
+Mengubah setelan privasi	更改隱私設定
+Mengendalikan halaman lewat alat pengembang	透過開發者工具控制頁面
+Melihat perpindahan halaman	查看您在哪些頁面之間移動
+Merekam layar	錄製螢幕
+Merekam isi tab	記錄分頁內容
+Meminta login akun	要求帳號登入
+Menambah menu klik kanan	新增右鍵選單項
+Membaca tab saat kamu mengkliknya	點擊分頁時讀取該分頁
+Menyimpan data	將資料儲存在電腦上
+Hanya di {0}	僅在網站{0}
+Membaca dan mengubah semua situs	讀取並更改所有站點
+dan {0} lainnya	以及另外{0}個人
+Membaca dan mengubah {0}{1}	讀取並更改{0}{1}
+Tidak membaca situs mana pun	不閱讀任何網站
+Aktifkan {0}?	啟用 {0}？
+Extension ini bisa:	此擴充功能可以：
+Aktifkan	啟用
+Jangan pasang	請勿安裝
+Terpasang, tetapi mesin WebView2 tidak menyediakan izin skrip untuk extension. Pasang skripnya lewat bagian Skrip pengguna.	已安裝，但WebView2引擎不提供擴充的腳本權限。而是將腳本安裝在使用者腳本下。
+{0} terpasang. Pakai dari tombol Alat, Extension, atau sematkan di toolbar.	{0}已安裝。從「工具」按鈕、「擴充功能」中使用它，或將其固定到工具列。
+Pasang dari Chrome Web Store	從 Chrome 線上應用程式商店安裝
+Tempel tautan halaman extension di Chrome Web Store.	將連結貼到 Chrome 線上應用程式商店中的擴充功能頁面。
+Pasang	安裝
+Mengunduh extension.	下載擴充功能。
+Situs untuk {0}	{0}的網站
+Tulis situs yang boleh dibaca, pisahkan dengan koma. Kosongkan untuk kembali ke izin aslinya.	列出它可以讀取的站點，以逗號分隔。留空以傳回其原始權限。
+"{0}" bukan alamat situs, jadi tidak ada yang diubah.	「{0}」不是網站位址，因此沒有任何變更。
+Izin situs disimpan. Muat ulang tab untuk menerapkan.	已儲存網站存取權限。重新加載分頁以應用它。
+tidak ada situs	沒有網站
+Berjalan di: {0}	運行時間： {0}
+situs yang sedang dibuka, selain itu bertanya dulu	您打開的網站；它首先要求任何其他
+Menghubungi: {0}	連接到： {0}
+Menyimpan data di komputer ini	在此計算機上儲存數據
+Skrip bisa membaca dan mengubah halaman di situs itu, termasuk yang kamu ketik. Pasang hanya dari pembuat yang kamu percaya.	腳本可以讀取和更改這些網站上的頁面，包括您鍵入的內容。僅安裝您信任的作者的腳本。
+Perbarui	更新
+{0} skrip {1}?	{0}腳本{1}？
+{0} terpasang. Muat ulang tab untuk menjalankannya.	{0}已安裝。重新加載分頁以運行它。
+Skrip dipasang dari jendela biasa, karena jendela privat tidak menjalankannya.	從普通視窗安裝腳本，因為私有視窗不運行它們。
+Membaca skrip.	讀劇本。
+Isi skrip	腳本程式碼
+Skrip baru	新用戶腳本
+Buka Web Store	打開網路應用程式店
+Dari tautan	來自連結
+Dari .crx	來自.crx
+Dari folder	從資料夾
+Extension Chrome jalan di Flow, kecuali yang butuh fitur milik Google Chrome seperti sinkronisasi akun. Extension dan skrip tidak jalan di jendela privat.	Chrome 擴充功能可在 Flow 中使用，但需要 Google Chrome 自身功能（例如帳戶同步）的擴充功能除外。擴充功能和腳本不在私有視窗中執行。
+Belum ada extension. Buka Web Store, salin tautan halaman extension-nya, lalu pilih Dari tautan.	還沒有擴充。開啟網路應用程式商店，將連結複製到擴充頁面，然後選擇「來自連結」。
+Opsi	選項
+Hapus {0}?	刪除 {0}？
+Berkas extension ini dihapus dari Flow.	此擴充功能的檔案將從 Flow 中刪除。
+Extension dihapus. Muat ulang tab.	擴展名已刪除。重新加載您的分頁。
+Muat ulang tab untuk menerapkan.	重新加載分頁以應用它。
+Aktifkan {0}	啟用 {0}
+Sematkan di toolbar	固定到工具列
+Kalau tidak, tetap bisa dibuka dari tombol Alat, Extension.	如果沒有，您仍然可以透過「工具」按鈕、「擴充功能」開啟它。
+Extension ini tidak punya jendela kecil, jadi jalan sendiri.	該擴充功能沒有彈出窗口，因此它可以獨立運行。
+Izin situs	網站訪問
+Semua situs	所有網站
+Atur situs	選擇網站
+Izin lain	其他權限
+Skrip di extension ini tidak jalan	此擴充功能中的腳本不運行
+Mesin WebView2 tidak memberi izin itu ke extension. Pasang skripnya di Skrip pengguna, di bawah.	WebView2 引擎不會授予擴充該權限。在下面的使用者腳本下安裝腳本。
+Skrip pengguna	使用者腳本
+Skrip .user.js dari Greasy Fork dan sejenisnya, format yang sama dengan Tampermonkey. Klik tombol pasang di situsnya, dan Flow menawarkan untuk memasangnya.	來自 Greasy Fork 和類似網站的 .user.js 腳本，格式與 Tampermonkey 相同。點擊網站上的“安裝”，Flow 將提示安裝。
+Cari di Greasy Fork	瀏覽油膩的叉子
+Tulis skrip	寫一個腳本
+Cabut izin	撤銷存取權限
+Izin situs tambahan dicabut.	額外的網站存取權限被撤銷。
+Hapus skrip {0}?	刪除腳本{0}嗎？
+Skrip dan data yang disimpannya dihapus.	該腳本及其儲存的資料將被刪除。
+Ikon extension disembunyikan. Extension tetap jalan, dan ikonnya bisa dimunculkan lagi di Pengaturan.	隱藏擴充圖示。擴充功能繼續運行，您可以在“設定”中再次顯示圖示。
+{0} dilepas dari toolbar. Buka lagi dari tombol Alat, Extension.	{0}已取消固定。從「工具」按鈕、「擴充」開啟它。
+Muat ulang tab yang sedang dipakai supaya {0} jalan di sana.	重新載入您正在使用的分頁，以便{0}可以在其中運行。
+Lepas {0} dari toolbar	從工具列取消固定{0}
+Sematkan {0} di toolbar	將{0}固定到工具列
+Panel samping {0}	側板： {0}
+Kelola extension	管理擴充
+Sembunyikan ikon extension	隱藏擴充圖標
+Tautan video	影片連結
+Isi tautan videonya dulu.	首先輸入影片連結。
+Unduh alat yt-dlp?	下載 yt-dlp 工具？
+Flow memakai yt-dlp, program sumber terbuka, untuk mengambil video. Ukurannya sekitar 23 MB, diunduh sekali dari github.com/yt-dlp dan isinya dicek sebelum dipakai. Setelah itu diperbarui sendiri.	Flow 使用開源程式 yt-dlp 來取得影片。它大約 23 MB，從 github.com/yt-dlp 下載一次並在使用前檢查。之後它會自行更新。
+Unduh alatnya	下載工具
+Unduh video	下載影片
+Tunjuk video di halaman	指向頁面上的視頻
+Pemakaian pertama mengunduh alat 23 MB.	首先使用下載一個 23 MB 的工具。
+Unduh hanya yang boleh kamu simpan. Sebagian situs, termasuk YouTube, melarangnya di aturan mereka.{0}	僅下載允許保留的內容。包括 YouTube 在內的一些網站在其條款中禁止這樣做。 {0}
+15 menit	15分鐘
+25 menit	25分鐘
+50 menit	50分鐘
+1,5 jam	1.5小時
+3 jam	3小時
+Kunci ini menahan orang yang memakai browsermu. Berkas profil di komputer tidak ikut dienkripsi; untuk sandi, pakai brankas.	此鎖會阻止其他人使用您的瀏覽器。電腦上的設定檔未加密；對於密碼，請使用保管庫。
+{0} detik	{0}秒
+{0} menit	{0}分鐘
+Terlalu banyak percobaan. Coba lagi {0} lagi.	嘗試次數太多。在{0}中重試。
+Kata sandinya salah.	密碼錯誤。
+Profil terkunci	個人資料已鎖定
+Minimalkan	最小化
+Tutup	關閉
+Kata sandi kunci	鎖的密碼
+Buka	開啟
+Profil ini terkunci.	此設定檔已鎖定。
+Mode tamu	訪客模式
+Profil lain	另一個用戶個人資料
+Profil {0} terkunci.	設定檔{0}已鎖定。
+Situs terkunci sudah dikunci lagi.	鎖定的站點再次鎖定。
+Nyalakan dulu kunci profil, atau tambahkan situs.	首先開啟設定檔鎖，或新增網站。
+Buat dulu kata sandi kuncinya.	首先建立鎖定密碼。
+Beranda	首頁
+Ke halaman lain	轉到另一個頁面
+Hentikan fokus	停止對焦模式
+Buka blokirnya	移除方塊
+Buka situs	打開網站
+Sesi fokus selesai.	焦點會議結束。
+Fokus {0} mnt	對焦模式， {0}分鐘
+Mode fokus sampai {0}	對焦模式至{0}
+Fokus ketat {0}?	嚴格關注{0}？
+Sesi ini tidak bisa dihentikan sebelum waktunya habis, juga dengan membuka ulang Flow.	在時間耗盡之前無法停止此會話，即使重新啟動 Flow 也無法停止。
+Mulai	開始
+Fokus dimulai, sampai {0}.	焦點開始，直到{0}。
+Isi dulu situs yang mau ditahan.	首先輸入要阻止的網站。
+Fokus ketat berjalan sampai {0}.	嚴格關注{0}之前。
+Hentikan fokus sekarang?	現在停止對焦模式嗎？
+Masih ada {0} menit lagi.	還剩{0}分鐘。
+Hentikan	停止
+Lanjut fokus	繼續對焦模式
+Ganti kata sandi kunci	更改鎖定密碼
+Tulis kata sandi yang sekarang.	輸入目前密碼。
+Lanjut	下一步
+Kata sandi baru	新密碼
+Minimal 4 karakter.	至少 4 個字元。
+Kata sandi baru minimal 4 karakter.	新密碼至少需要 4 個字元。
+Ulangi kata sandi baru	重複新密碼
+Ganti	變更
+Dua isian tidak sama, jadi tidak diganti.	這兩個條目不匹配，因此沒有任何更改。
+Kata sandi kunci diganti.	鎖定密碼已變更。
+Minimal 4 karakter	至少 4 個字符
+Ketik ulang	再次輸入密碼
+Ulangi	重複密碼
+Dua isian tidak sama.	兩個條目不符。
+Kunci gagal dibuat.	無法建立鎖。
+contoh.com	example.com
+Situs yang mau dikunci	網站要鎖定
+Kunci situs	鎖定網站
+Tulis alamat situsnya, misalnya contoh.com.	輸入網站位址，例如 example.com。
+Lepas	移除
+Lepas kunci {0}?	解除{0}上的鎖定？
+Situs ini bisa dibuka lagi tanpa kata sandi.	無需密碼即可再次開啟該網站。
+Fokus sampai {0}	對焦模式至{0}
+Sesi ketat, jadi tidak bisa dihentikan.	嚴格的會議，所以不能停止。
+{0} situs ditahan. {1}	{0}網站被封鎖。 {1}
+Lama sesi	會話持續時間
+Situs yang ditahan	封鎖的網站
+Satu alamat per baris. Subdomainnya ikut tertahan.	每行一個位址。子網域也被阻止。
+Ketat	嚴格的
+Sesi tidak bisa dihentikan sebelum waktunya habis.	在時間用完之前，會話無法停止。
+Mulai fokus	啟動對焦模式
+Tab yang sudah terbuka ikut ditutup layar, tapi isinya tidak hilang.	已經開啟的分頁也會被覆蓋，但其中的任何內容都不會遺失。
+Mode fokus	對焦模式
+Kunci	鎖定
+{0} Lupa kata sandinya berarti kamu tidak bisa membukanya dari Flow.	{0}如果您忘記密碼，則無法從 Flow 開啟它。
+Buat kata sandi	建立密碼
+Kunci profil ini	鎖定此個人資料
+Kata sandi diminta tiap kali profil ini dibuka.	每次開啟此設定檔時都會要求輸入密碼。
+Matikan kunci profil?	關閉個人資料鎖定嗎？
+Siapa pun yang memakai komputer ini bisa membuka profil ini.	使用這台電腦的任何人都可以開啟此設定檔。
+Kunci otomatis	自動鎖定
+Saat komputer tidak disentuh. Tidak berlaku selama ada tab yang bersuara.	當計算機被單獨放置時。當分頁播放聲音時不適用。
+Jangan	永不
+Setelah 1 menit	1分鐘後
+Setelah 5 menit	5分鐘後
+Setelah 15 menit	15分鐘後
+Setelah 30 menit	30分鐘後
+Longgarkan kunci otomatis?	放開自動鎖定？
+Kunci sekarang	立即鎖定
+Hapus kunci	取下鎖
+Melepas kunci profil dan semua situs.	刪除設定檔和所有網站的鎖定。
+Hapus semua kunci?	移除所有鎖？
+Profil dan situsmu bisa dibuka lagi tanpa kata sandi.	您的個人資料和網站無需密碼即可再次開啟。
+Situs terkunci	鎖定的網站
+Kata sandi diminta sekali, lalu situsnya terbuka sampai Flow ditutup atau dikunci lagi. Berlaku di profil ini, bukan di mode tamu atau browser lain.	要求輸入一次密碼，然後網站將保持開啟狀態，直到 Flow 關閉或再次鎖定。適用於此設定文件，不適用於訪客模式或其他瀏覽器。
+id-ID	zh-TW
+Ganti latar	改變背景
+Latar tab baru	新分頁背景
+Redupkan	將圖片調暗
+Isi di tengah	以內容為中心
+Isi di kiri	左側內容
+Aplikasi	應用領域
+Aplikasi Google dan Pufutara	Google 與Pufutara應用
+Ganti profil	切換設定檔
+Cari, ketik alamat, atau !yt lagu	搜尋、輸入地址或!yt音樂
+Cari atau ketik alamat	搜尋或輸入地址
+Saran	建議
+Riwayat, cookie, dan tab di jendela ini tidak disimpan setelah ditutup. Berkas yang kamu unduh dan bookmark yang kamu buat tetap ada. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	關閉該視窗後，不會保留該視窗中的歷史記錄、cookie 和分頁。您下載的檔案和建立的書籤會保留下來。您的網路供應商和您開啟的網站仍然可以看到您的造訪。
+Sering dibuka	經常訪問
+Catatan	筆記
+Tersimpan otomatis di komputer ini	自動儲存在此電腦上
+Tambah situs	新增網站
+Alamat	網址
+Dokumen	文件
+Slide	幻燈片
+Kalender	日曆
+Foto	照片
+Terjemahan	翻譯
+Formulir	表格
+Kelola akun Google	管理Google帳戶
+Lihat Ekosistem Pufutara	看看Pufutara生態系統
+Tanya {0}	詢問助理{0}
+Mode tamu. Semua dihapus saat ditutup.	訪客模式。關閉時所有內容都會被刪除。
+Profil: {0}. Klik untuk ganti.	個人資料： {0}。點擊切換。
+Ubah situs	編輯網站
+Ubah atau hapus {0}	編輯或刪除{0}
+Selamat pagi.	早安。
+Selamat siang.	午安。
+Selamat sore.	午安。
+Selamat malam.	晚安。
+Cari di web	搜尋網絡
+Isi nama dan alamat yang benar, misalnya youtube.com.	輸入有效的名稱和地址，例如 youtube.com。
+Nama itu sudah dipakai. Pilih nama lain.	該名稱已被使用。選擇另一個。
+Jendela privat	私密視窗
+Tab Angin	微風分頁
+Lewat, lalu hilang. Tab ini tidak menulis riwayat, dan menutup dirinya sendiri saat waktunya habis; sisa menitnya ada di tabnya. Cookie dan login di sini terpisah dari tab lain dan ikut hilang. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	過去了，然後就沒了。此分頁不寫入歷史記錄，並在時間耗盡時自行關閉；分頁上顯示剩餘分鐘數。這裡的 Cookie 和登入與其他分頁是分開的，並隨之消失。您的網路供應商和您開啟的網站仍然可以看到您的造訪。
+Tab baru (Ctrl+T)	新分頁 (Ctrl+T)
+Tab baru	新分頁
+Daftar tab	分頁列表
+Perbesar / Pulihkan	最大化/恢復
+Kembali (Alt+Kiri)	後退（Alt+Left）
+Kembali	返回
+Maju (Alt+Kanan)	前進（Alt+Right）
+Maju	前進
+Muat ulang (Ctrl+R)	重新載入（Ctrl+R）
+Muat ulang	重新載入
+Beranda (Alt+Home)	首頁（Alt+Home）
+Informasi situs	網站資訊
+Unduh video di halaman ini	下載本頁的視頻
+Unduhan (Ctrl+J)	下載（Ctrl+J）
+Unduhan	下載
+Versi baru sudah siap	新版本已準備就緒
+Pemakaian memori. Klik untuk melepas tab lain	內存使用。按一下可卸載其他分頁
+Memori	電腦記憶體
+Profil (Ctrl+Shift+M)	設定檔 (Ctrl+Shift+M)
+Profil	個人資料
+Menu Flow	Flow選單
+Buka ulang untuk memperbarui	重啟即可更新
+Jendela baru	新視窗
+Riwayat	歷史記錄
+Kata sandi	密碼
+Kunci dan fokus	鎖定與專注
+Perkecil zoom	縮小
+Perbesar zoom	放大
+Layar penuh	全螢幕
+Bar bookmark	書籤欄
+Layar terbagi	分割畫面
+Mode baca	閱讀模式
+Tangkap layar	螢幕擷取畫面
+Video mengambang	浮動視頻
+Temukan di halaman	在頁面中尋找
+Cetak	列印
+Simpan halaman	儲存頁面
+Cari tab dan perintah	搜尋分頁和命令
+Pengelola tab	分頁管理器
+Pintasan keyboard	鍵盤快速鍵
+Alat pengembang	開發者工具
+Hapus data penjelajahan	清除瀏覽數據
+Pengaturan	設定
+Keluar	結束
+Alat	工具
+Info situs	網站資訊
+Buka folder	打開資料夾
+Kelola bookmark	管理書籤
+Sebelumnya (Shift+Enter)	上一個（Shift+Enter）
+Berikutnya (Enter)	下一步（輸入）
+Tutup (Esc)	關閉（Esc）
+Geser batas layar terbagi	拖曳以調整分割大小
+Geser lebar panel samping	拖曳以調整側面板的大小
+Tutup panel samping	關閉側板
+Izinkan akses?	允許訪問嗎？
+Blokir	封鎖
+Sekali saja	僅此一次
+Selalu izinkan	始終允許
+Konfirmasi	確認
+Blokir dialog halaman ini	封鎖此頁面的對話框
+Lanjutkan	繼續
+Cari tab, bookmark, atau perintah	搜尋分頁、書籤或命令
+Polos	純色
+Laut	海洋
+Hutan	森林
+Senja	傍晚的暮色
+Anggur	葡萄
+Tinta	墨水
+Langit	天空
+Bata	磚
+Zaitun	橄欖
+Mawar	玫瑰
+Madu	蜂蜜
+Batu	結石
+Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	記憶體是{0}，現在是{1}。播放聲音或正在填滿的分頁被單獨保留。
+Hemat	省電
+Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	分頁在 5 分鐘後進入睡眠狀態，記憶體上限為 1 GB。
+Seimbang	平衡
+Tab ditinggal 30 menit tidur, memori tidak dibatasi.	分頁在 30 分鐘後休眠，記憶體不受限制。
+Kencang	全速
+Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	分頁從不休眠，頁面由顯示卡繪製。適用於強大的電腦和遊戲。
+Cara menggambar halaman berubah setelah Flow dibuka ulang.	Flow 重新啟動後，頁面的繪製方式會改變。
+WebGL mati, jadi game 3D tidak jalan. Coba perbarui driver kartu grafismu.	WebGL 已關閉，因此 3D 遊戲將無法運作。嘗試更新您的圖形驅動程式。
+Digambar prosesor ({0}), jadi game 3D akan berat. Coba perbarui driver kartu grafismu.	由處理器 ({0}) 繪製，因此 3D 遊戲會很慢。嘗試更新您的圖形驅動程式。
+, WebGPU menyala	, WebGPU 已開啟
+{0}. WebGL 2 menyala{1}. Siap untuk game 3D.	{0}。 WebGL 2 位於{1}上。為 3D 遊戲做好準備。
+Tab Angin: hilang sendiri dalam {0} menit, tanpa riwayat	微風分頁： {0}分鐘後消失，不留任何歷史紀錄
+Tab Angin sudah berlalu. Riwayat dan cookie-nya ikut hilang.	微風分頁已過。它的歷史和cookies也消失了。
+Gambar latar dipasang.	背景圖像集。
+baru	新的
+Versi {0} sudah terpasang. Dipakai saat Flow dibuka lagi.	版本{0}已安裝。它將在下次 Flow 開啟時使用。
+Versi {0} sudah terpasang. Buka ulang untuk memakainya.	版本{0}已安裝。重新啟動即可使用。
+Versi {0} sudah yang terbaru.	版本{0}是最新的。
+Memeriksa pembaruan.	檢查更新。
+Versi {0}.	版本{0}。
+Flow diperbarui ke {0}	Flow已更新為{0}
+{0}\n\nLogin, bookmark, dan sandimu tidak berubah.	{0}\n \n您的登入資訊、書籤和密碼保持不變。
+Lihat panduan	顯示指南
+Pasang versi {0} sekarang?	現在安裝版本{0}嗎？
+Flow ditutup sebentar lalu terbuka lagi dengan tab yang sama. Login tetap ada. Kalau ada formulir yang belum dikirim, kirim dulu.	Flow 短暫關閉，然後使用相同的分頁重新開啟。您保持登入狀態。如果您有未發送的表格，請先發送。
+Buka ulang	重新啟動
+resep nasi goreng	炒飯食譜
+Jelaskan inflasi pakai contoh warung	用食品攤解釋通貨膨脹
+Kemarin gorengan 1.000, sekarang 1.500. Uangnya sama, dapatnya lebih sedikit.	昨天一份零食1000，今天1500。同樣的錢，更少的零食。
+{1}Tab Angin	{1}微風分頁
+Selamat datang di Flow.	歡迎使用 Flow。
+Beberapa langkah pendek, satu hal di tiap langkah. Semuanya bisa diubah lagi di Pengaturan.	幾個簡短的步驟，一次一件事。您可以稍後在“設定”中更改所有內容。
+Terang atau gelap?	淺色主題還是深色主題？
+Jendela ini langsung ikut berubah.	該視窗立即發生變化。
+Pilih warnanya.	選擇顏色。
+Warna tombol dan jendela. Warna lain bisa dibuat sendiri nanti.	按鈕和視窗的顏色。您可以稍後自己製作。
+Tab di mana?	分頁應該放在哪裡？
+Di samping lebih lega kalau tabmu banyak.	如果您保留許多分頁，側面會有更多空間。
+Bar bookmark: {0}	書籤列： {0}
+tampil	可見的
+sembunyi	隱
+Seberapa kencang kipasnya?	風扇應該轉多快？
+Hemat untuk RAM kecil, Kencang untuk game dan komputer kuat.	節省少量內存，全速遊戲和強大的計算機。
+Mencari lewat apa?	哪個搜尋引擎？
+Mesin pencari	搜尋引擎
+Bertanya ke AI mana?	你問哪個人工智慧？
+Jadi tombol di beranda. Akunnya tetap akunmu sendiri di situs itu.	它成為主頁上的一個按鈕。您在該網站上使用自己的帳戶。
+Tombol Tanya AI membuka	“詢問 AI”按鈕打開
+Ketik !yt, langsung ke YouTube.	輸入!yt ，直接進入 YouTube。
+Tanda seru dan kode situs, namanya bang. Coba di sini.	一個感嘆號和一個站點代碼：那就是一聲巨響。在這裡嘗試一下。
+!yt lagu tidur	!yt sleep music
+Coba bang	試試 ! 代碼
+Mencari "{0}" di {1}.	在{1}上搜尋「{0}」。
+Membuka pengunduh video untuk tautan itu.	打開該連結的影片下載器。
+Membuka {0}.	打開{0}。
+!ig kucing	!ig cats
+!shopee sepatu	!shopee shoes
+!ai jelaskan inflasi	!ai explain inflation
+AI pilihanmu	您選擇的人工智慧
+Unduh video dari halamannya.	從頁面下載影片。
+Di YouTube, Instagram, TikTok, dan situs video lain, tombol unduh muncul di kotak alamat. Pemakaian pertama mengunduh alatnya, 23 MB.	在 YouTube、Instagram、TikTok 和其他影片網站上，網址列中會顯示下載按鈕。首次使用下載工具，23 MB。
+Tab Angin: lewat, lalu hilang.	微風分頁：經過，然後消失。
+Ctrl+Shift+K membuka tab privat yang menutup dirinya sendiri setelah 10 menit. Riwayat dan cookie-nya tidak tersisa.	Ctrl+Shift+K 開啟一個私人分頁，該分頁會在 10 分鐘後自行關閉。不會留下任何歷史記錄或 cookie。
+Extension Chrome bisa dipasang.	Chrome 擴充功能在這裡工作。
+Salin alamatnya dari Chrome Web Store, lalu buka menu, Extension, Dari tautan. Baca izin yang diminta sebelum mengaktifkan.	從 Chrome 線上應用程式商店複製地址，然後開啟選單「擴充」、「從連結」。打開之前請閱讀權限。
+Jadikan browser utama?	將其設為預設瀏覽器？
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di Flow. Windows membuka halamannya, kamu yang memilih di sana.	來自 WhatsApp、電子郵件和其他程式的連結在 Flow 中開啟。 Windows 開啟該頁面，您可以在那裡做出選擇。
+Buka Setelan Windows	開啟 Windows 設定
+Profil dan situs bisa dikunci.	可以鎖定設定檔和網站。
+Kata sandi diminta sebelum profil atau situs pilihanmu terbuka. Kalau mau memakainya, atur nanti di Pengaturan, Kunci dan fokus.	在開啟您選擇的個人資料或網站之前，需要輸入密碼。稍後在「設定」、「鎖定和聚焦」中進行設定。
+Langkah {0} dari {1}	第{0}步（共{1}步）
+Mulai menjelajah	開始瀏覽網頁
+Sambutan	歡迎
+Lewati	略過
+Permainan Orbit Dodge	軌道躲避遊戲
+Main Orbit Dodge	玩軌道閃避
+Terbaik {0}	最好成績{0}
+Main lagi	再次玩遊戲
+Setelan situs	網站設定
+Tentang	關於
+Halaman tidak ada	找不到頁面
+Hari ini	今天
+Kemarin	昨天
+Cari di riwayat...	搜尋紀錄...
+Hapus semua	刪除所有內容
+Hapus semua riwayat?	刪除所有歷史記錄？
+Seluruh riwayat penjelajahan akan dihapus permanen.	您的整個瀏覽記錄將永久刪除。
+Riwayat dibersihkan.	歷史清零了。
+Belum ada riwayat yang cocok.	還沒有相符的歷史記錄。
+Belum ada berkas yang diunduh.	尚未下載任何文件。
+Jeda	暫停
+Tampilkan	顯示
+Berkas tanpa nama	未命名文件
+{0} detik lagi	還剩{0}秒
+{0} menit lagi	還剩{0}分鐘
+{0} jam {1} menit lagi	還剩{0}小時{1}分鐘
+Selesai	完成
+Selesai • {0}	完成 • {0}
+Dibatalkan	下載已取消
+Terganggu	下載中斷
+lewat {0} jalur	超過{0}連接
+, {0}/dtk{1}	, {0}/s{1}
+{0} dari {1}{2}{3}	{0}共{1}{2}{3}
+{0} diunduh	已下載{0}
+Belum ada unduhan	還沒下載
+Ya	是
+Oke	好
+Tidak	否
+Izinkan skrip menghubungi situs ini?	讓腳本聯繫這個網站？
+Sebuah skrip pengguna ingin mengambil atau mengirim data ke situs yang tidak ada di daftarnya.	使用者腳本想要取得或傳送資料到不在其清單中的網站。
+Izinkan akses kamera?	允許攝影機存取嗎？
+Situs ini ingin menggunakan kamera kamu untuk mengambil gambar atau video.	網站想要使用您的相機拍攝照片或影片。
+Izinkan akses mikrofon?	允許麥克風存取嗎？
+Situs ini ingin menggunakan mikrofon kamu untuk merekam suara.	該網站想要使用您的麥克風來錄製聲音。
+Izinkan kamera & mikrofon?	允許攝影機和麥克風嗎？
+Situs ini ingin menggunakan kamera dan mikrofon kamu.	該網站想要使用您的攝影機和麥克風。
+Izinkan lokasi kamu?	允許您的位置嗎？
+Situs ini ingin mengetahui lokasi kamu saat ini.	網站想知道您目前的位置。
+Izinkan notifikasi?	允許通知嗎？
+Situs ini ingin mengirim notifikasi ke perangkat kamu.	網站想要向您的裝置發送通知。
+Izinkan membaca papan klip?	允許讀取剪貼簿嗎？
+Situs ini ingin membaca isi papan klip kamu.	網站想要讀取您的剪貼簿。
+Izinkan perangkat MIDI?	允許 MIDI 設備嗎？
+Situs ini ingin mengakses perangkat MIDI.	該網站想要存取 MIDI 設備。
+Izinkan mode layar penuh?	允許全螢幕嗎？
+Situs ini ingin ditampilkan dalam mode layar penuh.	該網站想要全螢幕顯示。
+Izinkan kunci penunjuk?	允許指針鎖定嗎？
+Situs ini ingin mengunci penunjuk tetikus kamu.	網站想要鎖定您的滑鼠指標。
+Izinkan berbagi layar?	允許螢幕分享嗎？
+Situs ini ingin menampilkan atau merekam layar kamu.	網站想要顯示或記錄您的螢幕。
+Izinkan membuka aplikasi?	允許打開應用程式嗎？
+Situs ini ingin membuka aplikasi eksternal.	網站想要開啟一個外部應用程式。
+Situs ini meminta izin "{0}".	網站請求「{0}」權限。
+Skrip {0} ke {1}	編寫腳本{0}到{1}
+Permintaan dari: {0}	請求來自： {0}
+Permintaan dari situs ini	來自本網站的請求
+Ubah bookmark	編輯書籤
+Bookmark dihapus.	書籤已刪除。
+Riwayat dihapus.	歷史條目已刪除。
+Buat kata sandi utama. Semua sandi dikunci dengannya dan tak bisa dibuka tanpa itu, bahkan oleh program lain di komputer ini. Lupa kata sandi utama = semua sandi hilang dan tidak bisa dipulihkan.	建立主密碼。所有密碼都用它鎖定，沒有它就無法打開，即使是這台電腦上的其他程式也無法打開。忘記主密碼=所有密碼都遺失且無法恢復。
+Minimal 8 karakter	至少 8 個字符
+Buat kata sandi utama	建立主密碼
+Kata sandi utama minimal 8 karakter.	主密碼至少需要 8 個字元。
+Brankas sandi dibuat.	密碼保管庫已建立。
+Gagal membuat brankas.	無法建立保管庫。
+Kata sandi utama	主密碼
+Masukkan kata sandi utama untuk membuka brankas.	輸入主密碼以開啟保管庫。
+Brankas terbuka.	金庫已解鎖。
+Kata sandi utama salah.	主密碼錯誤。
+Ubah sandi	編輯密碼
+Tambah sandi	新增密碼
+Nama pengguna atau email	使用者名稱或電子郵件
+Sandi	密碼
+Lihat	顯示
+Sembunyikan	隱藏
+Sandi tidak boleh kosong.	密碼不能為空。
+Sandi disimpan.	密碼已儲存。
+Alamat situs	站址
+Nama pengguna	使用者名稱
+Berkas itu bukan ekspor sandi yang dikenal. Kolomnya harus memuat url, username, dan password.	該文件不是已知的密碼導出。其列必須包含 url、使用者名稱和密碼。
+{0} sandi diimpor	已導入{0}密碼
+{0} dilewati karena sudah ada. Hapus berkas CSV-nya sekarang: isinya sandi yang bisa dibaca siapa saja.	已跳過{0}因為它們已存在。立即刪除 CSV 檔案：它包含任何人都可以讀取的密碼。
+Mengerti	知道了
+Impor CSV	導入 CSV
+Sandi tersimpan terenkripsi. Saat kamu login di sebuah situs, Flow menawarkan menyimpannya, lalu mengisinya otomatis saat kamu kembali.	密碼以加密方式儲存。當您登入網站時，Flow 會提示儲存密碼，然後在您返回時填寫該密碼。
+Belum ada sandi tersimpan.	尚未保存密碼。
+Salin	複製
+Sandi disalin. Tempel segera; papan klip bisa dibaca aplikasi lain.	密碼已複製。趕緊貼上；其他應用程式可以讀取剪貼簿。
+Hapus sandi {0}?	刪除{0}的密碼？
+Sandi ini dihapus permanen dari brankas.	該密碼將從保管庫中永久刪除。
+Ganti kata sandi utama	更改主密碼
+Masukkan kata sandi utama sekarang.	輸入目前的主密碼。
+Kata sandi utama baru	新主密碼
+Minimal 8 karakter. Catat baik-baik; lupa = semua sandi hilang.	至少 8 個字元。寫下來；忘記它=所有密碼都遺失了。
+Gagal: kata sandi baru minimal 8 karakter.	失敗：新密碼至少需要 8 個字元。
+Kata sandi utama diganti.	主密碼已更改。
+Gagal: kata sandi utama sekarang salah.	失敗：目前主密碼錯誤。
+Perbarui sandi {0}?	更新{0}的密碼？
+Simpan sandi {0}?	儲存{0}的密碼？
+Sandi disimpan di brankas.	密碼保存在保管庫中。
+foto yang hilang	一張遺失的照片
+papan jalannya kosong	路標是空白的
+pintunya ditutup	門關著
+nunggunya kelamaan	等太久了
+gemboknya nggak cocok	掛鎖不合適
+servernya lagi pusing	服務生感覺頭暈
+nggak boleh lewat	禁止駛入
+digembok pemiliknya	被主人鎖上
+sebentar lagi kok	快到了
+Aduh	哎喲
+yah, sobek	哦不，撕裂了
+kabelnya lepas	電纜鬆動了
+Pilih profil	選擇個人資料
+Buka sebagai siapa?	誰在使用瀏覽器？
+Nama, misalnya Sekolah	名稱，例如學校
+Nama profil	個人資料名稱
+Buat dan buka	創建並打開
+Tambah profil	新增個人資料
+Semua jejaknya dihapus saat ditutup	每條痕跡都會在關閉時被刪除
+Tanyakan setiap kali dibuka	每次打開都詢問
+Sedang terbuka	已經開放
+Terkunci	已鎖定
+Tekan Enter untuk membuka	按 Enter 鍵開啟
+Tamu	訪客
+Privat	私密
+Profil: {0} (Ctrl+Shift+M)	設定檔： {0} (Ctrl+Shift+M)
+Semua dihapus saat ditutup	關閉時所有內容都會被刪除
+Tutup mode tamu	離開訪客模式
+Kelola profil	管理個人資料
+Ubah profil	編輯個人資料
+Warna	顏色
+Gambar	圖片
+Profil baru	新的個人資料
+Isi dulu nama profilnya.	首先輸入設定檔名稱。
+Profil gagal disimpan.	無法儲存設定檔。
+Hapus profil {0}?	刪除個人資料{0}嗎？
+Login, bookmark, riwayat, dan pengaturan profil ini dihapus permanen. Berkas di folder unduhan tetap ada.	此設定檔的登入、書籤、記錄和設定將永久刪除。下載資料夾中的檔案保留。
+Profil {0} dihapus.	個人資料{0}已刪除。
+{0} terkunci. Buka profil itu dan hapus kuncinya dulu.	{0}已鎖定。開啟該設定檔並先解除其鎖定。
+Tutup dulu semua jendela {0}, lalu hapus lagi.	首先關閉{0}的所有窗口，然後再次將其刪除。
+Profil ini tidak bisa dihapus.	該設定檔無法刪除。
+Pakai profil berbeda untuk sekolah, pribadi, atau orang lain di komputer ini. Klik namanya untuk membuka. Profil bisa dikunci dengan kata sandi lewat menu, Kunci dan fokus.	使用不同的設定檔供學校、個人或其他人在此電腦上使用。單擊名稱將其打開。可以使用選單「鎖定和焦點」中的密碼來鎖定設定檔。
+Tanyakan profil saat dibuka	開始時詢問個人資料
+Pemilih profil muncul kalau ada lebih dari satu profil.	當存在多個設定檔時，會出現設定檔選擇器。
+Sedang dipakai di jendela ini	在此視窗中使用
+Ubah nama dan warna	更改名稱和顏色
+Tidak ada internet	沒有網路連線
+Periksa Wi-Fi atau kabel jaringan. Halaman dimuat ulang sendiri begitu koneksi kembali.	檢查您的 Wi-Fi 或網路線。當您重新上線後，該頁面會自行重新載入。
+Alamat ini tidak ditemukan	找不到該地址
+Tidak ada situs di {0}. Periksa ejaannya, atau cari namanya.	{0}處沒有站點。檢查拼寫，或搜尋其名稱。
+Situs menolak tersambung	該網站拒絕連接
+{0} ada, tapi tidak menerima sambungan. Coba lagi beberapa saat lagi.	{0}存在，但不接受連線。過一會兒再試一次。
+Situs terlalu lama menjawab	該網站回覆時間過長
+{0} tidak merespons. Situsnya mungkin sedang ramai, atau koneksimu lambat.	{0}沒有回應。該網站可能很忙，或者您的連線速度很慢。
+Koneksi ke situs ini tidak aman	與該網站的連線不安全
+Sertifikat {0} tidak bisa diverifikasi. Sandi atau data yang kamu kirim bisa dibaca orang lain.	無法驗證{0}的憑證。其他人可以讀取您發送的密碼或資料。
+Halaman ini diblokir	該頁面已被封鎖
+Pemblokir iklan menahan {0}. Matikan di Pengaturan kalau kamu memang ingin membukanya.	廣告攔截器已停止{0}。如果您確實想打開它，請在“設定”中將其關閉。
+Halaman ini tidak ada	該頁面不存在
+Mungkin alamatnya salah ketik, atau {0} sudah memindahkan halamannya.	位址可能有誤，或{0}已移動頁面。
+Situs sedang bermasalah	該網站有問題
+Server {0} gagal memproses permintaan. Masalahnya bukan di komputermu.	{0}的伺服器無法處理該請求。問題不在於你的電腦。
+Kamu tidak punya akses	您無權訪問
+{0} tidak mengizinkan halaman ini dibuka. Mungkin kamu perlu masuk dulu.	{0}不允許開啟此頁面。您可能需要先登入。
+Halaman ini berhenti	該頁面已停止
+Prosesnya kehabisan memori atau mengalami gangguan. Tab lain tidak terpengaruh.	它的進程記憶體不足或崩潰。其他分頁不受影響。
+Situs ini terkunci	該網站已被鎖定
+Masukkan kata sandi kunci untuk membuka {0}.	輸入鎖定密碼以開啟{0}。
+Nanti dulu, kamu sedang fokus	不是現在，你正在集中註意力
+{0} ditahan sampai {1}.	{0}延後到{1}。
+Kamu memblokir situs ini	您封鎖了該網站
+{0} tidak dibuka karena ada di daftar blokirmu.	{0}未打開，因為它位於您的封鎖清單中。
+Halaman tidak bisa dibuka	頁面打不開
+Sambungan ke {0} terputus sebelum halaman selesai dimuat.	在頁面載入完成之前，與{0}的連線已中斷。
+spasi atau klik untuk balik arah	空格或點擊以改變方向
+situs ini	這個網站
+Kembali ke aman	安全返回
+Tetap lanjutkan	仍然繼續
+Sertifikat tidak bisa diizinkan. Muat ulang halamannya dulu.	無法允許該證書。首先重新載入頁面。
+Coba lagi	再試一次
+Cari namanya	搜尋它的名字
+Cari versi arsip	尋找存檔副本
+Buka pengaturan	開啟設定
+Ke beranda	進入首頁
+Tab dan jendela	分頁和視窗
+Tab Angin, privat dan hilang sendiri	微風分頁，私密，自行消失
+Tutup tab	關閉分頁
+Buka lagi tab yang ditutup	重新開啟關閉的分頁
+Tutup tab kembar	關閉重複的分頁
+Grupkan tab per situs	按站點對分頁進行分組
+Tab berikutnya	下一個分頁
+Tab sebelumnya	上一個分頁
+Lepas tab ke jendela baru	將分頁移至新視窗
+Kembalikan tab ke jendela utama	返回分頁到主視窗
+Lepas tab lain dari memori	從記憶體中卸載其他分頁
+Navigasi	導航
+Ke address bar	前往網址列
+Tunjuk video yang mau diunduh	指向要下載的視頻
+Buat kode QR	製作二維碼
+Salin tautan bersih	複製乾淨的連結
+Alt+Kiri	Alt+Left
+Alt+Kanan	Alt+Right
+Muat ulang tanpa cache	重新加載而不使用緩存
+Halaman	頁
+Terjemahkan halaman, atau kembalikan aslinya	翻譯頁面，或恢復原始頁面
+Tangkap layar halaman	截取頁面截圖
+Simpan atau hapus bookmark	新增或刪除書籤
+Lihat kode sumber	查看頁面原始碼
+Perbesar	放大
+Perkecil	縮小
+Ukuran normal	正常尺寸
+Ganti tema terang atau gelap	明暗切換
+Tentang Flow	關於 Flow
+Tab ini	此分頁
+Tidak ada yang cocok. Coba kata lain.	沒有匹配項。嘗試另一個詞。
+Buka artikel dulu, lalu nyalakan mode baca.	先開啟一篇文章，然後開啟閱讀模式。
+Halaman ini tidak punya artikel yang cukup panjang untuk mode baca.	此頁面沒有足夠長的文章供閱讀模式使用。
+Kecilkan teks	較小的文字
+Besarkan teks	較大的文字
+Dari {0}, sekitar {1} menit baca	從{0}開始，閱讀時間大約是{1}分鐘
+Disimpan ke folder unduhan: {0}	儲存到下載資料夾： {0}
+Tangkapan layar gagal disimpan. Periksa folder unduhan.	無法儲存螢幕截圖。檢查下載資料夾。
+Tidak ada video di halaman ini.	該頁面沒有影片。
+Video ini tidak bisa dibuat mengambang.	該視頻無法浮動。
+Flow memakai {0} memori untuk semua jendela. Tutup tab yang berat untuk meringankan komputer.	Flow 對所有視窗使用{0}記憶體。關閉較重的分頁以減輕負載。
+Tidak aktif	不活躍
+Namanya dari udara yang mengalir, logonya kipas dengan empat bilah. Kipas yang baik terasa anginnya, bukan bunyinya; browser ini maunya begitu juga. Dulu namanya Pufutara Browser.	名字來自流動的空氣，標誌是一個有四個葉片的風扇。有了好的風扇，你會感受到微風，而不是噪音；這個瀏覽器希望是一樣的。它曾經被稱為Pufutara瀏覽器。
+Versi {0}. Dibuat oleh Putra Azzam Elfathin, ditulis dengan Rust dan berjalan di atas mesin Chromium milik Windows (WebView2). Lisensi MIT.	版本{0}。由 Putra Azzam Elfathin 製作，以 Rust 編寫，在 Windows 隨附的 Chromium 引擎 (WebView2) 上運行。麻省理工學院許可證。
+Lihat pintasan	顯示鍵盤快速鍵
+Periksa pembaruan	檢查更新
+Putar kipas	轉動風扇
+Halaman Flow ini tidak ada	該Flow頁面不存在
+Yang tersedia: pengaturan, riwayat, bookmark, unduhan, extension, pintasan, tugas, profil, sambutan, game, dan tentang. Tulis setelah flow://	可用：設定、歷史記錄、書籤、下載、擴充功能、捷徑、任務、設定檔、歡迎、遊戲和關於。在flow://之後輸入它們
+Tanpa judul	無題
+Tidak ada tab yang bisa dibuka kembali.	沒有可以重新開啟的分頁。
+Bunyikan tab	取消分頁靜音
+Bisukan tab	將分頁靜音
+Tab dibisukan.	分頁靜音。
+Suara tab diaktifkan.	分頁的聲音已開啟。
+Belum ada bookmark. Tekan Ctrl+D untuk menambahkan halaman ini.	還沒有書籤。按 Ctrl+D 新增此頁面。
+Hapus bookmark (Ctrl+D)	刪除書籤 (Ctrl+D)
+Bookmark halaman ini (Ctrl+D)	將此頁面加入書籤 (Ctrl+D)
+Halaman ini tidak bisa di-bookmark.	該頁面無法添加書籤。
+Bookmark ditambahkan.	已加書籤。
+Kembalikan {0} tab sebelumnya?	恢復{0}以前的分頁？
+, dan {0} lainnya	和另外{0}個人
+Kembalikan	還原
+Ini hanya untuk halaman web.	這只適用於網頁。
+Halaman ini tidak punya pencarian.	該頁面沒有搜尋。
+Gagal membuka dialog cetak.	無法開啟列印對話框。
+Halaman disimpan.	頁面已儲存。
+Situs ini	這個網站
+{0} mau membuka jendela baru	{0}想要開啟一個新視窗
+Ditahan karena muncul tanpa kamu klik.	之所以被推遲，是因為它沒有點擊就出現了。
+Abaikan	忽略
+Bawaan	預設
+Isian itu belum benar, jadi tidak disimpan.	該條目無效，因此未儲存。
+Terang, gelap, atau mengikuti Windows.	淺色、深色或與 Windows 相同。
+Ikuti Windows	跟隨 Windows
+Terang	淺色
+Gelap	深色
+Hapus data penjelajahan?	清除瀏覽資料？
+Riwayat, cache, cookie, dan data situs akan dihapus. Tindakan ini tidak bisa dibatalkan.	歷史記錄、快取、cookie 和網站資料將被刪除。此操作無法撤銷。
+Data penjelajahan dihapus.	瀏覽資料已清除。
+Kembalikan tampilan bawaan?	恢復預設外觀？
+Warna, bentuk, dan tata letak kembali seperti awal. Data dan akunmu tidak berubah.	顏色、形狀和佈局可以追溯到它們最初的樣子。您的資料和帳戶不變。
+DNS Windows	Windows DNS
+Cloudflare Keluarga	Cloudflare 家族
+AdGuard (tahan iklan)	AdGuard（封鎖廣告）
+AdGuard Keluarga	AdGuard 家族
+Buka ulang Flow?	重新啟動 Flow？
+DNS baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	Flow 重新啟動後將使用新的 DNS。相同的分頁將再次開啟。
+Memeriksa server DNS...	正在檢查 DNS 伺服器...
+Server itu tidak menjawab, jadi tidak dipakai. {0}	該伺服器沒有應答，因此未使用。 {0}
+Server DNS menjawab dalam {0} ms.	DNS 伺服器在{0}毫秒內回覆。
+Alamat sendiri	自訂地址
+Alamat server DNS	DNS伺服器位址
+Alamat DNS lewat HTTPS dari penyediamu, misalnya NextDNS.	來自提供者的 DNS over HTTPS 位址，例如 NextDNS。
+Periksa dan pakai	檢查並使用
+DNS terenkripsi	加密DNS
+Nama situs yang kamu buka tidak terbaca oleh penyedia internet, tapi terlihat oleh penyedia DNS pilihanmu.	您的網際網路供應商無法讀取您開啟的網站的名稱，但您選擇的 DNS 供應商可以。
+Letak tab	分頁位置
+Di atas	在頂部
+Di samping kiri	在左側
+Mode performa	性能模式
+Versi	版本
+Periksa	檢查
+Dipakai sekarang	現已使用中
+Menghitung...	正在計算...
+Ringankan	釋放記憶體
+{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	{0}適用於所有視窗和分頁。 Lighten 卸載其他分頁而不關閉它們。
+Belum bisa dihitung.	還無法測量。
+Grafis dan game 3D	圖形和 3D 遊戲
+Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	查看使用的是什麼顯示卡以及是否可以運行3D遊戲。
+Utama	一般
+Yang paling sering dicari: browser utama, saat dibuka, dan pembaruan.	人們最關注的是什麼：預設瀏覽器、啟動和更新。
+Tab terakhir	上次的分頁
+Yang dilakukan dengan tab sebelumnya saat Flow dibuka.	Flow 開啟時如何處理先前的分頁。
+Tanya dulu	先詢問
+Langsung buka	打開分頁
+Jangan buka	不要打開分頁
+Ukuran halaman	頁面尺寸
+Zoom untuk situs yang belum kamu ubah sendiri.	縮放您自己未更改的網站。
+Perbarui otomatis	自動更新
+Versi baru dipasang diam-diam dan dipakai saat Flow dibuka lagi.	新版本會安靜安裝並在下次 Flow 開啟時使用。
+Ulangi langkah awal dan pengenalan fiturnya.	重複前面的步驟和功能概覽。
+Putar	播放
+Versi {0}, pembuat, dan mesin web.	版本{0}、製造商和網路引擎。
+Tampilan	外觀
+Terang atau gelap, warna, huruf, dan bentuk.	淺色或深色、顏色、字體和形狀。
+Warna tombol	按鈕顏色
+Untuk tombol utama, saklar, dan penanda.	用於主要按鈕、開關和標記。
+Warna jendela	視窗顏色
+Mewarnai bar judul, tab, dan toolbar.	為標題列、分頁和工具列著色。
+Gelapkan semua situs	適用於所有網站的深色模式
+Situs tanpa mode gelap ikut digelapkan. Beberapa gambar bisa tampak aneh.	沒有深色模式的網站也會變暗。有些圖片可能看起來很奇怪。
+Sudut	邊角
+Bentuk sudut tombol, kartu, dan menu.	按鈕、卡片和選單的角落形狀。
+Bulat	圓角
+Sedang	中
+Kotak	方形
+Kerapatan	界面密度
+Rapat memberi ruang lebih untuk halaman.	緊湊為頁面留下更多空間。
+Lega	寬鬆
+Rapat	緊密
+Huruf	字型
+Huruf untuk Flow, bukan untuk situs.	適用於 Flow 的字體，不適用於網站。
+Tulisan tangan	手寫
+Ukuran tampilan	接口尺寸
+Memperbesar tab, tombol, dan menu.	使分頁、按鈕和選單更大。
+Tampilan bawaan	預設外觀
+Mengembalikan semua warna, bentuk, dan tata letak.	恢復所有顏色、形狀和佈局。
+Letak dan bentuk tab, serta Tab Angin.	分頁位置和形狀，以及微風分頁。
+Bentuk tab	分頁形狀
+Hanya untuk tab di atas.	僅適用於頂部的分頁。
+Menyatu dengan toolbar	加入工具列
+Pil terpisah	單獨的圓形
+Garis bawah	底線
+Tombol tutup tab	關閉分頁的按鈕
+Tanda silang di tiap tab.	每個分頁上都有十字。
+Selalu tampil	始終可見
+Saat disentuh kursor	當滑鼠指標位於其上方時
+Tab baru dibuka	新分頁開啟的位置
+Tautan selalu dibuka di sebelah halaman asalnya.	連結始終在其來源頁面旁邊開啟。
+Di paling ujung	在最後
+Di sebelah tab ini	在此分頁旁邊
+Lebar tab di atas	頂部分頁的寬度
+Tab mengecil sendiri kalau banyak.	當分頁很多時，分頁會自行縮小。
+Lebar tab di samping	側邊分頁寬度
+Dipakai kalau tab di samping kiri.	當分頁位於左側時使用。
+Lewat, lalu hilang	路過，然後消失
+Tab privat di jendela biasa. Menutup dirinya sendiri, tanpa riwayat dan cookie. Ctrl+Shift+K.	普通視窗中的私人分頁。自行關閉，沒有歷史記錄或 cookies。 Ctrl+Shift+K。
+Buka Tab Angin	開啟微風分頁
+Hilang setelah	此時間後消失
+Berlaku untuk Tab Angin berikutnya.	適用於下一個微風分頁。
+5 menit	5分鐘
+10 menit	10分鐘
+30 menit	30分鐘
+1 jam	1小時
+Tombol dan alamat	按鈕和地址
+Pilih tombol yang tampil di atas. Yang disembunyikan tetap bisa dipakai dari menu.	選擇哪些按鈕顯示在頂部。隱藏的功能仍然可以從選單中使用。
+Kembali ke halaman awal. Alt+Home tetap jalan.	轉到主頁。 Alt+Home 仍然有效。
+Alt+Kanan tetap jalan.	Alt+Right仍然有效。
+Ctrl+R tetap jalan.	Ctrl+R 仍然有效。
+Bintang di kotak alamat. Ctrl+D tetap jalan.	網址列中的星號。 Ctrl+D 仍然有效。
+Blokir situs, kunci, kode QR, layar terbagi, dan lainnya.	封鎖網站、鎖、二維碼、分割畫面等等。
+Muncul di situs video yang dikenal.	出現在知名影片網站。
+Daftar berkas yang diunduh. Ctrl+J tetap jalan.	下載文件的列表。 Ctrl+J 仍然有效。
+Hanya yang kamu sematkan di halaman Extension.	僅您固定在「擴充功能」頁面上的那些。
+Jumlah tab di pojok kanan atas, untuk mencari dan mengelompokkan.	右上角的分頁計數，用於搜尋和分組。
+Pemakaian memori saat ini. Klik untuk melepas tab lain.	當前記憶體使用情況。按一下可卸載其他分頁。
+Tampil di samping gambar profil.	顯示在個人資料圖片旁邊。
+Kotak alamat	網址
+Isi kotak alamat	網址列內容
+Alamat lengkap muncul lagi saat kotaknya diklik.	點擊該欄後會返回完整地址。
+Nama situs jelas, sisanya abu-abu	網站名稱清晰，其餘灰色
+Bersih, hanya nama situs	乾淨，僅網站名稱
+Alamat lengkap	完整網址
+Letak tulisan	文字位置
+Saat kotaknya tidak sedang diketik.	當你沒有打字的時候。
+Rata kiri	左對齊
+Di tengah	在中心
+Deretan bookmark di bawah kotak alamat. Ctrl+Shift+B.	網址列下方的一排書籤。 Ctrl+Shift+B。
+Ikon saja	僅圖示
+Nama disembunyikan supaya muat lebih banyak.	隱藏名稱，以便容納更多名稱。
+Latar dan isi halaman yang muncul saat membuka tab baru.	新分頁中顯示的頁面背景和內容。
+Redupkan latar	調暗背景
+Supaya tulisan tetap terbaca.	保持文字可讀。
+Tata letak	佈局
+Letak jam, pencarian, dan pintasan.	時鐘、搜尋和捷徑的位置。
+Menu titik tiga	三點菜單
+Aplikasi yang tampil duluan di pojok kanan atas.	首先顯示在右上角的應用程式。
+Aplikasi Google	谷歌應用程式
+Ekosistem Pufutara	Pufutara生態系統
+Jam	時鐘
+Jam besar di atas kotak pencarian.	搜尋框上方的大時鐘。
+Format 24 jam	24 小時制
+Matikan untuk 1 sampai 12.	1 到 12 時關閉。
+Sapaan	問候文字
+Selamat pagi, siang, sore, atau malam.	早安，下午好，或晚上好。
+Sapaan sendiri	你自己的問候
+Kosongkan untuk sapaan sesuai jam.	留空以表示時間之後的問候語。
+Semangat hari ini.	祝你有美好的一天。
+Pintasan situs	網站快捷方式
+Deretan ikon situs favorit.	最喜歡的網站圖示行。
+Diambil dari riwayat di komputer ini.	取自這台計算機上的歷史記錄。
+Kotak catatan yang tersimpan sendiri.	一個可以自我保存的筆記盒。
+Bentuk pencarian	搜尋框的形狀
+Sudut kotak pencarian.	搜尋框的角落。
+Ukuran pintasan	捷徑大小
+Besar ikon situs.	網站圖示的大小。
+Kecil	小
+Besar	大
+Pakai situs lain	使用另一個網站
+Isi alamat kalau tab baru mau langsung membuka situs tertentu.	如果新分頁應開啟某個站點，請輸入地址。
+Pencarian dan saran	搜尋和建議
+Mesin pencari, saran saat mengetik, dan AI.	搜尋引擎、鍵入時的建議和人工智慧。
+Dari mesin pencari	來自搜尋引擎
+Yang kamu ketik dikirim ke mesin pencari pilihanmu. Jendela privat tidak pernah mengirimnya.	您輸入的內容將會傳送到您選擇的搜尋引擎。私人視窗從不發送它。
+Sumber saran	建議來源
+Mesin pencari buatan sendiri tidak punya saran, jadi pilih sumbernya di sini.	您自己的搜尋引擎沒有任何建議，因此請在此處選擇來源。
+Ikuti mesin pencari	和搜尋引擎一樣
+Dari riwayat	從瀏覽記錄
+Satu baris bisa dihapus langsung dari daftar saran, atau dengan Shift+Delete.	您可以直接在建議清單中或使用 Shift+Delete 刪除行。
+Dari bookmark	來自書籤
+Bookmark yang cocok muncul paling atas.	匹配的書籤出現在頂部。
+Pindah ke tab	切換到該分頁
+Tab yang sudah terbuka muncul di saran, jadi tidak dibuka dua kali.	已開啟的分頁會出現在建議中，因此不會開啟兩次。
+Lengkapi alamat	完整地址
+Ketik "you", Enter, langsung ke YouTube kalau kamu sering membukanya.	輸入“you”，回車，如果您經常打開 YouTube，則可以直接訪問 YouTube。
+AI dan jalan pintas	人工智慧和捷徑
+Tombol Tanya AI	“詢問人工智慧”按鈕
+Dipakai di tab baru dan saat mengetik !ai.	在新分頁和輸入!ai時使用。
+Alamat AI	人工智慧網址
+Tulis %s di tempat pertanyaan kalau situsnya mendukung.	放 %s 如果網站支持，問題就在哪裡。
+Jalan pintas tanda seru	驚嘆號快捷鍵
+!yt untuk YouTube, !ig, !w, dan ribuan lain. Kode yang tidak dikenal diteruskan ke Brave Search.	!yt for YouTube, !ig, !w, and thousands more. Unknown codes are passed on to Brave Search.
+Performa	效能
+Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	風扇旋轉的速度：節省記憶體、平衡或全功率。
+Kecepatan kipas	風扇轉速
+Keadaan sekarang	目前狀態
+Tab paling berat	使用最多記憶體的分頁
+Memori tiap tab, dari yang terbesar.	每個分頁的內存，最大的在前。
+Atur sendiri	手動設定
+Tidurkan tab	讓分頁進入睡眠狀態
+Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	您一段時間未開啟的分頁將停止使用處理器。播放聲音的分頁保持喚醒狀態。
+Setelah 1 jam	1小時後
+Batas memori	記憶體限制
+Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	超過時，您最長時間未查看的分頁將被卸載，並在開啟時再次載入。固定的分頁、播放聲音的分頁或正在填寫的分頁都是安全的。
+Tanpa batas	無限制
+1,5 GB	1.5GB
+Hemat memori kartu grafis	節省圖形內存
+Matikan kalau gulir terasa berat di layar 4K. Game 3D tetap memakai kartu grafis. Berlaku setelah dibuka ulang.	如果在 4K 螢幕上滾動感覺很重，請關閉。 3D遊戲仍使用顯示卡。重新啟動後適用。
+Tahan putar otomatis	停止自動播放
+Video dan suara menunggu sampai halamannya kamu klik. Berlaku setelah dibuka ulang.	影片和聲音等待您點擊該頁面。重新啟動後適用。
+Situs yang tidak pernah tidur	永不休眠的網站
+Satu alamat per baris. Untuk musik, chat, atau halaman yang harus tetap jalan.	每行一個位址。用於音樂、聊天或必須保持運作的頁面。
+Privasi	隱私權
+Iklan, pelacak, DNS, dan jejak penjelajahan.	廣告、追蹤器、DNS 和瀏覽痕跡。
+Iklan dan pelacak	廣告和追蹤器
+Blokir iklan dan pelacak	阻止廣告和追蹤器
+Situs yang boleh beriklan	允許展示廣告的網站
+Satu alamat per baris.	每行一個位址。
+Alamat iklan tambahan	額外的廣告地址
+Ikut disaring di semua situs. Satu alamat per baris.	也在所有網站上進行過濾。每行一個位址。
+Situs dan jaringan	站點和網路
+Situs yang diblokir	被封鎖的網站
+Tidak bisa dibuka sama sekali. Satu alamat per baris, subdomainnya ikut.	根本無法打開。每行一個位址，包括子網域。
+Wajib lewat DNS ini	始終需要此 DNS
+Kalau server DNS-nya mati, situs tidak bisa dibuka. Kalau dimatikan, DNS Windows dipakai sebagai cadangan.	如果 DNS 伺服器關閉，則無法開啟網站。關閉時，Windows DNS 將用作後備。
+Riwayat, cache, cookie, dan data situs.	歷史記錄、快取、cookie 和網站資料。
+Hapus data	刪除瀏覽數據
+Kata sandi untuk profil dan situs, dan mode fokus untuk belajar.	個人資料和網站的密碼以及學習的焦點模式。
+Kunci dan mode fokus	鎖定和對焦模式
+Kunci dengan kata sandi, atau tahan situs pengganggu selama belajar.	使用密碼鎖定，或在學習時阻止分散注意力的網站。
+Kata sandi tersimpan	已儲存的密碼
+Lihat, impor, dan ubah sandi yang disimpan Flow.	檢視、匯入和編輯 Flow 儲存的密碼。
+Biarkan aplikasi AI menjelajah lewat Flow, bukan Chrome. Mati sampai kamu menyalakannya.	讓 AI 應用程式透過 Flow 而不是 Chrome 進行瀏覽。關閉直到您將其打開。
+Tempat simpan dan kecepatan unduhan.	下載的去向和速度。
+Folder unduhan	下載資料夾
+Folder Downloads milik Windows.	Windows 下載資料夾。
+Tanya lokasi	詢問保存在哪裡
+Pilih tempat simpan setiap kali mengunduh.	為每次下載選擇一個位置。
+Unduhan cepat	下載速度快
+Berkas di atas 3 MB diambil lewat beberapa jalur sekaligus. Kalau servernya tidak mendukung, dipakai cara biasa.	一次透過多個連線取得超過 3 MB 的檔案。如果伺服器不支持，則使用正常方式。
+Mati	關閉
+4 jalur	4 個連接
+8 jalur	8 個連接
+16 jalur	16 個連接
+Bagian pengaturan	設定部分
+Cari pengaturan	搜尋設定
+Tidak ada pengaturan yang cocok. Coba kata lain, misalnya "tab" atau "iklan".	沒有匹配的設定。嘗試使用其他字詞，例如“tab”或“ads”。
+Pembaruan	更新
+Lainnya	更多
+Bentuk	形狀
+Letak	位置
+Tab gagal dibuka: {0}	無法開啟該分頁： {0}
+Tab baru di sebelahnya	旁邊有新分頁
+Duplikat	複製此分頁
+Lepas sematan	取消固定
+Sematkan tab	固定分頁
+Masukkan ke grup baru	新增到新群組
+grup tanpa nama	未命名組
+Masukkan ke {0}	添加到群組{0}
+Keluarkan dari grup	從群組中刪除
+Tukar sisi	交換兩側
+Akhiri layar terbagi	結束分割畫面
+Layar terbagi dengan tab baru	帶有新分頁的分割畫面
+Layar terbagi dengan tab ini	使用此分頁分割畫面
+Lepas ke jendela baru	移至新視窗
+Kembalikan ke jendela utama	返回主視窗
+Tutup tab lain	關閉其他分頁
+Tutup tab di sebelah kanan	關閉右側的分頁
+Buka di tab baru	在新分頁中開啟
+Buka di latar belakang	在後台打開
+{0}. Klik untuk membuka.	{0}。點擊打開。
+Tab Angin tidak bisa dipindah ke jendela lain.	微風分頁不能移動到另一個視窗。
+Jendela ini hanya punya satu tab.	該視窗只有一個分頁。
+Google Gambar	谷歌圖片
+Google Berita	谷歌新聞
+Google Terjemahan	Google翻譯
+Wikipedia Indonesia	印尼語維基百科
+Wikipedia Inggris	英文維基百科
+https://translate.google.com/?sl=auto&tl=id&text=%s	https://translate.google.com/?sl=auto&tl=zh-TW&text=%s
+Taruh di kotak untuk diubah	放到欄就可以編輯了
+Hapus dari riwayat	從歷史記錄中刪除
+Grup	群組
+{0}: {1} tab. Klik untuk {2}, klik kanan untuk mengubah.	{0}： {1}分頁。點選{2}，右鍵編輯。
+membuka	擴張
+melipat	折疊
+Nama grup	團體名稱
+Warna {0}	顏色{0}
+Grup tab	分頁組
+Tab baru di grup ini	該群組中的新分頁
+Bubarkan grup	從群組中刪除分頁
+Tutup grup	關閉此群組
+{0} tab kembar ditutup. Ctrl+Shift+T untuk membukanya lagi.	{0}重複的分頁已關閉。 Ctrl+Shift+T 重新開啟它們。
+Tidak ada tab kembar.	沒有重複的分頁。
+{0} grup dibuat.	已建立{0}群組。
+Belum ada dua tab dari situs yang sama di luar grup.	群組外還沒有來自同一網站的兩個分頁。
+Cari tab	搜尋分頁
+Tidak ada tab yang cocok.	沒有匹配的分頁。
+Baru ditutup	最近關閉的分頁
+{0} tab terbuka	{0}分頁打開
+Grupkan per situs	按網站對分頁進行分組
+Tutup yang kembar	關閉重複的分頁
+Lepas dari memori	從記憶體中卸載
+Bisukan atau bunyikan	開啟或關閉聲音
+Tegel	地磚
+Kertas	紙
+Kipas	風扇
+Bukit	丘陵
+Kota	城市天際線
+Fajar	日出
+Laguna	潟湖
+Malam	夜晚
+Gambar sendiri	你自己的圖片
+Halaman Flow	瀏覽器頁面Flow
+Ini bagian dari browsernya, bukan situs web. Isinya ada di komputermu.	這是瀏覽器的一部分，而不是網站。它的內容在您的電腦上。
+Koneksi aman	安全連線
+Yang kamu kirim ke situs ini, seperti kata sandi, dienkripsi di perjalanan. Ini tidak menjamin pemilik situsnya jujur.	您傳送到該網站的內容（例如密碼）會在途中加密。這並不能保證網站所有者是誠實的。
+Komputer ini	這台電腦
+Server di komputer ini	這台電腦上的伺服器
+Halaman ini datang dari komputermu sendiri dan tidak lewat internet. Isi kata sandi hanya kalau kamu tahu program yang menjalankannya.	此頁面來自您自己的計算機，而不是透過網路。只有當您知道密碼背後的程式時才輸入密碼。
+Jaringan lokal	本地網路
+Jaringan lokal, jangan isi sandi penting	本地網絡，請勿輸入重要密碼
+Koneksi jaringan lokal, tidak dienkripsi	本機網路連接，未加密
+Orang lain di Wi-Fi yang sama bisa membaca yang kamu ketik. Jangan isi kata sandi yang kamu pakai di tempat lain.	使用相同 Wi-Fi 的其他人可以閱讀您鍵入的內容。不要輸入您在其他地方使用的密碼。
+Tidak aman	連線不安全
+Tidak aman, jangan isi sandi	不安全，請勿輸入密碼
+Koneksi tidak aman	連線不安全
+Situs ini tidak mengenkripsi data. Kata sandi atau nomor kartu yang kamu kirim bisa dibaca orang lain.	該網站不加密資料。其他人可以讀取您發送的密碼或卡號。
+Sertifikat tidak dikenal	未知證書
+Kamu memilih tetap membuka situs ini walau sertifikatnya tidak bisa diverifikasi. Bisa jadi yang menjawab bukan situs aslinya.	儘管無法驗證其證書，您還是選擇開啟網站。您可能不是在與真實網站交談。
+Diizinkan	已允許
+Ditolak	已拒絕
+{0}: {1}. Klik untuk mengganti.	{0}： {1}。單擊進行更改。
+Hapus cookie dan data yang disimpan situs ini	刪除本網站儲存的 cookie 和數據
+Semua setelan situs ini	本網站的所有設置
+Blokir iklan di sini	在這裡屏蔽廣告
+Cookie	Cookie
+{0} cookie tersimpan	已儲存{0} cookie
+Tidak ada cookie	沒有 Cookie
+Hapus data {0}?	清除{0}的資料？
+Kamu akan keluar dari akun di situs ini, dan data yang disimpannya di komputer ini hilang.	您將從該網站註銷，並且該計算機上儲存的資料將消失。
+Data situs dihapus.	站點資料已清除。
+Kamera	相機
+Mikrofon	麥克風
+Lokasi	位置訪問
+Notifikasi	通知
+Papan klip	剪貼簿
+Banyak unduhan	多次下載
+Ubah berkas	編輯文件
+Atur jendela	管理應用程式視窗
+Daftar huruf	字體列表
+Alat MIDI	MIDI 裝置
+Sensor gerak	運動感應器
+Mode tamu tidak punya kunci situs.	訪客模式沒有站點鎖。
+Buat dulu kata sandi kuncinya, lalu kunci situs ini.	先建立鎖定密碼，然後鎖定該網站。
+{0} terkunci. Buka dengan kata sandi kunci.	{0}已鎖定。用鎖密碼打開它。
+Situs yang diatur	具有設定的站點
+Diblokir	已封鎖
+{0} izin diatur	已設定{0}權限
+Belum diatur	未配置
+Blokir situs ini	封鎖該網站
+Tidak bisa dibuka sampai blokirnya dilepas.	解鎖前無法打開。
+Kunci dengan kata sandi	用密碼鎖定
+Lepas lewat halaman Kunci dan fokus.	在「鎖定和焦點」頁面上將其刪除。
+Kata sandi kunci diminta sebelum situs terbuka.	在打開網站之前需要輸入鎖定密碼。
+Atur	配置
+Jangan pernah tidurkan	永遠不要入睡
+Tabnya tetap jalan di latar, untuk musik, chat, atau halaman yang lama.	它的分頁在後台持續運行，用於播放音樂、聊天或慢速頁面。
+Boleh beriklan	允許在此網站投放廣告
+Pemblokir iklan dimatikan khusus di situs ini.	僅在此網站關閉廣告攔截器。
+Klik sebuah izin untuk menggantinya: tanya dulu, diizinkan, atau ditolak.	點選權限進行變更：先詢問、允許或拒絕。
+Tautan disalin tanpa penanda pelacak.	複製的連結沒有追蹤分頁。
+{0} diblokir.	{0}已被封鎖。
+{0} bisa dibuka lagi.	{0}可以再打開。
+Buka blokir situs	解除網站封鎖
+Kunci situs ini	使用密碼鎖定網站
+Terjemahkan	翻譯
+Sembunyikan tombol Alat	隱藏工具按鈕
+Tombol Alat disembunyikan. Alatnya tetap ada di menu titik tiga, dan tombolnya bisa dimunculkan lagi di Pengaturan.	工具按鈕隱藏。這些工具仍然位於三點選單中，您可以在「設定」中再次顯示該按鈕。
+Tautan atau tulisan	連結或文字
+Isi kode QR	QR 圖碼內容
+Kode QR	QR 圖碼
+Salin gambar	複製影像
+Gambar kode QR disalin.	已複製二維碼圖像。
+Gambar tidak bisa disalin.	無法複製該圖像。
+Buka dulu halaman yang mau diterjemahkan.	首先開啟您要翻譯的頁面。
+Teks asli dikembalikan.	恢復了原文。
+Menerjemahkan. Teks halaman ini dikirim ke Google Translate.	翻譯。此頁面的文字將會傳送到 Google 翻譯。
+Penerjemah tidak menjawab. Coba lagi nanti.	翻譯沒有回答。稍後再試。
+Halaman ini tidak bisa diterjemahkan.	該頁面無法翻譯。
+Buka dulu halaman yang ada videonya.	首先打開一個有影片的頁面。
+Klik video yang mau diunduh. Esc untuk batal.	點擊您要下載的影片。 Esc 取消。
+Buka link di tab baru	在新分頁中開啟鏈接
+Cari	搜尋
+Terjemahkan halaman	翻譯頁面
+Lihat sumber halaman	查看頁面原始碼
+Tinggalkan halaman ini?	離開此頁面？
+Perubahan yang belum disimpan bisa hilang.	未儲存的變更可能會遺失。
+Pilih gambar latar beranda	選擇一張家居背景圖片
+Pilih folder extension (berisi manifest.json)	選擇擴充資料夾（帶有manifest.json）
+Pilih berkas extension	選擇擴充文件
+Flow tidak bisa dibuka. Pastikan Microsoft Edge WebView2 Runtime terpasang.	Flow無法啟動。確保已安裝 Microsoft Edge WebView2 執行階段。
+Sambungan terputus.	連線遺失。
+Server menjawab {0}.	伺服器回答了{0}。
+server menjawab {0}	伺服器回答了{0}
+Berkas di server berubah.	伺服器上的檔案已更改。
+Berkas ini ditolak oleh pemindai Windows.	Windows 掃描程式拒絕了該檔案。
+Daftar isi alat tidak terbaca.	無法讀取該工具的檔案清單。
+Isi alat pengunduh tidak cocok, jadi tidak dipasang.	下載工具與其校驗和不匹配，因此未安裝。
+Alat pengunduh tidak bisa disimpan.	下載工具無法儲存。
+Situsnya meminta login, jadi video ini tidak bisa diambil.	該網站要求登錄，因此無法取得該影片。
+Tidak ada video yang bisa diunduh di halaman itu.	該頁面上沒有可供下載的影片。
+Halaman itu tidak bisa dibuka. Periksa tautan dan internetmu.	該頁面無法開啟。檢查連結和您的互聯網。
+Video ini dilindungi DRM dan tidak bisa diunduh.	該影片受 DRM 保護，無法下載。
+Unduhan gagal.	下載失敗。
+Alat pengunduh tidak bisa dijalankan.	下載工具無法啟動。
+Menyiapkan alat pengunduh	準備下載工具
+Folder unduhan tidak bisa ditulis.	無法寫入下載資料夾。
+Menggabungkan gambar dan suara	連接影像和聲音
+Gambar dan suara gagal digabung ({0}).	無法連接影像和聲音 ({0})。
+Berkas tidak bisa dipindah ke folder unduhan.	無法將檔案移至下載資料夾。
+Mencari video	正在尋找視頻
+berkas .crx rusak	.crx 檔案已損壞
+isinya terlalu besar	其內容太大
+tidak ada manifest.json yang sah	沒有有效的manifest.json
+Extension tidak bisa dipasang: {0}.	無法安裝擴充功能： {0}。
+Folder itu bukan extension: manifest.json tidak ada.	該資料夾不是副檔名：manifest.json 遺失。
+Tautan itu bukan alamat web.	該連結不是網址。
+Alamat harus diawali https://.	網址必須以https://開頭。
+Berkas itu bukan skrip pengguna.	該文件不是用戶腳本。
+Unduhan dari Web Store gagal: {0}	從網路應用程式商店下載失敗： {0}
+Mesin web menolak extension ini ({0}).	Web 引擎拒絕了此擴充功能 ({0})。
+Tautan itu bukan halaman extension Chrome Web Store.	該連結不是 Chrome 應用程式商店擴充頁面。
+alamat tidak sah	無效地址
+tidak diizinkan: {0}	不允許： {0}
+pengalihan tidak sah	無效重定向
+pengalihan ke http ditolak	重定向到 http 被拒絕
+pengalihan ke situs lain ditolak	重定向到另一個網站被拒絕
+terlalu banyak pengalihan	重定向太多
+jawaban terlalu besar	答案太大了
+Alamat DNS tidak sah.	DNS 位址無效。
+Server DNS tidak memberi alamat.	DNS 伺服器沒有給予位址。
+Ini bukan skrip pengguna: blok ==UserScript== dan @name tidak ada.	這不是使用者腳本：缺少 ==UserScript== 區塊和 @name。
+Skrip tidak bisa disimpan.	無法儲存腳本。
+isi skrip bukan teks	腳本不是文本
+Tidak bisa menghubungi server pembaruan.	無法到達更新伺服器。
+Berkas pembaruan terlalu besar.	更新文件太大。
+Folder aplikasi tidak bisa ditulis.	無法寫入應用程式資料夾。
+Aplikasi sedang dipakai program lain.	該應用程式正在被另一個程式使用。
+Berkas baru gagal dipasang; versi lama tetap dipakai.	新檔案無法安裝；舊版本繼續使用。
+Pembaruan sedang dipasang oleh profil lain.	另一個設定檔正在安裝更新。
+Info pembaruan tidak terbaca.	無法讀取更新資訊。
+Alamat pembaruan tidak sah.	更新地址無效。
+Isi pembaruan tidak cocok, jadi tidak dipasang.	此更新與其校驗和不匹配，因此未安裝。
+Bahasa baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	Flow 重新啟動後將使用新語言。相同的分頁將再次開啟。
+Bahasa (Language)	語言 (Language)
+Untuk menu, pengaturan, dan pesan Flow. Isi situs tidak berubah.	用於 Flow 的選單、設定和訊息。網站內容不會改變。
+Gagal memuat	載入失敗
+Tombol	按鈕
+Latar	背景
+Isi	內容
+Jejak	瀏覽痕跡
+Halaman diterjemahkan, termasuk halaman lain di situs ini. Alt+T untuk kembali ke aslinya.	翻譯的頁面，包括本網站上的其他頁面。按 Alt+T 返回原始狀態。
+Halaman ini sudah berbahasa {0}.	此頁已位於{0}。
+Terjemahkan halaman ke	將頁面翻譯為
+Dipakai saat menekan Alt+T di situs berbahasa asing.	當您在另一種語言的網站上按 Alt+T 時使用。
+Gambar profil di samping menu. Ctrl+Shift+M tetap jalan.	菜單旁邊的個人資料圖片。 Ctrl+Shift+M 仍然有效。
+Tampilkan teks asli	顯示原文
+Tampilkan semua	顯示全部
+Buka gambar di tab baru	在新分頁中開啟圖像
+Bahasa ini belum bisa diunduh. Periksa internet, lalu coba lagi.	無法下載該語言。检查您的互联网，然后重试。
+Bahasa ini tidak dikenal.	未知的語言。
+Folder bookmark	書籤資料夾
+Tambah bookmark	新增書籤
+Impor	進口
+Ekspor	出口
+Judul	標題
+Folder	資料夾
+Tanpa folder	無資料夾
+Buka semua	全部打開
+Ubah nama	重新命名
+Ubah nama folder	重新命名資料夾
+Kosongkan untuk membubarkan foldernya. Bookmark di dalamnya tetap ada.	將其留空以刪除該資料夾。裡面的書籤被保留。
+Seret bookmark untuk mengurutkan atau memindahkannya ke folder lain.	拖曳書籤以重新排序或將它們移至另一個資料夾。
+Belum ada bookmark. Tekan Ctrl+D pada halaman yang ingin disimpan, atau impor dari browser lama.	還沒有書籤。在要保留的页面上按 Ctrl+D，或从旧浏览器导入它们。
+Alamatnya harus alamat web, misalnya https://contoh.com.	該位址必須是網址，例如https://example.com 。
+Alamat ini sudah ada di bookmark.	該地址已加書籤。
+Bookmark disimpan.	書籤已儲存。
+Tidak ada bookmark di berkas itu. Pakai berkas HTML hasil ekspor bookmark dari browser lama.	該文件沒有書籤。使用旧浏览器导出的 HTML 文件。
+{0} bookmark diimpor, {1} dilewati karena sudah ada.	已匯入{0}書籤，已跳過{1}書籤，因為您已經擁有它們。
+Bookmark diekspor. Berkasnya bisa dibuka browser lain.	書籤已匯出。其他浏览器可以打开该文件。
+Berkasnya tidak bisa ditulis di sana.	該文件無法保存在那裡。
+Spasi	空間
+Kiri	左邊
+Atas	向上
+Kanan	正確的
+Bawah	向下
+Tekan tombolnya	按鍵
+Pakai Ctrl atau Alt, supaya tidak bentrok dengan mengetik.	使用Ctrl或Alt這樣就不會妨礙打字。
+Ctrl+Alt dipakai untuk mengetik simbol. Pilih yang lain.	Ctrl+Alt 用于输入符号。選擇另一個。
+Tombol itu dipakai untuk menyalin dan menempel. Pilih yang lain.	这些键用于复制和粘贴。選擇其他人。
+{0} sudah dipakai untuk "{1}".	{0}已用於「{1}」。
+{0} sudah dipakai Flow.	{0}已被 Flow 使用。
+Kembalikan bawaan	恢復預設設定
+Klik sebuah tombol, lalu tekan kombinasi barunya. Backspace mematikannya, Esc membatalkan.	按一下某個鍵，然後按新組合。退格鍵將其關閉， Esc取消。
+belum ada pintasan	還沒有捷徑
+Pakai EasyList dan EasyPrivacy	使用 EasyList 和 EasyPrivacy
+Daftar iklan dan pelacak buatan komunitas, diperbarui sendiri tiap 4 hari dari easylist.to. Ukurannya sekitar 4 MB. Kalau dimatikan, daftar pendek bawaan Flow yang dipakai.	社区制作的广告和跟踪器列表，每 4 天从 easylist.to 自动更新一次。大約 4 MB。关闭时，Flow 使用自己的短列表。
+Tab samping saat tidak dipakai	不使用時的側邊分頁
+Muncul lagi saat kursor menyentuh tepi jendela di sisi tab.	當指標觸及分頁側的視窗邊緣時，它們會返回。
+Mengecil jadi ikon	縮小為圖標
+Hilang sepenuhnya	完全隱藏
+Selalu terbuka	始終開放
+Bookmark, riwayat, dan setelan disimpan di folder khusus Flow di Google Drive-mu. Flow tidak bisa membuka berkas Drive yang lain, dan sandi tidak ikut.	書籤、歷史記錄和設定儲存在 Google 雲端硬碟的私人 Flow 資料夾中。 Flow 無法開啟任何其他雲端硬碟文件，且不包含密碼。
+{0}, terakhir {1}	{0}，上次同步時間為{1}
+Menyinkronkan...	正在同步...
+Pilih akunmu di tab Google yang terbuka.	在開啟的 Google 分頁中選擇您的帳戶。
+Sinkronisasi menyala. Masuk dengan akun yang sama di komputer lain.	同步已開啟。在其他電腦上使用相同帳戶登入。
+Berhenti menyinkronkan?	停止同步？
+Bookmark, riwayat, dan setelan di komputer ini tetap ada. Salinannya di Google Drive juga tetap ada untuk komputer lain.	此計算機上的書籤、歷史記錄和設定均會保留。 Google 雲端硬碟中的副本也會保留在您的其他電腦上。
+Berhenti	停止
+Hapus salinan di Google Drive?	刪除 Google 雲端硬碟中的副本嗎？
+Salinan di Drive dihapus permanen dan sinkronisasi di komputer ini berhenti. Isi di komputer ini tetap ada.	雲端硬碟副本將永久刪除，並且同步將在此電腦上停止。這台計算機上的所有內容都會保留。
+Hapus salinan	刪除副本
+Sinkronkan	立即同步
+Masuk dengan Google	使用 Google 登入
+Sinkronisasi	同步
+Salinan di Google Drive	複製到 Google 雲端硬碟
+Hapus kalau tidak ingin memakai sinkronisasi lagi.	如果您不想再使用同步，請將其刪除。
+Akun	帳戶
+Google tidak bisa dihubungi. Periksa internet.	無法聯繫到 Google。檢查您的網路連線。
+Login Google sudah tidak berlaku. Masuk lagi.	您的 Google 登入資訊不再有效。再次登入。
+Google menolak permintaan ini. Coba lagi nanti.	谷歌拒絕了這項請求。稍後再試。
+Sinkronisasi belum tersedia di versi ini.	此版本尚不支援同步。
+Google tidak memberi kunci masuk. Coba lagi.	Google 沒有回傳登入金鑰。再試一次。
+Login Google tidak diselesaikan.	Google 登入未完成。
+Login Google dibatalkan.	Google 登入已取消。
+Flow sudah tersambung. Tab ini boleh ditutup.	Flow已連線。您可以關閉此分頁。
+Salinan di Google Drive dibuat Flow yang lebih baru. Perbarui Flow dulu.	Google Drive 副本是由較新的Flow製作的。首先更新Flow。
+Agen AI bisa memakai Flow.	AI代理可以使用Flow。
+Lewat MCP, Claude, Cursor, dan aplikasi AI lain bisa membuka situs, membaca, mengeklik, dan mengetik di tabnya sendiri. Sandi dan kartu tidak bisa diisinya.	透過 MCP，Claude、Cursor 和其他 AI 應用程式可以打開網站、閱讀、點擊並在自己的分頁中輸入內容。他們無法填寫密碼或卡片。
+Agen AI: diizinkan	AI代理：允許
+Agen AI: mati	AI代理：關閉
+Salin perintah Claude Code	複製克勞德代碼命令
+Satu tombol, banyak alat.	一鍵，多種工具。
+Jadikan Flow browser utama	將 Flow 設定為預設瀏覽器
+Terjemahkan halaman ini (Alt+T)	翻譯此頁 (Alt+T)
+Terjemahkan halaman ini	翻譯此頁
+Tampilkan teks asli (Alt+T)	顯示原文（Alt+T）
+Di ujung kotak alamat. Alt+T tetap jalan.	在網址列的末尾。 Alt+T 仍然有效。
+Sehari-hari	每天
+Perlindungan	保護
+Alat untuk situs ini	本網站的工具
+Alat untuk situs ini (Alt+A)	本網站的工具 (Alt+A)
+Halaman ini	本頁
+Ganti akun	切換帳戶
+Tambah akun	新增帳戶
+Kelola akun	管理帳戶
+Sedang dipakai	目前正在使用中
+Begini tampilnya nanti	這就是它的樣子
+Semua unduhan	所有下載
+Berkas dan video yang kamu unduh muncul di sini.	您下載的檔案和影片會顯示在此。
+Video dan tautan	影片和連結
+Atur situs dan fokus	站點控制和焦點
+Paling jelas	最清晰的圖片
+Pas untuk laptop	適合筆記型電腦螢幕
+Hemat kuota	節省行動數據
+Suara	聲音的
+Tanpa gambar	沒有視頻
+Tempel tautan videonya di bawah	貼上下面的視頻鏈接
+Menyaring alamat pengiklan dan pelacak yang dikenal. {0} diblokir sejak Flow dibuka.	過濾已知的廣告和追蹤器地址。自 Flow 開啟以來， {0}被阻止。
+Tekan Alt+A di halaman mana pun, atau klik tombol Alat. Tanpa extension.	在任意頁面上按 Alt+A，或按一下「工具」按鈕。無需延期。
+Unduhan lewat banyak jalur.	透過多個連接下載。
+Berkas di atas 3 MB dibagi ke beberapa sambungan sekaligus, seperti IDM. Sudah ada di dalam Flow, tanpa aplikasi tambahan.	超過 3 MB 的檔案會同時分割到多個連接，例如 IDM。內建於 Flow 中，無需額外的應用程式。
+Jumlah jalur unduhan	下載連線數
+Mulai ulang	重新啟動
+{0} dimulai ulang.	{0}已重新啟動。
+Matikan	關
+{0} dimatikan. Nyalakan lagi dari tombol Alat, Extension.	{0}已關閉。透過「工具」按鈕、「擴充」再次開啟。
+Lepas dari toolbar	從工具列取消固定
+Lepas tab yang tidak dilihat	釋放您未查看的分頁
+Sembunyikan tombol ini	隱藏此按鈕
+Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	按鈕隱藏。在“設定”、“按鈕”和“地址”中再次顯示它。
+Atur tombol toolbar	自訂工具列按鈕
+Buka ulang Flow	重啟Flow
+Tutup jendela ini	關閉此視窗
+Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	現在，右鍵單擊工具列按鈕會打開一個選單，而不是立即隱藏它。
+Klik kanan ikon extension untuk membuka, memulai ulang, mematikan, atau melepasnya.	右鍵點選擴充圖示可將其開啟、重新啟動、關閉或將其從工具列上刪除。
+Mematikan extension tidak lagi menghapus datanya.	關閉擴充功能不再刪除其資料。
+Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	新分頁更輕：它們在空閒時使用更少的處理器時間。

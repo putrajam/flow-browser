@@ -1,0 +1,33 @@
+// MCP bawaan: aplikasi agen menjalankan `Pufutara.exe --mcp`, lalu memakai web lewat Flow.
+const http = require('http'), net = require('net'), fs = require('fs'), path = require('path'), { spawn } = require('child_process');
+let gagal = 0; const ok = (n, v, x = '') => { if (!v) gagal++; console.log(v ? 'ok  ' : 'GAGAL', n, v ? '' : JSON.stringify(x)); };
+const A = require('./alat')('agen' + Date.now() % 1e6, 9898, { welcomed: true, agentAccess: true, seenVersion: 'x', homeApps: 'google' });
+const EXE = path.join(__dirname, '../../target', process.env.RILIS ? 'release' : 'debug', 'Pufutara.exe');
+http.createServer((q, r) => { r.writeHead(200, { 'content-type': 'text/html' }); r.end(q.url.startsWith('/hasil') ? `<title>Hasil</title><p>Kamu mencari ${decodeURIComponent(q.url.split('q=')[1] || '')}</p>` : '<title>Formulir</title><h1>Halo agen</h1><form action="/hasil"><input name="q" placeholder="Cari"><input type="password" name="p" placeholder="Sandi"><button type="button" onclick="document.title=\'Terklik\'">Tekan</button></form><a href="/hasil?q=baru" target="_blank">Tab lain</a>'); }).listen(9899);
+const S = 'http://127.0.0.1:9899/';
+(async () => {
+    A.start(); await A.siap(); await A.ui(`void createTab('${S}rahasia')`); await A.muat(S + 'rahasia');
+    const p = spawn(EXE, ['--mcp', `--user-data-dir=${A.dir}`]); let sisa = '', n = 0; const tunggu = new Map();
+    p.stdout.on('data', (d) => { sisa += d; for (let i; (i = sisa.indexOf('\n')) >= 0; sisa = sisa.slice(i + 1)) { const m = JSON.parse(sisa.slice(0, i)); tunggu.get(m.id)?.(m.result); } });
+    const kirim = (method, params) => new Promise((r, tolak) => { tunggu.set(++n, r); setTimeout(() => tolak(Error('MCP diam: ' + method)), 30000).unref(); p.stdin.write(JSON.stringify({ jsonrpc: '2.0', id: n, method, params }) + '\n'); });
+    const pakai = async (name, args = {}) => { const r = await kirim('tools/call', { name, arguments: args }); return { salah: r.isError, ...r.content[0] }; };
+    ok('salam', (await kirim('initialize', { protocolVersion: '2025-06-18' })).serverInfo.name === 'flow-browser'); ok('sepuluh alat', (await kirim('tools/list')).tools.length === 10);
+    let r = await pakai('flow_tab'); ok('tab pengguna tidak terlihat', !r.text.includes('rahasia') && /belum/.test(r.text), r);
+    r = await pakai('flow_baca'); ok('tanpa tab sendiri ditolak', r.salah, r);
+    r = await pakai('flow_buka', { url: 'file:///C:/Windows/win.ini' }); ok('berkas komputer ditolak', r.salah, r);
+    r = await pakai('flow_buka', { url: 'flow://settings' }); ok('halaman Flow ditolak', r.salah, r);
+    r = await pakai('flow_buka', { url: S }); ok('buka', !r.salah && r.text.includes(S), r);
+    r = await pakai('flow_baca'); ok('baca', /Halo agen/.test(r.text) && /isian text: Cari/.test(r.text), r); const nomor = (kata) => Number(r.text.match(new RegExp(`\\[(\\d+)\\][^\\n]*${kata}`))?.[1]);
+    const [cari, sandi, tekan, lain] = ['Cari', 'Sandi', 'Tekan', 'Tab lain'].map(nomor); let h;
+    h = await pakai('flow_ketik', { nomor: sandi, teks: 'x' }); ok('kolom sandi ditolak', h.salah, h);
+    await pakai('flow_klik', { nomor: tekan }); ok('klik', (await A.ui("activeWebview().executeJavaScript('document.title')")) === 'Terklik');
+    h = await pakai('flow_gambar'); ok('gambar', h.type === 'image' && h.data.length > 1000, h.text);
+    h = await pakai('flow_klik', { nomor: lain }); await A.sleep(1500); h = await pakai('flow_tab'); ok('tab yang dibuka halaman ikut milik agen', h.text.split('\n').length === 2, h);
+    const awal = Number(h.text.split('\n').find((x) => !x.includes('hasil'))?.split(':')[0]);
+    h = await pakai('flow_ketik', { nomor: cari, teks: 'kipas angin', enter: true, tab: awal }); await A.sleep(800); h = await pakai('flow_baca', { tab: awal }); ok('ketik lalu Enter', /mencari kipas.angin/.test(h.text), h);
+    ok('grup Agen AI satu', await A.ui("[...tabGroups.values()].filter(g=>g.name==='Agen AI').length===1")); A.shot('agen');
+    const alamat = JSON.parse(fs.readFileSync(path.join(A.dir, 'agen.json'), 'utf8'));
+    ok('token salah tidak dijawab', await new Promise((selesai) => { let isi = ''; const s = net.connect(alamat.port, '127.0.0.1', () => s.write('{"token":"salah","tool":"flow_tab","args":{}}\n')); s.on('data', (d) => { isi += d; }); s.on('error', () => {}); s.on('close', () => selesai(!isi)); }));
+    await A.ui("setSetting('agentAccess',false)"); await A.sleep(400); r = await pakai('flow_tab'); ok('dimatikan: ditolak', r.salah && !fs.existsSync(path.join(A.dir, 'agen.json')), r);
+    p.kill(); await A.stop(); console.log('gagal', gagal); process.exit(gagal);
+})().catch((e) => { console.log(e); process.exit(1); });

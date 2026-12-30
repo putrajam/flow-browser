@@ -1,0 +1,15 @@
+/* Daftar saran: kotak alamat dan beranda */
+.saran { display: flex; align-items: center; gap: 12px; min-height: 38px; padding: 0 12px; border-radius: 9px; cursor: pointer; font-size: 14px; white-space: nowrap; }
+.saran:hover { background: var(--saran-hover); }
+.saran[aria-selected="true"] { background: var(--saran-hover); box-shadow: inset 3px 0 0 var(--accent); }
+.saran i { width: 18px; height: 18px; flex-shrink: 0; display: grid; place-items: center; color: var(--saran-muted); }
+.saran i svg { width: 17px; }
+.saran i img { width: 16px; height: 16px; }
+.saran b { flex: 0 1 auto; min-width: 0; font-weight: 450; overflow: hidden; text-overflow: ellipsis; }
+.saran b strong { font-weight: 700; }
+.saran span { flex: 1 1 0; min-width: 0; color: var(--saran-muted); font-size: 12.5px; overflow: hidden; text-overflow: ellipsis; }
+.saran button { display: none; place-items: center; width: 26px; height: 26px; margin: 0 -6px 0 0; padding: 0; border: 0; border-radius: 7px; background: none; color: var(--saran-muted); cursor: pointer; flex-shrink: 0; }
+.saran button svg { width: 15px; }
+.saran button:hover { background: color-mix(in srgb, currentColor 16%, transparent); }
+.saran:hover button, .saran[aria-selected="true"] button { display: grid; }
+.saran small { flex-shrink: 0; color: var(--saran-muted); font-size: 12px; }

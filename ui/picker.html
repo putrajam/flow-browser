@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'self'">
+<title>Pilih profil</title>
+<link rel="stylesheet" href="polaroid.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="picker.css">
+</head>
+<body>
+<header>
+    <span id="brand"></span>
+    <button id="min" title="Minimalkan">&#xE921;</button>
+    <button id="close" title="Tutup">&#xE8BB;</button>
+</header>
+<div id="stage" class="profile-stage"></div>
+<main>
+    <h1>Buka sebagai siapa?</h1>
+    <div id="people"></div>
+    <form id="new" hidden>
+        <input id="name" class="text-input" maxlength="30" placeholder="Nama, misalnya Sekolah" aria-label="Nama profil" autocomplete="off">
+        <button class="permission-btn primary">Buat dan buka</button>
+        <button type="button" id="cancel" class="permission-btn secondary">Batal</button>
+    </form>
+    <div id="more">
+        <button id="add" class="permission-btn secondary">Tambah profil</button>
+        <button id="guest" class="permission-btn secondary" title="Semua jejaknya dihapus saat ditutup">Mode tamu</button>
+    </div>
+    <label><input id="ask" type="checkbox"> Tanyakan setiap kali dibuka</label>
+</main>
+<script src="tegel.js"></script>
+<script src="avatars.js"></script>
+<script src="picker.js"></script>
+</body>
+</html>

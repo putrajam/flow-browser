@@ -1,0 +1,1280 @@
+Tab {0} terbuka: {1}	タブ{0}が開きました: {1}
+Agen AI	AI エージェント
+Izinkan agen AI	AI エージェントを許可する
+Claude, Cursor, dan aplikasi AI lain di komputer ini bisa membuka dan memakai situs lewat Flow, termasuk situs tempat kamu sudah masuk.	このコンピューター上の Claude、Cursor、およびその他の AI アプリは、サインインしているサイトを含め、Flow 経由でサイトを開いて使用できます。
+Sambungkan	接続する
+Salin, lalu jalankan sekali di terminal.	それをコピーし、ターミナルで 1 回実行します。
+Salin perintah	コマンドをコピーする
+Perintah disalin. Tempel di terminal.	コマンドがコピーされました。それをターミナルに貼り付けます。
+Claude Desktop, Cursor, dan lainnya	クロード デスクトップ、カーソル、その他
+Tempel ke berkas pengaturan MCP aplikasinya.	それをアプリの MCP 設定ファイルに貼り付けます。
+Salin setelan	設定をコピーする
+Setelan MCP disalin.	MCP設定がコピーされました。
+Batasnya	制限事項
+Tab sendiri	独自のタブ
+Agen hanya melihat tab di grup "Agen AI" yang ia buka. Tab lain milikmu tidak terlihat.	エージェントには、「AI エージェント」グループで開いたタブのみが表示されます。他のタブは非表示のままになります。
+Sandi dan kartu	パスワードとカード
+Kolom sandi dan kartu tidak bisa diisi agen. Situs yang kamu kunci atau blokir tetap tertutup.	エージェントはパスワードやカードフィールドに入力できません。ロックまたはブロックしたサイトは閉じたままになります。
+Tetap awasi	注目してください
+Situs bisa menyelipkan perintah palsu untuk agen. Matikan kalau sedang tidak dipakai.	サイトがエージェントに偽の指示を紛れ込ませる可能性があります。使用しないときはオフにしてください。
+Buka profil {0}{1}	プロフィール{0}{1}を開く
+Mesin pencari utama	デフォルトの検索エンジン
+Dipakai di kotak alamat dan beranda.	アドレスバーとホームページで使用されます。
+Jadikan utama	デフォルトとして設定
+Ubah	編集
+Hapus	削除
+Mesin pencari sendiri	独自の検索エンジン
+Situs apa saja yang punya pencarian. Kodenya bisa langsung dipakai, misalnya !toko sepatu.	検索ページのあるサイト。コードはすぐに機能します (例: !shopシューズ)。
+Tambah	追加
+Tokoku	私の店
+toko	店
+https://tokoku.id/cari?q=%s	https://myshop.com/search?q=%s
+Simpan	保存
+Batal	キャンセル
+Nama	名前
+Kode	コード
+Alamat pencarian, dengan %s di tempat kata kunci	検索アドレス (検索語が含まれる%sを含む)
+Kode hanya boleh huruf, angka, titik, atau garis, tanpa spasi.	コードでは、スペースを含めずに、文字、数字、ドット、またはダッシュのみを使用できます。
+Kode !{0} sudah dipakai.	コード！ {0}はすでに使用されています。
+Cari sesuatu di situsnya, salin alamat hasilnya, lalu ganti kata kuncinya dengan %s.	サイト上で何かを検索し、結果のアドレスをコピーして、検索語を%sに置き換えます。
+Alamat harus diawali https:// dan nama situs yang benar.	アドレスはhttps://で始まり、有効なサイト名を指定する必要があります。
+Di jendela Setelan Windows, pilih Flow Browser, lalu tekan "Atur default".	Windows の設定で、[Flow Browser] を選択し、[デフォルトに設定] を押します。
+Windows menolak pendaftarannya. Coba pasang ulang Flow.	Windows が登録を拒否しました。 Flowを再インストールしてみてください。
+Browser utama Windows	デフォルトの Windows ブラウザ
+Memeriksa.	確認しています。
+Tautan dari program lain sudah terbuka di Flow.	他のプログラムからのリンクは Flow ですでに開かれています。
+Tautan dari WhatsApp, email, dan program lain belum terbuka di Flow.	WhatsApp、電子メール、その他のプログラムからのリンクは、まだ Flow では開きません。
+Jadikan Flow browser utama?	Flow をデフォルトのブラウザにしますか?
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di sini.	WhatsApp、電子メール、その他のプログラムからのリンクがここで開きます。
+Jangan tanya lagi	二度と聞かないでください
+Nanti	あとで
+Melihat alamat dan judul semua tab	各タブのアドレスとタイトルを確認する
+Membaca dan mengubah riwayat	履歴を読んで変更する
+Membaca dan mengubah bookmark	ブックマークを読んで変更する
+Mengatur unduhan	ダウンロードの管理
+Membaca dan mengubah cookie	Cookie の読み取りと変更
+Membaca papan klip	クリップボードを読む
+Mengisi papan klip	クリップボードに書き込む
+Melihat lalu lintas jaringan	ネットワークトラフィックを参照
+Menahan atau mengubah lalu lintas jaringan	ネットワークトラフィックをブロックまたは変更する
+Memblokir alamat tertentu	特定のアドレスをブロックする
+Memblokir atau mengubah permintaan situs	サイトリクエストをブロックまたは変更する
+Menjalankan kode di halaman	ページ上でコードを実行する
+Menjalankan skrip buatan pengguna	ユーザースクリプトを実行する
+Mengetahui lokasimu	自分の位置を知る
+Mengirim notifikasi	通知を送信する
+Berbicara dengan program di komputermu	コンピュータ上のプログラムと会話する
+Mengatur proxy internet	インターネットプロキシを制御する
+Mengelola extension lain	他の拡張機能を管理する
+Mengubah setelan privasi	プライバシー設定を変更する
+Mengendalikan halaman lewat alat pengembang	開発者ツールを通じてページを制御する
+Melihat perpindahan halaman	どのページ間を移動したかを確認する
+Merekam layar	画面を録画する
+Merekam isi tab	タブの内容を記録する
+Meminta login akun	アカウントへのサインインを要求する
+Menambah menu klik kanan	右クリックメニュー項目を追加する
+Membaca tab saat kamu mengkliknya	タブをクリックするとタブが読み上げられます
+Menyimpan data	パソコンにデータを保存する
+Hanya di {0}	ウェブサイト{0}のみ
+Membaca dan mengubah semua situs	すべてのサイトの読み取りと変更
+dan {0} lainnya	他{0}人
+Membaca dan mengubah {0}{1}	{0}{1}読み取りと変更
+Tidak membaca situs mana pun	どのサイトも読まない
+Aktifkan {0}?	{0} を有効にしますか？
+Extension ini bisa:	この拡張機能では次のことができます
+Aktifkan	有効にする
+Jangan pasang	インストールしないでください
+Terpasang, tetapi mesin WebView2 tidak menyediakan izin skrip untuk extension. Pasang skripnya lewat bagian Skrip pengguna.	インストールされていますが、WebView2 エンジンは拡張機能にスクリプト権限を提供しません。代わりに、ユーザー スクリプトの下にスクリプトをインストールします。
+{0} terpasang. Pakai dari tombol Alat, Extension, atau sematkan di toolbar.	{0}がインストールされています。 [ツール] ボタン、[拡張機能] から使用するか、ツールバーに固定します。
+Pasang dari Chrome Web Store	Chrome ウェブストアからインストールする
+Tempel tautan halaman extension di Chrome Web Store.	Chrome ウェブストアの拡張機能ページへのリンクを貼り付けます。
+Pasang	インストール
+Mengunduh extension.	拡張機能をダウンロードしています。
+Situs untuk {0}	{0}のウェブサイト
+Tulis situs yang boleh dibaca, pisahkan dengan koma. Kosongkan untuk kembali ke izin aslinya.	読み取る可能性のあるサイトをカンマで区切ってリストします。元の権限に戻すには、空のままにしておきます。
+"{0}" bukan alamat situs, jadi tidak ada yang diubah.	「{0}」はサイトアドレスではないため、何も変更されませんでした。
+Izin situs disimpan. Muat ulang tab untuk menerapkan.	サイトへのアクセスが保存されました。タブを再読み込みして適用します。
+tidak ada situs	ウェブサイトがありません
+Berjalan di: {0}	実行日: {0}
+situs yang sedang dibuka, selain itu bertanya dulu	あなたが開いているサイト。最初に他のものを尋ねます
+Menghubungi: {0}	接続先: {0}
+Menyimpan data di komputer ini	このコンピュータにデータを保存します
+Skrip bisa membaca dan mengubah halaman di situs itu, termasuk yang kamu ketik. Pasang hanya dari pembuat yang kamu percaya.	スクリプトは、入力内容も含めて、これらのサイトのページを読み取ったり、変更したりできます。信頼できる作成者からのスクリプトのみをインストールしてください。
+Perbarui	アップデート
+{0} skrip {1}?	{0}スクリプト{1}?
+{0} terpasang. Muat ulang tab untuk menjalankannya.	{0}がインストールされています。タブをリロードして実行します。
+Skrip dipasang dari jendela biasa, karena jendela privat tidak menjalankannya.	スクリプトはプライベート ウィンドウでは実行されないため、通常のウィンドウからインストールします。
+Membaca skrip.	脚本を読んでいる。
+Isi skrip	スクリプトコード
+Skrip baru	新しいユーザースクリプト
+Buka Web Store	ウェブストアを開く
+Dari tautan	リンクから
+Dari .crx	.crxから
+Dari folder	フォルダーから
+Extension Chrome jalan di Flow, kecuali yang butuh fitur milik Google Chrome seperti sinkronisasi akun. Extension dan skrip tidak jalan di jendela privat.	Chrome 拡張機能は、アカウント同期などの Google Chrome 独自の機能を必要とするものを除き、Flow で動作します。拡張機能とスクリプトはプライベート ウィンドウでは実行されません。
+Belum ada extension. Buka Web Store, salin tautan halaman extension-nya, lalu pilih Dari tautan.	まだ拡張機能はありません。 Web ストアを開き、拡張機能ページへのリンクをコピーし、[リンクから] を選択します。
+Opsi	オプション
+Hapus {0}?	{0} を削除しますか？
+Berkas extension ini dihapus dari Flow.	この拡張機能のファイルはFlowから削除されます。
+Extension dihapus. Muat ulang tab.	拡張機能が削除されました。タブをリロードします。
+Muat ulang tab untuk menerapkan.	タブを再読み込みして適用します。
+Aktifkan {0}	{0} を有効にする
+Sematkan di toolbar	ツールバーにピン留めする
+Kalau tidak, tetap bisa dibuka dari tombol Alat, Extension.	そうでない場合でも、[ツール] ボタンの [拡張機能] から開くことができます。
+Extension ini tidak punya jendela kecil, jadi jalan sendiri.	この拡張機能にはポップアップがないため、単独で動作します。
+Izin situs	ウェブサイトへのアクセス
+Semua situs	すべてのウェブサイト
+Atur situs	ウェブサイトを選択する
+Izin lain	その他の権限
+Skrip di extension ini tidak jalan	この拡張機能のスクリプトは実行されません
+Mesin WebView2 tidak memberi izin itu ke extension. Pasang skripnya di Skrip pengguna, di bawah.	WebView2 エンジンは拡張機能にその権限を与えません。以下の「ユーザー スクリプト」の下にスクリプトをインストールします。
+Skrip pengguna	ユーザースクリプト
+Skrip .user.js dari Greasy Fork dan sejenisnya, format yang sama dengan Tampermonkey. Klik tombol pasang di situsnya, dan Flow menawarkan untuk memasangnya.	Greasy Fork および同様のサイトからの .user.js スクリプト (Tampermonkey と同じ形式)。サイトで [インストール] をクリックすると、Flow がインストールを提案します。
+Cari di Greasy Fork	グリージー フォークを閲覧する
+Tulis skrip	スクリプトを書く
+Cabut izin	アクセスを取り消す
+Izin situs tambahan dicabut.	追加のサイトへのアクセスが取り消されました。
+Hapus skrip {0}?	スクリプト{0}を削除しますか?
+Skrip dan data yang disimpannya dihapus.	スクリプトとそれに保存されているデータは削除されます。
+Ikon extension disembunyikan. Extension tetap jalan, dan ikonnya bisa dimunculkan lagi di Pengaturan.	拡張機能のアイコンが非表示になりました。拡張機能は引き続き実行され、[設定] でアイコンを再度表示できます。
+{0} dilepas dari toolbar. Buka lagi dari tombol Alat, Extension.	{0}固定が解除されました。 「ツール」ボタン、「拡張機能」から開きます。
+Muat ulang tab yang sedang dipakai supaya {0} jalan di sana.	使用しているタブを再読み込みして、 {0}が機能するようにします。
+Lepas {0} dari toolbar	ツールバーから{0}固定を解除します
+Sematkan {0} di toolbar	{0}ツールバーに固定します
+Panel samping {0}	サイドパネル: {0}
+Kelola extension	拡張機能の管理
+Sembunyikan ikon extension	拡張機能アイコンを非表示にする
+Tautan video	ビデオリンク
+Isi tautan videonya dulu.	まずビデオリンクを入力してください。
+Unduh alat yt-dlp?	Yt-dlp ツールをダウンロードしますか?
+Flow memakai yt-dlp, program sumber terbuka, untuk mengambil video. Ukurannya sekitar 23 MB, diunduh sekali dari github.com/yt-dlp dan isinya dicek sebelum dipakai. Setelah itu diperbarui sendiri.	Flow は、オープンソース プログラムである yt-dlp を使用してビデオを取得します。これは約 23 MB で、github.com/yt-dlp から一度ダウンロードされ、使用前にチェックされます。その後、自動的に更新されます。
+Unduh alatnya	ツールをダウンロードする
+Unduh video	ビデオをダウンロードする
+Tunjuk video di halaman	ページ上のビデオをポイントします
+Pemakaian pertama mengunduh alat 23 MB.	最初に 23 MB のツールをダウンロードして使用します。
+Unduh hanya yang boleh kamu simpan. Sebagian situs, termasuk YouTube, melarangnya di aturan mereka.{0}	保存が許可されているもののみをダウンロードしてください。 YouTube など一部のサイトでは規約で禁止しています。 {0}
+15 menit	15分
+25 menit	25分
+50 menit	50分
+1,5 jam	1.5時間
+3 jam	3時間
+Kunci ini menahan orang yang memakai browsermu. Berkas profil di komputer tidak ikut dienkripsi; untuk sandi, pakai brankas.	このロックにより、ブラウザの使用が停止されます。コンピューター上のプロファイル ファイルは暗号化されません。パスワードについては、ボールトを使用してください。
+{0} detik	{0}秒
+{0} menit	{0}分
+Terlalu banyak percobaan. Coba lagi {0} lagi.	試行回数が多すぎます。 {0}で再試行してください。
+Kata sandinya salah.	パスワードが間違っています。
+Profil terkunci	プロファイルがロックされました
+Minimalkan	最小化する
+Tutup	閉じる
+Kata sandi kunci	ロックのパスワード
+Buka	開く
+Profil ini terkunci.	このプロフィールはロックされています。
+Mode tamu	ゲストモード
+Profil lain	別のユーザープロファイル
+Profil {0} terkunci.	プロファイル{0}はロックされています。
+Situs terkunci sudah dikunci lagi.	ロックされたサイトは再びロックされます。
+Nyalakan dulu kunci profil, atau tambahkan situs.	最初にプロファイル ロックをオンにするか、サイトを追加してください。
+Buat dulu kata sandi kuncinya.	最初にロックパスワードを作成します。
+Beranda	ホーム
+Ke halaman lain	別のページに移動する
+Hentikan fokus	フォーカスモードを停止する
+Buka blokirnya	ブロックを削除します
+Buka situs	ウェブサイトを開く
+Sesi fokus selesai.	フォーカスセッションが終了しました。
+Fokus {0} mnt	フォーカス モード、 {0}分
+Mode fokus sampai {0}	{0}までフォーカスモード
+Fokus ketat {0}?	{0}を厳密にフォーカスしますか?
+Sesi ini tidak bisa dihentikan sebelum waktunya habis, juga dengan membuka ulang Flow.	このセッションは、 Flowを再起動しても、時間が経過する前に停止することはできません。
+Mulai	始める
+Fokus dimulai, sampai {0}.	フォーカスが開始されました。 {0}まで。
+Isi dulu situs yang mau ditahan.	最初に抑制するサイトに入ります。
+Fokus ketat berjalan sampai {0}.	{0}まで厳密なフォーカスが適用されます。
+Hentikan fokus sekarang?	フォーカス モードを今すぐ停止しますか?
+Masih ada {0} menit lagi.	残りは{0}分です。
+Hentikan	停止
+Lanjut fokus	フォーカスモードを継続する
+Ganti kata sandi kunci	ロックパスワードを変更する
+Tulis kata sandi yang sekarang.	現在のパスワードを入力します。
+Lanjut	次へ
+Kata sandi baru	新しいパスワード
+Minimal 4 karakter.	少なくとも 4 文字。
+Kata sandi baru minimal 4 karakter.	新しいパスワードには 4 文字以上が必要です。
+Ulangi kata sandi baru	新しいパスワードを繰り返します
+Ganti	変更
+Dua isian tidak sama, jadi tidak diganti.	2 つのエントリは一致しないため、何も変更されませんでした。
+Kata sandi kunci diganti.	ロックパスワードが変更されました。
+Minimal 4 karakter	少なくとも 4 文字
+Ketik ulang	パスワードをもう一度入力してください
+Ulangi	パスワードを繰り返してください
+Dua isian tidak sama.	2 つのエントリは一致しません。
+Kunci gagal dibuat.	ロックを作成できませんでした。
+contoh.com	example.com
+Situs yang mau dikunci	ロックするウェブサイト
+Kunci situs	ウェブサイトをロックする
+Tulis alamat situsnya, misalnya contoh.com.	サイトのアドレス (example.com など) を入力します。
+Lepas	外す
+Lepas kunci {0}?	{0}ロックを解除しますか?
+Situs ini bisa dibuka lagi tanpa kata sandi.	このサイトは再びパスワードなしで開くことができます。
+Fokus sampai {0}	{0}までフォーカスモード
+Sesi ketat, jadi tidak bisa dihentikan.	厳密なセッションなので、停止することはできません。
+{0} situs ditahan. {1}	{0}サイトが抑制されました。 {1}
+Lama sesi	セッション期間
+Situs yang ditahan	控えるべきサイト
+Satu alamat per baris. Subdomainnya ikut tertahan.	1 行に 1 つのアドレス。サブドメインも抑制されます。
+Ketat	厳しい
+Sesi tidak bisa dihentikan sebelum waktunya habis.	時間が経過するまでセッションを停止することはできません。
+Mulai fokus	フォーカスモードを開始する
+Tab yang sudah terbuka ikut ditutup layar, tapi isinya tidak hilang.	すでに開いているタブもカバーされますが、タブ内の内容は何も失われません。
+Mode fokus	フォーカスモード
+Kunci	ロック
+{0} Lupa kata sandinya berarti kamu tidak bisa membukanya dari Flow.	{0}パスワードを忘れた場合、Flow からパスワードを開くことはできません。
+Buat kata sandi	パスワードの作成
+Kunci profil ini	このプロフィールをロックする
+Kata sandi diminta tiap kali profil ini dibuka.	このプロファイルを開くたびにパスワードの入力を求められます。
+Matikan kunci profil?	プロファイルのロックをオフにしますか?
+Siapa pun yang memakai komputer ini bisa membuka profil ini.	このコンピュータを使用している人は誰でもこのプロファイルを開くことができます。
+Kunci otomatis	自動ロック
+Saat komputer tidak disentuh. Tidak berlaku selama ada tab yang bersuara.	コンピュータを放置したとき。タブがサウンドを再生している間は適用されません。
+Jangan	しない
+Setelah 1 menit	1分後
+Setelah 5 menit	5分後
+Setelah 15 menit	15分後
+Setelah 30 menit	30分後
+Longgarkan kunci otomatis?	オートロックを緩める？
+Kunci sekarang	今すぐロックする
+Hapus kunci	ロックを外します
+Melepas kunci profil dan semua situs.	プロファイルとすべてのサイトからロックを削除します。
+Hapus semua kunci?	すべてのロックを解除しますか?
+Profil dan situsmu bisa dibuka lagi tanpa kata sandi.	プロフィールとサイトは再びパスワードなしで開くことができます。
+Situs terkunci	ロックされた Web サイト
+Kata sandi diminta sekali, lalu situsnya terbuka sampai Flow ditutup atau dikunci lagi. Berlaku di profil ini, bukan di mode tamu atau browser lain.	パスワードが一度要求されると、 Flow閉じるか再びロックされるまで、サイトは開いたままになります。このプロファイルに適用され、ゲスト モードや他のブラウザには適用されません。
+id-ID	ja-JP
+Ganti latar	背景を変更する
+Latar tab baru	新しいタブの背景
+Redupkan	画像を暗くする
+Isi di tengah	コンテンツ中心
+Isi di kiri	左側のコンテンツ
+Aplikasi	アプリケーション
+Aplikasi Google dan Pufutara	Google とPufutaraアプリ
+Ganti profil	プロファイルの切り替え
+Cari, ketik alamat, atau !yt lagu	検索、アドレスの入力、または!yt music
+Cari atau ketik alamat	住所を検索または入力します
+Saran	候補
+Riwayat, cookie, dan tab di jendela ini tidak disimpan setelah ditutup. Berkas yang kamu unduh dan bookmark yang kamu buat tetap ada. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	このウィンドウ内の履歴、Cookie、タブは、ウィンドウを閉じると保持されません。ダウンロードしたファイルや作成したブックマークは残ります。インターネット プロバイダーと開いたサイトでは、引き続きあなたの訪問を確認できます。
+Sering dibuka	よく訪れる
+Catatan	メモ
+Tersimpan otomatis di komputer ini	このコンピュータに自動的に保存されました
+Tambah situs	ウェブサイトを追加
+Alamat	ウェブアドレス
+Dokumen	ドキュメント
+Slide	スライド
+Kalender	カレンダー
+Foto	写真
+Terjemahan	翻訳する
+Formulir	フォーム
+Kelola akun Google	Googleアカウントの管理
+Lihat Ekosistem Pufutara	Pufutaraエコシステムを見る
+Tanya {0}	アシスタント{0}に聞いてください
+Mode tamu. Semua dihapus saat ditutup.	ゲストモード。閉じるとすべてが削除されます。
+Profil: {0}. Klik untuk ganti.	プロフィール: {0}。クリックして切り替えます。
+Ubah situs	ウェブサイトを編集する
+Ubah atau hapus {0}	{0}を編集または削除します
+Selamat pagi.	おはようございます。
+Selamat siang.	こんにちは。
+Selamat sore.	こんにちは。
+Selamat malam.	こんばんは。
+Cari di web	ウェブを検索する
+Isi nama dan alamat yang benar, misalnya youtube.com.	有効な名前とアドレス (例: youtube.com) を入力します。
+Nama itu sudah dipakai. Pilih nama lain.	その名前はすでに使用されています。別のものを選択してください。
+Jendela privat	プライベートウィンドウ
+Tab Angin	そよ風タブ
+Lewat, lalu hilang. Tab ini tidak menulis riwayat, dan menutup dirinya sendiri saat waktunya habis; sisa menitnya ada di tabnya. Cookie dan login di sini terpisah dari tab lain dan ikut hilang. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	通り過ぎて、そして消えてしまう。このタブには履歴は書き込まれず、時間が経過すると自動的に閉じます。残り分がタブに表示されます。ここの Cookie とサインインは他のタブとは分離されており、タブとともに消えます。インターネット プロバイダーと開いたサイトでは、引き続きあなたの訪問を確認できます。
+Tab baru (Ctrl+T)	新しいタブ (Ctrl+T)
+Tab baru	新しいタブ
+Daftar tab	タブリスト
+Perbesar / Pulihkan	最大化/復元
+Kembali (Alt+Kiri)	戻る (Alt+Left)
+Kembali	戻る
+Maju (Alt+Kanan)	進む (Alt+Right)
+Maju	進む
+Muat ulang (Ctrl+R)	リロード (Ctrl+R)
+Muat ulang	再読み込み
+Beranda (Alt+Home)	ホーム (Alt+Home)
+Informasi situs	ウェブサイト情報
+Unduh video di halaman ini	このページのビデオをダウンロードする
+Unduhan (Ctrl+J)	ダウンロード (Ctrl+J)
+Unduhan	ダウンロード
+Versi baru sudah siap	新しいバージョンが完成しました
+Pemakaian memori. Klik untuk melepas tab lain	メモリ使用量。クリックして他のタブをアンロードします
+Memori	コンピュータのメモリ
+Profil (Ctrl+Shift+M)	プロファイル (Ctrl+Shift+M)
+Profil	プロフィール
+Menu Flow	Flowのメニュー
+Buka ulang untuk memperbarui	更新するには再起動してください
+Jendela baru	新しいウィンドウ
+Riwayat	履歴
+Kata sandi	パスワード
+Kunci dan fokus	ロックと集中
+Perkecil zoom	縮小
+Perbesar zoom	拡大
+Layar penuh	全画面
+Bar bookmark	ブックマークバー
+Layar terbagi	画面分割
+Mode baca	リーダー表示
+Tangkap layar	スクリーンショット
+Video mengambang	フローティングビデオ
+Temukan di halaman	ページ内で検索
+Cetak	印刷
+Simpan halaman	ページを保存
+Cari tab dan perintah	検索タブとコマンド
+Pengelola tab	タブマネージャー
+Pintasan keyboard	キーボードショートカット
+Alat pengembang	開発者ツール
+Hapus data penjelajahan	閲覧データをクリアする
+Pengaturan	設定
+Keluar	終了
+Alat	ツール
+Info situs	ウェブサイト情報
+Buka folder	フォルダーを開く
+Kelola bookmark	ブックマークの管理
+Sebelumnya (Shift+Enter)	前へ (Shift+Enter)
+Berikutnya (Enter)	次へ（入力）
+Tutup (Esc)	閉じる (Esc)
+Geser batas layar terbagi	ドラッグして分割のサイズを変更します
+Geser lebar panel samping	ドラッグしてサイドパネルのサイズを変更します
+Tutup panel samping	サイドパネルを閉じる
+Izinkan akses?	アクセスを許可しますか?
+Blokir	ブロック
+Sekali saja	今回だけ
+Selalu izinkan	常に許可する
+Konfirmasi	確認
+Blokir dialog halaman ini	このページからのダイアログをブロックする
+Lanjutkan	続ける
+Cari tab, bookmark, atau perintah	タブ、ブックマーク、またはコマンドを検索する
+Polos	ソリッドカラー
+Laut	海
+Hutan	森
+Senja	夕暮れ
+Anggur	グレープ
+Tinta	インク
+Langit	空
+Bata	レンガ
+Zaitun	オリーブ
+Mawar	薔薇
+Madu	ハニー
+Batu	石
+Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	メモリは{0}でしたが、現在は{1}。サウンドを再生しているタブや入力中のタブはそのまま残されました。
+Hemat	節約
+Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	タブは 5 分離れるとスリープ状態になり、メモリは 1 GB に制限されます。
+Seimbang	バランス
+Tab ditinggal 30 menit tidur, memori tidak dibatasi.	タブは 30 分離れるとスリープし、メモリの上限はありません。
+Kencang	フルパワー
+Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	タブはスリープすることはなく、ページはグラフィック カードによって描画されます。強力なコンピューターとゲーム向け。
+Cara menggambar halaman berubah setelah Flow dibuka ulang.	Flow を再起動すると、ページの描画方法が変わります。
+WebGL mati, jadi game 3D tidak jalan. Coba perbarui driver kartu grafismu.	WebGL がオフになっているため、3D ゲームは実行できません。グラフィックドライバーを更新してみてください。
+Digambar prosesor ({0}), jadi game 3D akan berat. Coba perbarui driver kartu grafismu.	プロセッサ ({0}) によって描画されるため、3D ゲームは遅くなります。グラフィックドライバーを更新してみてください。
+, WebGPU menyala	、WebGPU がオンになっています
+{0}. WebGL 2 menyala{1}. Siap untuk game 3D.	{0}。 WebGL 2 は{1}にあります。 3D ゲームの準備ができました。
+Tab Angin: hilang sendiri dalam {0} menit, tanpa riwayat	そよ風タブ: {0}分で消え、履歴は残りません
+Tab Angin sudah berlalu. Riwayat dan cookie-nya ikut hilang.	そよ風タブは過ぎました。その履歴と Cookie も消えてしまいました。
+Gambar latar dipasang.	背景画像セット。
+baru	新しい
+Versi {0} sudah terpasang. Dipakai saat Flow dibuka lagi.	バージョン{0}がインストールされています。これは、次回 Flow が開いたときに使用されます。
+Versi {0} sudah terpasang. Buka ulang untuk memakainya.	バージョン{0}がインストールされています。再起動して使用してください。
+Versi {0} sudah yang terbaru.	バージョン{0}が最新です。
+Memeriksa pembaruan.	アップデートをチェックしています。
+Versi {0}.	バージョン{0}。
+Flow diperbarui ke {0}	Flowが{0}に更新されました
+{0}\n\nLogin, bookmark, dan sandimu tidak berubah.	{0}\n \nサインイン、ブックマーク、パスワードは変更されません。
+Lihat panduan	ガイドを表示する
+Pasang versi {0} sekarang?	バージョン{0}今すぐインストールしますか?
+Flow ditutup sebentar lalu terbuka lagi dengan tab yang sama. Login tetap ada. Kalau ada formulir yang belum dikirim, kirim dulu.	Flow一時的に閉じられ、その後同じタブで再度開きます。サインインしたままになります。未送信のフォームがある場合は、最初に送信してください。
+Buka ulang	再起動
+resep nasi goreng	チャーハンのレシピ
+Jelaskan inflasi pakai contoh warung	屋台を使ってインフレを説明する
+Kemarin gorengan 1.000, sekarang 1.500. Uangnya sama, dapatnya lebih sedikit.	昨日のおやつの値段は 1,000、今日は 1,500 でした。同じお金で、スナックの量は減ります。
+{1}Tab Angin	{1}そよ風タブ
+Selamat datang di Flow.	Flow へようこそ。
+Beberapa langkah pendek, satu hal di tiap langkah. Semuanya bisa diubah lagi di Pengaturan.	いくつかの短いステップを、一度に 1 つずつ実行します。後で [設定] ですべて変更できます。
+Terang atau gelap?	明るいテーマか暗いテーマか？
+Jendela ini langsung ikut berubah.	このウィンドウはすぐに変わります。
+Pilih warnanya.	色を選択してください。
+Warna tombol dan jendela. Warna lain bisa dibuat sendiri nanti.	ボタンとウィンドウの色。後で自分で作成することもできます。
+Tab di mana?	タブはどこに行けばよいのでしょうか?
+Di samping lebih lega kalau tabmu banyak.	多くのタブを保持すると、側面にさらにスペースができます。
+Bar bookmark: {0}	ブックマークバー: {0}
+tampil	見える
+sembunyi	隠れた
+Seberapa kencang kipasnya?	ファンはどのくらいの速さで回転させるべきですか?
+Hemat untuk RAM kecil, Kencang untuk game dan komputer kuat.	少ない RAM では節約、ゲームや強力なコンピュータではフルスピード。
+Mencari lewat apa?	どの検索エンジンですか?
+Mesin pencari	検索エンジン
+Bertanya ke AI mana?	どのAIに質問しますか？
+Jadi tombol di beranda. Akunnya tetap akunmu sendiri di situs itu.	ホームページ上のボタンになります。そのサイトでは自分のアカウントを使用します。
+Tombol Tanya AI membuka	「AIに聞く」ボタンが開きます
+Ketik !yt, langsung ke YouTube.	!ytと入力すると、YouTube に直接アクセスできます。
+Tanda seru dan kode situs, namanya bang. Coba di sini.	感嘆符とサイト コード: それは素晴らしいことです。ここで試してみてください。
+!yt lagu tidur	!yt sleep music
+Coba bang	「!」を試す
+Mencari "{0}" di {1}.	{1}で「{0}」を検索しています。
+Membuka pengunduh video untuk tautan itu.	そのリンクのビデオ ダウンローダーを開きます。
+Membuka {0}.	{0}を開きます。
+!ig kucing	!ig cats
+!shopee sepatu	!shopee shoes
+!ai jelaskan inflasi	!ai explain inflation
+AI pilihanmu	あなたが選んだAI
+Unduh video dari halamannya.	ページからビデオをダウンロードします。
+Di YouTube, Instagram, TikTok, dan situs video lain, tombol unduh muncul di kotak alamat. Pemakaian pertama mengunduh alatnya, 23 MB.	YouTube、Instagram、TikTok、その他のビデオ サイトでは、アドレス バーにダウンロード ボタンが表示されます。最初の使用では、ツールをダウンロードします (23 MB)。
+Tab Angin: lewat, lalu hilang.	そよ風タブ：通り過ぎて、そして去っていく。
+Ctrl+Shift+K membuka tab privat yang menutup dirinya sendiri setelah 10 menit. Riwayat dan cookie-nya tidak tersisa.	Ctrl+Shift+K を押すとプライベート タブが開きますが、10 分後に自動的に閉じます。履歴やCookieは残りません。
+Extension Chrome bisa dipasang.	ここではChrome拡張機能が機能します。
+Salin alamatnya dari Chrome Web Store, lalu buka menu, Extension, Dari tautan. Baca izin yang diminta sebelum mengaktifkan.	Chrome ウェブストアからアドレスをコピーし、メニュー、[拡張機能]、[リンクから] を開きます。有効にする前に権限を読んでください。
+Jadikan browser utama?	それをデフォルトのブラウザにしますか?
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di Flow. Windows membuka halamannya, kamu yang memilih di sana.	WhatsApp、電子メール、その他のプログラムからのリンクは Flow で開きます。 Windows によってページが開き、そこで選択を行います。
+Buka Setelan Windows	Windowsの設定を開く
+Profil dan situs bisa dikunci.	プロフィールとサイトをロックすることができます。
+Kata sandi diminta sebelum profil atau situs pilihanmu terbuka. Kalau mau memakainya, atur nanti di Pengaturan, Kunci dan fokus.	選択したプロフィールまたはサイトを開く前に、パスワードの入力を求められます。後で [設定]、[ロックとフォーカス] で設定します。
+Langkah {0} dari {1}	ステップ{0} / {1}
+Mulai menjelajah	ウェブの閲覧を開始する
+Sambutan	いらっしゃいませ
+Lewati	スキップ
+Permainan Orbit Dodge	オービットドッジゲーム
+Main Orbit Dodge	オービットドッジをプレイする
+Terbaik {0}	ベストスコア{0}
+Main lagi	もう一度ゲームをプレイしてください
+Setelan situs	ウェブサイトの設定
+Tentang	このアプリについて
+Halaman tidak ada	ページが見つかりません
+Hari ini	今日
+Kemarin	昨日
+Cari di riwayat...	検索履歴...
+Hapus semua	すべて削除
+Hapus semua riwayat?	履歴をすべて削除しますか?
+Seluruh riwayat penjelajahan akan dihapus permanen.	閲覧履歴全体が完全に削除されます。
+Riwayat dibersihkan.	履歴がクリアされました。
+Belum ada riwayat yang cocok.	まだマッチング履歴がありません。
+Belum ada berkas yang diunduh.	まだダウンロードされたファイルはありません。
+Jeda	一時停止
+Tampilkan	表示
+Berkas tanpa nama	名前のないファイル
+{0} detik lagi	残り{0}秒
+{0} menit lagi	残り{0}分
+{0} jam {1} menit lagi	残り{0}時間{1}分
+Selesai	完了
+Selesai • {0}	完了 • {0}
+Dibatalkan	ダウンロードがキャンセルされました
+Terganggu	ダウンロードが中断されました
+lewat {0} jalur	{0}接続経由
+, {0}/dtk{1}	, {0}/s{1}
+{0} dari {1}{2}{3}	{0} / {1}{2}{3}
+{0} diunduh	{0}がダウンロードされました
+Belum ada unduhan	まだダウンロードはありません
+Ya	はい
+Oke	OK
+Tidak	いいえ
+Izinkan skrip menghubungi situs ini?	スクリプトがこのサイトにアクセスできるようにしますか?
+Sebuah skrip pengguna ingin mengambil atau mengirim data ke situs yang tidak ada di daftarnya.	ユーザー スクリプトが、リストにないサイトに対してデータを取得または送信しようとしています。
+Izinkan akses kamera?	カメラへのアクセスを許可しますか?
+Situs ini ingin menggunakan kamera kamu untuk mengambil gambar atau video.	このサイトでは、カメラを使用して写真やビデオを撮影したいと考えています。
+Izinkan akses mikrofon?	マイクへのアクセスを許可しますか?
+Situs ini ingin menggunakan mikrofon kamu untuk merekam suara.	このサイトでは、マイクを使用して音声を録音したいと考えています。
+Izinkan kamera & mikrofon?	カメラとマイクを許可しますか?
+Situs ini ingin menggunakan kamera dan mikrofon kamu.	このサイトはあなたのカメラとマイクを使用したいと考えています。
+Izinkan lokasi kamu?	現在地を許可しますか?
+Situs ini ingin mengetahui lokasi kamu saat ini.	このサイトはあなたの現在地を知りたいと考えています。
+Izinkan notifikasi?	通知を許可しますか?
+Situs ini ingin mengirim notifikasi ke perangkat kamu.	このサイトはあなたのデバイスに通知を送信しようとしています。
+Izinkan membaca papan klip?	クリップボードの読み取りを許可しますか?
+Situs ini ingin membaca isi papan klip kamu.	このサイトはあなたのクリップボードを読み取ろうとしています。
+Izinkan perangkat MIDI?	MIDI デバイスを許可しますか?
+Situs ini ingin mengakses perangkat MIDI.	このサイトは MIDI デバイスにアクセスしたいと考えています。
+Izinkan mode layar penuh?	全画面表示を許可しますか?
+Situs ini ingin ditampilkan dalam mode layar penuh.	このサイトは全画面で表示したいと考えています。
+Izinkan kunci penunjuk?	ポインタのロックを許可しますか?
+Situs ini ingin mengunci penunjuk tetikus kamu.	このサイトはマウス ポインタをロックしようとしています。
+Izinkan berbagi layar?	画面共有を許可しますか?
+Situs ini ingin menampilkan atau merekam layar kamu.	このサイトはあなたの画面を表示または録画しようとしています。
+Izinkan membuka aplikasi?	アプリを開くことを許可しますか?
+Situs ini ingin membuka aplikasi eksternal.	このサイトは外部アプリを開こうとしています。
+Situs ini meminta izin "{0}".	このサイトは「{0}」権限を要求しています。
+Skrip {0} ke {1}	{0}から{1}へのスクリプトを作成します
+Permintaan dari: {0}	リクエスト元: {0}
+Permintaan dari situs ini	当サイトからのご依頼
+Ubah bookmark	ブックマークを編集する
+Bookmark dihapus.	ブックマークが削除されました。
+Riwayat dihapus.	履歴エントリが削除されました。
+Buat kata sandi utama. Semua sandi dikunci dengannya dan tak bisa dibuka tanpa itu, bahkan oleh program lain di komputer ini. Lupa kata sandi utama = semua sandi hilang dan tidak bisa dipulihkan.	マスターパスワードを作成します。すべてのパスワードはこのパスワードでロックされており、このコンピュータ上の他のプログラムであっても、それなしでは開くことができません。マスターパスワードを忘れた場合 = すべてのパスワードが失われ、回復できません。
+Minimal 8 karakter	少なくとも 8 文字
+Buat kata sandi utama	マスターパスワードを作成する
+Kata sandi utama minimal 8 karakter.	マスターパスワードには少なくとも 8 文字が必要です。
+Brankas sandi dibuat.	パスワード保管庫が作成されました。
+Gagal membuat brankas.	ボールトを作成できませんでした。
+Kata sandi utama	マスターパスワード
+Masukkan kata sandi utama untuk membuka brankas.	マスター パスワードを入力してボールトを開きます。
+Brankas terbuka.	金庫のロックが解除されました。
+Kata sandi utama salah.	マスターパスワードが間違っています。
+Ubah sandi	パスワードを編集する
+Tambah sandi	パスワードを追加
+Nama pengguna atau email	ユーザー名またはメールアドレス
+Sandi	パスワード
+Lihat	表示
+Sembunyikan	非表示
+Sandi tidak boleh kosong.	パスワードを空にすることはできません。
+Sandi disimpan.	パスワードが保存されました。
+Alamat situs	サイトアドレス
+Nama pengguna	ユーザー名
+Berkas itu bukan ekspor sandi yang dikenal. Kolomnya harus memuat url, username, dan password.	そのファイルは既知のパスワードのエクスポートではありません。その列には、URL、ユーザー名、およびパスワードを含める必要があります。
+{0} sandi diimpor	{0}パスワードがインポートされました
+{0} dilewati karena sudah ada. Hapus berkas CSV-nya sekarang: isinya sandi yang bisa dibaca siapa saja.	{0}はすでに存在するためスキップされました。今すぐ CSV ファイルを削除してください。このファイルには誰でも読み取れるパスワードが保存されています。
+Mengerti	了解
+Impor CSV	CSVのインポート
+Sandi tersimpan terenkripsi. Saat kamu login di sebuah situs, Flow menawarkan menyimpannya, lalu mengisinya otomatis saat kamu kembali.	パスワードは暗号化されて保存されます。サイトにサインインすると、Flow はパスワードを保存するよう提案し、戻ってきたときにパスワードを入力します。
+Belum ada sandi tersimpan.	保存されたパスワードはまだありません。
+Salin	コピー
+Sandi disalin. Tempel segera; papan klip bisa dibaca aplikasi lain.	パスワードがコピーされました。すぐに貼り付けてください。他のアプリはクリップボードを読み取ることができます。
+Hapus sandi {0}?	{0}のパスワードを削除しますか?
+Sandi ini dihapus permanen dari brankas.	このパスワードはボールトから完全に削除されます。
+Ganti kata sandi utama	マスターパスワードを変更する
+Masukkan kata sandi utama sekarang.	現在のマスターパスワードを入力します。
+Kata sandi utama baru	新しいマスターパスワード
+Minimal 8 karakter. Catat baik-baik; lupa = semua sandi hilang.	少なくとも 8 文字。それを書き留めてください。忘れる = すべてのパスワードが失われます。
+Gagal: kata sandi baru minimal 8 karakter.	失敗: 新しいパスワードには少なくとも 8 文字が必要です。
+Kata sandi utama diganti.	マスターパスワードが変更されました。
+Gagal: kata sandi utama sekarang salah.	失敗: 現在のマスターパスワードが間違っています。
+Perbarui sandi {0}?	{0}のパスワードを更新しますか?
+Simpan sandi {0}?	{0}パスワードを保存しますか?
+Sandi disimpan di brankas.	パスワードはボールトに保存されます。
+foto yang hilang	消えた写真
+papan jalannya kosong	道標は空白です
+pintunya ditutup	ドアは閉まっている
+nunggunya kelamaan	待ちすぎた
+gemboknya nggak cocok	南京錠が合わない
+servernya lagi pusing	サーバーがめまいを感じる
+nggak boleh lewat	立入り禁止
+digembok pemiliknya	所有者によって南京錠をかけられている
+sebentar lagi kok	もうすぐそこです
+Aduh	痛い
+yah, sobek	いや、破れた
+kabelnya lepas	ケーブルが緩んだ
+Pilih profil	プロフィールを選択してください
+Buka sebagai siapa?	ブラウザを使用しているのは誰ですか?
+Nama, misalnya Sekolah	名前 (学校など)
+Nama profil	プロファイル名
+Buat dan buka	作成して開く
+Tambah profil	プロフィールを追加
+Semua jejaknya dihapus saat ditutup	すべてのトレースは閉じるときに削除されます
+Tanyakan setiap kali dibuka	開店するたびに聞いてください
+Sedang terbuka	すでにオープンしています
+Terkunci	ロック中
+Tekan Enter untuk membuka	Enterを押して開きます
+Tamu	ゲスト
+Privat	プライベート
+Profil: {0} (Ctrl+Shift+M)	プロフィール: {0} (Ctrl+Shift+M)
+Semua dihapus saat ditutup	閉じるとすべて削除される
+Tutup mode tamu	ゲストモードを終了する
+Kelola profil	プロファイルの管理
+Ubah profil	プロフィールの編集
+Warna	色
+Gambar	写真
+Profil baru	新しいプロフィール
+Isi dulu nama profilnya.	最初にプロファイル名を入力します。
+Profil gagal disimpan.	プロファイルを保存できませんでした。
+Hapus profil {0}?	プロフィール{0}を削除しますか?
+Login, bookmark, riwayat, dan pengaturan profil ini dihapus permanen. Berkas di folder unduhan tetap ada.	このプロファイルのサインイン、ブックマーク、履歴、設定は完全に削除されます。ダウンロードフォルダー内のファイルはそのまま残ります。
+Profil {0} dihapus.	プロフィール{0}が削除されました。
+{0} terkunci. Buka profil itu dan hapus kuncinya dulu.	{0}はロックされています。まずそのプロファイルを開いてロックを解除します。
+Tutup dulu semua jendela {0}, lalu hapus lagi.	まず{0}のウィンドウをすべて閉じてから、再度削除します。
+Profil ini tidak bisa dihapus.	このプロファイルは削除できません。
+Pakai profil berbeda untuk sekolah, pribadi, atau orang lain di komputer ini. Klik namanya untuk membuka. Profil bisa dikunci dengan kata sandi lewat menu, Kunci dan fokus.	このコンピュータ上で学校用、個人用、または他の人用に異なるプロファイルを使用します。名前をクリックして開きます。プロファイルは、メニューの [ロックしてフォーカス] からパスワードでロックできます。
+Tanyakan profil saat dibuka	開始時にプロフィールを尋ねる
+Pemilih profil muncul kalau ada lebih dari satu profil.	プロファイル ピッカーは、複数のプロファイルがある場合に表示されます。
+Sedang dipakai di jendela ini	このウィンドウで使用中
+Ubah nama dan warna	名前と色を変更する
+Tidak ada internet	インターネット接続がありません
+Periksa Wi-Fi atau kabel jaringan. Halaman dimuat ulang sendiri begitu koneksi kembali.	Wi-Fi またはネットワーク ケーブルを確認してください。オンラインに戻ると、ページが自動的にリロードされます。
+Alamat ini tidak ditemukan	このアドレスは見つかりませんでした
+Tidak ada situs di {0}. Periksa ejaannya, atau cari namanya.	{0}にはサイトがありません。スペルを確認するか、名前を検索してください。
+Situs menolak tersambung	サイトが接続を拒否しました
+{0} ada, tapi tidak menerima sambungan. Coba lagi beberapa saat lagi.	{0}は存在しますが、接続を受け入れません。しばらくしてからもう一度試してください。
+Situs terlalu lama menjawab	サイトからの返答に時間がかかりすぎた
+{0} tidak merespons. Situsnya mungkin sedang ramai, atau koneksimu lambat.	{0}が応答していません。サイトが混雑しているか、接続が遅い可能性があります。
+Koneksi ke situs ini tidak aman	このサイトへの接続は安全ではありません
+Sertifikat {0} tidak bisa diverifikasi. Sandi atau data yang kamu kirim bisa dibaca orang lain.	{0}の証明書を検証できませんでした。あなたが送信したパスワードやデータを他の人が読み取る可能性があります。
+Halaman ini diblokir	このページはブロックされています
+Pemblokir iklan menahan {0}. Matikan di Pengaturan kalau kamu memang ingin membukanya.	広告ブロッカーは{0}を停止しました。どうしても開きたい場合は、設定でオフにしてください。
+Halaman ini tidak ada	このページは存在しません
+Mungkin alamatnya salah ketik, atau {0} sudah memindahkan halamannya.	アドレスが間違って入力されたか、 {0}ページを移動した可能性があります。
+Situs sedang bermasalah	サイトに問題が発生しています
+Server {0} gagal memproses permintaan. Masalahnya bukan di komputermu.	{0}のサーバーはリクエストを処理できませんでした。問題はあなたのコンピュータではありません。
+Kamu tidak punya akses	アクセス権がありません
+{0} tidak mengizinkan halaman ini dibuka. Mungkin kamu perlu masuk dulu.	{0}このページを開くことを許可していません。最初にサインインする必要がある場合があります。
+Halaman ini berhenti	このページは停止しました
+Prosesnya kehabisan memori atau mengalami gangguan. Tab lain tidak terpengaruh.	プロセスがメモリ不足かクラッシュしました。他のタブは影響を受けません。
+Situs ini terkunci	このサイトはロックされています
+Masukkan kata sandi kunci untuk membuka {0}.	ロック パスワードを入力して{0}を開きます。
+Nanti dulu, kamu sedang fokus	今ではありません、あなたは集中しています
+{0} ditahan sampai {1}.	{0}は{1}まで保留されます。
+Kamu memblokir situs ini	このサイトをブロックしました
+{0} tidak dibuka karena ada di daftar blokirmu.	{0}ブロックリストに登録されているため、開かれませんでした。
+Halaman tidak bisa dibuka	ページが開けません
+Sambungan ke {0} terputus sebelum halaman selesai dimuat.	ページの読み込みが完了する前に、 {0}への接続が失われました。
+spasi atau klik untuk balik arah	スペースまたはクリックして方向を変更します
+situs ini	このウェブサイト
+Kembali ke aman	安全な場所に戻る
+Tetap lanjutkan	とにかく続けてください
+Sertifikat tidak bisa diizinkan. Muat ulang halamannya dulu.	証明書を許可できませんでした。まずページをリロードしてください。
+Coba lagi	もう一度やり直してください
+Cari namanya	その名前を検索してください
+Cari versi arsip	アーカイブされたコピーを探す
+Buka pengaturan	設定を開く
+Ke beranda	ホームページへ行く
+Tab dan jendela	タブとウィンドウ
+Tab Angin, privat dan hilang sendiri	そよ風タブ、プライベートで勝手に消えてしまう
+Tutup tab	タブを閉じる
+Buka lagi tab yang ditutup	閉じたタブを再度開く
+Tutup tab kembar	重複したタブを閉じる
+Grupkan tab per situs	サイトごとにタブをグループ化する
+Tab berikutnya	次のタブ
+Tab sebelumnya	前のタブ
+Lepas tab ke jendela baru	タブを新しいウィンドウに移動する
+Kembalikan tab ke jendela utama	タブをメインウィンドウに戻す
+Lepas tab lain dari memori	他のタブをメモリからアンロードする
+Navigasi	ナビゲーション
+Ke address bar	アドレスバーに移動します
+Tunjuk video yang mau diunduh	ダウンロードするビデオをポイントします
+Buat kode QR	QRコードを作成する
+Salin tautan bersih	クリーンなリンクをコピーする
+Alt+Kiri	Alt+Left
+Alt+Kanan	Alt+Right
+Muat ulang tanpa cache	キャッシュなしでリロードする
+Halaman	ページ
+Terjemahkan halaman, atau kembalikan aslinya	ページを翻訳するか、元のページを復元します
+Tangkap layar halaman	ページのスクリーンショットを撮る
+Simpan atau hapus bookmark	ブックマークの追加または削除
+Lihat kode sumber	ページのソースコードを表示する
+Perbesar	拡大
+Perkecil	縮小
+Ukuran normal	通常サイズ
+Ganti tema terang atau gelap	明暗を切り替えます
+Tentang Flow	Flow について
+Tab ini	このタブ
+Tidak ada yang cocok. Coba kata lain.	一致はありません。別の言葉を試してください。
+Buka artikel dulu, lalu nyalakan mode baca.	まず記事を開いてから、読書モードをオンにします。
+Halaman ini tidak punya artikel yang cukup panjang untuk mode baca.	このページには、読み取りモードに十分な長さの記事がありません。
+Kecilkan teks	小さい文字
+Besarkan teks	大きな文字
+Dari {0}, sekitar {1} menit baca	{0}から、読むのに約{1}分かかります
+Disimpan ke folder unduhan: {0}	ダウンロード フォルダーに保存されました: {0}
+Tangkapan layar gagal disimpan. Periksa folder unduhan.	スクリーンショットを保存できませんでした。ダウンロードフォルダーを確認してください。
+Tidak ada video di halaman ini.	このページにはビデオはありません。
+Video ini tidak bisa dibuat mengambang.	このビデオはフローティングできません。
+Flow memakai {0} memori untuk semua jendela. Tutup tab yang berat untuk meringankan komputer.	Flowすべてのウィンドウで{0}のメモリを使用します。重いタブを閉じて負荷を軽減します。
+Tidak aktif	非アクティブ
+Namanya dari udara yang mengalir, logonya kipas dengan empat bilah. Kipas yang baik terasa anginnya, bukan bunyinya; browser ini maunya begitu juga. Dulu namanya Pufutara Browser.	名前の由来は空気の流れで、ロゴは4枚の羽根を持った扇風機です。優れた扇風機を使用すると、騒音ではなく風を感じます。このブラウザも同じであることを望んでいます。以前はPufutaraブラウザ」と呼ばれていました。
+Versi {0}. Dibuat oleh Putra Azzam Elfathin, ditulis dengan Rust dan berjalan di atas mesin Chromium milik Windows (WebView2). Lisensi MIT.	バージョン{0}。 Putra Azzam Elfathin によって作成され、Rust で書かれ、Windows (WebView2) に付属の Chromium エンジンで実行されます。 MITライセンス。
+Lihat pintasan	キーボード ショートカットを表示する
+Periksa pembaruan	アップデートを確認する
+Putar kipas	扇風機を回す
+Halaman Flow ini tidak ada	このFlowページは存在しません
+Yang tersedia: pengaturan, riwayat, bookmark, unduhan, extension, pintasan, tugas, profil, sambutan, game, dan tentang. Tulis setelah flow://	利用可能: 設定、履歴、ブックマーク、ダウンロード、拡張機能、ショートカット、タスク、プロフィール、ようこそ、ゲーム、および概要。 flow://の後に入力します
+Tanpa judul	無題
+Tidak ada tab yang bisa dibuka kembali.	再度開くタブはありません。
+Bunyikan tab	タブのミュートを解除
+Bisukan tab	タブをミュート
+Tab dibisukan.	タブがミュートされました。
+Suara tab diaktifkan.	タブのサウンドがオンになっています。
+Belum ada bookmark. Tekan Ctrl+D untuk menambahkan halaman ini.	まだブックマークはありません。 Ctrl+D を押してこのページを追加します。
+Hapus bookmark (Ctrl+D)	ブックマークを削除 (Ctrl+D)
+Bookmark halaman ini (Ctrl+D)	このページをブックマークします (Ctrl+D)
+Halaman ini tidak bisa di-bookmark.	このページはブックマークできません。
+Bookmark ditambahkan.	ブックマークが追加されました。
+Kembalikan {0} tab sebelumnya?	{0}前のタブを復元しますか?
+, dan {0} lainnya	、他{0}人
+Kembalikan	復元
+Ini hanya untuk halaman web.	これは Web ページでのみ機能します。
+Halaman ini tidak punya pencarian.	このページには検索機能がありません。
+Gagal membuka dialog cetak.	印刷ダイアログを開けませんでした。
+Halaman disimpan.	ページが保存されました。
+Situs ini	このウェブサイト
+{0} mau membuka jendela baru	{0}新しいウィンドウを開こうとしています
+Ditahan karena muncul tanpa kamu klik.	クリックせずに表示されたので保留しました。
+Abaikan	無視
+Bawaan	既定
+Isian itu belum benar, jadi tidak disimpan.	そのエントリは無効であるため、保存されませんでした。
+Terang, gelap, atau mengikuti Windows.	明るい、暗い、または Windows と同じ。
+Ikuti Windows	Windows に合わせる
+Terang	ライト
+Gelap	ダーク
+Hapus data penjelajahan?	閲覧データを消去しますか?
+Riwayat, cache, cookie, dan data situs akan dihapus. Tindakan ini tidak bisa dibatalkan.	履歴、キャッシュ、Cookie、サイトデータは削除されます。これを元に戻すことはできません。
+Data penjelajahan dihapus.	閲覧データが消去されました。
+Kembalikan tampilan bawaan?	デフォルトの外観を復元しますか?
+Warna, bentuk, dan tata letak kembali seperti awal. Data dan akunmu tidak berubah.	色、形、レイアウトは創業当時に戻ります。データとアカウントは変更されません。
+DNS Windows	Windows DNS
+Cloudflare Keluarga	クラウドフレアファミリー
+AdGuard (tahan iklan)	AdGuard (広告をブロック)
+AdGuard Keluarga	AdGuard ファミリー
+Buka ulang Flow?	Flow を再起動しますか？
+DNS baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	新しい DNS は、Flow の再起動後に使用されます。同じタブが再度開きます。
+Memeriksa server DNS...	DNSサーバーを確認しています...
+Server itu tidak menjawab, jadi tidak dipakai. {0}	そのサーバーは応答しなかったため、使用されません。 {0}
+Server DNS menjawab dalam {0} ms.	DNS サーバーは{0}ミリ秒以内に応答しました。
+Alamat sendiri	カスタムアドレス
+Alamat server DNS	DNSサーバーアドレス
+Alamat DNS lewat HTTPS dari penyediamu, misalnya NextDNS.	プロバイダーからの DNS over HTTPS アドレス (NextDNS など)。
+Periksa dan pakai	確認して使用する
+DNS terenkripsi	暗号化されたDNS
+Nama situs yang kamu buka tidak terbaca oleh penyedia internet, tapi terlihat oleh penyedia DNS pilihanmu.	インターネット プロバイダーは、ユーザーが開いたサイトの名前を読み取ることができませんが、選択した DNS プロバイダーは読み取ることができます。
+Letak tab	タブの位置
+Di atas	頂上で
+Di samping kiri	左側
+Mode performa	パフォーマンスモード
+Versi	バージョン
+Periksa	確認
+Dipakai sekarang	現在使用中
+Menghitung...	計算中...
+Ringankan	メモリを解放する
+{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	すべてのウィンドウとタブの場合は{0}。 Lighten は他のタブを閉じずにアンロードします。
+Belum bisa dihitung.	まだ測定できません。
+Grafis dan game 3D	グラフィックスと 3D ゲーム
+Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	どのグラフィックス カードが使用されているか、3D ゲームが実行できるかどうかを確認します。
+Utama	一般
+Yang paling sering dicari: browser utama, saat dibuka, dan pembaruan.	人々が最も探しているもの: デフォルトのブラウザー、スタートアップ、およびアップデート。
+Tab terakhir	前回のタブ
+Yang dilakukan dengan tab sebelumnya saat Flow dibuka.	Flow開いたときに前のタブをどうするか。
+Tanya dulu	確認する
+Langsung buka	タブを開く
+Jangan buka	タブを開かないでください
+Ukuran halaman	ページサイズ
+Zoom untuk situs yang belum kamu ubah sendiri.	自分で変更していないサイトの場合はズームします。
+Perbarui otomatis	自動更新
+Versi baru dipasang diam-diam dan dipakai saat Flow dibuka lagi.	新しいバージョンは静かにインストールされ、次回 Flow が開くときに使用されます。
+Ulangi langkah awal dan pengenalan fiturnya.	最初の手順と機能ツアーを繰り返します。
+Putar	再生
+Versi {0}, pembuat, dan mesin web.	バージョン{0}、メーカー、および Web エンジン。
+Tampilan	外観
+Terang atau gelap, warna, huruf, dan bentuk.	明るいか暗いか、色、フォント、形。
+Warna tombol	ボタンの色
+Untuk tombol utama, saklar, dan penanda.	メインボタン、スイッチ、マーカー用。
+Warna jendela	ウィンドウの色
+Mewarnai bar judul, tab, dan toolbar.	タイトルバー、タブ、ツールバーに色を付けます。
+Gelapkan semua situs	すべての Web サイトのダークモード
+Situs tanpa mode gelap ikut digelapkan. Beberapa gambar bisa tampak aneh.	ダークモードのないサイトも暗くなります。一部の写真は奇妙に見えるかもしれません。
+Sudut	角
+Bentuk sudut tombol, kartu, dan menu.	ボタン、カード、メニューの角の形状。
+Bulat	丸い
+Sedang	中
+Kotak	四角
+Kerapatan	界面密度
+Rapat memberi ruang lebih untuk halaman.	コンパクトにすると、ページにさらに多くのスペースが残ります。
+Lega	ゆったり
+Rapat	コンパクト
+Huruf	フォント
+Huruf untuk Flow, bukan untuk situs.	サイト用ではなく、 Flow用のフォントです。
+Tulisan tangan	手書き
+Ukuran tampilan	インターフェースサイズ
+Memperbesar tab, tombol, dan menu.	タブ、ボタン、メニューを大きくします。
+Tampilan bawaan	デフォルトの外観
+Mengembalikan semua warna, bentuk, dan tata letak.	すべての色、形状、レイアウトを復元します。
+Letak dan bentuk tab, serta Tab Angin.	タブの位置と形状、そよ風タブ。
+Bentuk tab	タブの形状
+Hanya untuk tab di atas.	上部のタブのみ。
+Menyatu dengan toolbar	ツールバーに追加されました
+Pil terpisah	独立した丸みを帯びた形状
+Garis bawah	下線付き
+Tombol tutup tab	タブを閉じるボタン
+Tanda silang di tiap tab.	各タブの十字。
+Selalu tampil	常に表示される
+Saat disentuh kursor	マウスポインタがその上にあるとき
+Tab baru dibuka	新しいタブが開く場所
+Tautan selalu dibuka di sebelah halaman asalnya.	リンクは常に、リンク元のページの横に開きます。
+Di paling ujung	一番最後に
+Di sebelah tab ini	このタブの横にある
+Lebar tab di atas	上部のタブの幅
+Tab mengecil sendiri kalau banyak.	タブの数が多い場合、タブは自動的に縮小します。
+Lebar tab di samping	サイドタブの幅
+Dipakai kalau tab di samping kiri.	タブが左側にある場合に使用されます。
+Lewat, lalu hilang	通り過ぎて、そして去っていく
+Tab privat di jendela biasa. Menutup dirinya sendiri, tanpa riwayat dan cookie. Ctrl+Shift+K.	通常のウィンドウのプライベート タブ。履歴や Cookie を残さずに自動的に閉じます。 Ctrl+Shift+K。
+Buka Tab Angin	そよ風タブを開く
+Hilang setelah	この時間を過ぎると消えます
+Berlaku untuk Tab Angin berikutnya.	次のそよ風タブに適用されます。
+5 menit	5分
+10 menit	10分
+30 menit	30分
+1 jam	1時間
+Tombol dan alamat	ボタンとアドレス
+Pilih tombol yang tampil di atas. Yang disembunyikan tetap bisa dipakai dari menu.	どのボタンを上部に表示するかを選択します。非表示のものはメニューから引き続き機能します。
+Kembali ke halaman awal. Alt+Home tetap jalan.	ホームページに移動します。 Alt+Home は引き続き機能します。
+Alt+Kanan tetap jalan.	Alt+Right は引き続き機能します。
+Ctrl+R tetap jalan.	Ctrl+R は引き続き機能します。
+Bintang di kotak alamat. Ctrl+D tetap jalan.	アドレスバーのスター。 Ctrl+D は引き続き機能します。
+Blokir situs, kunci, kode QR, layar terbagi, dan lainnya.	サイト、ロック、QR コード、分割画面などをブロックします。
+Muncul di situs video yang dikenal.	有名な動画サイトに登場します。
+Daftar berkas yang diunduh. Ctrl+J tetap jalan.	ダウンロードされたファイルのリスト。 Ctrl+J は引き続き機能します。
+Hanya yang kamu sematkan di halaman Extension.	[拡張機能] ページにピン留めしたもののみ。
+Jumlah tab di pojok kanan atas, untuk mencari dan mengelompokkan.	右上隅のタブ数は、検索とグループ化に使用されます。
+Pemakaian memori saat ini. Klik untuk melepas tab lain.	現在のメモリ使用量。クリックして他のタブをアンロードします。
+Tampil di samping gambar profil.	プロフィール写真の横に表示されます。
+Kotak alamat	アドレスバー
+Isi kotak alamat	アドレスバーの内容
+Alamat lengkap muncul lagi saat kotaknya diklik.	バーをクリックすると、完全なアドレスが表示されます。
+Nama situs jelas, sisanya abu-abu	サイト名は透明、残りは灰色
+Bersih, hanya nama situs	クリーン、サイト名のみ
+Alamat lengkap	完全な Web アドレス
+Letak tulisan	テキストの位置
+Saat kotaknya tidak sedang diketik.	入力していない間に。
+Rata kiri	左揃え
+Di tengah	中央に
+Deretan bookmark di bawah kotak alamat. Ctrl+Shift+B.	アドレスバーの下にあるブックマークの行。 Ctrl+Shift+B。
+Ikon saja	アイコンのみ
+Nama disembunyikan supaya muat lebih banyak.	より多くの名前が収まるように名前を非表示にします。
+Latar dan isi halaman yang muncul saat membuka tab baru.	新しいタブに表示されるページの背景とコンテンツ。
+Redupkan latar	背景を暗くする
+Supaya tulisan tetap terbaca.	テキストを読みやすい状態に保ちます。
+Tata letak	レイアウト
+Letak jam, pencarian, dan pintasan.	時計、検索、ショートカットの場所。
+Menu titik tiga	三点メニュー
+Aplikasi yang tampil duluan di pojok kanan atas.	アプリは右上隅に最初に表示されます。
+Aplikasi Google	Google アプリ
+Ekosistem Pufutara	Pufutara生態系
+Jam	時計
+Jam besar di atas kotak pencarian.	検索ボックスの上にある大きな時計。
+Format 24 jam	24時間形式
+Matikan untuk 1 sampai 12.	1 ～ 12 はオフになります。
+Sapaan	挨拶文
+Selamat pagi, siang, sore, atau malam.	おはようでも、午後でも、夕方でも。
+Sapaan sendiri	あなた自身の挨拶
+Kosongkan untuk sapaan sesuai jam.	時間に続く挨拶の場合は空白のままにします。
+Semangat hari ini.	すてきな一日を。
+Pintasan situs	ウェブサイトのショートカット
+Deretan ikon situs favorit.	お気に入りのサイトのアイコンが並んでいます。
+Diambil dari riwayat di komputer ini.	このコンピュータの履歴から取得されます。
+Kotak catatan yang tersimpan sendiri.	それ自体を保存するメモボックス。
+Bentuk pencarian	検索ボックスの形状
+Sudut kotak pencarian.	検索ボックスの隅。
+Ukuran pintasan	ショートカットのサイズ
+Besar ikon situs.	サイトアイコンのサイズ。
+Kecil	小
+Besar	大
+Pakai situs lain	別の Web サイトを使用する
+Isi alamat kalau tab baru mau langsung membuka situs tertentu.	新しいタブで特定のサイトを開く必要がある場合は、アドレスを入力します。
+Pencarian dan saran	検索と提案
+Mesin pencari, saran saat mengetik, dan AI.	検索エンジン、入力時の候補、AI。
+Dari mesin pencari	検索エンジンから
+Yang kamu ketik dikirim ke mesin pencari pilihanmu. Jendela privat tidak pernah mengirimnya.	入力した内容は、選択した検索エンジンに送信されます。プライベートウィンドウがそれを送信することはありません。
+Sumber saran	提案元
+Mesin pencari buatan sendiri tidak punya saran, jadi pilih sumbernya di sini.	独自の検索エンジンには候補がないため、ここでソースを選択してください。
+Ikuti mesin pencari	検索エンジンと同じ
+Dari riwayat	閲覧履歴から
+Satu baris bisa dihapus langsung dari daftar saran, atau dengan Shift+Delete.	候補リスト内で直接行を削除することも、Shift+Delete キーを使用して行を削除することもできます。
+Dari bookmark	ブックマークから
+Bookmark yang cocok muncul paling atas.	一致するブックマークが上部に表示されます。
+Pindah ke tab	このタブに切り替えます
+Tab yang sudah terbuka muncul di saran, jadi tidak dibuka dua kali.	すでに開いているタブは候補に表示されるため、2 回開かれることはありません。
+Lengkapi alamat	完全な住所
+Ketik "you", Enter, langsung ke YouTube kalau kamu sering membukanya.	YouTube を頻繁に開く場合は、「you」と入力して Enter を押し、YouTube に直接アクセスします。
+AI dan jalan pintas	AIとショートカット
+Tombol Tanya AI	「AIに聞く」ボタン
+Dipakai di tab baru dan saat mengetik !ai.	新しいタブで、および!aiと入力するときに使用されます。
+Alamat AI	AIウェブアドレス
+Tulis %s di tempat pertanyaan kalau situsnya mendukung.	サイトがサポートしている場合は、質問の場所に%sを入力します。
+Jalan pintas tanda seru	感嘆符のショートカット
+!yt untuk YouTube, !ig, !w, dan ribuan lain. Kode yang tidak dikenal diteruskan ke Brave Search.	!yt for YouTube, !ig, !w, and thousands more. Unknown codes are passed on to Brave Search.
+Performa	パフォーマンス
+Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	ファンの回転速度: メモリを節約、バランス、またはフルパワー。
+Kecepatan kipas	扇風機の強さ
+Keadaan sekarang	現在の状況
+Tab paling berat	最も多くのメモリを使用するタブ
+Memori tiap tab, dari yang terbesar.	タブごとのメモリ、大きい順。
+Atur sendiri	手動設定
+Tidurkan tab	タブをスリープ状態にする
+Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	しばらく開いていないタブはプロセッサの使用を停止します。サウンドを再生しているタブは起動したままになります。
+Setelah 1 jam	1時間後
+Batas memori	メモリ制限
+Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	これを超えると、最も長く見ていなかったタブがアンロードされ、開いたときに再度ロードされます。固定されたタブ、サウンドを再生しているタブ、または入力中のタブは安全です。
+Tanpa batas	制限なし
+1,5 GB	1.5GB
+Hemat memori kartu grafis	グラフィックスメモリを節約する
+Matikan kalau gulir terasa berat di layar 4K. Game 3D tetap memakai kartu grafis. Berlaku setelah dibuka ulang.	4K画面でスクロールが重く感じる場合はオフにしてください。 3D ゲームは依然としてグラフィック カードを使用します。再起動後に適用されます。
+Tahan putar otomatis	自動再生を停止する
+Video dan suara menunggu sampai halamannya kamu klik. Berlaku setelah dibuka ulang.	ビデオと音声はページをクリックするまで待ちます。再起動後に適用されます。
+Situs yang tidak pernah tidur	眠らないサイト
+Satu alamat per baris. Untuk musik, chat, atau halaman yang harus tetap jalan.	1 行に 1 つのアドレス。音楽、チャット、または実行し続ける必要があるページの場合。
+Privasi	プライバシー
+Iklan, pelacak, DNS, dan jejak penjelajahan.	広告、トラッカー、DNS、および閲覧トレース。
+Iklan dan pelacak	広告とトラッカー
+Blokir iklan dan pelacak	広告とトラッカーをブロックする
+Situs yang boleh beriklan	広告の表示が許可されているサイト
+Satu alamat per baris.	1 行に 1 つのアドレス。
+Alamat iklan tambahan	追加の広告アドレス
+Ikut disaring di semua situs. Satu alamat per baris.	すべてのサイトでもフィルタリングされます。 1 行に 1 つのアドレス。
+Situs dan jaringan	サイトとネットワーク
+Situs yang diblokir	ブロックされた Web サイト
+Tidak bisa dibuka sama sekali. Satu alamat per baris, subdomainnya ikut.	全く開けられない。 1 行に 1 つのアドレス、サブドメインが含まれます。
+Wajib lewat DNS ini	このDNSを常に必要とする
+Kalau server DNS-nya mati, situs tidak bisa dibuka. Kalau dimatikan, DNS Windows dipakai sebagai cadangan.	DNS サーバーがダウンしている場合、サイトを開くことができません。オフの場合、Windows DNS がフォールバックとして使用されます。
+Riwayat, cache, cookie, dan data situs.	履歴、キャッシュ、Cookie、サイトデータ。
+Hapus data	閲覧データを削除する
+Kata sandi untuk profil dan situs, dan mode fokus untuk belajar.	プロフィールやサイトのパスワード、勉強用の集中モード。
+Kunci dan mode fokus	ロックとフォーカスモード
+Kunci dengan kata sandi, atau tahan situs pengganggu selama belajar.	パスワードでロックするか、勉強中に気を散らすサイトを表示しないようにします。
+Kata sandi tersimpan	保存されたパスワード
+Lihat, impor, dan ubah sandi yang disimpan Flow.	Flow が保存したパスワードを表示、インポート、編集します。
+Biarkan aplikasi AI menjelajah lewat Flow, bukan Chrome. Mati sampai kamu menyalakannya.	AI アプリが Chrome ではなく Flow を介して参照できるようにします。オンにするまでオフにしてください。
+Tempat simpan dan kecepatan unduhan.	ダウンロードの場所とその速度。
+Folder unduhan	ダウンロードフォルダー
+Folder Downloads milik Windows.	Windows のダウンロード フォルダー。
+Tanya lokasi	保存場所を尋ねる
+Pilih tempat simpan setiap kali mengunduh.	ダウンロードごとに場所を選択します。
+Unduhan cepat	高速ダウンロード
+Berkas di atas 3 MB diambil lewat beberapa jalur sekaligus. Kalau servernya tidak mendukung, dipakai cara biasa.	3 MB を超えるファイルは、複数の接続を介して一度にフェッチされます。サーバーがサポートしていない場合は、通常の方法が使用されます。
+Mati	オフ
+4 jalur	4つの接続
+8 jalur	8接続
+16 jalur	16 接続
+Bagian pengaturan	設定セクション
+Cari pengaturan	設定を検索
+Tidak ada pengaturan yang cocok. Coba kata lain, misalnya "tab" atau "iklan".	一致する設定がありません。 「タブ」や「広告」など、別の単語を試してください。
+Pembaruan	アップデート
+Lainnya	その他
+Bentuk	形
+Letak	位置
+Tab gagal dibuka: {0}	タブを開けませんでした: {0}
+Tab baru di sebelahnya	その隣の新しいタブ
+Duplikat	このタブを複製します
+Lepas sematan	固定を解除
+Sematkan tab	タブを固定
+Masukkan ke grup baru	新しいグループに追加する
+grup tanpa nama	名前のないグループ
+Masukkan ke {0}	グループ{0}に追加
+Keluarkan dari grup	グループから削除
+Tukar sisi	両側を交換します
+Akhiri layar terbagi	分割画面を終了する
+Layar terbagi dengan tab baru	新しいタブで画面を分割する
+Layar terbagi dengan tab ini	このタブで画面を分割します
+Lepas ke jendela baru	新しいウィンドウに移動
+Kembalikan ke jendela utama	メインウィンドウに戻る
+Tutup tab lain	他のタブを閉じる
+Tutup tab di sebelah kanan	右側のタブを閉じる
+Buka di tab baru	新しいタブで開く
+Buka di latar belakang	バックグラウンドで開く
+{0}. Klik untuk membuka.	{0}。クリックして開きます。
+Tab Angin tidak bisa dipindah ke jendela lain.	そよ風タブ別ウィンドウに移動できません。
+Jendela ini hanya punya satu tab.	このウィンドウにはタブが 1 つだけあります。
+Google Gambar	Google画像
+Google Berita	Google ニュース
+Google Terjemahan	Google翻訳
+Wikipedia Indonesia	インドネシア語ウィキペディア
+Wikipedia Inggris	英語版ウィキペディア
+https://translate.google.com/?sl=auto&tl=id&text=%s	https://translate.google.com/?sl=auto&tl=ja&text=%s
+Taruh di kotak untuk diubah	編集するにはバーに入れてください
+Hapus dari riwayat	履歴から削除
+Grup	グループ
+{0}: {1} tab. Klik untuk {2}, klik kanan untuk mengubah.	{0}: {1}タブ。 {2}までクリックし、右クリックして編集します。
+membuka	拡大する
+melipat	折り畳み
+Nama grup	グループ名
+Warna {0}	色{0}
+Grup tab	タブのグループ
+Tab baru di grup ini	このグループの新しいタブ
+Bubarkan grup	グループからタブを削除する
+Tutup grup	このグループを閉じる
+{0} tab kembar ditutup. Ctrl+Shift+T untuk membukanya lagi.	{0}の重複したタブが閉じられました。 Ctrl+Shift+T を押して再度開きます。
+Tidak ada tab kembar.	重複したタブはありません。
+{0} grup dibuat.	{0}のグループが作成されました。
+Belum ada dua tab dari situs yang sama di luar grup.	グループ外の同じサイトの 2 つのタブはまだありません。
+Cari tab	タブを検索
+Tidak ada tab yang cocok.	一致するタブがありません。
+Baru ditutup	最近閉じたタブ
+{0} tab terbuka	{0}タブが開いています
+Grupkan per situs	Web サイトごとにタブをグループ化する
+Tutup yang kembar	重複したタブを閉じる
+Lepas dari memori	メモリからアンロードする
+Bisukan atau bunyikan	サウンドをオンまたはオフにする
+Tegel	床タイル
+Kertas	紙
+Kipas	扇風機
+Bukit	ヒルズ
+Kota	都市のスカイライン
+Fajar	日の出
+Laguna	ラグーン
+Malam	夜
+Gambar sendiri	あなた自身の写真
+Halaman Flow	ブラウザのページのFlow
+Ini bagian dari browsernya, bukan situs web. Isinya ada di komputermu.	これはブラウザの一部であり、Web サイトではありません。その内容はあなたのコンピュータ上にあります。
+Koneksi aman	安全な接続
+Yang kamu kirim ke situs ini, seperti kata sandi, dienkripsi di perjalanan. Ini tidak menjamin pemilik situsnya jujur.	このサイトに送信するパスワードなどは、途中で暗号化されます。だからといって、サイト所有者が誠実であるとは限りません。
+Komputer ini	このコンピュータ
+Server di komputer ini	このコンピュータ上のサーバー
+Halaman ini datang dari komputermu sendiri dan tidak lewat internet. Isi kata sandi hanya kalau kamu tahu program yang menjalankannya.	このページはインターネット経由ではなく、自分のコンピューターから送信されます。背後にあるプログラムがわかっている場合にのみ、パスワードを入力してください。
+Jaringan lokal	ローカルネットワーク
+Jaringan lokal, jangan isi sandi penting	ローカルネットワーク、重要なパスワードを入力しないでください
+Koneksi jaringan lokal, tidak dienkripsi	ローカルネットワーク接続、暗号化されていない
+Orang lain di Wi-Fi yang sama bisa membaca yang kamu ketik. Jangan isi kata sandi yang kamu pakai di tempat lain.	同じ Wi-Fi 上の他の人は、入力した内容を読むことができます。他の場所で使用しているパスワードを入力しないでください。
+Tidak aman	接続が安全ではありません
+Tidak aman, jangan isi sandi	安全ではありません。パスワードを入力しないでください
+Koneksi tidak aman	接続が安全ではありません
+Situs ini tidak mengenkripsi data. Kata sandi atau nomor kartu yang kamu kirim bisa dibaca orang lain.	このサイトはデータを暗号化しません。あなたが送信したパスワードやカード番号を他の人が読み取る可能性があります。
+Sertifikat tidak dikenal	不明な証明書
+Kamu memilih tetap membuka situs ini walau sertifikatnya tidak bisa diverifikasi. Bisa jadi yang menjawab bukan situs aslinya.	証明書を検証できなかったにもかかわらず、このサイトを開くことを選択しました。実際のサイトとは話していない可能性があります。
+Diizinkan	許可
+Ditolak	拒否
+{0}: {1}. Klik untuk mengganti.	{0}: {1}。クリックして変更します。
+Hapus cookie dan data yang disimpan situs ini	このサイトが保存した Cookie とデータを削除します
+Semua setelan situs ini	このサイトのすべての設定
+Blokir iklan di sini	ここで広告をブロック
+Cookie	Cookie
+{0} cookie tersimpan	{0} Cookie が保存されています
+Tidak ada cookie	Cookie なし
+Hapus data {0}?	{0}のデータをクリアしますか?
+Kamu akan keluar dari akun di situs ini, dan data yang disimpannya di komputer ini hilang.	このサイトからサインアウトされ、このコンピュータに保存されていたデータは失われます。
+Data situs dihapus.	サイトデータがクリアされました。
+Kamera	カメラ
+Mikrofon	マイクロフォン
+Lokasi	位置情報へのアクセス
+Notifikasi	通知
+Papan klip	クリップボード
+Banyak unduhan	複数のダウンロード
+Ubah berkas	ファイルを編集する
+Atur jendela	アプリウィンドウを管理する
+Daftar huruf	フォント一覧
+Alat MIDI	MIDIデバイス
+Sensor gerak	モーションセンサー
+Mode tamu tidak punya kunci situs.	ゲスト モードにはサイト ロックがありません。
+Buat dulu kata sandi kuncinya, lalu kunci situs ini.	まずロックパスワードを作成してから、このサイトをロックしてください。
+{0} terkunci. Buka dengan kata sandi kunci.	{0}はロックされています。ロックパスワードを使用して開きます。
+Situs yang diatur	設定のあるサイト
+Diblokir	ブロック中
+{0} izin diatur	{0}権限セット
+Belum diatur	未設定
+Blokir situs ini	この Web サイトをブロックする
+Tidak bisa dibuka sampai blokirnya dilepas.	ブロックを解除するまで開けることはできません。
+Kunci dengan kata sandi	パスワードでロックする
+Lepas lewat halaman Kunci dan fokus.	「ロックとフォーカス」ページで削除します。
+Kata sandi kunci diminta sebelum situs terbuka.	サイトを開く前にロックパスワードの入力を求められます。
+Atur	設定する
+Jangan pernah tidurkan	決して眠らせないでください
+Tabnya tetap jalan di latar, untuk musik, chat, atau halaman yang lama.	そのタブは、音楽、チャット、または遅いページのためにバックグラウンドで実行され続けます。
+Boleh beriklan	この Web サイトでの広告を許可する
+Pemblokir iklan dimatikan khusus di situs ini.	広告ブロッカーはこのサイトでのみオフになっています。
+Klik sebuah izin untuk menggantinya: tanya dulu, diizinkan, atau ditolak.	許可をクリックして変更します。最初に確認するか、許可するか、拒否します。
+Tautan disalin tanpa penanda pelacak.	追跡タグなしでリンクがコピーされました。
+{0} diblokir.	{0}はブロックされています。
+{0} bisa dibuka lagi.	{0}再度開くことができます。
+Buka blokir situs	ウェブサイトのブロックを解除する
+Kunci situs ini	このウェブサイトをパスワードでロックする
+Terjemahkan	翻訳する
+Sembunyikan tombol Alat	「ツール」ボタンを非表示にする
+Tombol Alat disembunyikan. Alatnya tetap ada di menu titik tiga, dan tombolnya bisa dimunculkan lagi di Pengaturan.	ツールボタンが非表示になりました。ツールはまだ 3 点メニューにあり、[設定] でボタンを再度表示できます。
+Tautan atau tulisan	リンクまたはテキスト
+Isi kode QR	QRコードの内容
+Kode QR	QRコード
+Salin gambar	画像をコピーする
+Gambar kode QR disalin.	QRコード画像をコピーしました。
+Gambar tidak bisa disalin.	画像をコピーできませんでした。
+Buka dulu halaman yang mau diterjemahkan.	まず翻訳したいページを開きます。
+Teks asli dikembalikan.	元のテキストが復元されました。
+Menerjemahkan. Teks halaman ini dikirim ke Google Translate.	翻訳中。このページのテキストは Google 翻訳に送信されます。
+Penerjemah tidak menjawab. Coba lagi nanti.	通訳は答えなかった。後でもう一度試してください。
+Halaman ini tidak bisa diterjemahkan.	このページは翻訳できません。
+Buka dulu halaman yang ada videonya.	まずビデオのあるページを開きます。
+Klik video yang mau diunduh. Esc untuk batal.	ダウンロードしたいビデオをクリックします。キャンセルするには Esc を押します。
+Buka link di tab baru	リンクを新しいタブで開く
+Cari	検索
+Terjemahkan halaman	ページを翻訳する
+Lihat sumber halaman	ページのソースコードを表示する
+Tinggalkan halaman ini?	このページを離れますか?
+Perubahan yang belum disimpan bisa hilang.	保存されていない変更は失われる可能性があります。
+Pilih gambar latar beranda	ホームの背景画像を選択してください
+Pilih folder extension (berisi manifest.json)	拡張機能フォルダーを選択します (manifest.json を含む)
+Pilih berkas extension	拡張ファイルを選択してください
+Flow tidak bisa dibuka. Pastikan Microsoft Edge WebView2 Runtime terpasang.	Flowを開始できませんでした。 Microsoft Edge WebView2 ランタイムがインストールされていることを確認してください。
+Sambungan terputus.	接続が失われました。
+Server menjawab {0}.	サーバーは{0}と応答しました。
+server menjawab {0}	サーバーは{0}と応答しました
+Berkas di server berubah.	サーバー上のファイルが変更されました。
+Berkas ini ditolak oleh pemindai Windows.	Windows スキャナーはこのファイルを拒否しました。
+Daftar isi alat tidak terbaca.	ツールのファイルリストを読み取れませんでした。
+Isi alat pengunduh tidak cocok, jadi tidak dipasang.	ダウンロード ツールはチェックサムと一致しなかったため、インストールされませんでした。
+Alat pengunduh tidak bisa disimpan.	ダウンロードツールを保存できませんでした。
+Situsnya meminta login, jadi video ini tidak bisa diambil.	サイトではサインインが求められるため、このビデオを取得できません。
+Tidak ada video yang bisa diunduh di halaman itu.	そのページにはダウンロードするビデオがありません。
+Halaman itu tidak bisa dibuka. Periksa tautan dan internetmu.	そのページは開けませんでした。リンクとインターネットを確認してください。
+Video ini dilindungi DRM dan tidak bisa diunduh.	このビデオは DRM で保護されているため、ダウンロードできません。
+Unduhan gagal.	ダウンロードに失敗しました。
+Alat pengunduh tidak bisa dijalankan.	ダウンロードツールを起動できませんでした。
+Menyiapkan alat pengunduh	ダウンロードツールの準備
+Folder unduhan tidak bisa ditulis.	ダウンロードフォルダーに書き込むことができません。
+Menggabungkan gambar dan suara	映像と音を繋ぐ
+Gambar dan suara gagal digabung ({0}).	画像と音声を結合できませんでした ({0})。
+Berkas tidak bisa dipindah ke folder unduhan.	ファイルをダウンロード フォルダーに移動できませんでした。
+Mencari video	ビデオを探しています
+berkas .crx rusak	.crx ファイルが破損しています
+isinya terlalu besar	内容が大きすぎます
+tidak ada manifest.json yang sah	有効なmanifest.jsonがありません
+Extension tidak bisa dipasang: {0}.	拡張機能をインストールできませんでした: {0}。
+Folder itu bukan extension: manifest.json tidak ada.	そのフォルダーは拡張子ではありません。manifest.json がありません。
+Tautan itu bukan alamat web.	そのリンクは Web アドレスではありません。
+Alamat harus diawali https://.	アドレスはhttps://で始まる必要があります。
+Berkas itu bukan skrip pengguna.	そのファイルはユーザー スクリプトではありません。
+Unduhan dari Web Store gagal: {0}	ウェブストアからのダウンロードに失敗しました: {0}
+Mesin web menolak extension ini ({0}).	Web エンジンはこの拡張機能 ({0}) を拒否しました。
+Tautan itu bukan halaman extension Chrome Web Store.	そのリンクは Chrome ウェブストアの拡張機能ページではありません。
+alamat tidak sah	無効なアドレス
+tidak diizinkan: {0}	許可されていません: {0}
+pengalihan tidak sah	無効なリダイレクト
+pengalihan ke http ditolak	http へのリダイレクトが拒否されました
+pengalihan ke situs lain ditolak	別のサイトへのリダイレクトが拒否されました
+terlalu banyak pengalihan	リダイレクトが多すぎる
+jawaban terlalu besar	答えが大きすぎます
+Alamat DNS tidak sah.	DNS アドレスが無効です。
+Server DNS tidak memberi alamat.	DNS サーバーはアドレスを提供しませんでした。
+Ini bukan skrip pengguna: blok ==UserScript== dan @name tidak ada.	これはユーザー スクリプトではありません。==UserScript== ブロックと @name がありません。
+Skrip tidak bisa disimpan.	スクリプトを保存できませんでした。
+isi skrip bukan teks	スクリプトはテキストではありません
+Tidak bisa menghubungi server pembaruan.	アップデートサーバーにアクセスできませんでした。
+Berkas pembaruan terlalu besar.	アップデートファイルが大きすぎます。
+Folder aplikasi tidak bisa ditulis.	アプリフォルダーに書き込むことができません。
+Aplikasi sedang dipakai program lain.	アプリは別のプログラムによって使用されています。
+Berkas baru gagal dipasang; versi lama tetap dipakai.	新しいファイルをインストールできませんでした。古いバージョンは引き続き使用されます。
+Pembaruan sedang dipasang oleh profil lain.	別のプロファイルがアップデートをインストールしています。
+Info pembaruan tidak terbaca.	アップデート情報を読み込めませんでした。
+Alamat pembaruan tidak sah.	更新アドレスが無効です。
+Isi pembaruan tidak cocok, jadi tidak dipasang.	アップデートはチェックサムと一致しなかったため、インストールされませんでした。
+Bahasa baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	新しい言語は、Flow の再起動後に使用されます。同じタブが再度開きます。
+Bahasa (Language)	言語 (Language)
+Untuk menu, pengaturan, dan pesan Flow. Isi situs tidak berubah.	Flow のメニュー、設定、メッセージ用。サイト内容は変わりません。
+Gagal memuat	ロードに失敗しました
+Tombol	ボタン
+Latar	背景
+Isi	内容
+Jejak	トレースの閲覧
+Halaman diterjemahkan, termasuk halaman lain di situs ini. Alt+T untuk kembali ke aslinya.	このサイトの他のページを含む、翻訳されたページ。 Alt+T を押すと元の状態に戻ります。
+Halaman ini sudah berbahasa {0}.	このページはすでに{0}にあります。
+Terjemahkan halaman ke	ページを翻訳する
+Dipakai saat menekan Alt+T di situs berbahasa asing.	別の言語のサイトで Alt+T を押すときに使用されます。
+Gambar profil di samping menu. Ctrl+Shift+M tetap jalan.	メニューの横にあるプロフィール写真。 Ctrl+Shift+M は引き続き機能します。
+Tampilkan teks asli	元のテキストを表示
+Tampilkan semua	すべて表示
+Buka gambar di tab baru	新しいタブで画像を開く
+Bahasa ini belum bisa diunduh. Periksa internet, lalu coba lagi.	この言語はダウンロードできませんでした。インターネットを確認して、もう一度試してください。
+Bahasa ini tidak dikenal.	未知の言語。
+Folder bookmark	ブックマークフォルダ
+Tambah bookmark	ブックマークを追加する
+Impor	輸入
+Ekspor	輸出
+Judul	タイトル
+Folder	フォルダ
+Tanpa folder	フォルダがありません
+Buka semua	すべて開く
+Ubah nama	名前の変更
+Ubah nama folder	フォルダーの名前を変更する
+Kosongkan untuk membubarkan foldernya. Bookmark di dalamnya tetap ada.	フォルダーを削除するには、空のままにしておきます。中のブックマークは保存されます。
+Seret bookmark untuk mengurutkan atau memindahkannya ke folder lain.	ブックマークをドラッグして順序を変更するか、別のフォルダーに移動します。
+Belum ada bookmark. Tekan Ctrl+D pada halaman yang ingin disimpan, atau impor dari browser lama.	まだブックマークはありません。保持したいページで Ctrl+D を押すか、古いブラウザからインポートします。
+Alamatnya harus alamat web, misalnya https://contoh.com.	アドレスは、https://example.com などの Web アドレスである必要があります。
+Alamat ini sudah ada di bookmark.	このアドレスはすでにブックマークされています。
+Bookmark disimpan.	ブックマークが保存されました。
+Tidak ada bookmark di berkas itu. Pakai berkas HTML hasil ekspor bookmark dari browser lama.	そのファイルにはブックマークがありません。古いブラウザでエクスポートした HTML ファイルを使用します。
+{0} bookmark diimpor, {1} dilewati karena sudah ada.	{0}ブックマークがインポートされましたが、 {1}はすでに持っているためスキップされました。
+Bookmark diekspor. Berkasnya bisa dibuka browser lain.	ブックマークがエクスポートされました。他のブラウザでもファイルを開くことができます。
+Berkasnya tidak bisa ditulis di sana.	ファイルをそこに保存できませんでした。
+Spasi	空間
+Kiri	左
+Atas	上
+Kanan	右
+Bawah	下
+Tekan tombolnya	キーを押してください
+Pakai Ctrl atau Alt, supaya tidak bentrok dengan mengetik.	入力の邪魔にならないように、Ctrl または Alt を使用してください。
+Ctrl+Alt dipakai untuk mengetik simbol. Pilih yang lain.	Ctrl+Alt は記号の入力に使用されます。別のものを選択してください。
+Tombol itu dipakai untuk menyalin dan menempel. Pilih yang lain.	これらのキーはコピーと貼り付けに使用されます。他を選択してください。
+{0} sudah dipakai untuk "{1}".	{0}はすでに「{1}」に使用されています。
+{0} sudah dipakai Flow.	{0}はFlowによってすでに使用されています。
+Kembalikan bawaan	デフォルトに戻す
+Klik sebuah tombol, lalu tekan kombinasi barunya. Backspace mematikannya, Esc membatalkan.	キーをクリックして、新しい組み合わせを押します。 Backspace キーでオフになり、Esc キーでキャンセルされます。
+belum ada pintasan	まだショートカットはありません
+Pakai EasyList dan EasyPrivacy	EasyList と EasyPrivacy を使用する
+Daftar iklan dan pelacak buatan komunitas, diperbarui sendiri tiap 4 hari dari easylist.to. Ukurannya sekitar 4 MB. Kalau dimatikan, daftar pendek bawaan Flow yang dipakai.	コミュニティが作成した広告とトラッカーのリスト。easylist.to から 4 日ごとに自動的に更新されます。約4MB。オフの場合、 Flow独自の短いリストを使用します。
+Tab samping saat tidak dipakai	不使用時のサイドタブ
+Muncul lagi saat kursor menyentuh tepi jendela di sisi tab.	ポインターがタブ側のウィンドウの端に触れると、それらは戻ります。
+Mengecil jadi ikon	アイコンに縮小
+Hilang sepenuhnya	完全に隠す
+Selalu terbuka	常時オープン
+Bookmark, riwayat, dan setelan disimpan di folder khusus Flow di Google Drive-mu. Flow tidak bisa membuka berkas Drive yang lain, dan sandi tidak ikut.	ブックマーク、履歴、設定は、Google ドライブのプライベート Flow フォルダーに保存されます。 Flow は他のドライブ ファイルを開くことができず、パスワードは含まれません。
+{0}, terakhir {1}	{0}、最後に同期したのは{1}
+Menyinkronkan...	同期中...
+Pilih akunmu di tab Google yang terbuka.	開いた [Google] タブでアカウントを選択します。
+Sinkronisasi menyala. Masuk dengan akun yang sama di komputer lain.	同期がオンになっています。他のコンピュータでも同じアカウントでサインインします。
+Berhenti menyinkronkan?	同期を停止しますか?
+Bookmark, riwayat, dan setelan di komputer ini tetap ada. Salinannya di Google Drive juga tetap ada untuk komputer lain.	このコンピュータ上のブックマーク、履歴、設定は保持されます。 Google ドライブ内のコピーは、他のコンピュータにも残ります。
+Berhenti	停止
+Hapus salinan di Google Drive?	Google ドライブのコピーを削除しますか?
+Salinan di Drive dihapus permanen dan sinkronisasi di komputer ini berhenti. Isi di komputer ini tetap ada.	ドライブのコピーは完全に削除され、このコンピュータでは同期が停止します。このコンピュータ上のすべてが保存されます。
+Hapus salinan	コピーの削除
+Sinkronkan	今すぐ同期する
+Masuk dengan Google	Googleでサインイン
+Sinkronisasi	同期
+Salinan di Google Drive	Googleドライブにコピー
+Hapus kalau tidak ingin memakai sinkronisasi lagi.	同期を使用したくない場合は削除してください。
+Akun	アカウント
+Google tidak bisa dihubungi. Periksa internet.	Googleに連絡できませんでした。インターネット接続を確認してください。
+Login Google sudah tidak berlaku. Masuk lagi.	Google サインインは無効になりました。再度サインインします。
+Google menolak permintaan ini. Coba lagi nanti.	Google はこの要求を拒否しました。後でもう一度試してください。
+Sinkronisasi belum tersedia di versi ini.	このバージョンでは同期はまだ利用できません。
+Google tidak memberi kunci masuk. Coba lagi.	Google はサインイン キーを返しませんでした。もう一度やり直してください。
+Login Google tidak diselesaikan.	Googleサインインが完了していません。
+Login Google dibatalkan.	Google サインインがキャンセルされました。
+Flow sudah tersambung. Tab ini boleh ditutup.	Flowは繋がっている。このタブは閉じても構いません。
+Salinan di Google Drive dibuat Flow yang lebih baru. Perbarui Flow dulu.	Google ドライブのコピーは、新しいFlowによって作成されました。まずFlowを更新します。
+Agen AI bisa memakai Flow.	AI エージェントはFlow使用できます。
+Lewat MCP, Claude, Cursor, dan aplikasi AI lain bisa membuka situs, membaca, mengeklik, dan mengetik di tabnya sendiri. Sandi dan kartu tidak bisa diisinya.	MCP を通じて、Claude、Cursor、およびその他の AI アプリは、サイトを開いて、独自のタブに読み取り、クリックし、入力することができます。パスワードやカードに記入することはできません。
+Agen AI: diizinkan	AI エージェント: 許可
+Agen AI: mati	AI エージェント: オフ
+Salin perintah Claude Code	「クロード コードをコピー」コマンド
+Satu tombol, banyak alat.	ボタン 1 つで、多くのツールを使用できます。
+Jadikan Flow browser utama	Flow をデフォルトのブラウザーにする
+Terjemahkan halaman ini (Alt+T)	このページを翻訳する (Alt+T)
+Terjemahkan halaman ini	このページを翻訳する
+Tampilkan teks asli (Alt+T)	元のテキストを表示 (Alt+T)
+Di ujung kotak alamat. Alt+T tetap jalan.	アドレスバーの最後にあります。 Alt+T は引き続き機能します。
+Sehari-hari	日常
+Perlindungan	保護
+Alat untuk situs ini	このサイトのツール
+Alat untuk situs ini (Alt+A)	このサイトのツール (Alt+A)
+Halaman ini	このページ
+Ganti akun	アカウントを切り替える
+Tambah akun	アカウントを追加
+Kelola akun	アカウントの管理
+Sedang dipakai	現在使用中
+Begini tampilnya nanti	このようになります
+Semua unduhan	すべてのダウンロード
+Berkas dan video yang kamu unduh muncul di sini.	ダウンロードしたファイルとビデオがここに表示されます。
+Video dan tautan	ビデオとリンク
+Atur situs dan fokus	サイトのコントロールとフォーカス
+Paling jelas	最も鮮明な画像
+Pas untuk laptop	ノートパソコンの画面に適しています
+Hemat kuota	モバイルデータを節約します
+Suara	オーディオ
+Tanpa gambar	ビデオなし
+Tempel tautan videonya di bawah	以下にビデオリンクを貼り付けてください
+Menyaring alamat pengiklan dan pelacak yang dikenal. {0} diblokir sejak Flow dibuka.	既知の広告アドレスとトラッカー アドレスをフィルタリングします。 Flowが開かれてから、 {0}がブロックされました。
+Tekan Alt+A di halaman mana pun, atau klik tombol Alat. Tanpa extension.	任意のページで Alt+A を押すか、「ツール」ボタンをクリックします。延長は必要ありません。
+Unduhan lewat banyak jalur.	複数の接続を介してダウンロードします。
+Berkas di atas 3 MB dibagi ke beberapa sambungan sekaligus, seperti IDM. Sudah ada di dalam Flow, tanpa aplikasi tambahan.	3 MB を超えるファイルは、IDM のように、一度に複数の接続に分割されます。 Flowに組み込まれているため、追加のアプリは必要ありません。
+Jumlah jalur unduhan	ダウンロード接続数
+Mulai ulang	再起動
+{0} dimulai ulang.	{0}が再起動されました。
+Matikan	消す
+{0} dimatikan. Nyalakan lagi dari tombol Alat, Extension.	{0}がオフになりました。 [ツール]ボタン、[拡張機能]から再度オンにします。
+Lepas dari toolbar	ツールバーから固定を解除する
+Lepas tab yang tidak dilihat	表示していないタブを解放する
+Sembunyikan tombol ini	このボタンを非表示にする
+Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	ボタンが隠れています。設定、ボタン、アドレスで再度表示します。
+Atur tombol toolbar	ツールバーのボタンをカスタマイズする
+Buka ulang Flow	再起動Flow
+Tutup jendela ini	このウィンドウを閉じます
+Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	ツールバー ボタンを右クリックすると、メニューがすぐに非表示になるのではなく、メニューが開くようになりました。
+Klik kanan ikon extension untuk membuka, memulai ulang, mematikan, atau melepasnya.	拡張機能アイコンを右クリックして、拡張機能を開く、再起動する、オフにする、またはツールバーから削除することができます。
+Mematikan extension tidak lagi menghapus datanya.	拡張機能をオフにしても、そのデータは削除されなくなりました。
+Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	新しいタブは軽量です。アイドル時のプロセッサ時間が大幅に短縮されます。

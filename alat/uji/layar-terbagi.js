@@ -1,0 +1,28 @@
+const http=require('http'),fs=require('fs'),path=require('path');
+const A=require('./alat')('belah'+Date.now()%1e6,9421,{welcomed:true,seenVersion: 'kini',restoreMode:'otomatis'});
+const ok=(n,v,x='')=>console.log(v?'ok  ':'GAGAL',n,v?'':JSON.stringify(x));let muat={};
+http.createServer((q,r)=>{if(q.url!=='/favicon.ico')muat[q.url]=(muat[q.url]||0)+1;r.setHeader('content-type','text/html');r.end(`<title>H${q.url}</title><body style="background:${q.url==='/a'?'#cde':'#edc'}"><input id=i>`)}).listen(9422);
+const U='http://localhost:9422';
+// Evaluasi di jendela tertentu lewat webSocket halamannya.
+const wins=async()=>{const out=[];for(const t of (await A.list()).filter(t=>t.type==='page'&&t.url.includes('index.html'))){const ws=new WebSocket(t.webSocketDebuggerUrl);await new Promise(r=>ws.onopen=r);let n=0;const w=new Map();ws.onmessage=m=>{const d=JSON.parse(m.data);w.get(d.id)?.(d.result)};const js=(e)=>new Promise(r=>{w.set(++n,x=>{if(x.exceptionDetails)console.log('GALAT',e.slice(0,60),x.exceptionDetails.exception?.description);r(x.result.value)});ws.send(JSON.stringify({id:n,method:'Runtime.evaluate',params:{expression:e,awaitPromise:true,returnByValue:true,userGesture:true}}))});out.push({js,no:await js('pufu.config.win')})}return out.sort((a,b)=>a.no-b.no)};
+const sesi=()=>{const f=fs.readdirSync(path.join(A.dir,'Default')).find(x=>/session|sesi/i.test(x));return f?fs.readFileSync(path.join(A.dir,'Default',f),'utf8'):''};
+(async()=>{A.start();await A.siap();
+ await A.ui(`createTab('${U}/a')`);await A.muat('9422/a');await A.js('/a',"void(i.value='ketikan')");await A.ui(`createTab('${U}/b',{background:true})`);await A.sleep(900);
+ await A.ui("openSplit(allTabIds().at(-1))");await A.sleep(1200);
+ const s=await A.ui("[...document.querySelectorAll('.pane')].filter(p=>p.clientWidth).map(p=>[p.dataset.tab,p.clientWidth])");ok('dua halaman berdampingan',s.length===2&&Math.abs(s[0][1]-s[1][1])<4,s);A.shot('b-belah');
+ const w=async m=>A.js(m,'[innerWidth,document.visibilityState]');ok('keduanya terlihat',(await w('/a'))[1]==='visible'&&(await w('/b'))[1]==='visible',[await w('/a'),await w('/b')]);
+ await A.ui("split.ratio=.3;syncPanes()");await A.sleep(400);const [a,b]=[(await w('/a'))[0],(await w('/b'))[0]];ok('batas bisa digeser',a<b*.6,[a,b]);
+ await A.ui("handleCommand('swap')");await A.ui('swapSplit()');await A.sleep(300);
+ await A.ui("switchTab(allTabIds()[0])");await A.sleep(500);ok('tab lain memenuhi jendela',await A.ui("!splitShown()&&$('pane-2').hidden"));
+ const id=await A.ui(`split.ids.find(t=>safeUrl($(t)).endsWith('/a'))`);await A.ui(`switchTab('${id}')`);await A.sleep(400);ok('kembali terbagi',await A.ui('splitShown()'));
+ await A.ui(`detachTab('${id}','baru')`);await A.sleep(3500);let W=await wins();ok('jendela baru',W.length===2,W.length);
+ ok('tab pindah tanpa muat ulang',muat['/a']===1&&await A.js('/a','i.value')==='ketikan',[muat,await A.js('/a','i.value')]);
+ ok('jendela 2 punya tabnya',await W[1].js("[allTabIds().length,$('url-input').value,tabEntry(App.activeId).element.querySelector('span').textContent].join()")===`1,${U}/a,H/a`,await W[1].js("[allTabIds().length,$('url-input').value,tabEntry(App.activeId).element.querySelector('span').textContent].join()"));
+ ok('jendela 1 kehilangan tabnya',await W[0].js(`!tabEntry('${id}')&&!split`));ok('halaman tampil di jendela 2',(await w('/a'))[1]==='visible');A.shot('b-lepas');
+ await A.sleep(1200);ok('sesi memuat tab dua jendela',/\/a/.test(sesi())&&/\/b/.test(sesi()),sesi().slice(0,300));
+ await W[1].js(`activeWebview().executeJavaScript('location.hash="x"')`);await A.sleep(500);ok('kejadian sampai ke jendela 2',(await W[1].js("$('url-input').value")).endsWith('#x'));
+ await W[1].js(`void detachTab('${id}','utama')`);await A.sleep(1800);W=await wins();ok('kembali ke utama, jendela 2 tutup',W.length===1,W.length);ok('masih tanpa muat ulang',muat['/a']===1&&await A.js('/a','i.value')==='ketikan',muat);ok('jadi tab aktif',await W[0].js(`App.activeId==='${id}'`));A.shot('b-kembali');
+ await A.ui(`detachTab('${id}','lepas')`);await A.sleep(3500);W=await wins();ok('dilepas di posisi kursor',W.length===2,W.length);
+ await W[1].js(`createTab('${U}/c')`);await A.sleep(1200);await W[1].js('void pufu.window.close()');await A.sleep(1800);ok('jendela kedua ditutup, sesi utama utuh',/\/b/.test(sesi())&&!/\/c/.test(sesi()),sesi().slice(0,200));
+ ok('jendela utama masih jalan',(await wins()).length===1);
+ await A.stop();process.exit()})().catch(async e=>{console.log('GAGAL',e);await A.stop().catch(()=>{});process.exit(1)});

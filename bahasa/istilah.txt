@@ -1,0 +1,131 @@
+# Istilah pendek yang ditulis tangan, karena mesin penerjemah tidak tahu konteksnya. Dipakai alat/terjemahkan.mjs.
+# teks asli|ms|jw|su|ar|zh-CN|zh-TW|ja|ko|es|fr|de|pt|it|nl|ru|tr|vi|th|hi|tl
+id-ID|ms-MY|jv-ID|su-ID|ar-u-nu-latn|zh-CN|zh-TW|ja-JP|ko-KR|es-ES|fr-FR|de-DE|pt-BR|it-IT|nl-NL|ru-RU|tr-TR|vi-VN|th-TH|hi-IN|fil-PH
+Kembali|Kembali|Bali|Balik|رجوع|返回|返回|戻る|뒤로|Atrás|Retour|Zurück|Voltar|Indietro|Terug|Назад|Geri|Quay lại|ย้อนกลับ|वापस|Bumalik
+Maju|Maju|Maju|Maju|تقدم|前进|前進|進む|앞으로|Adelante|Avancer|Vorwärts|Avançar|Avanti|Vooruit|Вперёд|İleri|Tiến|ไปข้างหน้า|आगे|Sumulong
+Muat ulang|Muat semula|Muat maneh|Muat deui|إعادة تحميل|重新加载|重新載入|再読み込み|새로고침|Recargar|Recharger|Neu laden|Recarregar|Ricarica|Vernieuwen|Обновить|Yenile|Tải lại|โหลดซ้ำ|फिर लोड करें|I-reload
+Beranda|Laman utama|Beranda|Tepas|الصفحة الرئيسية|主页|首頁|ホーム|홈|Inicio|Accueil|Startseite|Início|Pagina iniziale|Startpagina|Главная|Ana sayfa|Trang chủ|หน้าแรก|होम|Home
+Tutup|Tutup|Tutup|Tutup|إغلاق|关闭|關閉|閉じる|닫기|Cerrar|Fermer|Schließen|Fechar|Chiudi|Sluiten|Закрыть|Kapat|Đóng|ปิด|बंद करें|Isara
+Buka|Buka|Bukak|Buka|فتح|打开|開啟|開く|열기|Abrir|Ouvrir|Öffnen|Abrir|Apri|Openen|Открыть|Aç|Mở|เปิด|खोलें|Buksan
+Simpan|Simpan|Simpen|Simpen|حفظ|保存|儲存|保存|저장|Guardar|Enregistrer|Speichern|Salvar|Salva|Opslaan|Сохранить|Kaydet|Lưu|บันทึก|सहेजें|I-save
+Batal|Batal|Batal|Batal|إلغاء|取消|取消|キャンセル|취소|Cancelar|Annuler|Abbrechen|Cancelar|Annulla|Annuleren|Отмена|İptal|Hủy|ยกเลิก|रद्द करें|Kanselahin
+Hapus|Padam|Busak|Hapus|حذف|删除|刪除|削除|삭제|Eliminar|Supprimer|Löschen|Excluir|Elimina|Verwijderen|Удалить|Sil|Xóa|ลบ|हटाएं|Burahin
+Ubah|Edit|Owahi|Robah|تعديل|编辑|編輯|編集|편집|Editar|Modifier|Bearbeiten|Editar|Modifica|Bewerken|Изменить|Düzenle|Sửa|แก้ไข|बदलें|I-edit
+Tambah|Tambah|Tambah|Tambah|إضافة|添加|新增|追加|추가|Añadir|Ajouter|Hinzufügen|Adicionar|Aggiungi|Toevoegen|Добавить|Ekle|Thêm|เพิ่ม|जोड़ें|Magdagdag
+Salin|Salin|Salin|Salin|نسخ|复制|複製|コピー|복사|Copiar|Copier|Kopieren|Copiar|Copia|Kopiëren|Копировать|Kopyala|Sao chép|คัดลอก|कॉपी करें|Kopyahin
+Cari|Cari|Golek|Paluruh|بحث|搜索|搜尋|検索|검색|Buscar|Rechercher|Suchen|Pesquisar|Cerca|Zoeken|Поиск|Ara|Tìm kiếm|ค้นหา|खोजें|Maghanap
+Selesai|Selesai|Rampung|Réngsé|تم|完成|完成|完了|완료|Listo|Terminé|Fertig|Concluído|Fatto|Klaar|Готово|Bitti|Xong|เสร็จแล้ว|हो गया|Tapos na
+Lanjut|Seterusnya|Terus|Teruskeun|التالي|下一步|下一步|次へ|다음|Siguiente|Suivant|Weiter|Avançar|Avanti|Volgende|Далее|İleri|Tiếp|ถัดไป|आगे|Susunod
+Lanjutkan|Teruskan|Terusna|Teruskeun|متابعة|继续|繼續|続ける|계속|Continuar|Continuer|Fortfahren|Continuar|Continua|Doorgaan|Продолжить|Devam et|Tiếp tục|ดำเนินการต่อ|जारी रखें|Magpatuloy
+Lewati|Langkau|Liwati|Liwat|تخطٍ|跳过|略過|スキップ|건너뛰기|Omitir|Passer|Überspringen|Pular|Salta|Overslaan|Пропустить|Atla|Bỏ qua|ข้าม|छोड़ें|Laktawan
+Mulai|Mula|Miwiti|Mimitian|ابدأ|开始|開始|始める|시작|Empezar|Commencer|Starten|Começar|Inizia|Beginnen|Начать|Başla|Bắt đầu|เริ่ม|शुरू करें|Magsimula
+Nanti|Nanti|Mengko|Engké|لاحقًا|稍后|稍後|あとで|나중에|Más tarde|Plus tard|Später|Depois|Più tardi|Later|Позже|Sonra|Để sau|ไว้ทีหลัง|बाद में|Mamaya
+Lepas|Buang|Copot|Copot|إزالة|移除|移除|外す|제거|Quitar|Retirer|Entfernen|Remover|Rimuovi|Verwijderen|Убрать|Kaldır|Gỡ|นำออก|हटाएं|Alisin
+Ganti|Tukar|Ganti|Ganti|تغيير|更改|變更|変更|변경|Cambiar|Changer|Ändern|Alterar|Cambia|Wijzigen|Сменить|Değiştir|Thay đổi|เปลี่ยน|बदलें|Palitan
+Aktifkan|Hidupkan|Uripna|Hurungkeun|تفعيل|启用|啟用|有効にする|사용|Activar|Activer|Aktivieren|Ativar|Attiva|Inschakelen|Включить|Etkinleştir|Bật|เปิดใช้|चालू करें|I-on
+Pasang|Pasang|Pasang|Pasang|تثبيت|安装|安裝|インストール|설치|Instalar|Installer|Installieren|Instalar|Installa|Installeren|Установить|Yükle|Cài đặt|ติดตั้ง|इंस्टॉल करें|I-install
+Abaikan|Abaikan|Lirwakna|Antepkeun|تجاهل|忽略|忽略|無視|무시|Ignorar|Ignorer|Ignorieren|Ignorar|Ignora|Negeren|Игнорировать|Yok say|Bỏ qua|ไม่สนใจ|अनदेखा करें|Huwag pansinin
+Kembalikan|Pulihkan|Balekna|Balikkeun|استعادة|恢复|還原|復元|복원|Restaurar|Restaurer|Wiederherstellen|Restaurar|Ripristina|Herstellen|Восстановить|Geri yükle|Khôi phục|กู้คืน|पहले जैसा करें|Ibalik
+Buka ulang|Mulakan semula|Bukak maneh|Buka deui|إعادة التشغيل|重新启动|重新啟動|再起動|다시 시작|Reiniciar|Redémarrer|Neu starten|Reiniciar|Riavvia|Opnieuw starten|Перезапустить|Yeniden başlat|Khởi động lại|รีสตาร์ท|फिर शुरू करें|I-restart
+Lihat|Tunjuk|Deleng|Tingali|إظهار|显示|顯示|表示|보기|Mostrar|Afficher|Anzeigen|Mostrar|Mostra|Tonen|Показать|Göster|Hiện|แสดง|दिखाएं|Ipakita
+Tampilkan|Tunjuk|Tuduhna|Témbongkeun|إظهار|显示|顯示|表示|표시|Mostrar|Afficher|Anzeigen|Mostrar|Mostra|Tonen|Показать|Göster|Hiện|แสดง|दिखाएं|Ipakita
+Sembunyikan|Sembunyi|Dhelikna|Sumputkeun|إخفاء|隐藏|隱藏|非表示|숨기기|Ocultar|Masquer|Ausblenden|Ocultar|Nascondi|Verbergen|Скрыть|Gizle|Ẩn|ซ่อน|छिपाएं|Itago
+Cetak|Cetak|Cithak|Citak|طباعة|打印|列印|印刷|인쇄|Imprimir|Imprimer|Drucken|Imprimir|Stampa|Afdrukken|Печать|Yazdır|In|พิมพ์|प्रिंट करें|I-print
+Keluar|Keluar|Metu|Kaluar|خروج|退出|結束|終了|종료|Salir|Quitter|Beenden|Sair|Esci|Afsluiten|Выход|Çıkış|Thoát|ออก|बाहर निकलें|Lumabas
+Alat|Alat|Piranti|Parabot|أدوات|工具|工具|ツール|도구|Herramientas|Outils|Werkzeuge|Ferramentas|Strumenti|Hulpmiddelen|Инструменты|Araçlar|Công cụ|เครื่องมือ|टूल|Mga tool
+Pengaturan|Tetapan|Setelan|Setélan|الإعدادات|设置|設定|設定|설정|Ajustes|Paramètres|Einstellungen|Configurações|Impostazioni|Instellingen|Настройки|Ayarlar|Cài đặt|การตั้งค่า|सेटिंग|Mga setting
+Riwayat|Sejarah|Riwayat|Riwayat|السجل|历史记录|歷史記錄|履歴|방문 기록|Historial|Historique|Verlauf|Histórico|Cronologia|Geschiedenis|История|Geçmiş|Lịch sử|ประวัติ|इतिहास|History
+Unduhan|Muat turun|Undhuhan|Undeuran|التنزيلات|下载|下載|ダウンロード|다운로드|Descargas|Téléchargements|Downloads|Downloads|Download|Downloads|Загрузки|İndirilenler|Tải xuống|ดาวน์โหลด|डाउनलोड|Mga download
+Kata sandi|Kata laluan|Tembung sandhi|Kecap sandi|كلمات المرور|密码|密碼|パスワード|비밀번호|Contraseñas|Mots de passe|Passwörter|Senhas|Password|Wachtwoorden|Пароли|Parolalar|Mật khẩu|รหัสผ่าน|पासवर्ड|Mga password
+Sandi|Kata laluan|Sandhi|Sandi|كلمة المرور|密码|密碼|パスワード|비밀번호|Contraseña|Mot de passe|Passwort|Senha|Password|Wachtwoord|Пароль|Parola|Mật khẩu|รหัสผ่าน|पासवर्ड|Password
+Profil|Profil|Profil|Profil|الملف الشخصي|个人资料|個人資料|プロフィール|프로필|Perfil|Profil|Profil|Perfil|Profilo|Profiel|Профиль|Profil|Hồ sơ|โปรไฟล์|प्रोफ़ाइल|Profile
+Tamu|Tetamu|Tamu|Tamu|ضيف|访客|訪客|ゲスト|게스트|Invitado|Invité|Gast|Visitante|Ospite|Gast|Гость|Misafir|Khách|ผู้มาเยือน|मेहमान|Bisita
+Privat|Peribadi|Privat|Pribadi|خاص|隐私|私密|プライベート|비공개|Privado|Privé|Privat|Privado|Privato|Privé|Приватно|Gizli|Riêng tư|ส่วนตัว|निजी|Pribado
+Tab baru|Tab baharu|Tab anyar|Tab anyar|علامة تبويب جديدة|新标签页|新分頁|新しいタブ|새 탭|Nueva pestaña|Nouvel onglet|Neuer Tab|Nova guia|Nuova scheda|Nieuw tabblad|Новая вкладка|Yeni sekme|Thẻ mới|แท็บใหม่|नया टैब|Bagong tab
+Jendela baru|Tetingkap baharu|Jendhela anyar|Jandéla anyar|نافذة جديدة|新窗口|新視窗|新しいウィンドウ|새 창|Nueva ventana|Nouvelle fenêtre|Neues Fenster|Nova janela|Nuova finestra|Nieuw venster|Новое окно|Yeni pencere|Cửa sổ mới|หน้าต่างใหม่|नई विंडो|Bagong window
+Jendela privat|Tetingkap peribadi|Jendhela privat|Jandéla pribadi|نافذة خاصة|隐私窗口|私密視窗|プライベートウィンドウ|비공개 창|Ventana privada|Fenêtre privée|Privates Fenster|Janela privada|Finestra privata|Privévenster|Приватное окно|Gizli pencere|Cửa sổ riêng tư|หน้าต่างส่วนตัว|निजी विंडो|Pribadong window
+Tab Angin|Tab Angin|Tab Angin|Tab Angin|تبويب النسيم|微风标签页|微風分頁|そよ風タブ|바람 탭|Pestaña Brisa|Onglet Brise|Brisen-Tab|Guia Brisa|Scheda Brezza|Briestabblad|Вкладка «Бриз»|Esinti sekmesi|Thẻ Gió|แท็บสายลม|हवा टैब|Tab na Simoy
+Tutup tab|Tutup tab|Tutup tab|Tutup tab|إغلاق علامة التبويب|关闭标签页|關閉分頁|タブを閉じる|탭 닫기|Cerrar pestaña|Fermer l'onglet|Tab schließen|Fechar guia|Chiudi scheda|Tabblad sluiten|Закрыть вкладку|Sekmeyi kapat|Đóng thẻ|ปิดแท็บ|टैब बंद करें|Isara ang tab
+Sematkan tab|Semat tab|Sematna tab|Sematkeun tab|تثبيت علامة التبويب|固定标签页|固定分頁|タブを固定|탭 고정|Fijar pestaña|Épingler l'onglet|Tab anheften|Fixar guia|Fissa scheda|Tabblad vastzetten|Закрепить вкладку|Sekmeyi sabitle|Ghim thẻ|ปักหมุดแท็บ|टैब पिन करें|I-pin ang tab
+Lepas sematan|Nyahsemat|Copot sematan|Copot sematan|إلغاء التثبيت|取消固定|取消固定|固定を解除|고정 해제|Desfijar|Détacher|Lösen|Desafixar|Sblocca|Losmaken|Открепить|Sabitlemeyi kaldır|Bỏ ghim|เลิกปักหมุด|पिन हटाएं|I-unpin
+Bisukan tab|Senyapkan tab|Bisukna tab|Jempékeun tab|كتم علامة التبويب|将标签页静音|將分頁靜音|タブをミュート|탭 음소거|Silenciar pestaña|Couper le son de l'onglet|Tab stummschalten|Silenciar guia|Disattiva audio scheda|Tabblad dempen|Выключить звук вкладки|Sekmenin sesini kapat|Tắt tiếng thẻ|ปิดเสียงแท็บ|टैब म्यूट करें|I-mute ang tab
+Layar penuh|Skrin penuh|Layar kebak|Layar pinuh|ملء الشاشة|全屏|全螢幕|全画面|전체 화면|Pantalla completa|Plein écran|Vollbild|Tela cheia|Schermo intero|Volledig scherm|Во весь экран|Tam ekran|Toàn màn hình|เต็มจอ|पूरी स्क्रीन|Buong screen
+Layar terbagi|Skrin pisah|Layar pisah|Layar beulah|تقسيم الشاشة|分屏|分割畫面|画面分割|화면 분할|Pantalla dividida|Écran partagé|Geteilter Bildschirm|Tela dividida|Schermo diviso|Gesplitst scherm|Разделённый экран|Bölünmüş ekran|Chia đôi màn hình|แบ่งหน้าจอ|स्प्लिट स्क्रीन|Hating screen
+Mode baca|Mod baca|Mode maca|Mode maca|وضع القراءة|阅读模式|閱讀模式|リーダー表示|읽기 모드|Modo lectura|Mode lecture|Lesemodus|Modo leitura|Modalità lettura|Leesmodus|Режим чтения|Okuma modu|Chế độ đọc|โหมดอ่าน|पढ़ने का मोड|Reading mode
+Tangkap layar|Tangkap skrin|Jupuk gambar layar|Candak layar|لقطة شاشة|截图|螢幕擷取畫面|スクリーンショット|스크린샷|Captura de pantalla|Capture d'écran|Screenshot|Captura de tela|Schermata|Schermafbeelding|Снимок экрана|Ekran görüntüsü|Chụp màn hình|จับภาพหน้าจอ|स्क्रीनशॉट|Screenshot
+Utama|Umum|Umum|Umum|عام|常规|一般|一般|일반|General|Général|Allgemein|Geral|Generali|Algemeen|Основные|Genel|Chung|ทั่วไป|सामान्य|Pangkalahatan
+Tampilan|Penampilan|Tampilan|Pidangan|المظهر|外观|外觀|外観|모양|Apariencia|Apparence|Darstellung|Aparência|Aspetto|Uiterlijk|Внешний вид|Görünüm|Giao diện|หน้าตา|रूप|Hitsura
+Tombol|Butang|Tombol|Tombol|الأزرار|按钮|按鈕|ボタン|버튼|Botones|Boutons|Schaltflächen|Botões|Pulsanti|Knoppen|Кнопки|Düğmeler|Nút|ปุ่ม|बटन|Mga button
+Latar|Latar belakang|Latar|Latar|الخلفية|背景|背景|背景|배경|Fondo|Arrière-plan|Hintergrund|Plano de fundo|Sfondo|Achtergrond|Фон|Arka plan|Nền|พื้นหลัง|पृष्ठभूमि|Background
+Isi|Kandungan|Isi|Eusi|المحتوى|内容|內容|内容|내용|Contenido|Contenu|Inhalt|Conteúdo|Contenuto|Inhoud|Содержимое|İçerik|Nội dung|เนื้อหา|सामग्री|Nilalaman
+Letak|Kedudukan|Papan|Lokasi|الموضع|位置|位置|位置|위치|Posición|Position|Position|Posição|Posizione|Positie|Расположение|Konum|Vị trí|ตำแหน่ง|स्थान|Posisyon
+Bentuk|Bentuk|Wangun|Wangun|الشكل|形状|形狀|形|형태|Forma|Forme|Form|Formato|Forma|Vorm|Форма|Şekil|Hình dạng|รูปทรง|आकार|Hugis
+Lainnya|Lagi|Liyane|Lianna|المزيد|更多|更多|その他|더보기|Más|Plus|Mehr|Mais|Altro|Meer|Ещё|Daha fazla|Thêm|เพิ่มเติม|और|Higit pa
+Performa|Prestasi|Kinerja|Kinerja|الأداء|性能|效能|パフォーマンス|성능|Rendimiento|Performances|Leistung|Desempenho|Prestazioni|Prestaties|Производительность|Performans|Hiệu năng|ประสิทธิภาพ|प्रदर्शन|Performance
+Privasi|Privasi|Privasi|Privasi|الخصوصية|隐私|隱私權|プライバシー|개인정보 보호|Privacidad|Confidentialité|Datenschutz|Privacidade|Privacy|Privacy|Конфиденциальность|Gizlilik|Quyền riêng tư|ความเป็นส่วนตัว|निजता|Privacy
+Terang|Cerah|Padhang|Caang|فاتح|浅色|淺色|ライト|밝게|Claro|Clair|Hell|Claro|Chiaro|Licht|Светлая|Açık|Sáng|สว่าง|हल्का|Maliwanag
+Gelap|Gelap|Peteng|Poék|داكن|深色|深色|ダーク|어둡게|Oscuro|Sombre|Dunkel|Escuro|Scuro|Donker|Тёмная|Koyu|Tối|มืด|गहरा|Madilim
+Ikuti Windows|Ikut Windows|Melu Windows|Tuturkeun Windows|مثل Windows|跟随 Windows|跟隨 Windows|Windows に合わせる|Windows 설정 따르기|Igual que Windows|Comme Windows|Wie Windows|Igual ao Windows|Come Windows|Zoals Windows|Как в Windows|Windows ile aynı|Theo Windows|ตาม Windows|Windows जैसा|Katulad ng Windows
+Jam|Jam|Jam|Jam|الساعة|时钟|時鐘|時計|시계|Reloj|Horloge|Uhr|Relógio|Orologio|Klok|Часы|Saat|Đồng hồ|นาฬิกา|घड़ी|Orasan
+Lega|Lapang|Jembar|Lega|واسع|宽松|寬鬆|ゆったり|넓게|Amplia|Aérée|Geräumig|Espaçosa|Ampia|Ruim|Просторно|Geniş|Thoáng|โปร่ง|खुला|Maluwag
+Rapat|Padat|Rapet|Rapet|متراص|紧凑|緊密|コンパクト|촘촘하게|Compacta|Compacte|Kompakt|Compacta|Compatta|Compact|Компактно|Sıkı|Gọn|กระชับ|कसा हुआ|Siksik
+Huruf|Fon|Aksara|Aksara|الخط|字体|字型|フォント|글꼴|Fuente|Police|Schrift|Fonte|Carattere|Lettertype|Шрифт|Yazı tipi|Phông chữ|แบบอักษร|फ़ॉन्ट|Font
+Sudut|Bucu|Pojok|Juru|الزوايا|边角|邊角|角|모서리|Esquinas|Coins|Ecken|Cantos|Angoli|Hoeken|Углы|Köşeler|Góc|มุม|कोने|Mga sulok
+Bulat|Bulat|Bunder|Buleud|دائري|圆角|圓角|丸い|둥글게|Redondas|Arrondis|Rund|Arredondados|Rotondi|Rond|Круглые|Yuvarlak|Tròn|มน|गोल|Bilog
+Kotak|Segi empat|Kothak|Kotak|مربع|方形|方形|四角|각지게|Cuadradas|Carrés|Eckig|Quadrados|Squadrati|Vierkant|Прямые|Köşeli|Vuông|เหลี่ยม|चौकोर|Parisukat
+Sedang|Sederhana|Sedheng|Sedeng|متوسط|中|中|中|보통|Mediano|Moyen|Mittel|Médio|Medio|Middel|Средний|Orta|Vừa|กลาง|मध्यम|Katamtaman
+Kecil|Kecil|Cilik|Leutik|صغير|小|小|小|작게|Pequeño|Petit|Klein|Pequeno|Piccolo|Klein|Маленький|Küçük|Nhỏ|เล็ก|छोटा|Maliit
+Besar|Besar|Gedhe|Gedé|كبير|大|大|大|크게|Grande|Grand|Groß|Grande|Grande|Groot|Большой|Büyük|Lớn|ใหญ่|बड़ा|Malaki
+Hemat|Jimat|Irit|Irit|توفير|节能|省電|節約|절약|Ahorro|Économe|Sparsam|Econômico|Risparmio|Zuinig|Экономный|Tasarruf|Tiết kiệm|ประหยัด|बचत|Matipid
+Seimbang|Seimbang|Imbang|Saimbang|متوازن|平衡|平衡|バランス|균형|Equilibrado|Équilibré|Ausgewogen|Equilibrado|Bilanciato|Gebalanceerd|Сбалансированный|Dengeli|Cân bằng|สมดุล|संतुलित|Balanse
+Kencang|Laju|Banter|Tarik|سرعة قصوى|全速|全速|フルパワー|최대 속도|A tope|Pleine vitesse|Volle Kraft|Velocidade máxima|Massima velocità|Volle kracht|На полную|Tam hız|Hết tốc lực|เต็มกำลัง|पूरी रफ़्तार|Buong bilis
+Mati|Tutup|Mati|Pareum|إيقاف|关闭|關閉|オフ|끄기|Desactivado|Désactivé|Aus|Desativado|Disattivato|Uit|Выкл.|Kapalı|Tắt|ปิด|बंद|Naka-off
+Blokir|Sekat|Blokir|Blokir|حظر|屏蔽|封鎖|ブロック|차단|Bloquear|Bloquer|Blockieren|Bloquear|Blocca|Blokkeren|Заблокировать|Engelle|Chặn|บล็อก|ब्लॉक करें|I-block
+Kunci|Kunci|Kunci|Konci|القفل|锁定|鎖定|ロック|잠금|Bloqueo|Verrouillage|Sperre|Bloqueio|Blocco|Vergrendeling|Блокировка|Kilit|Khóa|ล็อก|लॉक|Lock
+Jeda|Jeda|Ngaso|Reureuh|إيقاف مؤقت|暂停|暫停|一時停止|일시정지|Pausar|Pause|Pause|Pausar|Pausa|Pauzeren|Пауза|Duraklat|Tạm dừng|หยุดชั่วคราว|रोकें|I-pause
+Putar|Main|Puter|Puter|تشغيل|播放|播放|再生|재생|Reproducir|Lire|Abspielen|Reproduzir|Riproduci|Afspelen|Показать|Oynat|Phát|เล่น|चलाएं|I-play
+Ya|Ya|Ya|Enya|نعم|是|是|はい|예|Sí|Oui|Ja|Sim|Sì|Ja|Да|Evet|Có|ใช่|हाँ|Oo
+Tidak|Tidak|Ora|Henteu|لا|否|否|いいえ|아니요|No|Non|Nein|Não|No|Nee|Нет|Hayır|Không|ไม่|नहीं|Hindi
+Oke|OK|Oke|Oké|حسنًا|好|好|OK|확인|Aceptar|OK|OK|OK|OK|OK|ОК|Tamam|OK|ตกลง|ठीक है|OK
+Mengerti|Faham|Ngerti|Ngarti|فهمت|知道了|知道了|了解|알겠어요|Entendido|Compris|Verstanden|Entendi|Ho capito|Begrepen|Понятно|Anladım|Đã hiểu|เข้าใจแล้ว|समझ गया|Nakuha ko
+Saran|Cadangan|Saran|Saran|اقتراحات|建议|建議|候補|추천|Sugerencias|Suggestions|Vorschläge|Sugestões|Suggerimenti|Suggesties|Подсказки|Öneriler|Gợi ý|คำแนะนำ|सुझाव|Mga mungkahi
+Catatan|Nota|Cathetan|Catetan|ملاحظات|笔记|筆記|メモ|메모|Notas|Notes|Notizen|Notas|Note|Notities|Заметки|Notlar|Ghi chú|บันทึก|नोट|Mga tala
+Bawaan|Lalai|Gawan|Bawaan|افتراضي|默认|預設|既定|기본값|Predeterminado|Par défaut|Standard|Padrão|Predefinito|Standaard|По умолчанию|Varsayılan|Mặc định|ค่าเริ่มต้น|डिफ़ॉल्ट|Default
+Grup|Kumpulan|Grup|Grup|مجموعة|分组|群組|グループ|그룹|Grupo|Groupe|Gruppe|Grupo|Gruppo|Groep|Группа|Grup|Nhóm|กลุ่ม|समूह|Grupo
+Periksa|Semak|Priksa|Pariksa|تحقق|检查|檢查|確認|확인|Comprobar|Vérifier|Prüfen|Verificar|Controlla|Controleren|Проверить|Denetle|Kiểm tra|ตรวจสอบ|जाँचें|Suriin
+Tentang|Perihal|Babagan|Ngeunaan|حول|关于|關於|このアプリについて|정보|Acerca de|À propos|Über|Sobre|Informazioni|Over|О программе|Hakkında|Giới thiệu|เกี่ยวกับ|परिचय|Tungkol
+Sekali saja|Sekali sahaja|Sapisan wae|Sakali waé|هذه المرة فقط|仅此一次|僅此一次|今回だけ|이번만|Solo esta vez|Cette fois seulement|Nur dieses Mal|Só desta vez|Solo questa volta|Alleen deze keer|Только сейчас|Yalnızca bu kez|Chỉ lần này|ครั้งนี้เท่านั้น|सिर्फ़ इस बार|Ngayon lang
+Terkunci|Dikunci|Dikunci|Dikonci|مقفل|已锁定|已鎖定|ロック中|잠김|Bloqueado|Verrouillé|Gesperrt|Bloqueado|Bloccato|Vergrendeld|Заблокировано|Kilitli|Đã khóa|ล็อกอยู่|लॉक है|Naka-lock
+Selamat pagi.|Selamat pagi.|Sugeng enjing.|Wilujeng énjing.|صباح الخير.|早上好。|早安。|おはようございます。|좋은 아침이에요.|Buenos días.|Bonjour.|Guten Morgen.|Bom dia.|Buongiorno.|Goedemorgen.|Доброе утро.|Günaydın.|Chào buổi sáng.|สวัสดีตอนเช้า|सुप्रभात।|Magandang umaga.
+Selamat siang.|Selamat tengah hari.|Sugeng siang.|Wilujeng siang.|نهارك سعيد.|中午好。|午安。|こんにちは。|안녕하세요.|Buenas tardes.|Bon après-midi.|Guten Tag.|Boa tarde.|Buon pomeriggio.|Goedemiddag.|Добрый день.|İyi günler.|Chào buổi trưa.|สวัสดีตอนบ่าย|नमस्कार।|Magandang tanghali.
+Selamat sore.|Selamat petang.|Sugeng sonten.|Wilujeng sonten.|مساء الخير.|下午好。|午安。|こんにちは。|좋은 오후예요.|Buenas tardes.|Bon après-midi.|Guten Tag.|Boa tarde.|Buon pomeriggio.|Goedemiddag.|Добрый день.|İyi günler.|Chào buổi chiều.|สวัสดีตอนเย็น|नमस्कार।|Magandang hapon.
+Selamat malam.|Selamat malam.|Sugeng dalu.|Wilujeng wengi.|مساء الخير.|晚上好。|晚安。|こんばんは。|좋은 저녁이에요.|Buenas noches.|Bonsoir.|Guten Abend.|Boa noite.|Buonasera.|Goedenavond.|Добрый вечер.|İyi akşamlar.|Chào buổi tối.|สวัสดีตอนค่ำ|शुभ संध्या।|Magandang gabi.
+Jangan|Jangan sesekali|Aja|Ulah|أبدًا|从不|永不|しない|안 함|Nunca|Jamais|Nie|Nunca|Mai|Nooit|Никогда|Asla|Không bao giờ|ไม่เลย|कभी नहीं|Huwag kailanman
+Buka Tab Angin|Buka Tab Angin|Bukak Tab Angin|Buka Tab Angin|فتح تبويب النسيم|打开微风标签页|開啟微風分頁|そよ風タブを開く|바람 탭 열기|Abrir Pestaña Brisa|Ouvrir un onglet Brise|Brisen-Tab öffnen|Abrir Guia Brisa|Apri Scheda Brezza|Briestabblad openen|Открыть вкладку «Бриз»|Esinti sekmesi aç|Mở Thẻ Gió|เปิดแท็บสายลม|हवा टैब खोलें|Buksan ang Tab na Simoy
+Coba bang|Cuba bang|Jajal bang|Cobaan bang|جرّب رمز !|试试 ! 代码|試試 ! 代碼|「!」を試す|! 코드 써 보기|Prueba un bang|Essayer un bang|Bang ausprobieren|Teste um bang|Prova un bang|Probeer een bang|Попробовать бэнг|Bang dene|Thử bang|ลองใช้ bang|बैंग आज़माएं|Subukan ang bang
+Buka ulang Flow?|Mulakan semula Flow?|Bukak maneh Flow?|Buka deui Flow?|هل تريد إعادة تشغيل Flow؟|重新启动 Flow？|重新啟動 Flow？|Flow を再起動しますか？|Flow를 다시 시작할까요?|¿Reiniciar Flow?|Redémarrer Flow ?|Flow neu starten?|Reiniciar o Flow?|Riavviare Flow?|Flow opnieuw starten?|Перезапустить Flow?|Flow yeniden başlatılsın mı?|Khởi động lại Flow?|รีสตาร์ท Flow ไหม|Flow फिर शुरू करें?|I-restart ang Flow?
+Bunyikan tab|Nyahsenyap tab|Unekna tab|Sorakeun tab|إلغاء كتم علامة التبويب|取消标签页静音|取消分頁靜音|タブのミュートを解除|탭 음소거 해제|Activar sonido|Réactiver le son|Ton einschalten|Ativar som da guia|Riattiva audio scheda|Geluid aanzetten|Включить звук вкладки|Sekmenin sesini aç|Bật tiếng thẻ|เปิดเสียงแท็บ|टैब अनम्यूट करें|I-unmute ang tab
+Kipas|Kipas|Kipas|Kipas|مروحة|风扇|風扇|扇風機|선풍기|Ventilador|Ventilateur|Ventilator|Ventilador|Ventilatore|Ventilator|Вентилятор|Vantilatör|Quạt|พัดลม|पंखा|Bentilador
+Putar kipas|Putar kipas|Puter kipas|Puter kipas|أدر المروحة|转动风扇|轉動風扇|扇風機を回す|선풍기 돌리기|Girar el ventilador|Faire tourner le ventilateur|Ventilator drehen|Girar o ventilador|Gira il ventilatore|Ventilator laten draaien|Крутить вентилятор|Vantilatörü döndür|Quay quạt|หมุนพัดลม|पंखा घुमाएं|Paikutin ang bentilador
+Kecepatan kipas|Kelajuan kipas|Rikat kipas|Gancang kipas|سرعة المروحة|风扇转速|風扇轉速|扇風機の強さ|선풍기 세기|Velocidad del ventilador|Vitesse du ventilateur|Ventilatorstufe|Velocidade do ventilador|Velocità del ventilatore|Ventilatorsnelheid|Скорость вентилятора|Vantilatör hızı|Tốc độ quạt|ความเร็วพัดลม|पंखे की रफ़्तार|Bilis ng bentilador
+Cookie|Kuki|Cookie|Cookie|ملفات تعريف الارتباط|Cookie|Cookie|Cookie|쿠키|Cookies|Cookies|Cookies|Cookies|Cookie|Cookies|Файлы cookie|Çerezler|Cookie|คุกกี้|कुकी|Cookies
+Tidak ada cookie|Tiada kuki|Ora ana cookie|Euweuh cookie|لا توجد ملفات تعريف ارتباط|没有 Cookie|沒有 Cookie|Cookie なし|쿠키 없음|Sin cookies|Aucun cookie|Keine Cookies|Sem cookies|Nessun cookie|Geen cookies|Нет файлов cookie|Çerez yok|Không có cookie|ไม่มีคุกกี้|कोई कुकी नहीं|Walang cookies
+Cari tab|Cari tab|Golek tab|Paluruh tab|البحث في علامات التبويب|搜索标签页|搜尋分頁|タブを検索|탭 검색|Buscar pestañas|Rechercher un onglet|Tabs durchsuchen|Pesquisar guias|Cerca schede|Tabbladen zoeken|Поиск вкладок|Sekme ara|Tìm thẻ|ค้นหาแท็บ|टैब खोजें|Maghanap ng tab
+Cari pengaturan|Cari tetapan|Golek setelan|Paluruh setélan|البحث في الإعدادات|搜索设置|搜尋設定|設定を検索|설정 검색|Buscar en ajustes|Rechercher un paramètre|Einstellungen durchsuchen|Pesquisar configurações|Cerca impostazioni|Instellingen zoeken|Поиск настроек|Ayarlarda ara|Tìm trong cài đặt|ค้นหาการตั้งค่า|सेटिंग खोजें|Maghanap ng setting
+Hapus {0}?|Padam {0}?|Busak {0}?|Hapus {0}?|هل تريد حذف {0}؟|删除 {0}？|刪除 {0}？|{0} を削除しますか？|{0}을(를) 삭제할까요?|¿Eliminar {0}?|Supprimer {0} ?|{0} löschen?|Excluir {0}?|Eliminare {0}?|{0} verwijderen?|Удалить {0}?|{0} silinsin mi?|Xóa {0}?|ลบ {0} ไหม|{0} हटाएं?|Burahin ang {0}?
+Aktifkan {0}?|Hidupkan {0}?|Uripna {0}?|Hurungkeun {0}?|هل تريد تفعيل {0}؟|启用 {0}？|啟用 {0}？|{0} を有効にしますか？|{0}을(를) 켤까요?|¿Activar {0}?|Activer {0} ?|{0} aktivieren?|Ativar {0}?|Attivare {0}?|{0} inschakelen?|Включить {0}?|{0} etkinleştirilsin mi?|Bật {0}?|เปิดใช้ {0} ไหม|{0} चालू करें?|I-on ang {0}?
+Aktifkan {0}|Hidupkan {0}|Uripna {0}|Hurungkeun {0}|تفعيل {0}|启用 {0}|啟用 {0}|{0} を有効にする|{0} 켜기|Activar {0}|Activer {0}|{0} aktivieren|Ativar {0}|Attiva {0}|{0} inschakelen|Включить {0}|{0} etkinleştir|Bật {0}|เปิดใช้ {0}|{0} चालू करें|I-on ang {0}
+Perbesar zoom|Zum masuk|Gedhekna|Gedéan|تكبير|放大|放大|拡大|확대|Acercar|Zoom avant|Vergrößern|Aumentar zoom|Ingrandisci|Inzoomen|Увеличить|Yakınlaştır|Phóng to|ซูมเข้า|ज़ूम इन|Mag-zoom in
+Perkecil zoom|Zum keluar|Cilikna|Leutikan|تصغير|缩小|縮小|縮小|축소|Alejar|Zoom arrière|Verkleinern|Diminuir zoom|Riduci|Uitzoomen|Уменьшить|Uzaklaştır|Thu nhỏ|ซูมออก|ज़ूम आउट|Mag-zoom out
+Perbesar|Zum masuk|Gedhekna|Gedéan|تكبير|放大|放大|拡大|확대|Acercar|Zoom avant|Vergrößern|Aumentar zoom|Ingrandisci|Inzoomen|Увеличить|Yakınlaştır|Phóng to|ซูมเข้า|ज़ूम इन|Mag-zoom in
+Perkecil|Zum keluar|Cilikna|Leutikan|تصغير|缩小|縮小|縮小|축소|Alejar|Zoom arrière|Verkleinern|Diminuir zoom|Riduci|Uitzoomen|Уменьшить|Uzaklaştır|Thu nhỏ|ซูมออก|ज़ूम आउट|Mag-zoom out
+Selamat datang di Flow.|Selamat datang ke Flow.|Sugeng rawuh ing Flow.|Wilujeng sumping di Flow.|مرحبًا بك في Flow.|欢迎使用 Flow。|歡迎使用 Flow。|Flow へようこそ。|Flow에 오신 것을 환영합니다.|Te damos la bienvenida a Flow.|Bienvenue dans Flow.|Willkommen bei Flow.|Boas-vindas ao Flow.|Ti diamo il benvenuto in Flow.|Welkom bij Flow.|Добро пожаловать во Flow.|Flow'a hoş geldiniz.|Chào mừng đến với Flow.|ยินดีต้อนรับสู่ Flow|Flow में आपका स्वागत है।|Maligayang pagdating sa Flow.
+Ditolak|Ditolak|Ditolak|Ditolak|مرفوض|已拒绝|已拒絕|拒否|거부됨|Denegado|Refusé|Verweigert|Negado|Negato|Geweigerd|Запрещено|Reddedildi|Bị từ chối|ปฏิเสธ|अस्वीकृत|Tinanggihan
+Diizinkan|Dibenarkan|Diidini|Diidinan|مسموح|已允许|已允許|許可|허용됨|Permitido|Autorisé|Erlaubt|Permitido|Consentito|Toegestaan|Разрешено|İzin verildi|Được phép|อนุญาต|अनुमति है|Pinayagan
+Diblokir|Disekat|Diblokir|Diblokir|محظور|已屏蔽|已封鎖|ブロック中|차단됨|Bloqueado|Bloqué|Blockiert|Bloqueado|Bloccato|Geblokkeerd|Заблокировано|Engellendi|Bị chặn|ถูกบล็อก|ब्लॉक है|Naka-block
+Tanya dulu|Tanya dahulu|Takon dhisik|Tanya heula|اسأل أولًا|先询问|先詢問|確認する|먼저 묻기|Preguntar|Demander|Erst fragen|Perguntar antes|Chiedi prima|Eerst vragen|Спрашивать|Önce sor|Hỏi trước|ถามก่อน|पहले पूछें|Magtanong muna
+Agen AI|Ejen AI|Agen AI|Agén AI|وكيل ذكاء اصطناعي|AI 代理|AI 代理程式|AI エージェント|AI 에이전트|Agente de IA|Agent IA|KI-Agent|Agente de IA|Agente IA|AI-agent|ИИ-агент|Yapay zekâ aracısı|Tác nhân AI|เอเจนต์ AI|AI एजेंट|AI agent
+Memeriksa.|Menyemak.|Mriksa.|Mariksa.|جارٍ التحقق.|正在检查。|正在檢查。|確認しています。|확인 중입니다.|Comprobando.|Vérification.|Wird geprüft.|Verificando.|Controllo in corso.|Controleren.|Проверка.|Denetleniyor.|Đang kiểm tra.|กำลังตรวจสอบ|जाँच हो रही है।|Sinusuri.
+Bahasa (Language)|Bahasa (Language)|Basa (Language)|Basa (Language)|اللغة (Language)|语言 (Language)|語言 (Language)|言語 (Language)|언어 (Language)|Idioma (Language)|Langue (Language)|Sprache (Language)|Idioma (Language)|Lingua (Language)|Taal (Language)|Язык (Language)|Dil (Language)|Ngôn ngữ (Language)|ภาษา (Language)|भाषा (Language)|Wika (Language)
+Tentang Flow|Perihal Flow|Babagan Flow|Ngeunaan Flow|حول Flow|关于 Flow|關於 Flow|Flow について|Flow 정보|Acerca de Flow|À propos de Flow|Über Flow|Sobre o Flow|Informazioni su Flow|Over Flow|О Flow|Flow hakkında|Giới thiệu Flow|เกี่ยวกับ Flow|Flow के बारे में|Tungkol sa Flow
+Kunci dan fokus|Kunci dan fokus|Kunci lan fokus|Konci jeung fokus|القفل والتركيز|锁定与专注|鎖定與專注|ロックと集中|잠금과 집중|Bloqueo y concentración|Verrouillage et concentration|Sperre und Fokus|Bloqueio e foco|Blocco e concentrazione|Vergrendeling en focus|Блокировка и фокус|Kilit ve odak|Khóa và tập trung|ล็อกและโฟกัส|लॉक और फ़ोकस|Lock at focus

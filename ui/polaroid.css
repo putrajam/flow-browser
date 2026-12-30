@@ -1,0 +1,42 @@
+/* Font dan polaroid: dipakai shell, beranda, dan web Pufutara Browser */
+
+@font-face { font-family: 'Inter'; src: url(assets/fonts/inter.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Caveat'; src: url(assets/fonts/caveat.woff2) format('woff2'); font-weight: 400 700; font-display: swap; }
+
+.polaroid {
+    width: 260px;
+    margin: 0;
+    padding: 12px 12px 0;
+    flex-shrink: 0;
+    background: #fbfbf9;
+    color: #404040;
+    border-radius: 6px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .1), 0 18px 38px -14px rgba(0, 0, 0, .34);
+    transform: rotate(-3deg);
+}
+.polaroid .photo {
+    position: relative;
+    aspect-ratio: 4 / 3.3;
+    border-radius: 2px;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+    color: #737373;
+    background: repeating-linear-gradient(45deg, #f1f1ef 0 8px, #e9e9e6 8px 16px);
+}
+.polaroid .photo svg { width: 82%; }
+.polaroid .photo-text { font: 800 52px/1 'Inter', sans-serif; letter-spacing: -.05em; }
+.polaroid figcaption { font: 600 23px/1.1 'Caveat', cursive; padding: 13px 3px 16px; }
+
+.polaroid.torn { background: none; box-shadow: none; padding: 0; position: relative; filter: drop-shadow(0 14px 16px rgba(0, 0, 0, .22)); }
+.polaroid.torn .photo { border: 12px solid #fbfbf9; border-bottom: 0; border-radius: 6px 6px 0 0; clip-path: polygon(0 0, 100% 0, 100% 78%, 88% 86%, 76% 76%, 62% 90%, 47% 79%, 33% 92%, 18% 82%, 0 93%); }
+.polaroid.torn figcaption { background: #fbfbf9; padding: 40px 15px 16px; margin-top: -14px; border-radius: 0 0 6px 6px; clip-path: polygon(0 34%, 18% 14%, 33% 32%, 47% 8%, 62% 28%, 76% 2%, 88% 20%, 100% 6%, 100% 100%, 0 100%); transform: translate(7px, 6px) rotate(3deg); }
+
+.polaroid.game { width: min(380px, 100%); }
+.polaroid.game .photo { aspect-ratio: 1; background: #0a0a0a; color: #fff; }
+.orbit-canvas { width: 100%; height: 100%; display: block; }
+.orbit-score { position: absolute; top: 12px; left: 14px; right: 14px; display: flex; justify-content: space-between; font: 700 15px/1 'Inter', sans-serif; font-variant-numeric: tabular-nums; pointer-events: none; }
+.orbit-score [data-best] { color: #a3a3a3; font-weight: 500; }
+.orbit-start { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); border: 0; border-radius: 12px; padding: 11px 18px; background: #fff; color: #0a0a0a; font: 700 14px/1 'Inter', sans-serif; cursor: pointer; white-space: nowrap; }
+.orbit-start[hidden] { display: none; }
+.orbit-start:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }

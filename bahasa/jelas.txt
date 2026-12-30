@@ -1,0 +1,188 @@
+# Sumber Inggris yang lebih jelas untuk teks pendek bermakna ganda, hanya dibaca alat/terjemahkan.mjs. teks asli|kalimat untuk penerjemah
+Memeriksa.|Checking for updates…
+Salin perintah|Copy the command
+Jadikan utama|Set as default
+Tokoku|My store
+toko|store
+Jangan tanya lagi|Do not ask me again
+Jangan pasang|Do not install
+Hanya di {0}|Only on the website {0}
+dan {0} lainnya|and {0} others
+, dan {0} lainnya|, and {0} others
+Buka Web Store|Open the Web Store
+Skrip baru|New user script
+Skrip pengguna|User scripts
+Isi skrip|Script code
+Atur situs|Choose websites
+Situs untuk {0}|Websites for {0}
+tidak ada situs|no websites
+Semua situs|All websites
+Izin situs|Website access
+Panel samping {0}|Side panel: {0}
+Kata sandi kunci|Password for the lock
+Hentikan fokus|Stop focus mode
+Hentikan fokus sekarang?|Stop focus mode now?
+Lanjut fokus|Continue focus mode
+Fokus {0} mnt|Focus mode, {0} min
+Fokus sampai {0}|Focus mode until {0}
+Mulai fokus|Start focus mode
+Kunci dan fokus|Lock and focus mode
+Buka blokirnya|Remove the block
+Buka situs|Open the website
+Kunci situs|Lock the website
+Kunci situs ini|Lock this website with a password
+Blokir situs ini|Block this website
+Situs yang mau dikunci|Website to lock
+Situs terkunci|Locked websites
+Situs yang diblokir|Blocked websites
+Hapus kunci|Remove the lock
+Ketik ulang|Type the password again
+Ulangi|Repeat the password
+Lama sesi|Session duration
+Jangan|Never do this automatically
+Redupkan|Dim the picture
+Isi di tengah|Content centered
+Isi di kiri|Content on the left
+Rata kiri|Align left
+Di tengah|In the center
+Aplikasi|Applications
+Sering dibuka|Frequently visited
+Alamat|Web address
+Alamat lengkap|Full web address
+Alamat sendiri|Custom address
+Alamat AI|AI web address
+Tanya {0}|Ask the assistant {0}
+Tambah situs|Add website
+Ubah situs|Edit website
+Cari di web|Search the web
+Memori|Computer memory
+Perkecil zoom|Decrease zoom
+Perbesar zoom|Increase zoom
+Perkecil|Decrease zoom
+Perbesar|Increase zoom
+Informasi situs|Website information
+Info situs|Website information
+Menu Flow|Menu of Flow
+Temukan di halaman|Find in page
+Konfirmasi|Confirmation
+Polos|Solid color
+Senja|Evening twilight
+Fajar|Sunrise
+Malam|Night
+Kipas|Ventilator fan
+Putar kipas|Spin the ventilator fan
+Kecepatan kipas|Ventilator fan speed
+Kota|City skyline
+Tegel|Floor tiles
+Lihat panduan|Show the guide
+Pilih warnanya.|Choose the color.
+Terang atau gelap?|Light theme or dark theme?
+tampil|visible
+sembunyi|hidden
+Coba bang|Try a "!" shortcut
+AI pilihanmu|The AI you chose
+Mulai menjelajah|Start browsing the web
+Main lagi|Play the game again
+Terbaik {0}|Best score {0}
+Setelan situs|Website settings
+Hapus semua|Delete everything
+Dibatalkan|Download canceled
+Terganggu|Download interrupted
+{0} detik lagi|{0} seconds remaining
+{0} menit lagi|{0} minutes remaining
+Buka sebagai siapa?|Who is using the browser?
+Profil lain|Another user profile
+Sedang terbuka|Already open
+Gambar|Picture
+Kembali ke aman|Return to safety
+Tetap lanjutkan|Continue anyway
+Coba lagi|Try again
+Ke beranda|Go to the home page
+Tutup mode tamu|Leave guest mode
+Tidak ada internet|No internet connection
+Lihat kode sumber|View page source code
+Lihat sumber halaman|View page source code
+Lihat pintasan|Show keyboard shortcuts
+Tentang Flow|About the browser Flow
+Bunyikan tab|Turn the tab's sound on
+Suara tab diaktifkan.|The tab's sound is on.
+Bisukan atau bunyikan|Turn sound on or off
+Situs ini|This website
+situs ini|this website
+AdGuard Keluarga|AdGuard Family
+Buka ulang Flow?|Restart the browser Flow?
+Di atas|At the top
+Di samping kiri|At the left side
+Menghitung...|Calculating...
+Ringankan|Free up memory
+Tab terakhir|Tabs from last time
+Tanya dulu|Always ask first
+Langsung buka|Open the tabs
+Jangan buka|Do not open the tabs
+Gelapkan semua situs|Dark mode for all websites
+Kerapatan|Interface density
+Tampilan bawaan|Default appearance
+Pil terpisah|Separate rounded shape
+Garis bawah|Underlined
+Tombol tutup tab|Button that closes a tab
+Selalu tampil|Always visible
+Saat disentuh kursor|When the mouse pointer is over it
+Tab baru dibuka|Where new tabs open
+Hilang setelah|Disappears after this time
+Sapaan|Greeting text
+Pintasan situs|Website shortcuts
+Bentuk pencarian|Shape of the search box
+Pakai situs lain|Use another website
+Dari riwayat|From browsing history
+Dari bookmark|From bookmarks
+Pindah ke tab|Switch to this tab
+Tombol Tanya AI|"Ask AI" button
+Keadaan sekarang|Current status
+Tab paling berat|Tabs using the most memory
+Atur sendiri|Manual settings
+Wajib lewat DNS ini|Always require this DNS
+Hapus data|Delete browsing data
+Cari pengaturan|Search in settings
+Cari tab|Search in tabs
+Duplikat|Duplicate this tab
+Masukkan ke {0}|Add to the group {0}
+Tukar sisi|Swap the two sides
+membuka|expand
+melipat|fold
+Grup tab|Group of tabs
+Tutup grup|Close this group
+Bubarkan grup|Remove tabs from group
+Baru ditutup|Recently closed tabs
+Grupkan per situs|Group tabs by website
+Tutup yang kembar|Close duplicate tabs
+Halaman Flow|Page of the browser Flow
+Tidak aman|Connection not secure
+Diizinkan|Permission allowed
+Ditolak|Permission denied
+Diblokir|This is blocked
+Belum diatur|Not configured
+Atur|Configure
+Boleh beriklan|Allow ads on this website
+Buka blokir situs|Unblock the website
+Cookie|Browser cookies
+Tidak ada cookie|No browser cookies
+Lokasi|Location access
+Atur jendela|Manage app windows
+Daftar huruf|List of fonts
+Huruf|Font
+Jejak|Browsing traces
+Tinggalkan halaman ini?|Leave this page?
+Hapus {0}?|Delete "{0}"?
+Aktifkan {0}?|Enable "{0}"?
+Aktifkan {0}|Enable "{0}"
+Google Gambar|Google Images
+Unduhan|Downloads
+Menyimpan data|Store data on the computer
+Batasnya|Limitations
+foto yang hilang|a missing photo
+nggak boleh lewat|no entry
+Paling jelas|Sharpest picture
+Pas untuk laptop|Suited to laptop screens
+Hemat kuota|Saves mobile data
+Tanpa gambar|Without video
+Sedang dipakai|Currently in use

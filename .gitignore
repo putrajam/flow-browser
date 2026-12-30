@@ -1,0 +1,7 @@
+target/
+rilis/
+pratinjau/
+# Catatan kerja dan skrip situs milik pembuat
+AGENTS.md
+CLAUDE.md
+alat/susun-situs.mjs

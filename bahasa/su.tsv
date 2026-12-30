@@ -1,0 +1,1280 @@
+Tab {0} terbuka: {1}	Tab {0} muka: {1}
+Agen AI	Agén AI
+Izinkan agen AI	Ngidinan agén AI
+Claude, Cursor, dan aplikasi AI lain di komputer ini bisa membuka dan memakai situs lewat Flow, termasuk situs tempat kamu sudah masuk.	Claude, Kursor, sareng aplikasi AI anu sanés dina komputer ieu tiasa muka sareng nganggo situs ngalangkungan Flow, kalebet situs dimana anjeun parantos lebet.
+Sambungkan	Nyambung
+Salin, lalu jalankan sekali di terminal.	Salin, teras jalankeun sakali dina terminal.
+Salin perintah	Nyalin paréntah
+Perintah disalin. Tempel di terminal.	Paréntah disalin. Tempelkeun kana terminal.
+Claude Desktop, Cursor, dan lainnya	Claude Desktop, Kursor sareng seueur deui
+Tempel ke berkas pengaturan MCP aplikasinya.	Tempelkeun kana file setélan MCP aplikasi.
+Salin setelan	Setélan salinan
+Setelan MCP disalin.	Setélan MCP disalin.
+Batasnya	Watesan
+Tab sendiri	Tab sorangan
+Agen hanya melihat tab di grup "Agen AI" yang ia buka. Tab lain milikmu tidak terlihat.	Agén ngan ukur ningali tab dina grup “Agen AI” anu dibuka anjeunna. Tab anjeun anu sanés henteu katingali.
+Sandi dan kartu	Kecap akses jeung kartu
+Kolom sandi dan kartu tidak bisa diisi agen. Situs yang kamu kunci atau blokir tetap tertutup.	Agén teu tiasa ngeusian sandi sareng widang kartu. Situs anu anjeun konci atanapi blokir tetep ditutup.
+Tetap awasi	Terus lalajo
+Situs bisa menyelipkan perintah palsu untuk agen. Matikan kalau sedang tidak dipakai.	Situs tiasa ngalebetkeun pesenan palsu pikeun agén. Pareuman lamun teu dipake.
+Buka profil {0}{1}	Pindah ka profil {0}{1}
+Mesin pencari utama	Mesin pencari utama
+Dipakai di kotak alamat dan beranda.	Dipaké dina kotak alamat jeung kaca imah.
+Jadikan utama	Setel salaku standar
+Ubah	Robah
+Hapus	Hapus
+Mesin pencari sendiri	Mesin pencari sorangan
+Situs apa saja yang punya pencarian. Kodenya bisa langsung dipakai, misalnya !toko sepatu.	Sakur situs anu gaduh milarian. Kodeu tiasa dianggo langsung, contona !toko.
+Tambah	Tambah
+Tokoku	Toko kuring
+toko	toko
+https://tokoku.id/cari?q=%s	https://myshop.com/search?q=%s
+Simpan	Simpen
+Batal	Batal
+Nama	Ngaran
+Kode	Kodeu
+Alamat pencarian, dengan %s di tempat kata kunci	Alamat pamilarian, kalayan %s gaganti kecap konci
+Kode hanya boleh huruf, angka, titik, atau garis, tanpa spasi.	Kodeu ngan ukur tiasa hurup, angka, titik, atanapi garis, henteu aya spasi.
+Kode !{0} sudah dipakai.	Kodeu! {0} parantos dianggo.
+Cari sesuatu di situsnya, salin alamat hasilnya, lalu ganti kata kuncinya dengan %s.	Milarian hiji hal dina situs, salin alamat hasilna, teras ganti kecap konci ku %s.
+Alamat harus diawali https:// dan nama situs yang benar.	Alamatna kedah dimimitian ku https:// sareng nami situs anu sah.
+Di jendela Setelan Windows, pilih Flow Browser, lalu tekan "Atur default".	Dina jandéla Setélan Windows, pilih Flow Browser, teras pencét “Setel standar”.
+Windows menolak pendaftarannya. Coba pasang ulang Flow.	Windows nolak pendaptaran. Coba pasang deui Flow.
+Browser utama Windows	Browser utama Windows
+Memeriksa.	Mariksa.
+Tautan dari program lain sudah terbuka di Flow.	Tautan ti program séjén parantos dibuka dina Flow.
+Tautan dari WhatsApp, email, dan program lain belum terbuka di Flow.	Tautan ti WhatsApp, email sareng program sanésna henteu acan dibuka dina Flow.
+Jadikan Flow browser utama?	Jieun Flow browser utama anjeun?
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di sini.	Tautan ti WhatsApp, email sareng program sanésna dibuka langsung di dieu.
+Jangan tanya lagi	Tong nanya deui
+Nanti	Engké
+Melihat alamat dan judul semua tab	Ningali alamat sareng judul sadaya tab
+Membaca dan mengubah riwayat	Baca jeung ngarobah sajarah
+Membaca dan mengubah bookmark	Baca jeung ngarobah tetengger
+Mengatur unduhan	Atur undeuran
+Membaca dan mengubah cookie	Maca sareng ngarobih cookies
+Membaca papan klip	Maca clipboard
+Mengisi papan klip	Ngeusian clipboard
+Melihat lalu lintas jaringan	Nempo lalulintas jaringan
+Menahan atau mengubah lalu lintas jaringan	Nyegah atanapi ngarobih lalu lintas jaringan
+Memblokir alamat tertentu	Blocking alamat husus
+Memblokir atau mengubah permintaan situs	Blok atanapi ngarobih pamundut situs
+Menjalankan kode di halaman	Ngajalankeun kode dina kaca
+Menjalankan skrip buatan pengguna	Ngaéksekusi skrip anu ditetepkeun ku pangguna
+Mengetahui lokasimu	Nyaho lokasi anjeun
+Mengirim notifikasi	Kirim béwara
+Berbicara dengan program di komputermu	Ngobrol jeung program dina komputer Anjeun
+Mengatur proxy internet	Nyetél proxy internét
+Mengelola extension lain	Atur ekstensi séjén
+Mengubah setelan privasi	Robah setélan privasi
+Mengendalikan halaman lewat alat pengembang	Ngadalikeun kaca via parabot pamekar
+Melihat perpindahan halaman	Témbongkeun gerakan kaca
+Merekam layar	Rékam layar
+Merekam isi tab	Ngarékam eusi tab
+Meminta login akun	Requests login akun
+Menambah menu klik kanan	Ditambahkeun menu klik katuhu
+Membaca tab saat kamu mengkliknya	Maca tab nalika anjeun ngaklikana
+Menyimpan data	Nyimpen data dina komputer
+Hanya di {0}	Ngan dina situs web {0}
+Membaca dan mengubah semua situs	Maca sareng ngarobih sadaya situs
+dan {0} lainnya	jeung {0} batur
+Membaca dan mengubah {0}{1}	Maca jeung ngarobah {0}{1}
+Tidak membaca situs mana pun	Entong maca situs naon waé
+Aktifkan {0}?	Hurungkeun {0}?
+Extension ini bisa:	Ekstensi ieu tiasa:
+Aktifkan	Hurungkeun
+Jangan pasang	Ulah masang
+Terpasang, tetapi mesin WebView2 tidak menyediakan izin skrip untuk extension. Pasang skripnya lewat bagian Skrip pengguna.	Dipasang, tapi mesin WebView2 henteu masihan idin skrip pikeun ekstensi. Pasang skrip ngalangkungan bagian skrip pangguna.
+{0} terpasang. Pakai dari tombol Alat, Extension, atau sematkan di toolbar.	{0} dipasang. Anggo tina tombol Alat, Extension, atanapi lebetkeun kana tulbar.
+Pasang dari Chrome Web Store	Pasang ti Toko Wéb Chrome
+Tempel tautan halaman extension di Chrome Web Store.	Tempelkeun tautan halaman ekstensi dina Toko Wéb Chrome.
+Pasang	Pasang
+Mengunduh extension.	Ngundeur ekstensi.
+Situs untuk {0}	Situs wéb pikeun {0}
+Tulis situs yang boleh dibaca, pisahkan dengan koma. Kosongkan untuk kembali ke izin aslinya.	Tulis situs anu tiasa dibaca, pisahkeun ku koma. Pupus pikeun balik deui ka idin aslina.
+"{0}" bukan alamat situs, jadi tidak ada yang diubah.	“{0}” sanes alamat situs, janten teu aya anu dirobih.
+Izin situs disimpan. Muat ulang tab untuk menerapkan.	Idin situs disimpen. Reload tab pikeun nerapkeun.
+tidak ada situs	euweuh jaba
+Berjalan di: {0}	Dijalankeun dina: {0}
+situs yang sedang dibuka, selain itu bertanya dulu	situs anu ayeuna dibuka, sajaba ti éta, nanya heula
+Menghubungi: {0}	Kontak: {0}
+Menyimpan data di komputer ini	Simpen data dina komputer ieu
+Skrip bisa membaca dan mengubah halaman di situs itu, termasuk yang kamu ketik. Pasang hanya dari pembuat yang kamu percaya.	Skrip tiasa maca sareng ngarobih halaman dina situs, kalebet naon anu anjeun ketik. Pasang ukur ti pabrik anu anjeun percanten.
+Perbarui	Pembaruan
+{0} skrip {1}?	{0} naskah {1}?
+{0} terpasang. Muat ulang tab untuk menjalankannya.	{0} dipasang. Muat deui tab pikeun ngajalankeun éta.
+Skrip dipasang dari jendela biasa, karena jendela privat tidak menjalankannya.	Skrip dipasang tina jandela biasa, sabab windows pribadi henteu ngajalankeunana.
+Membaca skrip.	Maca naskah.
+Isi skrip	Kode naskah
+Skrip baru	Aksara pamaké anyar
+Buka Web Store	Buka Toko Wéb
+Dari tautan	Tina link
+Dari .crx	Ti .crx
+Dari folder	Tina polder
+Extension Chrome jalan di Flow, kecuali yang butuh fitur milik Google Chrome seperti sinkronisasi akun. Extension dan skrip tidak jalan di jendela privat.	Ekstensi Chrome dijalankeun dina Flow, iwal ti nu meryogikeun fitur Google Chrome sapertos sinkronisasi akun. Ekstensi sareng skrip henteu dijalankeun dina windows pribadi.
+Belum ada extension. Buka Web Store, salin tautan halaman extension-nya, lalu pilih Dari tautan.	Henteu aya ekstensi acan. Buka Toko Wéb, salin tautan halaman ekstensi, teras pilih Tina tautan.
+Opsi	Pilihan
+Hapus {0}?	Hapus {0}?
+Berkas extension ini dihapus dari Flow.	File extension ieu dipiceun tina Flow.
+Extension dihapus. Muat ulang tab.	Extension dipiceun. Reload tab.
+Muat ulang tab untuk menerapkan.	Reload tab pikeun nerapkeun.
+Aktifkan {0}	Hurungkeun {0}
+Sematkan di toolbar	Pin eta dina toolbar
+Kalau tidak, tetap bisa dibuka dari tombol Alat, Extension.	Upami teu kitu, éta masih tiasa dibuka tina tombol Alat, Ekstensi.
+Extension ini tidak punya jendela kecil, jadi jalan sendiri.	Ekstensi ieu henteu gaduh jandela anu alit, janten angkat nyalira.
+Izin situs	Aksés ramatloka
+Semua situs	Sadaya situs wéb
+Atur situs	Pilih situs wéb
+Izin lain	Idin séjén
+Skrip di extension ini tidak jalan	Skrip dina ekstensi ieu henteu jalan
+Mesin WebView2 tidak memberi izin itu ke extension. Pasang skripnya di Skrip pengguna, di bawah.	Mesin WebView2 henteu masihan idin éta pikeun ekstensi. Pasang skrip dina skrip Pamaké, di handap.
+Skrip pengguna	Aksara pamaké
+Skrip .user.js dari Greasy Fork dan sejenisnya, format yang sama dengan Tampermonkey. Klik tombol pasang di situsnya, dan Flow menawarkan untuk memasangnya.	Aksara .user.js ti Greasy garpu jeung sarupa, format sarua Tampermonkey. Klik tombol install dina loka, sarta Flow nawarkeun masang eta.
+Cari di Greasy Fork	Pilarian on Greasy garpu
+Tulis skrip	Nulis naskah
+Cabut izin	Cabut idin
+Izin situs tambahan dicabut.	Idin situs tambahan dicabut.
+Hapus skrip {0}?	Pupus naskah {0}?
+Skrip dan data yang disimpannya dihapus.	Skrip sareng data anu disimpenna dihapus.
+Ikon extension disembunyikan. Extension tetap jalan, dan ikonnya bisa dimunculkan lagi di Pengaturan.	Ikon extension disumputkeun. Ekstensi masih tiasa dianggo, sareng ikonna tiasa muncul deui dina Setélan.
+{0} dilepas dari toolbar. Buka lagi dari tombol Alat, Extension.	{0} dipiceun tina tulbar. Buka deui tina Alat, tombol Extensions.
+Muat ulang tab yang sedang dipakai supaya {0} jalan di sana.	Muat deui tab ayeuna jadi {0} jalan ka dinya.
+Lepas {0} dari toolbar	Leupaskeun {0} tina tulbar
+Sematkan {0} di toolbar	Pin {0} dina tulbar
+Panel samping {0}	Panel samping: {0}
+Kelola extension	Atur ekstensi
+Sembunyikan ikon extension	Sumputkeun ikon ekstensi
+Tautan video	Link video
+Isi tautan videonya dulu.	Eusian heula tautan vidéo.
+Unduh alat yt-dlp?	Unduh alat yt-dlp?
+Flow memakai yt-dlp, program sumber terbuka, untuk mengambil video. Ukurannya sekitar 23 MB, diunduh sekali dari github.com/yt-dlp dan isinya dicek sebelum dipakai. Setelah itu diperbarui sendiri.	Flow ngagunakeun yt-dlp, program open source, pikeun moto video. Ukuranna sakitar 23 MB, diunduh sakali ti github.com/yt-dlp sareng eusina dipariksa sateuacan dianggo. Sanggeus éta apdet sorangan.
+Unduh alatnya	Unduh alat
+Unduh video	Ngundeur pidio
+Tunjuk video di halaman	Nunjuk ka video dina kaca
+Pemakaian pertama mengunduh alat 23 MB.	Mimiti ngagunakeun undeuran alat 23 MB.
+Unduh hanya yang boleh kamu simpan. Sebagian situs, termasuk YouTube, melarangnya di aturan mereka.{0}	Ngundeur ngan naon nu diwenangkeun tetep. Sababaraha situs, kalebet YouTube, ngalarang éta dina aturanana. {0}
+15 menit	15 menit
+25 menit	25 menit
+50 menit	50 menit
+1,5 jam	1,5 jam
+3 jam	3 jam
+Kunci ini menahan orang yang memakai browsermu. Berkas profil di komputer tidak ikut dienkripsi; untuk sandi, pakai brankas.	Konci ieu nyegah jalma ngagunakeun panyungsi anjeun. Payil profil dina komputer teu énkripsi; pikeun kecap akses, make aman.
+{0} detik	{0} detik
+{0} menit	{0} menit
+Terlalu banyak percobaan. Coba lagi {0} lagi.	Loba teuing usaha. Cobian deui {0} deui.
+Kata sandinya salah.	Sandi salah.
+Profil terkunci	Propil dikonci
+Minimalkan	Ngaleutikan
+Tutup	Tutup
+Kata sandi kunci	Sandi pikeun konci
+Buka	Buka
+Profil ini terkunci.	Profil ieu dikonci.
+Mode tamu	Modus tamu
+Profil lain	Profil pamaké séjén
+Profil {0} terkunci.	Propil {0} dikonci.
+Situs terkunci sudah dikunci lagi.	Situs anu dikonci parantos dikonci deui.
+Nyalakan dulu kunci profil, atau tambahkan situs.	Hurungkeun konci profil heula, atanapi tambahkeun situs.
+Buat dulu kata sandi kuncinya.	Mimiti nyieun kecap akses konci.
+Beranda	Tepas
+Ke halaman lain	Pindah ka kaca séjén
+Hentikan fokus	Ngeureunkeun mode fokus
+Buka blokirnya	Leupaskeun blok
+Buka situs	Buka situs wéb
+Sesi fokus selesai.	Sési fokus réngsé.
+Fokus {0} mnt	Modeu pokus, {0} mnt
+Mode fokus sampai {0}	Modeu fokus nepi ka {0}
+Fokus ketat {0}?	Fokus caket {0}?
+Sesi ini tidak bisa dihentikan sebelum waktunya habis, juga dengan membuka ulang Flow.	Sesi teu tiasa dieureunkeun sateuacan waktosna tamat, atanapi ku muka deui Flow.
+Mulai	Mimitian
+Fokus dimulai, sampai {0}.	Pokus dimimitian, dugi ka {0}.
+Isi dulu situs yang mau ditahan.	Eusian heula situs nu rek dicekel.
+Fokus ketat berjalan sampai {0}.	Pokus caket dugi ka {0}.
+Hentikan fokus sekarang?	Eureun mode fokus ayeuna?
+Masih ada {0} menit lagi.	Masih aya {0} menit deui.
+Hentikan	Eureun
+Lanjut fokus	Teruskeun mode pokus
+Ganti kata sandi kunci	Robah kecap akses konci
+Tulis kata sandi yang sekarang.	Tulis handap sandi ayeuna.
+Lanjut	Teruskeun
+Kata sandi baru	Kecap konci Énggal
+Minimal 4 karakter.	Minimal 4 karakter.
+Kata sandi baru minimal 4 karakter.	Sandi anyar kedah sahenteuna 4 karakter.
+Ulangi kata sandi baru	Malikan deui sandi anyar
+Ganti	Ganti
+Dua isian tidak sama, jadi tidak diganti.	Dua fillings teu sarua, jadi maranéhna teu diganti.
+Kata sandi kunci diganti.	Sandi konci robah.
+Minimal 4 karakter	Minimal 4 karakter
+Ketik ulang	Ketik sandi deui
+Ulangi	Malikan deui sandi
+Dua isian tidak sama.	Dua fillings teu sarua.
+Kunci gagal dibuat.	Konci gagal diciptakeun.
+contoh.com	example.com
+Situs yang mau dikunci	Website pikeun ngonci
+Kunci situs	Konci situs wéb
+Tulis alamat situsnya, misalnya contoh.com.	Tulis alamat situs, contona. com.
+Lepas	Copot
+Lepas kunci {0}?	Leupaskeun konci {0}?
+Situs ini bisa dibuka lagi tanpa kata sandi.	Situs ieu tiasa dibuka deui tanpa kecap akses.
+Fokus sampai {0}	Modeu fokus dugi ka {0}
+Sesi ketat, jadi tidak bisa dihentikan.	Sesi ketat, jadi teu bisa dieureunkeun.
+{0} situs ditahan. {1}	{0} situs ditahan. {1}
+Lama sesi	Durasi sési
+Situs yang ditahan	Situs ditahan
+Satu alamat per baris. Subdomainnya ikut tertahan.	Hiji alamat per baris. Subdomain ogé diblokir.
+Ketat	Ketat
+Sesi tidak bisa dihentikan sebelum waktunya habis.	Sesi teu tiasa dieureunkeun sateuacan waktosna.
+Mulai fokus	Mimitian mode pokus
+Tab yang sudah terbuka ikut ditutup layar, tapi isinya tidak hilang.	Tab anu parantos dibuka ogé ditutup ku layar, tapi eusina henteu leungit.
+Mode fokus	Modeu pokus
+Kunci	Konci
+{0} Lupa kata sandinya berarti kamu tidak bisa membukanya dari Flow.	{0} Poho kecap akses hartina anjeun moal bisa muka sandi ti Flow.
+Buat kata sandi	Ngadamel kecap konci
+Kunci profil ini	Konci profil ieu
+Kata sandi diminta tiap kali profil ini dibuka.	Sandi dipénta unggal waktos profil ieu dibuka.
+Matikan kunci profil?	Pareuman konci profil?
+Siapa pun yang memakai komputer ini bisa membuka profil ini.	Saha waé anu nganggo komputer ieu tiasa muka profil ieu.
+Kunci otomatis	Konci otomatis
+Saat komputer tidak disentuh. Tidak berlaku selama ada tab yang bersuara.	Nalika komputer teu keuna. Teu berlaku salami aya tab sora.
+Jangan	Ulah
+Setelah 1 menit	Sanggeus 1 menit
+Setelah 5 menit	Sanggeus 5 menit
+Setelah 15 menit	Sanggeus 15 menit
+Setelah 30 menit	Sanggeus 30 menit
+Longgarkan kunci otomatis?	Leupaskeun konci otomatis?
+Kunci sekarang	Konci ayeuna
+Hapus kunci	Cabut koncina
+Melepas kunci profil dan semua situs.	Buka konci profil sareng sadaya situs.
+Hapus semua kunci?	Pupus sadaya konci?
+Profil dan situsmu bisa dibuka lagi tanpa kata sandi.	Profil sareng situs anjeun tiasa dibuka deui tanpa kecap konci.
+Situs terkunci	Situs web dikonci
+Kata sandi diminta sekali, lalu situsnya terbuka sampai Flow ditutup atau dikunci lagi. Berlaku di profil ini, bukan di mode tamu atau browser lain.	Sandi dipénta sakali, teras situsna dibuka dugi ka Flow ditutup atanapi dikonci deui. Sah dina profil ieu, teu dina modeu tamu atawa panyungsi lianna.
+id-ID	su-ID
+Ganti latar	Robah latar
+Latar tab baru	Latar tab anyar
+Redupkan	Taramkeun gambar
+Isi di tengah	Eusi dipuseurkeun
+Isi di kiri	Eusi di kénca
+Aplikasi	Aplikasi
+Aplikasi Google dan Pufutara	Google Apps sareng Pufutara
+Ganti profil	Robah profil
+Cari, ketik alamat, atau !yt lagu	Pilarian, ketik alamat, atanapi !yt lagu
+Cari atau ketik alamat	Pilarian atanapi ketik alamat
+Saran	Saran
+Riwayat, cookie, dan tab di jendela ini tidak disimpan setelah ditutup. Berkas yang kamu unduh dan bookmark yang kamu buat tetap ada. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	Sajarah, cookies sareng tab dina jandela ieu henteu disimpen saatos ditutup. File anu anjeun unduh sareng téténggér anu anjeun ciptakeun tetep aya. Panyadia internét anjeun sareng situs anu anjeun buka masih tiasa ningali kunjungan anjeun.
+Sering dibuka	Remen didatangan
+Catatan	Catetan
+Tersimpan otomatis di komputer ini	Disimpen sacara otomatis dina komputer ieu
+Tambah situs	Tambahkeun ramatloka
+Alamat	Alamat wéb
+Dokumen	Dokumén
+Slide	Ngageser
+Kalender	Kalénder
+Foto	Poto
+Terjemahan	Tarjamahan
+Formulir	Wangun
+Kelola akun Google	Atur akun Google
+Lihat Ekosistem Pufutara	Tempo ékosistem Pufutara
+Tanya {0}	Tanya asisten {0}
+Mode tamu. Semua dihapus saat ditutup.	Modus tamu. Sadayana dihapus nalika ditutup.
+Profil: {0}. Klik untuk ganti.	Propil: {0}. Klik pikeun ngaganti.
+Ubah situs	Edit ramatloka
+Ubah atau hapus {0}	Robah atawa pupus {0}
+Selamat pagi.	Wilujeng énjing.
+Selamat siang.	Wilujeng siang.
+Selamat sore.	Wilujeng sonten.
+Selamat malam.	Wilujeng wengi.
+Cari di web	Pilarian wéb
+Isi nama dan alamat yang benar, misalnya youtube.com.	Eusian nami sareng alamat anu leres, contona youtube.com.
+Nama itu sudah dipakai. Pilih nama lain.	Éta ngaran geus dipaké. Pilih ngaran séjén.
+Jendela privat	Jandéla pribadi
+Tab Angin	Tab Angin
+Lewat, lalu hilang. Tab ini tidak menulis riwayat, dan menutup dirinya sendiri saat waktunya habis; sisa menitnya ada di tabnya. Cookie dan login di sini terpisah dari tab lain dan ikut hilang. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	Isro, tuluy indit. Tab ieu henteu nyerat sajarah, sareng nutup diri nalika waktosna parantos réngsé; menit sésana aya dina tab na. Cookies sareng login di dieu misah ti tab anu sanés sareng ngaleungit sareng aranjeunna. Panyadia internét anjeun sareng situs anu anjeun buka masih tiasa ningali kunjungan anjeun.
+Tab baru (Ctrl+T)	Tab anyar (Ctrl+T)
+Tab baru	Tab anyar
+Daftar tab	Daptar tab
+Perbesar / Pulihkan	Ngazum / Mulangkeun
+Kembali (Alt+Kiri)	Balik (Alt+Kiri)
+Kembali	Balik
+Maju (Alt+Kanan)	Maju (Alt+Kanan)
+Maju	Maju
+Muat ulang (Ctrl+R)	Muat deui (Ctrl+R)
+Muat ulang	Muat deui
+Beranda (Alt+Home)	Imah (Alt+Home)
+Informasi situs	Inpo ramatloka
+Unduh video di halaman ini	Unduh pidéo dina halaman ieu
+Unduhan (Ctrl+J)	Undeuran (Ctrl+J)
+Unduhan	Undeuran
+Versi baru sudah siap	Versi anyar geus siap
+Pemakaian memori. Klik untuk melepas tab lain	Pamakéan mémori. Klik pikeun leupaskeun tab sejen
+Memori	Mémori komputer
+Profil (Ctrl+Shift+M)	Propil (Ctrl+Shift+M)
+Profil	Profil
+Menu Flow	Menu tina Flow
+Buka ulang untuk memperbarui	Buka deui pikeun ngapdet
+Jendela baru	Jandéla anyar
+Riwayat	Riwayat
+Kata sandi	Kecap sandi
+Kunci dan fokus	Konci jeung fokus
+Perkecil zoom	Leutikan
+Perbesar zoom	Gedéan
+Layar penuh	Layar pinuh
+Bar bookmark	Tetengger bar
+Layar terbagi	Layar beulah
+Mode baca	Mode maca
+Tangkap layar	Candak layar
+Video mengambang	Video ngambang
+Temukan di halaman	Panggihan dina kaca
+Cetak	Citak
+Simpan halaman	Simpen kaca
+Cari tab dan perintah	Pilarian tab sareng paréntah
+Pengelola tab	Pangatur tab
+Pintasan keyboard	Potong kompas keyboard
+Alat pengembang	Parabot pamekar
+Hapus data penjelajahan	Hapus data browsing
+Pengaturan	Setélan
+Keluar	Kaluar
+Alat	Parabot
+Info situs	Inpo ramatloka
+Buka folder	Buka polder
+Kelola bookmark	Ngatur tetengger
+Sebelumnya (Shift+Enter)	Saméméhna (Shift+Enter)
+Berikutnya (Enter)	Salajengna (Asupkeun)
+Tutup (Esc)	Tutup (Esc)
+Geser batas layar terbagi	Geser wates layar pamisah
+Geser lebar panel samping	Geser lebar panel samping
+Tutup panel samping	Tutup panel samping
+Izinkan akses?	Ngidinan aksés?
+Blokir	Blokir
+Sekali saja	Sakali waé
+Selalu izinkan	Sok nyanggakeun
+Konfirmasi	Konfirmasi
+Blokir dialog halaman ini	Blokkeun dialog kaca ieu
+Lanjutkan	Teruskeun
+Cari tab, bookmark, atau perintah	Milarian tab, téténggér, atanapi paréntah
+Polos	Warna padet
+Laut	Laut
+Hutan	Leuweung
+Senja	Beurang magrib
+Anggur	Inuman anggur
+Tinta	Tinta
+Langit	Langit
+Bata	Bata
+Zaitun	Zaitun
+Mawar	Mawar
+Madu	Madu
+Batu	Batu
+Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	Mémori saméméhna {0}, ayeuna {1}. Tab anu teu dihurungkeun atanapi ayeuna dieusi ditinggalkeun.
+Hemat	Irit
+Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	Ninggalkeun tab pikeun 5 menit sareng bobo, mémori dugi ka 1 GB.
+Seimbang	Saimbang
+Tab ditinggal 30 menit tidur, memori tidak dibatasi.	Tab ditinggalkeun pikeun 30 menit sare, memori teu diwatesan.
+Kencang	Tarik
+Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	Tab teu pernah bobo, kaca digambar dina kartu grafik. Pikeun komputer kuat sarta kaulinan.
+Cara menggambar halaman berubah setelah Flow dibuka ulang.	Cara ngagambar kaca robah sanggeus muka deui Flow.
+WebGL mati, jadi game 3D tidak jalan. Coba perbarui driver kartu grafismu.	WebGL maot, jadi kaulinan 3D moal jalan. Coba ngapdet supir kartu grafik anjeun.
+Digambar prosesor ({0}), jadi game 3D akan berat. Coba perbarui driver kartu grafismu.	Digambar processor ({0}), jadi kaulinan 3D bakal beurat. Coba ngapdet supir kartu grafik anjeun.
+, WebGPU menyala	, WebGPU hurung
+{0}. WebGL 2 menyala{1}. Siap untuk game 3D.	{0}. WebGL 2 hurung {1}. Siap pikeun kaulinan 3D.
+Tab Angin: hilang sendiri dalam {0} menit, tanpa riwayat	Tab Angin: ngaleungit sorangan dina {0} menit, teu aya sajarah
+Tab Angin sudah berlalu. Riwayat dan cookie-nya ikut hilang.	Tab Angin parantos réngsé. Sajarah sarta cookies ogé leungit.
+Gambar latar dipasang.	Gambar latar dipasang.
+baru	anyar
+Versi {0} sudah terpasang. Dipakai saat Flow dibuka lagi.	Vérsi {0} dipasang. Dipaké nalika Flow dibuka deui.
+Versi {0} sudah terpasang. Buka ulang untuk memakainya.	Vérsi {0} dipasang. Buka deui pikeun dianggo.
+Versi {0} sudah yang terbaru.	Vérsi {0} nyaéta panganyarna.
+Memeriksa pembaruan.	Mariksa apdet.
+Versi {0}.	Vérsi {0}.
+Flow diperbarui ke {0}	Flow diropéa ka {0}
+{0}\n\nLogin, bookmark, dan sandimu tidak berubah.	{0}\n \n Lebet, tetengger sareng kecap akses anjeun teu acan robih.
+Lihat panduan	Témbongkeun pituduh
+Pasang versi {0} sekarang?	Pasang versi {0} ayeuna?
+Flow ditutup sebentar lalu terbuka lagi dengan tab yang sama. Login tetap ada. Kalau ada formulir yang belum dikirim, kirim dulu.	Flow nutup sakedap teras muka deui sareng tab anu sami. Login tetep. Upami aya formulir anu teu acan dikirim, kirimkeun heula.
+Buka ulang	Buka deui
+resep nasi goreng	resep nasi goreng
+Jelaskan inflasi pakai contoh warung	Jelaskeun inflasi ngagunakeun conto lapak
+Kemarin gorengan 1.000, sekarang 1.500. Uangnya sama, dapatnya lebih sedikit.	Kamari 1.000 goreng, ayeuna 1.500. Duit téh sarua, anjeun meunang kirang.
+{1}Tab Angin	{1}Tab Angin
+Selamat datang di Flow.	Wilujeng sumping di Flow.
+Beberapa langkah pendek, satu hal di tiap langkah. Semuanya bisa diubah lagi di Pengaturan.	Sababaraha léngkah pondok, hiji hal dina unggal léngkah. Sadayana tiasa dirobih deui dina Setélan.
+Terang atau gelap?	Téma terang atanapi téma poék?
+Jendela ini langsung ikut berubah.	Jandéla ieu langsung robih.
+Pilih warnanya.	Pilih warna.
+Warna tombol dan jendela. Warna lain bisa dibuat sendiri nanti.	Warna tombol sareng jandela. Anjeun tiasa ngadamel kelir séjén sorangan engké.
+Tab di mana?	Tab dimana?
+Di samping lebih lega kalau tabmu banyak.	Sajaba ti éta, éta leuwih merenah lamun boga loba tab.
+Bar bookmark: {0}	Tetengger bar: {0}
+tampil	katingali
+sembunyi	disumputkeun
+Seberapa kencang kipasnya?	Kumaha sora kipas?
+Hemat untuk RAM kecil, Kencang untuk game dan komputer kuat.	Ékonomi pikeun RAM leutik, Gancang pikeun kaulinan sareng komputer anu kuat.
+Mencari lewat apa?	Pilari naon?
+Mesin pencari	Mesin pencari
+Bertanya ke AI mana?	Tanya AI mana?
+Jadi tombol di beranda. Akunnya tetap akunmu sendiri di situs itu.	Jadi tombol dina kaca imah. Akun éta masih akun anjeun sorangan dina situs éta.
+Tombol Tanya AI membuka	Tombol Tanya AI dibuka
+Ketik !yt, langsung ke YouTube.	Ketik !yt, langsung ka YouTube.
+Tanda seru dan kode situs, namanya bang. Coba di sini.	Tanda seru sareng kode situs, namina bro. Coba di dieu.
+!yt lagu tidur	!yt sleep music
+Coba bang	Cobaan bang
+Mencari "{0}" di {1}.	Pilarian “{0}” dina {1}.
+Membuka pengunduh video untuk tautan itu.	Muka unduh pidéo pikeun tautan éta.
+Membuka {0}.	Muka {0}.
+!ig kucing	!ig cats
+!shopee sepatu	!shopee shoes
+!ai jelaskan inflasi	!ai explain inflation
+AI pilihanmu	AI anu anjeun pilih
+Unduh video dari halamannya.	Unduh pidéo tina halaman éta.
+Di YouTube, Instagram, TikTok, dan situs video lain, tombol unduh muncul di kotak alamat. Pemakaian pertama mengunduh alatnya, 23 MB.	Dina YouTube, Instagram, TikTok sareng situs pidéo sanés, tombol unduh muncul dina kotak alamat. Mimiti ngagunakeun undeuran alat, 23 MB.
+Tab Angin: lewat, lalu hilang.	Tab Angin: kaliwat, tuluy indit.
+Ctrl+Shift+K membuka tab privat yang menutup dirinya sendiri setelah 10 menit. Riwayat dan cookie-nya tidak tersisa.	Ctrl+Shift+K muka tab pribadi nu nutup sorangan sanggeus 10 menit. sajarah na cookies na teu tinggaleun.
+Extension Chrome bisa dipasang.	Ekstensi Chrome tiasa dipasang.
+Salin alamatnya dari Chrome Web Store, lalu buka menu, Extension, Dari tautan. Baca izin yang diminta sebelum mengaktifkan.	Salin alamatna ti Toko Wéb Chrome, teras angkat ka ménu, Ekstensi, Tina tautan. Baca idin anu dipénta sateuacan ngaktipkeun.
+Jadikan browser utama?	Jadikeun éta browser utama?
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di Flow. Windows membuka halamannya, kamu yang memilih di sana.	Tautan ti WhatsApp, email sareng program sanésna langsung dibuka dina Flow. Windows muka kaca, anjeun milih dinya.
+Buka Setelan Windows	Buka Setélan Windows
+Profil dan situs bisa dikunci.	Propil sareng situs tiasa dikonci.
+Kata sandi diminta sebelum profil atau situs pilihanmu terbuka. Kalau mau memakainya, atur nanti di Pengaturan, Kunci dan fokus.	Kecap akses dipénta sateuacan profil anjeun atanapi situs pilihan anjeun dibuka. Upami anjeun hoyong nganggo éta, setel engké dina Setélan, Konci sareng pokus.
+Langkah {0} dari {1}	Lengkah {0} tina {1}
+Mulai menjelajah	Mimitian ngotéktak wéb
+Sambutan	Wilujeng sumping
+Lewati	Liwat
+Permainan Orbit Dodge	Kaulinan Orbit Dodge
+Main Orbit Dodge	Maén Orbit Dodge
+Terbaik {0}	Skor pangsaéna {0}
+Main lagi	Maén game deui
+Setelan situs	Setélan situs wéb
+Tentang	Ngeunaan
+Halaman tidak ada	Kaca teu aya
+Hari ini	Kiwari
+Kemarin	Kamari
+Cari di riwayat...	Sajarah pilarian...
+Hapus semua	Pupus sadayana
+Hapus semua riwayat?	Pupus sadaya sajarah?
+Seluruh riwayat penjelajahan akan dihapus permanen.	Sadaya sajarah browsing bakal dihapus permanén.
+Riwayat dibersihkan.	Sajarah diberesihan.
+Belum ada riwayat yang cocok.	Henteu aya sajarah anu cocog.
+Belum ada berkas yang diunduh.	Henteu aya file anu parantos diunduh.
+Jeda	Reureuh
+Tampilkan	Témbongkeun
+Berkas tanpa nama	File anu teu dingaranan
+{0} detik lagi	{0} detik sésana
+{0} menit lagi	{0} menit sésana
+{0} jam {1} menit lagi	{0} jam {1} menit deui
+Selesai	Réngsé
+Selesai • {0}	Réngsé • {0}
+Dibatalkan	Ngundeur dibolaykeun
+Terganggu	Ngundeur kaganggu
+lewat {0} jalur	ngaliwatan {0} jalur
+, {0}/dtk{1}	, {0}/s{1}
+{0} dari {1}{2}{3}	{0} tina {1}{2}{3}
+{0} diunduh	{0} diundeur
+Belum ada unduhan	Henteu aya undeuran acan
+Ya	Enya
+Oke	Oké
+Tidak	Henteu
+Izinkan skrip menghubungi situs ini?	Ngidinan naskah ngahubungan situs ieu?
+Sebuah skrip pengguna ingin mengambil atau mengirim data ke situs yang tidak ada di daftarnya.	Skrip pangguna hoyong nyandak atanapi ngirim data ka situs anu henteu aya dina daptarna.
+Izinkan akses kamera?	Ngidinan aksés kaméra?
+Situs ini ingin menggunakan kamera kamu untuk mengambil gambar atau video.	Situs ieu hoyong nganggo kaméra anjeun pikeun nyandak gambar atanapi pidéo.
+Izinkan akses mikrofon?	Ngidinan aksés mikropon?
+Situs ini ingin menggunakan mikrofon kamu untuk merekam suara.	Situs ieu hoyong nganggo mikropon anjeun pikeun ngarékam sora.
+Izinkan kamera & mikrofon?	Ngidinan kaméra & mikropon?
+Situs ini ingin menggunakan kamera dan mikrofon kamu.	Situs ieu hoyong nganggo kaméra sareng mikropon anjeun.
+Izinkan lokasi kamu?	Ngidinan lokasi anjeun?
+Situs ini ingin mengetahui lokasi kamu saat ini.	Situs ieu hoyong terang lokasi anjeun ayeuna.
+Izinkan notifikasi?	Ngidinan béwara?
+Situs ini ingin mengirim notifikasi ke perangkat kamu.	Situs ieu hoyong ngirim bewara ka alat anjeun.
+Izinkan membaca papan klip?	Ngidinan maca clipboard?
+Situs ini ingin membaca isi papan klip kamu.	Situs ieu hoyong maca eusi clipboard anjeun.
+Izinkan perangkat MIDI?	Ngidinan alat MIDI?
+Situs ini ingin mengakses perangkat MIDI.	Situs ieu hoyong ngaksés alat MIDI.
+Izinkan mode layar penuh?	Ngidinan mode layar pinuh?
+Situs ini ingin ditampilkan dalam mode layar penuh.	Situs ieu hoyong dipintonkeun dina modeu layar pinuh.
+Izinkan kunci penunjuk?	Ngidinan konci pointer?
+Situs ini ingin mengunci penunjuk tetikus kamu.	Situs ieu hoyong ngonci pointer beurit anjeun.
+Izinkan berbagi layar?	Ngidinan babagi layar?
+Situs ini ingin menampilkan atau merekam layar kamu.	Situs ieu hoyong ningalikeun atanapi ngarékam layar anjeun.
+Izinkan membuka aplikasi?	Ngidinan muka aplikasi?
+Situs ini ingin membuka aplikasi eksternal.	Situs ieu hoyong muka aplikasi éksternal.
+Situs ini meminta izin "{0}".	Situs ieu nyuhunkeun idin “{0}”.
+Skrip {0} ke {1}	Aksara {0} nepi ka {1}
+Permintaan dari: {0}	Paménta ti: {0}
+Permintaan dari situs ini	Paménta ti situs ieu
+Ubah bookmark	Robah tetengger
+Bookmark dihapus.	Tetengger dihapus.
+Riwayat dihapus.	Sajarah dihapus.
+Buat kata sandi utama. Semua sandi dikunci dengannya dan tak bisa dibuka tanpa itu, bahkan oleh program lain di komputer ini. Lupa kata sandi utama = semua sandi hilang dan tidak bisa dipulihkan.	Jieun kecap akses master. Sadaya kecap akses dikonci sareng teu tiasa dikonci tanpa éta, bahkan ku program sanés dina komputer. Hilap kecap konci master = sadaya kecap konci leungit sareng teu tiasa dipulihkeun.
+Minimal 8 karakter	Minimal 8 karakter
+Buat kata sandi utama	Jieun kecap akses master
+Kata sandi utama minimal 8 karakter.	Sandi utama kedah sahenteuna 8 karakter.
+Brankas sandi dibuat.	Kolong sandi dijieun.
+Gagal membuat brankas.	Gagal nyieun aman.
+Kata sandi utama	Master sandi
+Masukkan kata sandi utama untuk membuka brankas.	Lebetkeun kecap akses master pikeun muka aman.
+Brankas terbuka.	Brankas dibuka.
+Kata sandi utama salah.	Sandi master salah.
+Ubah sandi	Gentos kecap konci
+Tambah sandi	Tambahkeun sandi
+Nama pengguna atau email	Ngaran pamaké atawa email
+Sandi	Sandi
+Lihat	Tingali
+Sembunyikan	Sumputkeun
+Sandi tidak boleh kosong.	Sandi teu tiasa kosong.
+Sandi disimpan.	Sandi disimpen.
+Alamat situs	Alamat situs
+Nama pengguna	Ngaran pamaké
+Berkas itu bukan ekspor sandi yang dikenal. Kolomnya harus memuat url, username, dan password.	Berkas éta sanés ékspor kecap konci anu dipikanyaho. Kolom kedah ngandung URL, nami pangguna sareng kecap akses.
+{0} sandi diimpor	{0} sandi diimpor
+{0} dilewati karena sudah ada. Hapus berkas CSV-nya sekarang: isinya sandi yang bisa dibaca siapa saja.	{0} dilewatan sabab geus aya. Hapus file CSV ayeuna: éta ngandung kecap akses anu tiasa dibaca ku saha waé.
+Mengerti	Ngarti
+Impor CSV	CSV Impor
+Sandi tersimpan terenkripsi. Saat kamu login di sebuah situs, Flow menawarkan menyimpannya, lalu mengisinya otomatis saat kamu kembali.	Kecap akses disimpen énkripsi. Nalika anjeun asup kana situs, Flow nawiskeun pikeun nyimpen éta, teras ngeusian otomatis nalika anjeun uih deui.
+Belum ada sandi tersimpan.	Henteu aya kecap konci anu disimpen.
+Salin	Salin
+Sandi disalin. Tempel segera; papan klip bisa dibaca aplikasi lain.	Sandi disalin. Tempelkeun langsung; clipboard bisa dibaca ku aplikasi sejenna.
+Hapus sandi {0}?	Pupus sandi {0}?
+Sandi ini dihapus permanen dari brankas.	Sandi ieu dihapus sacara permanen tina kolong.
+Ganti kata sandi utama	Robah kecap akses master
+Masukkan kata sandi utama sekarang.	Lebetkeun kecap akses master ayeuna.
+Kata sandi utama baru	Sandi master anyar
+Minimal 8 karakter. Catat baik-baik; lupa = semua sandi hilang.	Minimal 8 karakter. Nyokot catetan alus; poho = kabeh sandi leungit.
+Gagal: kata sandi baru minimal 8 karakter.	Gagal: sandi anyar kudu sahenteuna 8 karakter.
+Kata sandi utama diganti.	Master sandi robah.
+Gagal: kata sandi utama sekarang salah.	Gagal: sandi master ayeuna lepat.
+Perbarui sandi {0}?	Apdet sandi {0}?
+Simpan sandi {0}?	Simpen sandi {0}?
+Sandi disimpan di brankas.	Kecap akses disimpen dina brankas.
+foto yang hilang	poto leungit
+papan jalannya kosong	boardwalk nu kosong
+pintunya ditutup	panto ditutup
+nunggunya kelamaan	nungguan lila teuing
+gemboknya nggak cocok	gembok teu cocog
+servernya lagi pusing	server ngalaman masalah
+nggak boleh lewat	Henteu kénging lebet
+digembok pemiliknya	dikonci ku nu bogana
+sebentar lagi kok	geura-giru
+Aduh	Aduh
+yah, sobek	hehehehe, ripped
+kabelnya lepas	kabelna leupas
+Pilih profil	Pilih hiji profil
+Buka sebagai siapa?	Saha anu nganggo browser?
+Nama, misalnya Sekolah	Ngaran, contona Sakola
+Nama profil	Ngaran profil
+Buat dan buka	Jieun tur buka
+Tambah profil	Tambahkeun profil
+Semua jejaknya dihapus saat ditutup	Sadaya tapakna dipupus nalika ditutup
+Tanyakan setiap kali dibuka	Tanya unggal waktu dibuka
+Sedang terbuka	Geus muka
+Terkunci	Dikonci
+Tekan Enter untuk membuka	Pencét Enter pikeun muka
+Tamu	Tamu
+Privat	Pribadi
+Profil: {0} (Ctrl+Shift+M)	Profil: {0} (Ctrl+Shift+M)
+Semua dihapus saat ditutup	Sadayana dihapus nalika ditutup
+Tutup mode tamu	Ninggalkeun mode tamu
+Kelola profil	Ngatur propil
+Ubah profil	Robah profil
+Warna	Warna
+Gambar	Gambar
+Profil baru	Profil anyar
+Isi dulu nama profilnya.	Eusian heula nami profil.
+Profil gagal disimpan.	Propil gagal disimpen.
+Hapus profil {0}?	Pupus profil {0}?
+Login, bookmark, riwayat, dan pengaturan profil ini dihapus permanen. Berkas di folder unduhan tetap ada.	Login profil ieu, tetengger, sajarah, sareng setelan bakal dihapus permanén. Payil dina folder undeuran tetep.
+Profil {0} dihapus.	Propil {0} dipupus.
+{0} terkunci. Buka profil itu dan hapus kuncinya dulu.	{0} dikonci. Pindah ka profil éta sareng cabut koncina heula.
+Tutup dulu semua jendela {0}, lalu hapus lagi.	Tutup heula sadaya jandéla {0}, teras pupus deui.
+Profil ini tidak bisa dihapus.	Propil ieu teu tiasa dipupus.
+Pakai profil berbeda untuk sekolah, pribadi, atau orang lain di komputer ini. Klik namanya untuk membuka. Profil bisa dikunci dengan kata sandi lewat menu, Kunci dan fokus.	Anggo profil anu béda pikeun sakola, pribadi, atanapi jalma sanés dina komputer ieu. Klik ngaran pikeun muka. Propil bisa dikonci ku kecap akses via menu nu, Konci jeung fokus.
+Tanyakan profil saat dibuka	Tanya profil nalika dibuka
+Pemilih profil muncul kalau ada lebih dari satu profil.	Pamilih profil nembongan upami aya langkung ti hiji profil.
+Sedang dipakai di jendela ini	Ayeuna dianggo dina jandela ieu
+Ubah nama dan warna	Ganti ngaran jeung warna
+Tidak ada internet	Taya sambungan internét
+Periksa Wi-Fi atau kabel jaringan. Halaman dimuat ulang sendiri begitu koneksi kembali.	Pariksa Wi-Fi atawa kabel jaringan. Halamanna ngamuat deui nyalira saatos sambungan balik.
+Alamat ini tidak ditemukan	Alamat ieu teu kapanggih
+Tidak ada situs di {0}. Periksa ejaannya, atau cari namanya.	Henteu aya situs di {0}. Pariksa éjahan, atanapi milarian nami.
+Situs menolak tersambung	Situs nampik nyambung
+{0} ada, tapi tidak menerima sambungan. Coba lagi beberapa saat lagi.	{0} aya, tapi henteu nampi sambungan. Cobian deui dina sababaraha waktos.
+Situs terlalu lama menjawab	Situs butuh lila teuing pikeun ngajawab
+{0} tidak merespons. Situsnya mungkin sedang ramai, atau koneksimu lambat.	{0} henteu ngabales. Situs bisa jadi sibuk, atawa sambungan anjeun slow.
+Koneksi ke situs ini tidak aman	Sambungan ka situs ieu teu aman
+Sertifikat {0} tidak bisa diverifikasi. Sandi atau data yang kamu kirim bisa dibaca orang lain.	Sertipikat {0} teu tiasa diverifikasi. Sandi atanapi data anu anjeun kirimkeun tiasa dibaca ku jalma sanés.
+Halaman ini diblokir	Kaca ieu dipeungpeuk
+Pemblokir iklan menahan {0}. Matikan di Pengaturan kalau kamu memang ingin membukanya.	Pameungpeuk iklan nahan {0}. Pareuman dina Setélan upami anjeun leres-leres hoyong muka éta.
+Halaman ini tidak ada	Kaca ieu teu aya
+Mungkin alamatnya salah ketik, atau {0} sudah memindahkan halamannya.	Panginten alamatna salah ketik, atanapi {0} parantos mindahkeun halamanna.
+Situs sedang bermasalah	Situs ngagaduhan masalah
+Server {0} gagal memproses permintaan. Masalahnya bukan di komputermu.	Server {0} gagal ngolah pamundut. Masalahna sanés komputer anjeun.
+Kamu tidak punya akses	Anjeun teu boga aksés
+{0} tidak mengizinkan halaman ini dibuka. Mungkin kamu perlu masuk dulu.	{0} teu ngidinan kaca ieu dibuka. Panginten anjeun kedah log in heula.
+Halaman ini berhenti	Kaca ieu eureun
+Prosesnya kehabisan memori atau mengalami gangguan. Tab lain tidak terpengaruh.	Prosésna béak mémori atanapi nabrak. Tab séjén henteu kapangaruhan.
+Situs ini terkunci	Situs ieu dikonci
+Masukkan kata sandi kunci untuk membuka {0}.	Asupkeun kecap akses konci pikeun muka konci {0}.
+Nanti dulu, kamu sedang fokus	Engké, anjeun fokus
+{0} ditahan sampai {1}.	{0} ditahan nepi ka {1}.
+Kamu memblokir situs ini	Anjeun ngablokir situs ieu
+{0} tidak dibuka karena ada di daftar blokirmu.	{0} henteu dibuka sabab aya dina daptar blokir anjeun.
+Halaman tidak bisa dibuka	Kacana teu bisa dibuka
+Sambungan ke {0} terputus sebelum halaman selesai dimuat.	Sambungan ka {0} leungit samemeh kaca réngsé dimuat.
+spasi atau klik untuk balik arah	spasi bar atawa klik pikeun ngabalikeun arah
+situs ini	ramatloka ieu
+Kembali ke aman	Balik deui ka kaamanan
+Tetap lanjutkan	Terus bae
+Sertifikat tidak bisa diizinkan. Muat ulang halamannya dulu.	Sertipikat teu tiasa diidinan. Muat deui halamanna heula.
+Coba lagi	Cobian deui
+Cari namanya	Néangan ngaran
+Cari versi arsip	Néangan versi diarsipkeun
+Buka pengaturan	Pindah ka setélan
+Ke beranda	Pindah ka kaca imah
+Tab dan jendela	Tab jeung jandéla
+Tab Angin, privat dan hilang sendiri	Tab Angin, swasta jeung ngiles ku sorangan
+Tutup tab	Tutup tab
+Buka lagi tab yang ditutup	Buka deui tab anu ditutup
+Tutup tab kembar	Tutup tab kembar
+Grupkan tab per situs	Tab Grup per situs
+Tab berikutnya	Tab salajengna
+Tab sebelumnya	Tab saméméhna
+Lepas tab ke jendela baru	Leupaskeun tab ka jandela anyar
+Kembalikan tab ke jendela utama	Balikkeun tab ka jandela utama
+Lepas tab lain dari memori	Cabut tab séjén tina mémori
+Navigasi	Napigasi
+Ke address bar	Pindah ka alamat bar
+Tunjuk video yang mau diunduh	Tunjuk ka video nu Anjeun hoyong undeur
+Buat kode QR	Jieun kode QR
+Salin tautan bersih	Nyalin tautan bersih
+Alt+Kiri	Alt+Left
+Alt+Kanan	Alt+Right
+Muat ulang tanpa cache	Reload tanpa cache
+Halaman	Kaca
+Terjemahkan halaman, atau kembalikan aslinya	Tarjamahkeun halaman, atanapi balikkeun halaman aslina
+Tangkap layar halaman	Candak layar kaca
+Simpan atau hapus bookmark	Simpen atanapi mupus tetengger
+Lihat kode sumber	Témbongkeun kode sumber kaca
+Perbesar	Gedéan
+Perkecil	Leutikan
+Ukuran normal	Ukuran normal
+Ganti tema terang atau gelap	Pindah ka téma terang atanapi poék
+Tentang Flow	Ngeunaan Flow
+Tab ini	Tab ieu
+Tidak ada yang cocok. Coba kata lain.	Euweuh nu cocog. Coba kecap sejen.
+Buka artikel dulu, lalu nyalakan mode baca.	Buka heula artikelna, teras hurungkeun modeu maca.
+Halaman ini tidak punya artikel yang cukup panjang untuk mode baca.	Kaca ieu teu gaduh artikel anu cukup panjang pikeun mode maca.
+Kecilkan teks	Ngaleutikan téks
+Besarkan teks	Ngagedekeun téks
+Dari {0}, sekitar {1} menit baca	Ti {0}, kira-kira {1} menit dibaca
+Disimpan ke folder unduhan: {0}	Disimpen pikeun ngundeur polder: {0}
+Tangkapan layar gagal disimpan. Periksa folder unduhan.	Potret layar gagal disimpen. Pariksa folder undeuran.
+Tidak ada video di halaman ini.	Henteu aya pidéo dina halaman ieu.
+Video ini tidak bisa dibuat mengambang.	Video ieu teu tiasa ngambang.
+Flow memakai {0} memori untuk semua jendela. Tutup tab yang berat untuk meringankan komputer.	Flow ngagunakeun mémori {0} pikeun sakabéh jandéla. Tutup tab beurat pikeun ngaringankeun komputer.
+Tidak aktif	Teu aktip
+Namanya dari udara yang mengalir, logonya kipas dengan empat bilah. Kipas yang baik terasa anginnya, bukan bunyinya; browser ini maunya begitu juga. Dulu namanya Pufutara Browser.	Ngaranna asalna tina hawa ngalir, logo mangrupa kipas jeung opat wilah. A kipas alus karasaeun angin, teu sora; Browser ieu hoyong éta ogé. Saméméhna disebut Pufutara Browser.
+Versi {0}. Dibuat oleh Putra Azzam Elfathin, ditulis dengan Rust dan berjalan di atas mesin Chromium milik Windows (WebView2). Lisensi MIT.	Vérsi {0}. Dijieun ku Putra Azzam Elfathin, ditulis dina Rust sareng dijalankeun dina mesin Chromium Windows (WebView2). Lisensi MIT.
+Lihat pintasan	Témbongkeun potong kompas keyboard
+Periksa pembaruan	Pariksa apdet
+Putar kipas	Puter kipas
+Halaman Flow ini tidak ada	Kaca Flow ieu teu aya
+Yang tersedia: pengaturan, riwayat, bookmark, unduhan, extension, pintasan, tugas, profil, sambutan, game, dan tentang. Tulis setelah flow://	Sadia: setélan, sajarah, tetengger, undeuran, ekstensi, potong kompas, tugas, profil, wilujeng sumping, kaulinan, sarta ngeunaan. Tulis sanggeus flow://
+Tanpa judul	Tanpa judul
+Tidak ada tab yang bisa dibuka kembali.	Teu aya tab anu tiasa dibuka deui.
+Bunyikan tab	Sorakeun tab
+Bisukan tab	Jempékeun tab
+Tab dibisukan.	Tab dijempékeun.
+Suara tab diaktifkan.	Sora tab hurung.
+Belum ada bookmark. Tekan Ctrl+D untuk menambahkan halaman ini.	Teu acan aya tetengger. Pencét Ctrl + D pikeun nambahkeun kaca ieu.
+Hapus bookmark (Ctrl+D)	Hapus tetengger (Ctrl+D)
+Bookmark halaman ini (Ctrl+D)	Tetengger halaman ieu (Ctrl+D)
+Halaman ini tidak bisa di-bookmark.	Kaca ieu teu tiasa ditandaan.
+Bookmark ditambahkan.	Bookmark ditambahkeun.
+Kembalikan {0} tab sebelumnya?	Balikkeun {0} tab saméméhna?
+, dan {0} lainnya	, jeung {0} batur
+Kembalikan	Balikkeun
+Ini hanya untuk halaman web.	Ieu ngan ukur kanggo halaman wéb.
+Halaman ini tidak punya pencarian.	Kaca ieu teu boga pilarian.
+Gagal membuka dialog cetak.	Gagal muka dialog citak.
+Halaman disimpan.	Kaca disimpen.
+Situs ini	Ramatloka ieu
+{0} mau membuka jendela baru	{0} hoyong muka jandela anyar
+Ditahan karena muncul tanpa kamu klik.	Dilaksanakeun sabab mucunghul tanpa anjeun ngaklik.
+Abaikan	Antepkeun
+Bawaan	Bawaan
+Isian itu belum benar, jadi tidak disimpan.	Éntri teu bener, jadi teu disimpen.
+Terang, gelap, atau mengikuti Windows.	Caang, poék, atanapi nuturkeun Windows.
+Ikuti Windows	Tuturkeun Windows
+Terang	Caang
+Gelap	Poék
+Hapus data penjelajahan?	Hapus data browsing?
+Riwayat, cache, cookie, dan data situs akan dihapus. Tindakan ini tidak bisa dibatalkan.	Sajarah, cache, cookies sareng data situs bakal dipupus. Peta ieu teu bisa dibolaykeun.
+Data penjelajahan dihapus.	Data browsing dihapus.
+Kembalikan tampilan bawaan?	Pulihkeun tampilan standar?
+Warna, bentuk, dan tata letak kembali seperti awal. Data dan akunmu tidak berubah.	Warna, wangun jeung perenah balik deui ka kaayaan aslina. Data sareng akun anjeun henteu robih.
+DNS Windows	Windows DNS
+Cloudflare Keluarga	Kulawarga Cloudflare
+AdGuard (tahan iklan)	AdGuard (tahan iklan)
+AdGuard Keluarga	Kulawarga AdGuard
+Buka ulang Flow?	Buka deui Flow?
+DNS baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	DNS anyar dianggo saatos Flow dibuka deui. Tab anu sami bakal dibuka deui.
+Memeriksa server DNS...	Mariksa server DNS...
+Server itu tidak menjawab, jadi tidak dipakai. {0}	Server teu ngajawab, jadi teu dipaké. {0}
+Server DNS menjawab dalam {0} ms.	Pangladén DNS ngabales dina {0} ms.
+Alamat sendiri	Alamat custom
+Alamat server DNS	Alamat pangladén DNS
+Alamat DNS lewat HTTPS dari penyediamu, misalnya NextDNS.	Alamat DNS via HTTPS ti panyadia anjeun, contona NextDNS.
+Periksa dan pakai	Pariksa jeung pamakéan
+DNS terenkripsi	DNS énkripsi
+Nama situs yang kamu buka tidak terbaca oleh penyedia internet, tapi terlihat oleh penyedia DNS pilihanmu.	Ngaran situs anu anjeun buka henteu dibaca ku panyadia internét anjeun, tapi katingali ku panyadia DNS anu anjeun pilih.
+Letak tab	Teundeun tab
+Di atas	Di luhur
+Di samping kiri	Di sisi kénca
+Mode performa	Modeu kinerja
+Versi	Vérsi
+Periksa	Pariksa
+Dipakai sekarang	Ngagunakeun ayeuna
+Menghitung...	Ngitung...
+Ringankan	Ngosongkeun mémori
+{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	{0} pikeun sakabéh jandéla jeung tab. Leupaskeun enteng tab sejen tanpa nutup eta.
+Belum bisa dihitung.	Teu acan tiasa ngitung.
+Grafis dan game 3D	Grafik 3D jeung kaulinan
+Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	Tingali dina kartu grafik dipaké sarta naha kaulinan 3D bisa ngajalankeun.
+Utama	Umum
+Yang paling sering dicari: browser utama, saat dibuka, dan pembaruan.	Pangseringna ditéang: browser utama, nalika dibuka, sarta apdet.
+Tab terakhir	Tab ti panungtungan waktu
+Yang dilakukan dengan tab sebelumnya saat Flow dibuka.	Anu dilakukeun ku tab saméméhna nalika Flow dibuka.
+Tanya dulu	Tanya heula
+Langsung buka	Buka tab
+Jangan buka	Ulah muka tab
+Ukuran halaman	Ukuran kaca
+Zoom untuk situs yang belum kamu ubah sendiri.	Zum pikeun situs anu anjeun teu acan ngarobih nyalira.
+Perbarui otomatis	Apdet otomatis
+Versi baru dipasang diam-diam dan dipakai saat Flow dibuka lagi.	Versi anyar dipasang cicingeun sareng dianggo nalika Flow salajengna dibuka.
+Ulangi langkah awal dan pengenalan fiturnya.	Malikan deui léngkah awal sareng ngawanohkeun fitur.
+Putar	Puter
+Versi {0}, pembuat, dan mesin web.	Vérsi {0}, panulis, sareng mesin wéb.
+Tampilan	Pidangan
+Terang atau gelap, warna, huruf, dan bentuk.	Caang atawa poék, kelir, hurup, jeung wangun.
+Warna tombol	Warna kancing
+Untuk tombol utama, saklar, dan penanda.	Pikeun tombol utama, saklar jeung spidol.
+Warna jendela	Warna jandela
+Mewarnai bar judul, tab, dan toolbar.	Warna bar judul, tab, sareng tulbar.
+Gelapkan semua situs	Modeu poék pikeun sadaya situs wéb
+Situs tanpa mode gelap ikut digelapkan. Beberapa gambar bisa tampak aneh.	Situs tanpa mode poék ogé poék. Sababaraha gambar bisa kasampak aneh.
+Sudut	Juru
+Bentuk sudut tombol, kartu, dan menu.	Bentuk sudut tombol, kartu sareng ménu.
+Bulat	Buleud
+Sedang	Sedeng
+Kotak	Kotak
+Kerapatan	Kapadetan panganteur
+Rapat memberi ruang lebih untuk halaman.	Rapat nyayogikeun langkung seueur rohangan pikeun halaman.
+Lega	Lega
+Rapat	Rapet
+Huruf	Aksara
+Huruf untuk Flow, bukan untuk situs.	Surat kanggo Flow, sanés pikeun situs.
+Tulisan tangan	Tulisan leungeun
+Ukuran tampilan	Ukuran tampilan
+Memperbesar tab, tombol, dan menu.	Zum dina tab, tombol, sareng ménu.
+Tampilan bawaan	Penampilan standar
+Mengembalikan semua warna, bentuk, dan tata letak.	Mulangkeun sadaya warna, bentuk, sareng perenah.
+Letak dan bentuk tab, serta Tab Angin.	Lokasi sareng bentuk tab, kitu ogé Tab Angin.
+Bentuk tab	Bentuk tab
+Hanya untuk tab di atas.	Ngan pikeun tab di luhur.
+Menyatu dengan toolbar	Terintegrasi sareng toolbar
+Pil terpisah	Bentuk buleud misah
+Garis bawah	Digarisbawah
+Tombol tutup tab	Tombol nu nutup tab
+Tanda silang di tiap tab.	Tanda silang dina unggal tab.
+Selalu tampil	Salawasna katingali
+Saat disentuh kursor	Nalika pointer mouse geus leuwih eta
+Tab baru dibuka	Dimana tab anyar dibuka
+Tautan selalu dibuka di sebelah halaman asalnya.	Tumbu salawasna muka gigireun kaca aranjeunna asalna.
+Di paling ujung	Di tungtung pisan
+Di sebelah tab ini	Gigireun tab ieu
+Lebar tab di atas	Lebar tab di luhur
+Tab mengecil sendiri kalau banyak.	Tab ngaleutikan ku nyalira upami seueur.
+Lebar tab di samping	Lebar tab di sisi
+Dipakai kalau tab di samping kiri.	Dipaké lamun tab aya di sisi kénca.
+Lewat, lalu hilang	Isro, tuluy indit
+Tab privat di jendela biasa. Menutup dirinya sendiri, tanpa riwayat dan cookie. Ctrl+Shift+K.	Tab swasta dina jandela biasa. Nutup sorangan, tanpa sajarah jeung cookies. Ctrl+Shift+K.
+Buka Tab Angin	Buka Tab Angin
+Hilang setelah	Ngaleungit sanggeus waktu ieu
+Berlaku untuk Tab Angin berikutnya.	Sah pikeun Tab Angin salajengna.
+5 menit	5 menit
+10 menit	10 menit
+30 menit	30 menit
+1 jam	1 jam
+Tombol dan alamat	Tombol jeung alamat
+Pilih tombol yang tampil di atas. Yang disembunyikan tetap bisa dipakai dari menu.	Pilih tombol nu nembongan di luhur. Naon anu disumputkeun masih tiasa dianggo tina ménu.
+Kembali ke halaman awal. Alt+Home tetap jalan.	Balik deui ka kaca imah. Alt+Home masih jalan.
+Alt+Kanan tetap jalan.	Alt+Kanan terus jalan.
+Ctrl+R tetap jalan.	Ctrl + R tetep jalan.
+Bintang di kotak alamat. Ctrl+D tetap jalan.	Béntang dina kotak alamat. Ctrl + D tetep jalan.
+Blokir situs, kunci, kode QR, layar terbagi, dan lainnya.	Blok situs, konci, kode QR, layar pamisah sareng seueur deui.
+Muncul di situs video yang dikenal.	Nembongan dina situs video dipikawanoh.
+Daftar berkas yang diunduh. Ctrl+J tetap jalan.	Daptar file anu diunduh. Ctrl+J terus jalan.
+Hanya yang kamu sematkan di halaman Extension.	Ngan naon anu anjeun pin dina halaman Extension.
+Jumlah tab di pojok kanan atas, untuk mencari dan mengelompokkan.	Jumlah tab di pojok katuhu luhur, pikeun milarian sareng ngagolongkeun.
+Pemakaian memori saat ini. Klik untuk melepas tab lain.	Pamakéan mémori ayeuna. Klik pikeun leupaskeun tab sejen.
+Tampil di samping gambar profil.	Nembongan di gigireun gambar profil anjeun.
+Kotak alamat	Kotak alamat
+Isi kotak alamat	Eusian kotak alamat
+Alamat lengkap muncul lagi saat kotaknya diklik.	Alamat lengkep muncul deui nalika kotakna diklik.
+Nama situs jelas, sisanya abu-abu	Ngaran situs jelas, sésana abu
+Bersih, hanya nama situs	Bersih, ngan ngaran situs
+Alamat lengkap	Alamat wéb lengkep
+Letak tulisan	Teundeun tulisan
+Saat kotaknya tidak sedang diketik.	Nalika kotak henteu diketik.
+Rata kiri	Ngajajar kénca
+Di tengah	Di tengah
+Deretan bookmark di bawah kotak alamat. Ctrl+Shift+B.	Baris tetengger handapeun kotak alamat. Ctrl+Shift+B.
+Ikon saja	Ngan hiji ikon
+Nama disembunyikan supaya muat lebih banyak.	Ngaran disumputkeun pikeun pas leuwih.
+Latar dan isi halaman yang muncul saat membuka tab baru.	Latar sareng eusi halaman anu muncul nalika muka tab énggal.
+Redupkan latar	Taramkeun latar
+Supaya tulisan tetap terbaca.	Supaya tulisanna tetep kabaca.
+Tata letak	Tata perenah
+Letak jam, pencarian, dan pintasan.	Lokasi jam, milarian sareng potong kompas.
+Menu titik tiga	Menu tilu titik
+Aplikasi yang tampil duluan di pojok kanan atas.	Aplikasi anu mimiti muncul di pojok katuhu luhur.
+Aplikasi Google	Google Apps
+Ekosistem Pufutara	Ékosistem Pufutara
+Jam	Jam
+Jam besar di atas kotak pencarian.	Jam badag luhureun kotak search.
+Format 24 jam	format 24 jam
+Matikan untuk 1 sampai 12.	Pareuman pikeun 1 nepi ka 12.
+Sapaan	Téks salam
+Selamat pagi, siang, sore, atau malam.	Wilujeng enjing, siang, siang atanapi sonten.
+Sapaan sendiri	Salam ka diri sorangan
+Kosongkan untuk sapaan sesuai jam.	Ninggalkeun kosong pikeun salam per jam.
+Semangat hari ini.	Surak poé ieu.
+Pintasan situs	Potong kompas situs wéb
+Deretan ikon situs favorit.	Baris ikon situs favorit.
+Diambil dari riwayat di komputer ini.	Dicokot tina sajarah dina komputer ieu.
+Kotak catatan yang tersimpan sendiri.	Kotak catetan anjeun sorangan anu disimpen.
+Bentuk pencarian	Wangun kotak search
+Sudut kotak pencarian.	Pilarian kotak sudut.
+Ukuran pintasan	Ukuran potong kompas
+Besar ikon situs.	Ikon situs ageung.
+Kecil	Leutik
+Besar	Gedé
+Pakai situs lain	Paké ramatloka séjén
+Isi alamat kalau tab baru mau langsung membuka situs tertentu.	Eusian alamatna upami anjeun hoyong muka tab énggal langsung ka situs khusus.
+Pencarian dan saran	Pilarian sareng saran
+Mesin pencari, saran saat mengetik, dan AI.	Mesin pencari, saran ngetik, sareng AI.
+Dari mesin pencari	Tina mesin pencari
+Yang kamu ketik dikirim ke mesin pencari pilihanmu. Jendela privat tidak pernah mengirimnya.	Naon anu anjeun ketik dikirim ka mesin pencari anu anjeun pikahoyong. Jandéla pribadi henteu pernah ngirimkeunana.
+Sumber saran	Sumber naséhat
+Mesin pencari buatan sendiri tidak punya saran, jadi pilih sumbernya di sini.	Mesin pencari homebrew teu gaduh usulan, janten pilih sumberna di dieu.
+Ikuti mesin pencari	Turutan mesin pencari
+Dari riwayat	Tina sajarah browsing
+Satu baris bisa dihapus langsung dari daftar saran, atau dengan Shift+Delete.	Baris tiasa dihapus langsung tina daptar saran, atanapi nganggo Shift+Delete.
+Dari bookmark	Tina tetengger
+Bookmark yang cocok muncul paling atas.	Tetengger anu cocog muncul di luhur.
+Pindah ke tab	Pindah ka tab ieu
+Tab yang sudah terbuka muncul di saran, jadi tidak dibuka dua kali.	Tab anu tos kabuka nembongan dina saran, janten henteu dibuka dua kali.
+Lengkapi alamat	Lengkep alamatna
+Ketik "you", Enter, langsung ke YouTube kalau kamu sering membukanya.	Ketik “anjeun”, Lebetkeun, langsung ka YouTube upami anjeun sering muka.
+AI dan jalan pintas	AI sareng potong kompas
+Tombol Tanya AI	Tombol “Tanya AI”
+Dipakai di tab baru dan saat mengetik !ai.	Dipaké dina tab anyar jeung nalika ngetik !ai.
+Alamat AI	Alamat wéb AI
+Tulis %s di tempat pertanyaan kalau situsnya mendukung.	Tulis %s dina widang patarosan upami situs ngadukung éta.
+Jalan pintas tanda seru	Potong kompas tanda seru
+!yt untuk YouTube, !ig, !w, dan ribuan lain. Kode yang tidak dikenal diteruskan ke Brave Search.	!yt for YouTube, !ig, !w, and thousands more. Unknown codes are passed on to Brave Search.
+Performa	Kinerja
+Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	Sakumaha gancang kipasna: éfisién mémori, saimbang, atanapi kakuatan pinuh.
+Kecepatan kipas	Gancang kipas
+Keadaan sekarang	Status ayeuna
+Tab paling berat	Tab ngagunakeun paling memori
+Memori tiap tab, dari yang terbesar.	Mémori pikeun tiap tab, ti pangbadagna.
+Atur sendiri	Setélan manual
+Tidurkan tab	Pasang tab pikeun bobo
+Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	Tab nu geus lila teu dibuka eureun maké prosésor. Tab sora teu ditunda.
+Setelah 1 jam	Sanggeus 1 jam
+Batas memori	Wates memori
+Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	Upami lasut, tab anu teu acan ditingali salami waktos dileupaskeun sareng dimuat deui nalika dibuka. Tab anu disematkeun, teu dipareuman, atanapi ngecas aman.
+Tanpa batas	Tanpa wates
+1,5 GB	1,5 GB
+Hemat memori kartu grafis	Simpen mémori kartu grafik
+Matikan kalau gulir terasa berat di layar 4K. Game 3D tetap memakai kartu grafis. Berlaku setelah dibuka ulang.	Pareuman upami ngagulung karasaeun beurat dina layar 4K. Kaulinan 3D masih ngagunakeun kartu grafik. Sah sanggeus dibuka deui.
+Tahan putar otomatis	Tahan autoplay
+Video dan suara menunggu sampai halamannya kamu klik. Berlaku setelah dibuka ulang.	Video sareng sora antosan dugi ka anjeun ngaklik halaman. Sah sanggeus dibuka deui.
+Situs yang tidak pernah tidur	Situs anu teu pernah bobo
+Satu alamat per baris. Untuk musik, chat, atau halaman yang harus tetap jalan.	Hiji alamat per baris. Kanggo musik, obrolan, atanapi halaman anu kedah dijalankeun.
+Privasi	Privasi
+Iklan, pelacak, DNS, dan jejak penjelajahan.	Iklan, trackers, DNS sareng ngambah browsing.
+Iklan dan pelacak	Iklan jeung trackers
+Blokir iklan dan pelacak	Blok iklan sareng pelacak
+Situs yang boleh beriklan	Situs anu tiasa Ngaiklan
+Satu alamat per baris.	Hiji alamat per baris.
+Alamat iklan tambahan	Alamat iklan tambahan
+Ikut disaring di semua situs. Satu alamat per baris.	Meunang disaring dina sadaya situs. Hiji alamat per baris.
+Situs dan jaringan	Situs sareng jaringan
+Situs yang diblokir	Situs web diblokir
+Tidak bisa dibuka sama sekali. Satu alamat per baris, subdomainnya ikut.	Teu bisa dibuka pisan. Hiji alamat per garis, subdomains kaasup.
+Wajib lewat DNS ini	Salawasna merlukeun DNS ieu
+Kalau server DNS-nya mati, situs tidak bisa dibuka. Kalau dimatikan, DNS Windows dipakai sebagai cadangan.	Lamun server DNS handap, situs teu bisa dibuka. Upami dipareuman, Windows DNS dianggo salaku cadangan.
+Riwayat, cache, cookie, dan data situs.	Sajarah, cache, cookies sareng data situs.
+Hapus data	Hapus data browsing
+Kata sandi untuk profil dan situs, dan mode fokus untuk belajar.	Kecap akses pikeun propil sareng situs, sareng modeu fokus pikeun diajar.
+Kunci dan mode fokus	Modeu konci sareng pokus
+Kunci dengan kata sandi, atau tahan situs pengganggu selama belajar.	Konci nganggo kecap akses, atanapi pencét situs anu ngaganggu nalika diajar.
+Kata sandi tersimpan	Sandi disimpen
+Lihat, impor, dan ubah sandi yang disimpan Flow.	Ningali, impor, sareng robih kecap akses anu disimpen Flow.
+Biarkan aplikasi AI menjelajah lewat Flow, bukan Chrome. Mati sampai kamu menyalakannya.	Hayu aplikasi AI ngotéktak via Flow, sanes Chrome. Pareum dugi ka hurungkeun.
+Tempat simpan dan kecepatan unduhan.	Simpen lokasi sareng laju download.
+Folder unduhan	Unduh folder
+Folder Downloads milik Windows.	Folder Unduhan Windows.
+Tanya lokasi	Tanyakeun lokasi
+Pilih tempat simpan setiap kali mengunduh.	Milih lokasi simpen unggal Anjeun ngundeur.
+Unduhan cepat	Download gancang
+Berkas di atas 3 MB diambil lewat beberapa jalur sekaligus. Kalau servernya tidak mendukung, dipakai cara biasa.	File langkung ti 3 MB dicandak ku sababaraha rute sakaligus. Upami pangladén henteu ngadukung éta, paké metodeu normal.
+Mati	Pareum
+4 jalur	4 jalur
+8 jalur	8 jalur
+16 jalur	16 jalur
+Bagian pengaturan	Bagian Setélan
+Cari pengaturan	Paluruh setélan
+Tidak ada pengaturan yang cocok. Coba kata lain, misalnya "tab" atau "iklan".	Taya setélan cocog. Coba kecap séjén, kayaning “tab” atawa “iklan”.
+Pembaruan	Pembaruan
+Lainnya	Lianna
+Bentuk	Wangun
+Letak	Lokasi
+Tab gagal dibuka: {0}	Tab gagal dibuka: {0}
+Tab baru di sebelahnya	Tab anyar gigireunana
+Duplikat	Duplikat tab ieu
+Lepas sematan	Copot sematan
+Sematkan tab	Sematkeun tab
+Masukkan ke grup baru	Tambahkeun ka grup anyar
+grup tanpa nama	grup anonim
+Masukkan ke {0}	Tambahkeun ka grup {0}
+Keluarkan dari grup	Kaluar tina grup
+Tukar sisi	Ganti dua sisi
+Akhiri layar terbagi	Tungtung layar pamisah
+Layar terbagi dengan tab baru	Layar pamisah sareng tab anyar
+Layar terbagi dengan tab ini	Layar pamisah sareng tab ieu
+Lepas ke jendela baru	Leupaskeun ka jandela anyar
+Kembalikan ke jendela utama	Balik deui ka jandela utama
+Tutup tab lain	Tutup tab séjén
+Tutup tab di sebelah kanan	Tutup tab di katuhu
+Buka di tab baru	Buka dina tab anyar
+Buka di latar belakang	Buka di latar tukang
+{0}. Klik untuk membuka.	{0}. Klik pikeun muka.
+Tab Angin tidak bisa dipindah ke jendela lain.	Tab Angin teu bisa dipindahkeun ka jandela nu sejen.
+Jendela ini hanya punya satu tab.	Jandéla ieu ngan ukur gaduh hiji tab.
+Google Gambar	Gambar Google
+Google Berita	Google News
+Google Terjemahan	Tarjamahan Google
+Wikipedia Indonesia	Wikipédia Indonésia
+Wikipedia Inggris	Wikipédia basa Inggris
+https://translate.google.com/?sl=auto&tl=id&text=%s	https://translate.google.com/?sl=auto&tl=su&text=%s
+Taruh di kotak untuk diubah	Nempatkeun eta dina kotak pikeun ngarobah
+Hapus dari riwayat	Pupus tina sajarah
+Grup	Grup
+{0}: {1} tab. Klik untuk {2}, klik kanan untuk mengubah.	{0}: {1} tab. Klik pikeun {2}, klik katuhu pikeun ngarobah.
+membuka	ngalegaan
+melipat	ngalipet
+Nama grup	Ngaran grup
+Warna {0}	Warna {0}
+Grup tab	Grup tina tab
+Tab baru di grup ini	Tab anyar dina grup ieu
+Bubarkan grup	Hapus tab tina grup
+Tutup grup	Tutup grup ieu
+{0} tab kembar ditutup. Ctrl+Shift+T untuk membukanya lagi.	{0} tab kembar ditutup. Ctrl+Shift+T pikeun muka deui.
+Tidak ada tab kembar.	Taya tab kembar.
+{0} grup dibuat.	{0} grup dijieun.
+Belum ada dua tab dari situs yang sama di luar grup.	Henteu aya dua tab tina situs anu sami di luar grup acan.
+Cari tab	Paluruh tab
+Tidak ada tab yang cocok.	Taya tab cocog.
+Baru ditutup	Tab anu nembe ditutup
+{0} tab terbuka	{0} tab dibuka
+Grupkan per situs	Grup tab ku situs wéb
+Tutup yang kembar	Tutup duplikat tab
+Lepas dari memori	Kaluar ingetan
+Bisukan atau bunyikan	Hurungkeun atawa pareumkeun sora
+Tegel	Ubin lanté
+Kertas	Kertas
+Kipas	Kipas
+Bukit	Bukit
+Kota	Skyline kota
+Fajar	Panonpoé surup
+Laguna	Laguna
+Malam	Peuting
+Gambar sendiri	Ngagambar sorangan
+Halaman Flow	Halaman tina Flow browser
+Ini bagian dari browsernya, bukan situs web. Isinya ada di komputermu.	Ieu mangrupikeun bagian tina browser, sanés halaman wéb. Eusi aya dina komputer Anjeun.
+Koneksi aman	Sambungan aman
+Yang kamu kirim ke situs ini, seperti kata sandi, dienkripsi di perjalanan. Ini tidak menjamin pemilik situsnya jujur.	Naon anu anjeun kirimkeun ka situs ieu, sapertos kecap akses, énkripsi nalika transit. Ieu teu ngajamin yén nu boga situs jujur.
+Komputer ini	Komputer ieu
+Server di komputer ini	Server dina komputer ieu
+Halaman ini datang dari komputermu sendiri dan tidak lewat internet. Isi kata sandi hanya kalau kamu tahu program yang menjalankannya.	Halaman ieu asalna tina komputer anjeun nyalira sareng henteu ngalangkungan internét. Ngan asupkeun kecap akses upami anjeun terang program anu ngajalankeunana.
+Jaringan lokal	Jaringan lokal
+Jaringan lokal, jangan isi sandi penting	Jaringan lokal, ulah ngasupkeun kecap akses penting
+Koneksi jaringan lokal, tidak dienkripsi	Sambungan jaringan lokal, henteu énkripsi
+Orang lain di Wi-Fi yang sama bisa membaca yang kamu ketik. Jangan isi kata sandi yang kamu pakai di tempat lain.	Jalma anu nganggo Wi-Fi anu sami tiasa maca naon anu anjeun ketik. Entong lebetkeun kecap akses anu anjeun anggo di tempat sanés.
+Tidak aman	Sambungan teu aman
+Tidak aman, jangan isi sandi	Teu aman, ulah ngasupkeun sandi
+Koneksi tidak aman	Sambungan teu aman
+Situs ini tidak mengenkripsi data. Kata sandi atau nomor kartu yang kamu kirim bisa dibaca orang lain.	Situs ieu henteu énkripsi data. Sandi atanapi nomer kartu anu anjeun kirimkeun tiasa dibaca ku jalma sanés.
+Sertifikat tidak dikenal	Sertipikat teu dipikanyaho
+Kamu memilih tetap membuka situs ini walau sertifikatnya tidak bisa diverifikasi. Bisa jadi yang menjawab bukan situs aslinya.	Anjeun milih tetep muka situs ieu sanajan sertipikat teu bisa diverifikasi. Bisa jadi éta jawaban teu situs aslina.
+Diizinkan	Diidinan
+Ditolak	Ditolak
+{0}: {1}. Klik untuk mengganti.	{0}: {1}. Klik pikeun ngaganti.
+Hapus cookie dan data yang disimpan situs ini	Hapus cookies sareng data anu disimpen ku situs ieu
+Semua setelan situs ini	Sadaya setélan situs ieu
+Blokir iklan di sini	Blok iklan di dieu
+Cookie	Cookie
+{0} cookie tersimpan	{0} cookies disimpen
+Tidak ada cookie	Euweuh cookie
+Hapus data {0}?	Pupus data {0}?
+Kamu akan keluar dari akun di situs ini, dan data yang disimpannya di komputer ini hilang.	Anjeun bakal kaluar tina akun anjeun dina situs ieu, sareng data anu disimpen dina komputer ieu bakal leungit.
+Data situs dihapus.	Data situs dihapus.
+Kamera	Kaméra
+Mikrofon	Mikropon
+Lokasi	Aksés lokasi
+Notifikasi	Bewara
+Papan klip	Papan klip
+Banyak unduhan	Loba undeuran
+Ubah berkas	Robah file
+Atur jendela	Atur jandela aplikasi
+Daftar huruf	Daptar fon
+Alat MIDI	Alat MIDI
+Sensor gerak	Sénsor gerak
+Mode tamu tidak punya kunci situs.	Modeu tamu teu boga konci situs.
+Buat dulu kata sandi kuncinya, lalu kunci situs ini.	Mimiti nyieun kecap akses konci, teras konci situs ieu.
+{0} terkunci. Buka dengan kata sandi kunci.	{0} dikonci. Buka ku kecap akses konci.
+Situs yang diatur	Situs diatur
+Diblokir	Diblokir
+{0} izin diatur	{0} idin disetel
+Belum diatur	Teu ngonpigurasi
+Blokir situs ini	Blok situs wéb ieu
+Tidak bisa dibuka sampai blokirnya dilepas.	Teu bisa dibuka nepi ka blokna dipiceun.
+Kunci dengan kata sandi	Konci ku kecap akses
+Lepas lewat halaman Kunci dan fokus.	Leupaskeun ngaliwatan kaca konci na fokus.
+Kata sandi kunci diminta sebelum situs terbuka.	Kecap konci konci dipénta sateuacan situs dibuka.
+Atur	Konpigurasikeun
+Jangan pernah tidurkan	Teu kungsi saré
+Tabnya tetap jalan di latar, untuk musik, chat, atau halaman yang lama.	Tab tetep jalan di latar tukang, kanggo musik, obrolan, atanapi halaman panjang.
+Boleh beriklan	Ngidinan Iklan dina ramatloka ieu
+Pemblokir iklan dimatikan khusus di situs ini.	Pameungpeuk iklan dipareuman sacara khusus dina situs ieu.
+Klik sebuah izin untuk menggantinya: tanya dulu, diizinkan, atau ditolak.	Klik idin pikeun ngarobah éta: nanya heula, ngidinan, atawa mungkir.
+Tautan disalin tanpa penanda pelacak.	Tumbu disalin tanpa spidol tracking.
+{0} diblokir.	{0} diblokir.
+{0} bisa dibuka lagi.	{0} tiasa dibuka deui.
+Buka blokir situs	Buka blokir situs wéb
+Kunci situs ini	Konci halaman wéb ieu nganggo kecap akses
+Terjemahkan	Tarjamahkeun
+Sembunyikan tombol Alat	Sumputkeun tombol Alat
+Tombol Alat disembunyikan. Alatnya tetap ada di menu titik tiga, dan tombolnya bisa dimunculkan lagi di Pengaturan.	Tombol Alat disumputkeun. Alatna tetep dina ménu tilu titik, sareng tombolna tiasa muncul deui dina Setélan.
+Tautan atau tulisan	Link atawa téks
+Isi kode QR	Eusian kodeu QR
+Kode QR	QR Code
+Salin gambar	Nyalin gambar
+Gambar kode QR disalin.	Gambar kode QR disalin.
+Gambar tidak bisa disalin.	Gambar teu tiasa ditiron.
+Buka dulu halaman yang mau diterjemahkan.	Buka heula halaman anu anjeun hoyong tarjamahkeun.
+Teks asli dikembalikan.	Téks aslina disimpen deui.
+Menerjemahkan. Teks halaman ini dikirim ke Google Translate.	Tarjamahkeun. Téks kaca ieu dikirim ka Google Tarjamah.
+Penerjemah tidak menjawab. Coba lagi nanti.	Panarjamah teu ngajawab. Cobian deui engké.
+Halaman ini tidak bisa diterjemahkan.	Kaca ieu teu bisa ditarjamahkeun.
+Buka dulu halaman yang ada videonya.	Mimiti muka halaman sareng pidéo.
+Klik video yang mau diunduh. Esc untuk batal.	Klik video nu Anjeun hoyong undeur. Esc pikeun ngabolaykeun.
+Buka link di tab baru	Buka tautan dina tab anyar
+Cari	Paluruh
+Terjemahkan halaman	Tarjamahkeun kaca
+Lihat sumber halaman	Témbongkeun kode sumber kaca
+Tinggalkan halaman ini?	Ninggalkeun halaman ieu?
+Perubahan yang belum disimpan bisa hilang.	Parobahan anu teu disimpen tiasa leungit.
+Pilih gambar latar beranda	Pilih gambar latar homepage
+Pilih folder extension (berisi manifest.json)	Pilih folder extension (ngandung manifest.json)
+Pilih berkas extension	Pilih ekstensi file
+Flow tidak bisa dibuka. Pastikan Microsoft Edge WebView2 Runtime terpasang.	Flow teu tiasa dibuka. Pastikeun Microsoft Edge WebView2 Runtime dipasang.
+Sambungan terputus.	Sambungan leungit.
+Server menjawab {0}.	Pangladén ngajawab {0}.
+server menjawab {0}	server ngajawab {0}
+Berkas di server berubah.	File dina server robah.
+Berkas ini ditolak oleh pemindai Windows.	Berkas ieu ditolak ku panyeken Windows.
+Daftar isi alat tidak terbaca.	Daptar alat eusi teu bisa dibaca.
+Isi alat pengunduh tidak cocok, jadi tidak dipasang.	Eusi alat download teu cocog, jadi teu dipasang.
+Alat pengunduh tidak bisa disimpan.	Alat undeuran teu tiasa disimpen.
+Situsnya meminta login, jadi video ini tidak bisa diambil.	Situs merlukeun login a, jadi video ieu teu bisa dipulut.
+Tidak ada video yang bisa diunduh di halaman itu.	Henteu aya pidéo anu tiasa diunduh dina halaman éta.
+Halaman itu tidak bisa dibuka. Periksa tautan dan internetmu.	Kacana teu bisa dibuka. Pariksa Tumbu anjeun sarta internét.
+Video ini dilindungi DRM dan tidak bisa diunduh.	Video ieu ditangtayungan DRM sareng teu tiasa diunduh.
+Unduhan gagal.	Ngundeur gagal.
+Alat pengunduh tidak bisa dijalankan.	Alat undeuran teu tiasa dijalankeun.
+Menyiapkan alat pengunduh	Nyetél alat download
+Folder unduhan tidak bisa ditulis.	Download folder teu bisa ditulis.
+Menggabungkan gambar dan suara	Ngagabungkeun gambar jeung sora
+Gambar dan suara gagal digabung ({0}).	Gambar jeung sora gagal digabungkeun ({0}).
+Berkas tidak bisa dipindah ke folder unduhan.	Payil teu bisa dipindahkeun ka folder undeuran.
+Mencari video	Pilari video
+berkas .crx rusak	file .crx ruksak
+isinya terlalu besar	eusina badag teuing
+tidak ada manifest.json yang sah	euweuh manifest valid.json
+Extension tidak bisa dipasang: {0}.	Ekstensi teu tiasa dipasang: {0}.
+Folder itu bukan extension: manifest.json tidak ada.	Polder sanes ekstensi: manifest.json teu aya.
+Tautan itu bukan alamat web.	Tautan sanes alamat wéb.
+Alamat harus diawali https://.	Alamatna kudu dimimitian ku https://.
+Berkas itu bukan skrip pengguna.	Berkas éta sanés skrip pangguna.
+Unduhan dari Web Store gagal: {0}	Ngundeur ti Toko Wéb gagal: {0}
+Mesin web menolak extension ini ({0}).	Mesin wéb nolak ekstensi ieu ({0}).
+Tautan itu bukan halaman extension Chrome Web Store.	Tautanna sanés halaman ekstensi Chrome Web Store.
+alamat tidak sah	alamat teu valid
+tidak diizinkan: {0}	teu diwenangkeun: {0}
+pengalihan tidak sah	alihan teu valid
+pengalihan ke http ditolak	alihan ka http ditolak
+pengalihan ke situs lain ditolak	alihan ka situs séjén ditolak
+terlalu banyak pengalihan	loba teuing diversions
+jawaban terlalu besar	jawaban badag teuing
+Alamat DNS tidak sah.	Alamat DNS teu valid.
+Server DNS tidak memberi alamat.	Server DNS teu nyadiakeun alamat.
+Ini bukan skrip pengguna: blok ==UserScript== dan @name tidak ada.	Ieu sanés skrip pangguna: blok ==UserScript == sareng @name leungit.
+Skrip tidak bisa disimpan.	Skrip teu tiasa disimpen.
+isi skrip bukan teks	eusi naskah téh lain téks
+Tidak bisa menghubungi server pembaruan.	Teu tiasa ngahubungi server update.
+Berkas pembaruan terlalu besar.	Berkas apdet ageung teuing.
+Folder aplikasi tidak bisa ditulis.	Polder aplikasi teu tiasa diserat.
+Aplikasi sedang dipakai program lain.	Aplikasina dianggo ku program anu sanés.
+Berkas baru gagal dipasang; versi lama tetap dipakai.	File anyar gagal dipasang; versi heubeul masih dipaké.
+Pembaruan sedang dipasang oleh profil lain.	Pembaruan ieu dipasang ku profil anu sanés.
+Info pembaruan tidak terbaca.	Inpo update teu bisa dibaca.
+Alamat pembaruan tidak sah.	Alamat apdet teu valid.
+Isi pembaruan tidak cocok, jadi tidak dipasang.	Eusi apdet teu cocog, jadi teu dipasang.
+Bahasa baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	Basa anyar dianggo saatos muka deui Flow. Tab anu sami bakal dibuka deui.
+Bahasa (Language)	Basa (Language)
+Untuk menu, pengaturan, dan pesan Flow. Isi situs tidak berubah.	Pikeun ménu Flow, setélan, sareng pesen. Eusi situs teu robah.
+Gagal memuat	Gagal ngamuat
+Tombol	Tombol
+Latar	Latar
+Isi	Eusi
+Jejak	Ngambah ngambah
+Halaman diterjemahkan, termasuk halaman lain di situs ini. Alt+T untuk kembali ke aslinya.	Kaca nu ditarjamahkeun, kaasup kaca séjén dina situs ieu. Alt+T pikeun mulang ka aslina.
+Halaman ini sudah berbahasa {0}.	Kaca ieu geus boga {0} basa.
+Terjemahkan halaman ke	Tarjamahkeun kaca ka
+Dipakai saat menekan Alt+T di situs berbahasa asing.	Dipaké nalika mencét Alt+T dina situs basa asing.
+Gambar profil di samping menu. Ctrl+Shift+M tetap jalan.	Gambar profil gigireun menu. Ctrl+Shift+M masih jalan.
+Tampilkan teks asli	Témbongkeun téks aslina
+Tampilkan semua	Témbongkeun sadayana
+Buka gambar di tab baru	Buka gambar dina tab anyar
+Bahasa ini belum bisa diunduh. Periksa internet, lalu coba lagi.	Basa ieu teu acan tiasa diunduh. Pariksa internét, teras cobian deui.
+Bahasa ini tidak dikenal.	Basa ieu kanyahoan.
+Folder bookmark	Bookmark polder
+Tambah bookmark	Tambahkeun tetengger
+Impor	Impor
+Ekspor	Ékspor
+Judul	Judul
+Folder	Polder
+Tanpa folder	Taya polder
+Buka semua	Buka sadayana
+Ubah nama	Ganti ngaran
+Ubah nama folder	Ganti ngaran polder
+Kosongkan untuk membubarkan foldernya. Bookmark di dalamnya tetap ada.	Kosong pikeun ngabubarkeun polder. Tetengger di jerona tetep.
+Seret bookmark untuk mengurutkan atau memindahkannya ke folder lain.	Séred téténggér pikeun nyortir atanapi mindahkeun kana polder sanés.
+Belum ada bookmark. Tekan Ctrl+D pada halaman yang ingin disimpan, atau impor dari browser lama.	Teu acan aya tetengger. Pencét Ctrl+D dina halaman anu anjeun hoyong simpen, atanapi impor tina browser anu lami.
+Alamatnya harus alamat web, misalnya https://contoh.com.	Alamatna kedah alamat wéb, sapertos https://example.com.
+Alamat ini sudah ada di bookmark.	Alamat ieu parantos ditandaan.
+Bookmark disimpan.	Tetengger disimpen.
+Tidak ada bookmark di berkas itu. Pakai berkas HTML hasil ekspor bookmark dari browser lama.	Henteu aya tetengger dina file. Anggo file HTML anu diékspor tina téténggér tina panyungsi lami anjeun.
+{0} bookmark diimpor, {1} dilewati karena sudah ada.	{0} tetengger diimpor, {1} dilewatan sabab geus aya.
+Bookmark diekspor. Berkasnya bisa dibuka browser lain.	Tetengger diékspor. Filena tiasa dibuka dina browser anu sanés.
+Berkasnya tidak bisa ditulis di sana.	File teu bisa ditulis di dinya.
+Spasi	Angkasa
+Kiri	Kénca
+Atas	Dina
+Kanan	Leres
+Bawah	Handapeun
+Tekan tombolnya	Pencét tombol
+Pakai Ctrl atau Alt, supaya tidak bentrok dengan mengetik.	Anggo Ctrl atanapi Alt, supados henteu bentrok sareng ngetik.
+Ctrl+Alt dipakai untuk mengetik simbol. Pilih yang lain.	Ctrl + Alt dianggo pikeun ngetik simbol. Pilih nu séjén.
+Tombol itu dipakai untuk menyalin dan menempel. Pilih yang lain.	Tombol ieu dianggo pikeun nyalin sareng nempelkeun. Pilih nu séjén.
+{0} sudah dipakai untuk "{1}".	{0} parantos dianggo pikeun “{1}”.
+{0} sudah dipakai Flow.	{0} parantos dianggo ku Flow.
+Kembalikan bawaan	Mulangkeun standar
+Klik sebuah tombol, lalu tekan kombinasi barunya. Backspace mematikannya, Esc membatalkan.	Pencét tombol, teras pencét kombinasi énggal. Backspace mareuman eta, Esc cancels eta.
+belum ada pintasan	can aya jalan pintas
+Pakai EasyList dan EasyPrivacy	Anggo EasyList sareng EasyPrivacy
+Daftar iklan dan pelacak buatan komunitas, diperbarui sendiri tiap 4 hari dari easylist.to. Ukurannya sekitar 4 MB. Kalau dimatikan, daftar pendek bawaan Flow yang dipakai.	Komunitas nyiptakeun daptar iklan sareng pelacak, diropéa unggal 4 dinten ti easylist.to. Ukuranna kira-kira 4 MB. Upami dipareuman, daptar pondok standar Flow dianggo.
+Tab samping saat tidak dipakai	Tab samping nalika henteu dianggo
+Muncul lagi saat kursor menyentuh tepi jendela di sisi tab.	Nembongan deui nalika kursor noel ujung jandela di sisi tab.
+Mengecil jadi ikon	Nyusut jadi ikon
+Hilang sepenuhnya	Ngaleungit sagemblengna
+Selalu terbuka	Salawasna muka
+Bookmark, riwayat, dan setelan disimpan di folder khusus Flow di Google Drive-mu. Flow tidak bisa membuka berkas Drive yang lain, dan sandi tidak ikut.	Tetengger, sajarah, sareng setelan disimpen dina polder Flow khusus dina Google Drive anjeun. Flow teu tiasa muka file Drive anu sanés, sareng kecap akses henteu némbongan.
+{0}, terakhir {1}	{0}, panungtungan {1}
+Menyinkronkan...	Nyingkronkeun...
+Pilih akunmu di tab Google yang terbuka.	Pilih akun anjeun dina tab Google anu muka.
+Sinkronisasi menyala. Masuk dengan akun yang sama di komputer lain.	Singkronkeun hurung. Asup sareng akun anu sami dina komputer anu sanés.
+Berhenti menyinkronkan?	Dieureunkeun singkronisasi?
+Bookmark, riwayat, dan setelan di komputer ini tetap ada. Salinannya di Google Drive juga tetap ada untuk komputer lain.	Tetengger, sajarah, sareng setelan dina komputer ieu tetep aya. Salinan dina Google Drive ogé tetep kanggo komputer sanés.
+Berhenti	Eureun
+Hapus salinan di Google Drive?	Hapus salinan dina Google Drive?
+Salinan di Drive dihapus permanen dan sinkronisasi di komputer ini berhenti. Isi di komputer ini tetap ada.	Salinan dina Drive dipupus permanén sareng singkronisasi dina komputer ieu eureun. Eusi dina komputer ieu tetep.
+Hapus salinan	Hapus salinan
+Sinkronkan	Singkronkeun
+Masuk dengan Google	Asup sareng Google
+Sinkronisasi	Sinkronisasi
+Salinan di Google Drive	Salin dina Google Drive
+Hapus kalau tidak ingin memakai sinkronisasi lagi.	Pupus upami anjeun henteu hoyong nganggo singkronisasi deui.
+Akun	Rekening
+Google tidak bisa dihubungi. Periksa internet.	Google teu bisa dikontak. Pariksa internét.
+Login Google sudah tidak berlaku. Masuk lagi.	Login Google geus euweuh valid. Asup deui.
+Google menolak permintaan ini. Coba lagi nanti.	Google nampik pamundut ieu. Cobian deui engké.
+Sinkronisasi belum tersedia di versi ini.	Singkronisasi teu acan sadia dina versi ieu.
+Google tidak memberi kunci masuk. Coba lagi.	Google henteu masihan konci login. Cobian deui.
+Login Google tidak diselesaikan.	Login Google teu réngsé.
+Login Google dibatalkan.	Login Google dibolaykeun.
+Flow sudah tersambung. Tab ini boleh ditutup.	Flow disambungkeun. Tab ieu tiasa ditutup.
+Salinan di Google Drive dibuat Flow yang lebih baru. Perbarui Flow dulu.	Salinan dina Google Drive didamel ku Flow anu langkung énggal. Update Flow heula.
+Agen AI bisa memakai Flow.	Agén AI tiasa nganggo Flow.
+Lewat MCP, Claude, Cursor, dan aplikasi AI lain bisa membuka situs, membaca, mengeklik, dan mengetik di tabnya sendiri. Sandi dan kartu tidak bisa diisinya.	Ngaliwatan MCP, Claude, Kursor, sareng aplikasi AI anu sanés tiasa muka situs, maca, klik, sareng ngetik dina tabna sorangan. Kecap akses jeung kartu teu bisa dieusian.
+Agen AI: diizinkan	AI Agen: diijinkeun
+Agen AI: mati	Agén AI: pareum
+Salin perintah Claude Code	Nyalin paréntah Claude Code
+Satu tombol, banyak alat.	Hiji tombol, loba parabot.
+Jadikan Flow browser utama	Jieun Flow panyungsi utama anjeun
+Terjemahkan halaman ini (Alt+T)	Tarjamahkeun kaca ieu (Alt+T)
+Terjemahkan halaman ini	Tarjamahkeun kaca ieu
+Tampilkan teks asli (Alt+T)	Témbongkeun téks aslina (Alt+T)
+Di ujung kotak alamat. Alt+T tetap jalan.	Dina tungtung kotak alamat. Alt+T tetep jalan.
+Sehari-hari	Sapopoé
+Perlindungan	Panyalindungan
+Alat untuk situs ini	Alat pikeun situs ieu
+Alat untuk situs ini (Alt+A)	Alat pikeun situs ieu (Alt+A)
+Halaman ini	Kaca ieu
+Ganti akun	Ganti akun
+Tambah akun	Tambahkeun akun
+Kelola akun	Ngatur akun
+Sedang dipakai	Ayeuna dianggo
+Begini tampilnya nanti	Ieu kumaha bakal kasampak kawas engké
+Semua unduhan	Sadaya undeuran
+Berkas dan video yang kamu unduh muncul di sini.	Payil sareng pidéo anu anjeun unduh muncul di dieu.
+Video dan tautan	Pidio sareng tautan
+Atur situs dan fokus	Setel situs sareng fokus
+Paling jelas	Gambar pangseukeutna
+Pas untuk laptop	Cocog jeung layar laptop
+Hemat kuota	Ngahémat data sélulér
+Suara	Sora
+Tanpa gambar	Tanpa video
+Tempel tautan videonya di bawah	Témpélkeun tautan pidéo di handap
+Menyaring alamat pengiklan dan pelacak yang dikenal. {0} diblokir sejak Flow dibuka.	Nyaring alamat pangiklan sareng pelacak anu dikenal. {0} dipeungpeuk ti saprak Flow dibuka.
+Tekan Alt+A di halaman mana pun, atau klik tombol Alat. Tanpa extension.	Pencét Alt+A dina halaman mana waé, atanapi klik tombol Alat. Taya ekstensi.
+Unduhan lewat banyak jalur.	Ngundeur via sababaraha ruteu.
+Berkas di atas 3 MB dibagi ke beberapa sambungan sekaligus, seperti IDM. Sudah ada di dalam Flow, tanpa aplikasi tambahan.	Payil leuwih 3 MB dibagikeun dina sababaraha sambungan sakaligus, kayaning IDM. Éta diwangun dina Flow, tanpa aya aplikasi tambahan.
+Jumlah jalur unduhan	Jumlah jalur download
+Mulai ulang	Uihan deui
+{0} dimulai ulang.	{0} dimimitian deui.
+Matikan	Pareuman
+{0} dimatikan. Nyalakan lagi dari tombol Alat, Extension.	{0} dipareuman. Hurungkeun deui tina Alat, tombol Ekstensi.
+Lepas dari toolbar	Leupaskeun tina toolbar
+Lepas tab yang tidak dilihat	Pupus tab naon waé anu anjeun henteu tingali
+Sembunyikan tombol ini	Sumputkeun tombol ieu
+Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	Tombol disumputkeun. Pop deui dina Setélan, Tombol sareng alamat.
+Atur tombol toolbar	Setel tombol tulbar
+Buka ulang Flow	Buka deui Flow
+Tutup jendela ini	Tutup jandela ieu
+Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Ngaklik katuhu tombol dina tulbar ayeuna muka pilihan, tinimbang langsung nyumputkeunana.
+Klik kanan ikon extension untuk membuka, memulai ulang, mematikan, atau melepasnya.	Klik-katuhu ikon ekstensi pikeun muka, balikan deui, mareuman, atanapi ngahapus.
+Mematikan extension tidak lagi menghapus datanya.	Pareuman ekstensi henteu deui ngahapus datana.
+Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	The Tab anyar torek: lamun keur dianggurkeun, processor jalan teuing kirang.

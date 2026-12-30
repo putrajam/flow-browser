@@ -1,0 +1,1 @@
+chrome.tabs.query({active:true,lastFocusedWindow:true}).then(t=>{document.getElementById('t').textContent=JSON.stringify(t.map(x=>[x.id,x.url,x.active]))});window.tanya=()=>chrome.tabs.query({}).then(t=>t.map(x=>[x.id,x.url,x.active,x.windowId]))

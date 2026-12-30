@@ -1,0 +1,1280 @@
+Tab {0} terbuka: {1}	แท็บ {0} เปิดแล้ว: {1}
+Agen AI	เอเจนต์ AI
+Izinkan agen AI	อนุญาตให้ตัวแทน AI
+Claude, Cursor, dan aplikasi AI lain di komputer ini bisa membuka dan memakai situs lewat Flow, termasuk situs tempat kamu sudah masuk.	Claude, Cursor และแอป AI อื่นๆ บนคอมพิวเตอร์เครื่องนี้สามารถเปิดและใช้ไซต์ผ่าน Flow ได้ รวมถึงไซต์ที่คุณลงชื่อเข้าใช้ด้วย
+Sambungkan	เชื่อมต่อ
+Salin, lalu jalankan sekali di terminal.	คัดลอกแล้วรันหนึ่งครั้งในเทอร์มินัล
+Salin perintah	คัดลอกคำสั่ง
+Perintah disalin. Tempel di terminal.	คัดลอกคำสั่งแล้ว วางลงในเทอร์มินัล
+Claude Desktop, Cursor, dan lainnya	Claude Desktop, เคอร์เซอร์ และอื่นๆ
+Tempel ke berkas pengaturan MCP aplikasinya.	วางลงในไฟล์การตั้งค่า MCP ของแอป
+Salin setelan	การตั้งค่าการทำสำเนา
+Setelan MCP disalin.	คัดลอกการตั้งค่า MCP แล้ว
+Batasnya	ข้อจำกัด
+Tab sendiri	แท็บของตัวเอง
+Agen hanya melihat tab di grup "Agen AI" yang ia buka. Tab lain milikmu tidak terlihat.	เจ้าหน้าที่จะเห็นเฉพาะแท็บที่เปิดอยู่ในกลุ่ม “ตัวแทน AI” แท็บอื่นๆ ของคุณจะถูกซ่อนจากแท็บนั้น
+Sandi dan kartu	รหัสผ่านและการ์ด
+Kolom sandi dan kartu tidak bisa diisi agen. Situs yang kamu kunci atau blokir tetap tertutup.	ตัวแทนไม่สามารถกรอกรหัสผ่านหรือช่องการ์ดได้ ไซต์ที่คุณล็อคหรือบล็อกจะยังคงปิดอยู่
+Tetap awasi	จับตาดูมัน
+Situs bisa menyelipkan perintah palsu untuk agen. Matikan kalau sedang tidak dipakai.	เว็บไซต์อาจส่งคำแนะนำปลอมให้กับตัวแทนได้ ปิดสิ่งนี้เมื่อคุณไม่ได้ใช้งาน
+Buka profil {0}{1}	เปิดโปรไฟล์ {0}{1}
+Mesin pencari utama	เครื่องมือค้นหาเริ่มต้น
+Dipakai di kotak alamat dan beranda.	ใช้ในแถบที่อยู่และบนหน้าแรก
+Jadikan utama	ตั้งเป็นค่าเริ่มต้น
+Ubah	แก้ไข
+Hapus	ลบ
+Mesin pencari sendiri	เครื่องมือค้นหาของคุณเอง
+Situs apa saja yang punya pencarian. Kodenya bisa langsung dipakai, misalnya !toko sepatu.	ไซต์ใดก็ได้ที่มีหน้าการค้นหา โค้ดใช้งานได้ทันที เช่น !shop shoes
+Tambah	เพิ่ม
+Tokoku	ร้านค้าของฉัน
+toko	เก็บ
+https://tokoku.id/cari?q=%s	https://myshop.com/search?q=%s
+Simpan	บันทึก
+Batal	ยกเลิก
+Nama	ชื่อ
+Kode	รหัส
+Alamat pencarian, dengan %s di tempat kata kunci	ค้นหาที่อยู่ โดยมี %s ตำแหน่งของคำค้นหา
+Kode hanya boleh huruf, angka, titik, atau garis, tanpa spasi.	รหัสใช้ได้เฉพาะตัวอักษร ตัวเลข จุด หรือขีดกลางเท่านั้น โดยไม่มีช่องว่าง
+Kode !{0} sudah dipakai.	รหัส ! {0} มีการใช้งานแล้ว
+Cari sesuatu di situsnya, salin alamat hasilnya, lalu ganti kata kuncinya dengan %s.	ค้นหาบางสิ่งบนไซต์ คัดลอกที่อยู่ผลลัพธ์ จากนั้นแทนที่คำค้นหาด้วย %s
+Alamat harus diawali https:// dan nama situs yang benar.	ที่อยู่ต้องขึ้นต้นด้วย https:// และชื่อเว็บไซต์ที่ถูกต้อง
+Di jendela Setelan Windows, pilih Flow Browser, lalu tekan "Atur default".	ในการตั้งค่า Windows ให้เลือก Flow Browser จากนั้นกด “ตั้งค่าเริ่มต้น”
+Windows menolak pendaftarannya. Coba pasang ulang Flow.	Windows ปฏิเสธการลงทะเบียน ลองติดตั้ง Flow ใหม่
+Browser utama Windows	เบราว์เซอร์ Windows เริ่มต้น
+Memeriksa.	กำลังตรวจสอบ
+Tautan dari program lain sudah terbuka di Flow.	ลิงค์จากโปรแกรมอื่นเปิดอยู่แล้วใน Flow
+Tautan dari WhatsApp, email, dan program lain belum terbuka di Flow.	ลิงก์จาก WhatsApp, อีเมล และโปรแกรมอื่นๆ ยังไม่เปิดใน Flow
+Jadikan Flow browser utama?	ทำให้ Flow เป็นเบราว์เซอร์เริ่มต้นของคุณใช่ไหม
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di sini.	ลิงก์จาก WhatsApp อีเมล และโปรแกรมอื่นๆ จะเปิดขึ้นที่นี่
+Jangan tanya lagi	อย่าถามฉันอีก
+Nanti	ไว้ทีหลัง
+Melihat alamat dan judul semua tab	ดูที่อยู่และชื่อของทุกแท็บ
+Membaca dan mengubah riwayat	อ่านและเปลี่ยนประวัติของคุณ
+Membaca dan mengubah bookmark	อ่านและเปลี่ยนบุ๊กมาร์กของคุณ
+Mengatur unduhan	จัดการการดาวน์โหลด
+Membaca dan mengubah cookie	อ่านและเปลี่ยนคุกกี้
+Membaca papan klip	อ่านคลิปบอร์ด
+Mengisi papan klip	เขียนไปที่คลิปบอร์ด
+Melihat lalu lintas jaringan	ดูการรับส่งข้อมูลเครือข่าย
+Menahan atau mengubah lalu lintas jaringan	บล็อกหรือเปลี่ยนแปลงการรับส่งข้อมูลเครือข่าย
+Memblokir alamat tertentu	บล็อกที่อยู่บางแห่ง
+Memblokir atau mengubah permintaan situs	บล็อกหรือเปลี่ยนแปลงคำขอของไซต์
+Menjalankan kode di halaman	เรียกใช้โค้ดบนเพจ
+Menjalankan skrip buatan pengguna	เรียกใช้สคริปต์ผู้ใช้
+Mengetahui lokasimu	รู้ตำแหน่งของคุณ
+Mengirim notifikasi	ส่งการแจ้งเตือน
+Berbicara dengan program di komputermu	พูดคุยกับโปรแกรมบนคอมพิวเตอร์ของคุณ
+Mengatur proxy internet	ควบคุมพรอกซีอินเทอร์เน็ตของคุณ
+Mengelola extension lain	จัดการส่วนขยายอื่นๆ
+Mengubah setelan privasi	เปลี่ยนการตั้งค่าความเป็นส่วนตัว
+Mengendalikan halaman lewat alat pengembang	ควบคุมเพจผ่านเครื่องมือสำหรับนักพัฒนา
+Melihat perpindahan halaman	ดูว่าหน้าไหนที่คุณย้ายไปมา
+Merekam layar	บันทึกหน้าจอ
+Merekam isi tab	บันทึกเนื้อหาแท็บ
+Meminta login akun	ขอการลงชื่อเข้าใช้บัญชี
+Menambah menu klik kanan	เพิ่มรายการเมนูคลิกขวา
+Membaca tab saat kamu mengkliknya	อ่านแท็บเมื่อคุณคลิก
+Menyimpan data	จัดเก็บข้อมูลบนคอมพิวเตอร์
+Hanya di {0}	บนเว็บไซต์เท่านั้น {0}
+Membaca dan mengubah semua situs	อ่านและเปลี่ยนแปลงไซต์ทั้งหมด
+dan {0} lainnya	และอีก {0} รายการ
+Membaca dan mengubah {0}{1}	อ่านและเปลี่ยนแปลง {0}{1}
+Tidak membaca situs mana pun	ไม่อ่านเว็บไซต์ใดๆ
+Aktifkan {0}?	เปิดใช้ {0} ไหม
+Extension ini bisa:	ส่วนขยายนี้สามารถ:
+Aktifkan	เปิดใช้
+Jangan pasang	อย่าติดตั้ง
+Terpasang, tetapi mesin WebView2 tidak menyediakan izin skrip untuk extension. Pasang skripnya lewat bagian Skrip pengguna.	ติดตั้งแล้ว แต่กลไก WebView2 ไม่ได้ให้สิทธิ์สคริปต์แก่ส่วนขยาย ติดตั้งสคริปต์ภายใต้สคริปต์ผู้ใช้แทน
+{0} terpasang. Pakai dari tombol Alat, Extension, atau sematkan di toolbar.	ติดตั้ง {0} แล้ว ใช้จากปุ่มเครื่องมือ ส่วนขยาย หรือปักหมุดไว้ที่แถบเครื่องมือ
+Pasang dari Chrome Web Store	ติดตั้งจาก Chrome เว็บสโตร์
+Tempel tautan halaman extension di Chrome Web Store.	วางลิงก์ไปยังหน้าส่วนขยายบน Chrome เว็บสโตร์
+Pasang	ติดตั้ง
+Mengunduh extension.	กำลังดาวน์โหลดส่วนขยาย
+Situs untuk {0}	เว็บไซต์สำหรับ {0}
+Tulis situs yang boleh dibaca, pisahkan dengan koma. Kosongkan untuk kembali ke izin aslinya.	ระบุไซต์ที่สามารถอ่านได้ โดยคั่นด้วยเครื่องหมายจุลภาค เว้นว่างไว้เพื่อกลับไปใช้สิทธิ์ดั้งเดิม
+"{0}" bukan alamat situs, jadi tidak ada yang diubah.	“{0}” ไม่ใช่ที่อยู่ไซต์ ดังนั้นจึงไม่มีอะไรเปลี่ยนแปลง
+Izin situs disimpan. Muat ulang tab untuk menerapkan.	บันทึกการเข้าถึงไซต์แล้ว โหลดแท็บของคุณซ้ำเพื่อนำไปใช้
+tidak ada situs	ไม่มีเว็บไซต์
+Berjalan di: {0}	ทำงานบน: {0}
+situs yang sedang dibuka, selain itu bertanya dulu	เว็บไซต์ที่คุณเปิด มันจะถามสิ่งอื่นก่อน
+Menghubungi: {0}	เชื่อมต่อกับ: {0}
+Menyimpan data di komputer ini	เก็บข้อมูลบนคอมพิวเตอร์เครื่องนี้
+Skrip bisa membaca dan mengubah halaman di situs itu, termasuk yang kamu ketik. Pasang hanya dari pembuat yang kamu percaya.	สคริปต์สามารถอ่านและเปลี่ยนหน้าในเว็บไซต์เหล่านั้นได้ รวมถึงสิ่งที่คุณพิมพ์ด้วย ติดตั้งสคริปต์จากผู้เขียนที่คุณเชื่อถือเท่านั้น
+Perbarui	อัปเดต
+{0} skrip {1}?	{0} สคริปต์ {1}?
+{0} terpasang. Muat ulang tab untuk menjalankannya.	ติดตั้ง {0} แล้ว โหลดแท็บของคุณซ้ำเพื่อเรียกใช้
+Skrip dipasang dari jendela biasa, karena jendela privat tidak menjalankannya.	ติดตั้งสคริปต์จากหน้าต่างปกติ เนื่องจากหน้าต่างส่วนตัวไม่ทำงาน
+Membaca skrip.	กำลังอ่านสคริปต์.
+Isi skrip	รหัสสคริปต์
+Skrip baru	สคริปต์ผู้ใช้ใหม่
+Buka Web Store	เปิดเว็บสโตร์
+Dari tautan	จากลิงค์
+Dari .crx	จาก .crx
+Dari folder	จากโฟลเดอร์
+Extension Chrome jalan di Flow, kecuali yang butuh fitur milik Google Chrome seperti sinkronisasi akun. Extension dan skrip tidak jalan di jendela privat.	ส่วนขยายของ Chrome ทำงานใน Flow ยกเว้นส่วนขยายที่ต้องการคุณลักษณะของ Google Chrome เช่น การซิงค์บัญชี ส่วนขยายและสคริปต์ไม่ทำงานในหน้าต่างส่วนตัว
+Belum ada extension. Buka Web Store, salin tautan halaman extension-nya, lalu pilih Dari tautan.	ยังไม่มีส่วนขยาย เปิดเว็บสโตร์ คัดลอกลิงก์ไปยังหน้าส่วนขยาย จากนั้นเลือกจากลิงก์
+Opsi	ตัวเลือก
+Hapus {0}?	ลบ {0} ไหม
+Berkas extension ini dihapus dari Flow.	ไฟล์ของส่วนขยายนี้จะถูกลบออกจาก Flow
+Extension dihapus. Muat ulang tab.	ลบส่วนขยายแล้ว โหลดแท็บของคุณซ้ำ
+Muat ulang tab untuk menerapkan.	โหลดแท็บของคุณซ้ำเพื่อนำไปใช้
+Aktifkan {0}	เปิดใช้ {0}
+Sematkan di toolbar	ปักหมุดที่แถบเครื่องมือ
+Kalau tidak, tetap bisa dibuka dari tombol Alat, Extension.	ถ้าไม่ คุณยังคงสามารถเปิดได้จากปุ่มเครื่องมือ ส่วนขยาย
+Extension ini tidak punya jendela kecil, jadi jalan sendiri.	ส่วนขยายนี้ไม่มีป๊อปอัป ดังนั้นจึงทำงานได้ด้วยตัวเอง
+Izin situs	การเข้าถึงเว็บไซต์
+Semua situs	เว็บไซต์ทั้งหมด
+Atur situs	เลือกเว็บไซต์
+Izin lain	สิทธิ์อื่น ๆ
+Skrip di extension ini tidak jalan	สคริปต์ในส่วนขยายนี้ไม่ทำงาน
+Mesin WebView2 tidak memberi izin itu ke extension. Pasang skripnya di Skrip pengguna, di bawah.	เอ็นจิ้น WebView2 ไม่ได้ให้สิทธิ์ส่วนขยายนั้น ติดตั้งสคริปต์ภายใต้สคริปต์ผู้ใช้ด้านล่าง
+Skrip pengguna	สคริปต์ผู้ใช้
+Skrip .user.js dari Greasy Fork dan sejenisnya, format yang sama dengan Tampermonkey. Klik tombol pasang di situsnya, dan Flow menawarkan untuk memasangnya.	สคริปต์ .user.js จาก Greasy Fork และไซต์ที่คล้ายกัน ในรูปแบบเดียวกับ Tampermonkey คลิกติดตั้งบนเว็บไซต์แล้ว Flow จะเสนอให้ติดตั้ง
+Cari di Greasy Fork	หมวด Greasy Fork
+Tulis skrip	เขียนสคริปต์
+Cabut izin	เพิกถอนการเข้าถึง
+Izin situs tambahan dicabut.	การเข้าถึงไซต์เพิ่มเติมถูกเพิกถอน
+Hapus skrip {0}?	ลบสคริปต์ {0}?
+Skrip dan data yang disimpannya dihapus.	สคริปต์และข้อมูลที่เก็บไว้จะถูกลบ
+Ikon extension disembunyikan. Extension tetap jalan, dan ikonnya bisa dimunculkan lagi di Pengaturan.	ไอคอนส่วนขยายซ่อนอยู่ ส่วนขยายทำงานต่อไป และคุณสามารถแสดงไอคอนได้อีกครั้งในการตั้งค่า
+{0} dilepas dari toolbar. Buka lagi dari tombol Alat, Extension.	{0} ถูกเลิกปักหมุดแล้ว เปิดจากปุ่มเครื่องมือ ส่วนขยาย
+Muat ulang tab yang sedang dipakai supaya {0} jalan di sana.	โหลดแท็บที่คุณใช้ซ้ำเพื่อให้ {0} ใช้งานได้
+Lepas {0} dari toolbar	เลิกปักหมุด {0} จากแถบเครื่องมือ
+Sematkan {0} di toolbar	ปักหมุด {0} ไว้ที่แถบเครื่องมือ
+Panel samping {0}	แผงด้านข้าง: {0}
+Kelola extension	จัดการส่วนขยาย
+Sembunyikan ikon extension	ซ่อนไอคอนส่วนขยาย
+Tautan video	ลิงค์วิดีโอ
+Isi tautan videonya dulu.	ป้อนลิงค์วิดีโอก่อน
+Unduh alat yt-dlp?	ดาวน์โหลดเครื่องมือ yt-dlp หรือไม่
+Flow memakai yt-dlp, program sumber terbuka, untuk mengambil video. Ukurannya sekitar 23 MB, diunduh sekali dari github.com/yt-dlp dan isinya dicek sebelum dipakai. Setelah itu diperbarui sendiri.	Flow ใช้ yt-dlp ซึ่งเป็นโปรแกรมโอเพ่นซอร์สในการดึงวิดีโอ มีขนาดประมาณ 23 MB ดาวน์โหลดหนึ่งครั้งจาก github.com/yt-dlp และตรวจสอบก่อนใช้งาน หลังจากนั้นมันจะอัพเดตตัวเอง
+Unduh alatnya	ดาวน์โหลดเครื่องมือ
+Unduh video	ดาวน์โหลดวิดีโอ
+Tunjuk video di halaman	ชี้ไปที่วิดีโอบนหน้า
+Pemakaian pertama mengunduh alat 23 MB.	การใช้งานครั้งแรกจะดาวน์โหลดเครื่องมือขนาด 23 MB
+Unduh hanya yang boleh kamu simpan. Sebagian situs, termasuk YouTube, melarangnya di aturan mereka.{0}	ดาวน์โหลดเฉพาะสิ่งที่คุณได้รับอนุญาตให้เก็บไว้เท่านั้น เว็บไซต์บางแห่งรวมถึง YouTube ห้ามตามเงื่อนไขของตน {0}
+15 menit	15 นาที
+25 menit	25 นาที
+50 menit	50 นาที
+1,5 jam	1.5 ชม
+3 jam	3 ชั่วโมง
+Kunci ini menahan orang yang memakai browsermu. Berkas profil di komputer tidak ikut dienkripsi; untuk sandi, pakai brankas.	การล็อคนี้จะหยุดคนที่ใช้เบราว์เซอร์ของคุณ ไฟล์โปรไฟล์บนคอมพิวเตอร์ไม่ได้ถูกเข้ารหัส สำหรับรหัสผ่าน ให้ใช้ห้องนิรภัย
+{0} detik	{0} วินาที
+{0} menit	{0} นาที
+Terlalu banyak percobaan. Coba lagi {0} lagi.	มีความพยายามมากเกินไป ลองอีกครั้งใน {0}
+Kata sandinya salah.	รหัสผ่านผิด
+Profil terkunci	โปรไฟล์ถูกล็อค
+Minimalkan	ย่อเล็กสุด
+Tutup	ปิด
+Kata sandi kunci	รหัสผ่านสำหรับล็อค
+Buka	เปิด
+Profil ini terkunci.	โปรไฟล์นี้ถูกล็อค
+Mode tamu	โหมดผู้มาเยือน
+Profil lain	โปรไฟล์ผู้ใช้อื่น
+Profil {0} terkunci.	โปรไฟล์ {0} ถูกล็อค
+Situs terkunci sudah dikunci lagi.	ไซต์ที่ถูกล็อคจะถูกล็อคอีกครั้ง
+Nyalakan dulu kunci profil, atau tambahkan situs.	เปิดการล็อคโปรไฟล์ก่อนหรือเพิ่มไซต์
+Buat dulu kata sandi kuncinya.	สร้างรหัสผ่านล็อคก่อน
+Beranda	หน้าแรก
+Ke halaman lain	ไปที่หน้าอื่น
+Hentikan fokus	หยุดโหมดโฟกัส
+Buka blokirnya	นำบล็อกออก
+Buka situs	เปิดเว็บไซต์
+Sesi fokus selesai.	เซสชั่นโฟกัสเสร็จสิ้นแล้ว
+Fokus {0} mnt	โหมดโฟกัส {0} นาที
+Mode fokus sampai {0}	โหมดโฟกัสจนถึง {0}
+Fokus ketat {0}?	มุ่งเน้นอย่างเข้มงวดสำหรับ {0}?
+Sesi ini tidak bisa dihentikan sebelum waktunya habis, juga dengan membuka ulang Flow.	เซสชันนี้ไม่สามารถหยุดก่อนหมดเวลาได้ แม้จะรีสตาร์ท Flow ก็ตาม
+Mulai	เริ่ม
+Fokus dimulai, sampai {0}.	โฟกัสเริ่มต้น จนถึง {0}
+Isi dulu situs yang mau ditahan.	เข้าสู่ไซต์เพื่อระงับก่อน
+Fokus ketat berjalan sampai {0}.	เน้นอย่างเข้มงวดจนถึง {0}
+Hentikan fokus sekarang?	หยุดโหมดโฟกัสตอนนี้หรือไม่?
+Masih ada {0} menit lagi.	เหลือเวลาอีก {0} นาที
+Hentikan	หยุด
+Lanjut fokus	ดำเนินการต่อในโหมดโฟกัส
+Ganti kata sandi kunci	เปลี่ยนรหัสผ่านล็อค
+Tulis kata sandi yang sekarang.	ป้อนรหัสผ่านปัจจุบัน
+Lanjut	ถัดไป
+Kata sandi baru	รหัสผ่านใหม่
+Minimal 4 karakter.	อย่างน้อย 4 ตัวอักษร
+Kata sandi baru minimal 4 karakter.	รหัสผ่านใหม่ต้องมีอักขระอย่างน้อย 4 ตัว
+Ulangi kata sandi baru	ทำซ้ำรหัสผ่านใหม่
+Ganti	เปลี่ยน
+Dua isian tidak sama, jadi tidak diganti.	ทั้งสองรายการไม่ตรงกัน ดังนั้นจึงไม่มีอะไรเปลี่ยนแปลง
+Kata sandi kunci diganti.	เปลี่ยนรหัสผ่านล็อคแล้ว
+Minimal 4 karakter	อย่างน้อย 4 ตัวอักษร
+Ketik ulang	พิมพ์รหัสผ่านอีกครั้ง
+Ulangi	ทำซ้ำรหัสผ่าน
+Dua isian tidak sama.	ทั้งสองรายการไม่ตรงกัน
+Kunci gagal dibuat.	ไม่สามารถสร้างการล็อคได้
+contoh.com	example.com
+Situs yang mau dikunci	เว็บไซต์ที่จะล็อค
+Kunci situs	ล็อคเว็บไซต์
+Tulis alamat situsnya, misalnya contoh.com.	ป้อนที่อยู่เว็บไซต์ เช่น example.com
+Lepas	นำออก
+Lepas kunci {0}?	ถอดการล็อคบน {0}?
+Situs ini bisa dibuka lagi tanpa kata sandi.	ไซต์นี้สามารถเปิดได้โดยไม่ต้องใช้รหัสผ่านอีกครั้ง
+Fokus sampai {0}	โหมดโฟกัสจนถึง {0}
+Sesi ketat, jadi tidak bisa dihentikan.	เซสชันที่เข้มงวดจึงไม่สามารถหยุดได้
+{0} situs ditahan. {1}	{0} ไซต์ถูกระงับ {1}
+Lama sesi	ระยะเวลาเซสชัน
+Situs yang ditahan	เว็บไซต์ที่ต้องระงับ
+Satu alamat per baris. Subdomainnya ikut tertahan.	หนึ่งที่อยู่ต่อบรรทัด โดเมนย่อยก็ถูกระงับเช่นกัน
+Ketat	เข้มงวด
+Sesi tidak bisa dihentikan sebelum waktunya habis.	ไม่สามารถหยุดเซสชันก่อนหมดเวลาได้
+Mulai fokus	เริ่มโหมดโฟกัส
+Tab yang sudah terbuka ikut ditutup layar, tapi isinya tidak hilang.	แท็บที่เปิดอยู่แล้วก็ถูกปกปิดเช่นกัน แต่ไม่มีสิ่งใดหายไป
+Mode fokus	โหมดโฟกัส
+Kunci	ล็อก
+{0} Lupa kata sandinya berarti kamu tidak bisa membukanya dari Flow.	{0} หากคุณลืมรหัสผ่าน คุณจะไม่สามารถเปิดได้จาก Flow
+Buat kata sandi	สร้างรหัสผ่าน
+Kunci profil ini	ล็อคโปรไฟล์นี้
+Kata sandi diminta tiap kali profil ini dibuka.	ระบบจะถามรหัสผ่านทุกครั้งที่เปิดโปรไฟล์นี้
+Matikan kunci profil?	ปิดการล็อคโปรไฟล์หรือไม่?
+Siapa pun yang memakai komputer ini bisa membuka profil ini.	ใครก็ตามที่ใช้คอมพิวเตอร์เครื่องนี้จะสามารถเปิดโปรไฟล์นี้ได้
+Kunci otomatis	ล็อคอัตโนมัติ
+Saat komputer tidak disentuh. Tidak berlaku selama ada tab yang bersuara.	เมื่อคอมพิวเตอร์ถูกทิ้งให้อยู่ตามลำพัง ใช้ไม่ได้ในขณะที่แท็บกำลังเล่นเสียง
+Jangan	ไม่เลย
+Setelah 1 menit	หลังจากผ่านไป 1 นาที
+Setelah 5 menit	หลังจากผ่านไป 5 นาที
+Setelah 15 menit	หลังจากผ่านไป 15 นาที
+Setelah 30 menit	หลังจากผ่านไป 30 นาที
+Longgarkan kunci otomatis?	คลายล็อคอัตโนมัติ?
+Kunci sekarang	ล็อคเลย
+Hapus kunci	ถอดล็อคออก
+Melepas kunci profil dan semua situs.	เอาการล็อคออกจากโปรไฟล์และไซต์ทั้งหมด
+Hapus semua kunci?	ถอดล็อคทั้งหมดออกไหม?
+Profil dan situsmu bisa dibuka lagi tanpa kata sandi.	โปรไฟล์และเว็บไซต์ของคุณสามารถเปิดได้โดยไม่ต้องใช้รหัสผ่านอีกครั้ง
+Situs terkunci	เว็บไซต์ที่ถูกล็อค
+Kata sandi diminta sekali, lalu situsnya terbuka sampai Flow ditutup atau dikunci lagi. Berlaku di profil ini, bukan di mode tamu atau browser lain.	มีการถามรหัสผ่านหนึ่งครั้ง จากนั้นไซต์จะยังคงเปิดอยู่จนกว่า Flow จะปิดหรือถูกล็อคอีกครั้ง ใช้กับโปรไฟล์นี้ ไม่ใช่กับโหมดผู้มาเยือนหรือเบราว์เซอร์อื่นๆ
+id-ID	th-TH
+Ganti latar	เปลี่ยนพื้นหลัง
+Latar tab baru	พื้นหลังแท็บใหม่
+Redupkan	สลัวภาพ
+Isi di tengah	เนื้อหาเป็นศูนย์กลาง
+Isi di kiri	เนื้อหาด้านซ้าย
+Aplikasi	การใช้งาน
+Aplikasi Google dan Pufutara	แอป Google และ Pufutara
+Ganti profil	สลับโปรไฟล์
+Cari, ketik alamat, atau !yt lagu	ค้นหา พิมพ์ที่อยู่ หรือ !yt music
+Cari atau ketik alamat	ค้นหาหรือพิมพ์ที่อยู่
+Saran	คำแนะนำ
+Riwayat, cookie, dan tab di jendela ini tidak disimpan setelah ditutup. Berkas yang kamu unduh dan bookmark yang kamu buat tetap ada. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	ประวัติ คุกกี้ และแท็บในหน้าต่างนี้จะไม่ถูกเก็บไว้หลังจากที่คุณปิด ไฟล์ที่คุณดาวน์โหลดและบุ๊กมาร์กที่คุณเก็บไว้ ผู้ให้บริการอินเทอร์เน็ตและเว็บไซต์ที่คุณเปิดยังคงเห็นการเข้าชมของคุณได้
+Sering dibuka	เข้ามาเยี่ยมชมบ่อยๆ
+Catatan	บันทึก
+Tersimpan otomatis di komputer ini	บันทึกโดยอัตโนมัติบนคอมพิวเตอร์เครื่องนี้
+Tambah situs	เพิ่มเว็บไซต์
+Alamat	ที่อยู่เว็บ
+Dokumen	เอกสาร
+Slide	สไลด์
+Kalender	ปฏิทิน
+Foto	ภาพถ่าย
+Terjemahan	แปล
+Formulir	แบบฟอร์ม
+Kelola akun Google	จัดการบัญชี Google
+Lihat Ekosistem Pufutara	ชมระบบนิเวศ Pufutara
+Tanya {0}	ถามผู้ช่วย {0}
+Mode tamu. Semua dihapus saat ditutup.	โหมดผู้มาเยือน ทุกอย่างจะถูกลบเมื่อปิด
+Profil: {0}. Klik untuk ganti.	โปรไฟล์: {0} คลิกเพื่อเปลี่ยน
+Ubah situs	แก้ไขเว็บไซต์
+Ubah atau hapus {0}	แก้ไขหรือลบ {0}
+Selamat pagi.	สวัสดีตอนเช้า
+Selamat siang.	สวัสดีตอนบ่าย
+Selamat sore.	สวัสดีตอนเย็น
+Selamat malam.	สวัสดีตอนค่ำ
+Cari di web	ค้นหาเว็บ
+Isi nama dan alamat yang benar, misalnya youtube.com.	ป้อนชื่อและที่อยู่ที่ถูกต้อง เช่น youtube.com
+Nama itu sudah dipakai. Pilih nama lain.	ชื่อนั้นถูกใช้แล้ว เลือกอันอื่น
+Jendela privat	หน้าต่างส่วนตัว
+Tab Angin	แท็บสายลม
+Lewat, lalu hilang. Tab ini tidak menulis riwayat, dan menutup dirinya sendiri saat waktunya habis; sisa menitnya ada di tabnya. Cookie dan login di sini terpisah dari tab lain dan ikut hilang. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	ผ่านไปแล้วก็หายไป แท็บนี้ไม่เขียนประวัติและปิดเองเมื่อหมดเวลา นาทีที่เหลือจะแสดงบนแท็บ คุกกี้และการลงชื่อเข้าใช้ที่นี่แยกจากแท็บอื่นๆ และหายไปพร้อมกับแท็บนั้น ผู้ให้บริการอินเทอร์เน็ตและเว็บไซต์ที่คุณเปิดยังคงเห็นการเข้าชมของคุณได้
+Tab baru (Ctrl+T)	แท็บใหม่ (Ctrl+T)
+Tab baru	แท็บใหม่
+Daftar tab	รายการแท็บ
+Perbesar / Pulihkan	ขยายใหญ่สุด / กู้คืน
+Kembali (Alt+Kiri)	กลับ (Alt+Left)
+Kembali	ย้อนกลับ
+Maju (Alt+Kanan)	ไปข้างหน้า (Alt+Right)
+Maju	ไปข้างหน้า
+Muat ulang (Ctrl+R)	โหลดซ้ำ (Ctrl+R)
+Muat ulang	โหลดซ้ำ
+Beranda (Alt+Home)	หน้าแรก (Alt+Home)
+Informasi situs	ข้อมูลเว็บไซต์
+Unduh video di halaman ini	ดาวน์โหลดวิดีโอได้ที่หน้านี้
+Unduhan (Ctrl+J)	ดาวน์โหลด (Ctrl+J)
+Unduhan	ดาวน์โหลด
+Versi baru sudah siap	เวอร์ชันใหม่พร้อมแล้ว
+Pemakaian memori. Klik untuk melepas tab lain	การใช้หน่วยความจำ คลิกเพื่อยกเลิกการโหลดแท็บอื่น
+Memori	หน่วยความจำคอมพิวเตอร์
+Profil (Ctrl+Shift+M)	โปรไฟล์ (Ctrl+Shift+M)
+Profil	โปรไฟล์
+Menu Flow	เมนูของ Flow
+Buka ulang untuk memperbarui	รีสตาร์ทเพื่ออัปเดต
+Jendela baru	หน้าต่างใหม่
+Riwayat	ประวัติ
+Kata sandi	รหัสผ่าน
+Kunci dan fokus	ล็อกและโฟกัส
+Perkecil zoom	ซูมออก
+Perbesar zoom	ซูมเข้า
+Layar penuh	เต็มจอ
+Bar bookmark	แถบบุ๊กมาร์ก
+Layar terbagi	แบ่งหน้าจอ
+Mode baca	โหมดอ่าน
+Tangkap layar	จับภาพหน้าจอ
+Video mengambang	วิดีโอแบบลอยตัว
+Temukan di halaman	ค้นหาได้ในเพจ
+Cetak	พิมพ์
+Simpan halaman	บันทึกหน้า
+Cari tab dan perintah	ค้นหาแท็บและคำสั่ง
+Pengelola tab	ผู้จัดการแท็บ
+Pintasan keyboard	แป้นพิมพ์ลัด
+Alat pengembang	เครื่องมือสำหรับนักพัฒนา
+Hapus data penjelajahan	ล้างข้อมูลการท่องเว็บ
+Pengaturan	การตั้งค่า
+Keluar	ออก
+Alat	เครื่องมือ
+Info situs	ข้อมูลเว็บไซต์
+Buka folder	เปิดโฟลเดอร์
+Kelola bookmark	จัดการบุ๊กมาร์ก
+Sebelumnya (Shift+Enter)	ก่อนหน้า (Shift+Enter)
+Berikutnya (Enter)	ถัดไป (ป้อน)
+Tutup (Esc)	ปิด (Esc)
+Geser batas layar terbagi	ลากเพื่อปรับขนาดการแยก
+Geser lebar panel samping	ลากเพื่อปรับขนาดแผงด้านข้าง
+Tutup panel samping	ปิดแผงด้านข้าง
+Izinkan akses?	อนุญาตให้เข้าถึง?
+Blokir	บล็อก
+Sekali saja	ครั้งนี้เท่านั้น
+Selalu izinkan	อนุญาตเสมอ
+Konfirmasi	การยืนยัน
+Blokir dialog halaman ini	บล็อกกล่องโต้ตอบจากหน้านี้
+Lanjutkan	ดำเนินการต่อ
+Cari tab, bookmark, atau perintah	ค้นหาแท็บ บุ๊กมาร์ก หรือคำสั่ง
+Polos	สีทึบ
+Laut	มหาสมุทร
+Hutan	ป่า
+Senja	ค่ำพลบค่ำ
+Anggur	องุ่น
+Tinta	หมึก
+Langit	ท้องฟ้า
+Bata	อิฐ
+Zaitun	มะกอก
+Mawar	ดอกกุหลาบ
+Madu	น้ำผึ้ง
+Batu	หิน
+Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	หน่วยความจำเดิมคือ {0} ขณะนี้เป็น {1} แท็บที่เล่นเสียงหรือถูกเติมถูกทิ้งไว้ตามลำพัง
+Hemat	ประหยัด
+Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	แท็บจะเข้าสู่โหมดสลีปหลังจากผ่านไป 5 นาที หน่วยความจำถูกจำกัดไว้ที่ 1 GB
+Seimbang	สมดุล
+Tab ditinggal 30 menit tidur, memori tidak dibatasi.	แท็บจะเข้าสู่โหมดสลีปหลังจากผ่านไป 30 นาที หน่วยความจำไม่ถูกจำกัด
+Kencang	เต็มกำลัง
+Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	แท็บไม่เคยหลับ เพจต่างๆ ถูกวาดโดยการ์ดกราฟิก สำหรับคอมพิวเตอร์และเกมที่แข็งแกร่ง
+Cara menggambar halaman berubah setelah Flow dibuka ulang.	วิธีการวาดหน้าจะเปลี่ยนไปหลังจากที่ Flow รีสตาร์ท
+WebGL mati, jadi game 3D tidak jalan. Coba perbarui driver kartu grafismu.	WebGL ปิดอยู่ ดังนั้นเกม 3D จะไม่ทำงาน ลองอัปเดตไดรเวอร์กราฟิกของคุณ
+Digambar prosesor ({0}), jadi game 3D akan berat. Coba perbarui driver kartu grafismu.	วาดโดยโปรเซสเซอร์ ({0}) ดังนั้นเกม 3D จะช้า ลองอัปเดตไดรเวอร์กราฟิกของคุณ
+, WebGPU menyala	, WebGPU เปิดอยู่
+{0}. WebGL 2 menyala{1}. Siap untuk game 3D.	{0}. WebGL 2 เปิดอยู่ {1} พร้อมสำหรับเกม 3D
+Tab Angin: hilang sendiri dalam {0} menit, tanpa riwayat	แท็บสายลม: หายไปใน {0} นาที ไม่ทิ้งประวัติ
+Tab Angin sudah berlalu. Riwayat dan cookie-nya ikut hilang.	แท็บสายลม ผ่านไปแล้ว ประวัติและคุกกี้ก็หายไปเช่นกัน
+Gambar latar dipasang.	ชุดภาพพื้นหลัง
+baru	ใหม่
+Versi {0} sudah terpasang. Dipakai saat Flow dibuka lagi.	ติดตั้งเวอร์ชัน {0} แล้ว มันจะถูกใช้ในครั้งถัดไปที่ Flow เปิดขึ้น
+Versi {0} sudah terpasang. Buka ulang untuk memakainya.	ติดตั้งเวอร์ชัน {0} แล้ว รีสตาร์ทเพื่อใช้งาน
+Versi {0} sudah yang terbaru.	เวอร์ชัน {0} เป็นเวอร์ชันล่าสุด
+Memeriksa pembaruan.	กำลังตรวจสอบการอัปเดต
+Versi {0}.	เวอร์ชัน {0}.
+Flow diperbarui ke {0}	Flow ได้รับการอัปเดตเป็น {0}
+{0}\n\nLogin, bookmark, dan sandimu tidak berubah.	{0}\n \n การลงชื่อเข้าใช้ บุ๊กมาร์ก และรหัสผ่านของคุณจะไม่เปลี่ยนแปลง
+Lihat panduan	แสดงคำแนะนำ
+Pasang versi {0} sekarang?	ติดตั้งเวอร์ชัน {0} ตอนนี้หรือไม่
+Flow ditutup sebentar lalu terbuka lagi dengan tab yang sama. Login tetap ada. Kalau ada formulir yang belum dikirim, kirim dulu.	Flow ปิดสั้นๆ จากนั้นเปิดอีกครั้งด้วยแท็บเดิม คุณจะอยู่ในระบบต่อไป หากคุณมีแบบฟอร์มที่ยังไม่ได้ส่ง ให้ส่งก่อน
+Buka ulang	รีสตาร์ท
+resep nasi goreng	สูตรข้าวผัด
+Jelaskan inflasi pakai contoh warung	อธิบายภาวะเงินเฟ้อโดยใช้แผงขายอาหาร
+Kemarin gorengan 1.000, sekarang 1.500. Uangnya sama, dapatnya lebih sedikit.	เมื่อวานขนมราคา 1,000 วันนี้ 1,500 เงินเท่าเดิม ขนมน้อยลง
+{1}Tab Angin	{1}แท็บสายลม
+Selamat datang di Flow.	ยินดีต้อนรับสู่ Flow
+Beberapa langkah pendek, satu hal di tiap langkah. Semuanya bisa diubah lagi di Pengaturan.	ขั้นตอนสั้นๆ ทีละขั้นตอน คุณสามารถเปลี่ยนทั้งหมดได้ในภายหลังในการตั้งค่า
+Terang atau gelap?	ธีมสีอ่อนหรือธีมสีเข้ม?
+Jendela ini langsung ikut berubah.	หน้าต่างนี้เปลี่ยนแปลงทันที
+Pilih warnanya.	เลือกสี
+Warna tombol dan jendela. Warna lain bisa dibuat sendiri nanti.	สีของปุ่มและหน้าต่าง คุณสามารถทำเองได้ในภายหลัง
+Tab di mana?	แทป ควรไปที่ไหน?
+Di samping lebih lega kalau tabmu banyak.	ด้านข้างมีพื้นที่มากขึ้นหากเก็บหลายแถบ
+Bar bookmark: {0}	แถบบุ๊กมาร์ก: {0}
+tampil	มองเห็นได้
+sembunyi	ที่ซ่อนอยู่
+Seberapa kencang kipasnya?	พัดลมควรหมุนเร็วแค่ไหน?
+Hemat untuk RAM kecil, Kencang untuk game dan komputer kuat.	ประหยัด RAM น้อย ความเร็วเต็มสำหรับเกมและคอมพิวเตอร์ที่แข็งแกร่ง
+Mencari lewat apa?	เครื่องมือค้นหาใด?
+Mesin pencari	เครื่องมือค้นหา
+Bertanya ke AI mana?	คุณถาม AI ตัวไหน?
+Jadi tombol di beranda. Akunnya tetap akunmu sendiri di situs itu.	มันจะกลายเป็นปุ่มบนหน้าแรก คุณใช้บัญชีของคุณเองบนเว็บไซต์นั้น
+Tombol Tanya AI membuka	ปุ่มถาม AI จะเปิดขึ้น
+Ketik !yt, langsung ke YouTube.	พิมพ์ !yt ตรงไปที่ YouTube
+Tanda seru dan kode situs, namanya bang. Coba di sini.	เครื่องหมายอัศเจรีย์และรหัสไซต์: นั่นคือปัง ลองที่นี่
+!yt lagu tidur	!yt sleep music
+Coba bang	ลองใช้ bang
+Mencari "{0}" di {1}.	กำลังค้นหา “{0}” บน {1}
+Membuka pengunduh video untuk tautan itu.	เปิดตัวดาวน์โหลดวิดีโอสำหรับลิงก์นั้น
+Membuka {0}.	เปิด {0}
+!ig kucing	!ig cats
+!shopee sepatu	!shopee shoes
+!ai jelaskan inflasi	!ai explain inflation
+AI pilihanmu	AI ที่คุณเลือก
+Unduh video dari halamannya.	ดาวน์โหลดวิดีโอจากหน้า
+Di YouTube, Instagram, TikTok, dan situs video lain, tombol unduh muncul di kotak alamat. Pemakaian pertama mengunduh alatnya, 23 MB.	บน YouTube, Instagram, TikTok และไซต์วิดีโออื่นๆ ปุ่มดาวน์โหลดจะปรากฏในแถบที่อยู่ การใช้งานครั้งแรกจะดาวน์โหลดเครื่องมือ 23 MB
+Tab Angin: lewat, lalu hilang.	แท็บสายลม: ผ่านไปแล้วก็ไป.
+Ctrl+Shift+K membuka tab privat yang menutup dirinya sendiri setelah 10 menit. Riwayat dan cookie-nya tidak tersisa.	Ctrl+Shift+K จะเปิดแท็บส่วนตัวที่จะปิดตัวเองหลังจากผ่านไป 10 นาที ไม่มีประวัติหรือคุกกี้เหลืออยู่
+Extension Chrome bisa dipasang.	ส่วนขยายของ Chrome ใช้งานได้ที่นี่
+Salin alamatnya dari Chrome Web Store, lalu buka menu, Extension, Dari tautan. Baca izin yang diminta sebelum mengaktifkan.	คัดลอกที่อยู่จาก Chrome เว็บสโตร์ จากนั้นเปิดเมนู ส่วนขยาย จากลิงก์ อ่านการอนุญาตก่อนเปิดใช้งาน
+Jadikan browser utama?	ทำให้เป็นเบราว์เซอร์เริ่มต้นของคุณหรือไม่?
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di Flow. Windows membuka halamannya, kamu yang memilih di sana.	ลิงก์จาก WhatsApp อีเมล และโปรแกรมอื่นๆ จะเปิดใน Flow Windows จะเปิดเพจขึ้นมา และคุณทำการเลือกจากที่นั่น
+Buka Setelan Windows	เปิดการตั้งค่า Windows
+Profil dan situs bisa dikunci.	โปรไฟล์และไซต์สามารถล็อคได้
+Kata sandi diminta sebelum profil atau situs pilihanmu terbuka. Kalau mau memakainya, atur nanti di Pengaturan, Kunci dan fokus.	ระบบจะถามรหัสผ่านก่อนที่โปรไฟล์หรือไซต์ที่คุณเลือกจะเปิดขึ้น ตั้งค่าในภายหลังในการตั้งค่า ล็อคและโฟกัส
+Langkah {0} dari {1}	ขั้นตอน {0} จาก {1}
+Mulai menjelajah	เริ่มท่องเว็บ
+Sambutan	ยินดีต้อนรับ
+Lewati	ข้าม
+Permainan Orbit Dodge	เกมวงโคจรดอดจ์
+Main Orbit Dodge	เล่นวงโคจรดอดจ์
+Terbaik {0}	คะแนนที่ดีที่สุด {0}
+Main lagi	เล่นเกมอีกครั้ง
+Setelan situs	การตั้งค่าเว็บไซต์
+Tentang	เกี่ยวกับ
+Halaman tidak ada	ไม่พบหน้า
+Hari ini	วันนี้
+Kemarin	เมื่อวาน
+Cari di riwayat...	ประวัติการค้นหา...
+Hapus semua	ลบทุกอย่าง
+Hapus semua riwayat?	ลบประวัติทั้งหมดใช่ไหม
+Seluruh riwayat penjelajahan akan dihapus permanen.	ประวัติการเข้าชมทั้งหมดของคุณจะถูกลบอย่างถาวร
+Riwayat dibersihkan.	ล้างประวัติแล้ว
+Belum ada riwayat yang cocok.	ยังไม่มีประวัติที่ตรงกัน
+Belum ada berkas yang diunduh.	ยังไม่มีไฟล์ที่ดาวน์โหลด
+Jeda	หยุดชั่วคราว
+Tampilkan	แสดง
+Berkas tanpa nama	ไฟล์ที่ไม่มีชื่อ
+{0} detik lagi	เหลืออีก {0} วินาที
+{0} menit lagi	เหลืออีก {0} นาที
+{0} jam {1} menit lagi	เหลืออีก {0} ชั่วโมง {1} นาที
+Selesai	เสร็จแล้ว
+Selesai • {0}	เสร็จสิ้น • {0}
+Dibatalkan	ยกเลิกการดาวน์โหลดแล้ว
+Terganggu	การดาวน์โหลดถูกขัดจังหวะ
+lewat {0} jalur	การเชื่อมต่อมากกว่า {0}
+, {0}/dtk{1}	, {0}/s{1}
+{0} dari {1}{2}{3}	{0} จาก {1}{2}{3}
+{0} diunduh	ดาวน์โหลดแล้ว {0}
+Belum ada unduhan	ยังไม่มีการดาวน์โหลด
+Ya	ใช่
+Oke	ตกลง
+Tidak	ไม่
+Izinkan skrip menghubungi situs ini?	ให้สคริปต์ติดต่อกับไซต์นี้หรือไม่?
+Sebuah skrip pengguna ingin mengambil atau mengirim data ke situs yang tidak ada di daftarnya.	สคริปต์ผู้ใช้ต้องการรับหรือส่งข้อมูลไปยังไซต์ที่ไม่อยู่ในรายการ
+Izinkan akses kamera?	อนุญาตให้เข้าถึงกล้องไหม
+Situs ini ingin menggunakan kamera kamu untuk mengambil gambar atau video.	ไซต์นี้ต้องการใช้กล้องของคุณเพื่อถ่ายภาพหรือวิดีโอ
+Izinkan akses mikrofon?	อนุญาตให้เข้าถึงไมโครโฟนไหม
+Situs ini ingin menggunakan mikrofon kamu untuk merekam suara.	ไซต์นี้ต้องการใช้ไมโครโฟนของคุณเพื่อบันทึกเสียง
+Izinkan kamera & mikrofon?	อนุญาตให้ใช้กล้องถ่ายรูปและไมโครโฟนไหม
+Situs ini ingin menggunakan kamera dan mikrofon kamu.	ไซต์นี้ต้องการใช้กล้องและไมโครโฟนของคุณ
+Izinkan lokasi kamu?	อนุญาตตำแหน่งของคุณ?
+Situs ini ingin mengetahui lokasi kamu saat ini.	ไซต์นี้ต้องการทราบตำแหน่งปัจจุบันของคุณ
+Izinkan notifikasi?	อนุญาตการแจ้งเตือนไหม
+Situs ini ingin mengirim notifikasi ke perangkat kamu.	ไซต์นี้ต้องการส่งการแจ้งเตือนไปยังอุปกรณ์ของคุณ
+Izinkan membaca papan klip?	อนุญาตให้อ่านคลิปบอร์ดหรือไม่
+Situs ini ingin membaca isi papan klip kamu.	ไซต์นี้ต้องการอ่านคลิปบอร์ดของคุณ
+Izinkan perangkat MIDI?	อนุญาตอุปกรณ์ MIDI ไหม
+Situs ini ingin mengakses perangkat MIDI.	ไซต์นี้ต้องการเข้าถึงอุปกรณ์ MIDI
+Izinkan mode layar penuh?	อนุญาตให้แสดงเต็มหน้าจอใช่ไหม
+Situs ini ingin ditampilkan dalam mode layar penuh.	ไซต์นี้ต้องการแสดงแบบเต็มหน้าจอ
+Izinkan kunci penunjuk?	อนุญาตให้ล็อกตัวชี้ไหม
+Situs ini ingin mengunci penunjuk tetikus kamu.	ไซต์นี้ต้องการล็อกตัวชี้เมาส์ของคุณ
+Izinkan berbagi layar?	อนุญาตให้แชร์หน้าจอไหม
+Situs ini ingin menampilkan atau merekam layar kamu.	ไซต์นี้ต้องการแสดงหรือบันทึกหน้าจอของคุณ
+Izinkan membuka aplikasi?	อนุญาตให้เปิดแอปหรือไม่
+Situs ini ingin membuka aplikasi eksternal.	ไซต์นี้ต้องการเปิดแอปภายนอก
+Situs ini meminta izin "{0}".	ไซต์นี้ขอสิทธิ์ “{0}”
+Skrip {0} ke {1}	สคริปต์ {0} ถึง {1}
+Permintaan dari: {0}	คำขอจาก: {0}
+Permintaan dari situs ini	คำขอจากเว็บไซต์นี้
+Ubah bookmark	แก้ไขบุ๊กมาร์ก
+Bookmark dihapus.	ลบบุ๊กมาร์กแล้ว
+Riwayat dihapus.	ลบรายการประวัติแล้ว
+Buat kata sandi utama. Semua sandi dikunci dengannya dan tak bisa dibuka tanpa itu, bahkan oleh program lain di komputer ini. Lupa kata sandi utama = semua sandi hilang dan tidak bisa dipulihkan.	สร้างรหัสผ่านหลัก รหัสผ่านทั้งหมดถูกล็อคด้วยรหัสผ่านนี้ และไม่สามารถเปิดได้หากไม่มีรหัสผ่านดังกล่าว แม้แต่โปรแกรมอื่นในคอมพิวเตอร์เครื่องนี้ก็ไม่สามารถเปิดได้ ลืมรหัสผ่านหลัก = รหัสผ่านทั้งหมดสูญหายและไม่สามารถกู้คืนได้
+Minimal 8 karakter	อย่างน้อย 8 ตัวอักษร
+Buat kata sandi utama	สร้างรหัสผ่านหลัก
+Kata sandi utama minimal 8 karakter.	รหัสผ่านหลักต้องมีอักขระอย่างน้อย 8 ตัว
+Brankas sandi dibuat.	สร้างห้องเก็บรหัสผ่านแล้ว
+Gagal membuat brankas.	ไม่สามารถสร้างห้องนิรภัยได้
+Kata sandi utama	รหัสผ่านหลัก
+Masukkan kata sandi utama untuk membuka brankas.	ป้อนรหัสผ่านหลักเพื่อเปิดห้องนิรภัย
+Brankas terbuka.	ปลดล็อคห้องนิรภัยแล้ว
+Kata sandi utama salah.	รหัสผ่านหลักผิด
+Ubah sandi	แก้ไขรหัสผ่าน
+Tambah sandi	เพิ่มรหัสผ่าน
+Nama pengguna atau email	ชื่อผู้ใช้หรืออีเมล
+Sandi	รหัสผ่าน
+Lihat	แสดง
+Sembunyikan	ซ่อน
+Sandi tidak boleh kosong.	รหัสผ่านไม่สามารถเว้นว่างได้
+Sandi disimpan.	บันทึกรหัสผ่านแล้ว
+Alamat situs	ที่อยู่เว็บไซต์
+Nama pengguna	ชื่อผู้ใช้
+Berkas itu bukan ekspor sandi yang dikenal. Kolomnya harus memuat url, username, dan password.	ไฟล์นั้นไม่ใช่การส่งออกรหัสผ่านที่รู้จัก คอลัมน์จะต้องมี URL ชื่อผู้ใช้ และรหัสผ่าน
+{0} sandi diimpor	นำเข้ารหัสผ่าน {0}
+{0} dilewati karena sudah ada. Hapus berkas CSV-nya sekarang: isinya sandi yang bisa dibaca siapa saja.	{0} ข้ามไปเนื่องจากมีอยู่แล้ว ลบไฟล์ CSV ทันที เพราะเก็บรหัสผ่านที่ใครๆ ก็อ่านได้
+Mengerti	เข้าใจแล้ว
+Impor CSV	นำเข้า CSV
+Sandi tersimpan terenkripsi. Saat kamu login di sebuah situs, Flow menawarkan menyimpannya, lalu mengisinya otomatis saat kamu kembali.	รหัสผ่านจะถูกเก็บไว้เข้ารหัส เมื่อคุณลงชื่อเข้าใช้ไซต์ Flow จะเสนอให้บันทึกรหัสผ่าน จากนั้นกรอกรหัสผ่านเมื่อคุณกลับมา
+Belum ada sandi tersimpan.	ยังไม่มีรหัสผ่านที่บันทึกไว้
+Salin	คัดลอก
+Sandi disalin. Tempel segera; papan klip bisa dibaca aplikasi lain.	คัดลอกรหัสผ่านแล้ว วางเร็วๆ นี้; แอพอื่นๆ สามารถอ่านคลิปบอร์ดได้
+Hapus sandi {0}?	ลบรหัสผ่านสำหรับ {0}?
+Sandi ini dihapus permanen dari brankas.	รหัสผ่านนี้จะถูกลบออกจากห้องนิรภัยอย่างถาวร
+Ganti kata sandi utama	เปลี่ยนรหัสผ่านหลัก
+Masukkan kata sandi utama sekarang.	ป้อนรหัสผ่านหลักปัจจุบัน
+Kata sandi utama baru	รหัสผ่านหลักใหม่
+Minimal 8 karakter. Catat baik-baik; lupa = semua sandi hilang.	อย่างน้อย 8 ตัวอักษร เขียนมันลงไป; ลืมมัน = รหัสผ่านทั้งหมดจะหายไป
+Gagal: kata sandi baru minimal 8 karakter.	ล้มเหลว: รหัสผ่านใหม่ต้องมีอักขระอย่างน้อย 8 ตัว
+Kata sandi utama diganti.	รหัสผ่านหลักมีการเปลี่ยนแปลง
+Gagal: kata sandi utama sekarang salah.	ล้มเหลว: รหัสผ่านหลักปัจจุบันไม่ถูกต้อง
+Perbarui sandi {0}?	อัปเดตรหัสผ่านสำหรับ {0}?
+Simpan sandi {0}?	บันทึกรหัสผ่านสำหรับ {0}?
+Sandi disimpan di brankas.	รหัสผ่านที่บันทึกไว้ในห้องนิรภัย
+foto yang hilang	รูปภาพที่หายไป
+papan jalannya kosong	ป้ายบอกทางว่างเปล่า
+pintunya ditutup	ประตูปิดอยู่
+nunggunya kelamaan	รอนานเกินไป
+gemboknya nggak cocok	กุญแจไม่พอดี
+servernya lagi pusing	เซิร์ฟเวอร์รู้สึกวิงเวียน
+nggak boleh lewat	ไม่มีรายการ
+digembok pemiliknya	เจ้าของล็อคเอาไว้
+sebentar lagi kok	เกือบจะถึงแล้ว
+Aduh	อุ๊ย
+yah, sobek	โอ้ ไม่ ฉีกขาด
+kabelnya lepas	สายเคเบิลหลวม
+Pilih profil	เลือกโปรไฟล์
+Buka sebagai siapa?	ใครใช้เบราว์เซอร์บ้าง?
+Nama, misalnya Sekolah	ชื่อ เช่น โรงเรียน
+Nama profil	ชื่อโปรไฟล์
+Buat dan buka	สร้างและเปิด
+Tambah profil	เพิ่มโปรไฟล์
+Semua jejaknya dihapus saat ditutup	ทุกการติดตามจะถูกลบเมื่อปิด
+Tanyakan setiap kali dibuka	ถามทุกครั้งที่เปิด
+Sedang terbuka	เปิดแล้ว
+Terkunci	ล็อกอยู่
+Tekan Enter untuk membuka	กด Enter เพื่อเปิด
+Tamu	ผู้มาเยือน
+Privat	ส่วนตัว
+Profil: {0} (Ctrl+Shift+M)	โปรไฟล์: {0} (Ctrl+Shift+M)
+Semua dihapus saat ditutup	ทุกอย่างจะถูกลบเมื่อปิด
+Tutup mode tamu	ออกจากโหมดผู้มาเยือน
+Kelola profil	จัดการโปรไฟล์
+Ubah profil	แก้ไขโปรไฟล์
+Warna	สี
+Gambar	รูปภาพ
+Profil baru	โปรไฟล์ใหม่
+Isi dulu nama profilnya.	ป้อนชื่อโปรไฟล์ก่อน
+Profil gagal disimpan.	ไม่สามารถบันทึกโปรไฟล์ได้
+Hapus profil {0}?	ลบโปรไฟล์ {0}?
+Login, bookmark, riwayat, dan pengaturan profil ini dihapus permanen. Berkas di folder unduhan tetap ada.	การลงชื่อเข้าใช้ บุ๊กมาร์ก ประวัติ และการตั้งค่าของโปรไฟล์นี้จะถูกลบอย่างถาวร ไฟล์ในโฟลเดอร์ดาวน์โหลดจะยังคงอยู่
+Profil {0} dihapus.	ลบโปรไฟล์ {0} แล้ว
+{0} terkunci. Buka profil itu dan hapus kuncinya dulu.	{0} ถูกล็อค เปิดโปรไฟล์นั้นและนำล็อคออกก่อน
+Tutup dulu semua jendela {0}, lalu hapus lagi.	ปิดหน้าต่างทั้งหมดของ {0} ก่อน จากนั้นจึงลบออกอีกครั้ง
+Profil ini tidak bisa dihapus.	โปรไฟล์นี้ไม่สามารถลบได้
+Pakai profil berbeda untuk sekolah, pribadi, atau orang lain di komputer ini. Klik namanya untuk membuka. Profil bisa dikunci dengan kata sandi lewat menu, Kunci dan fokus.	ใช้โปรไฟล์ที่แตกต่างกันสำหรับโรงเรียน การใช้งานส่วนตัว หรือบุคคลอื่นบนคอมพิวเตอร์เครื่องนี้ คลิกที่ชื่อเพื่อเปิด สามารถล็อคโปรไฟล์ได้ด้วยรหัสผ่านจากเมนูล็อคและโฟกัส
+Tanyakan profil saat dibuka	ขอโปรไฟล์เมื่อเริ่มต้น
+Pemilih profil muncul kalau ada lebih dari satu profil.	เครื่องมือเลือกโปรไฟล์จะปรากฏขึ้นเมื่อมีโปรไฟล์มากกว่าหนึ่งโปรไฟล์
+Sedang dipakai di jendela ini	ใช้งานอยู่ในหน้าต่างนี้
+Ubah nama dan warna	เปลี่ยนชื่อและสี
+Tidak ada internet	ไม่มีการเชื่อมต่ออินเทอร์เน็ต
+Periksa Wi-Fi atau kabel jaringan. Halaman dimuat ulang sendiri begitu koneksi kembali.	ตรวจสอบ Wi-Fi หรือสายเคเบิลเครือข่ายของคุณ หน้านี้โหลดซ้ำเองเมื่อคุณกลับมาออนไลน์
+Alamat ini tidak ditemukan	ไม่พบที่อยู่นี้
+Tidak ada situs di {0}. Periksa ejaannya, atau cari namanya.	ไม่มีไซต์ที่ {0} ตรวจสอบการสะกดหรือค้นหาชื่อ
+Situs menolak tersambung	ไซต์ปฏิเสธที่จะเชื่อมต่อ
+{0} ada, tapi tidak menerima sambungan. Coba lagi beberapa saat lagi.	มี {0} แต่ไม่ยอมรับการเชื่อมต่อ โปรดลองอีกครั้งในอีกสักครู่
+Situs terlalu lama menjawab	ไซต์ใช้เวลาตอบนานเกินไป
+{0} tidak merespons. Situsnya mungkin sedang ramai, atau koneksimu lambat.	{0} ไม่ตอบสนอง ไซต์อาจไม่ว่างหรือการเชื่อมต่อของคุณช้า
+Koneksi ke situs ini tidak aman	การเชื่อมต่อกับไซต์นี้ไม่ปลอดภัย
+Sertifikat {0} tidak bisa diverifikasi. Sandi atau data yang kamu kirim bisa dibaca orang lain.	ไม่สามารถตรวจสอบใบรับรองของ {0} ได้ บุคคลอื่นสามารถอ่านรหัสผ่านหรือข้อมูลที่คุณส่งได้
+Halaman ini diblokir	หน้านี้ถูกบล็อก
+Pemblokir iklan menahan {0}. Matikan di Pengaturan kalau kamu memang ingin membukanya.	ตัวบล็อกโฆษณาหยุดแล้ว {0} ปิดในการตั้งค่าหากคุณต้องการเปิดมันจริงๆ
+Halaman ini tidak ada	ไม่มีหน้านี้อยู่
+Mungkin alamatnya salah ketik, atau {0} sudah memindahkan halamannya.	ที่อยู่อาจพิมพ์ผิดหรือ {0} ได้ย้ายหน้าเว็บแล้ว
+Situs sedang bermasalah	ไซต์กำลังประสบปัญหา
+Server {0} gagal memproses permintaan. Masalahnya bukan di komputermu.	เซิร์ฟเวอร์ของ {0} ไม่สามารถจัดการคำขอได้ ปัญหาไม่ได้อยู่ที่คอมพิวเตอร์ของคุณ
+Kamu tidak punya akses	คุณไม่มีสิทธิ์เข้าถึง
+{0} tidak mengizinkan halaman ini dibuka. Mungkin kamu perlu masuk dulu.	{0} ไม่อนุญาตให้เปิดหน้านี้ คุณอาจต้องลงชื่อเข้าใช้ก่อน
+Halaman ini berhenti	หน้านี้หยุดแล้ว
+Prosesnya kehabisan memori atau mengalami gangguan. Tab lain tidak terpengaruh.	กระบวนการมีหน่วยความจำไม่เพียงพอหรือขัดข้อง แท็บอื่นๆ จะไม่ได้รับผลกระทบ
+Situs ini terkunci	ไซต์นี้ถูกล็อค
+Masukkan kata sandi kunci untuk membuka {0}.	ป้อนรหัสผ่านล็อคเพื่อเปิด {0}
+Nanti dulu, kamu sedang fokus	ไม่ใช่ตอนนี้คุณกำลังมุ่งเน้น
+{0} ditahan sampai {1}.	{0} ถูกระงับจนถึง {1}
+Kamu memblokir situs ini	คุณบล็อกไซต์นี้
+{0} tidak dibuka karena ada di daftar blokirmu.	ไม่ได้เปิด {0} เนื่องจากอยู่ในรายการบล็อกของคุณ
+Halaman tidak bisa dibuka	ไม่สามารถเปิดเพจได้
+Sambungan ke {0} terputus sebelum halaman selesai dimuat.	การเชื่อมต่อกับ {0} ขาดหายไปก่อนที่เพจจะโหลดเสร็จ
+spasi atau klik untuk balik arah	ช่องว่างหรือคลิกเพื่อเปลี่ยนทิศทาง
+situs ini	เว็บไซต์นี้
+Kembali ke aman	กลับไปสู่ความปลอดภัย
+Tetap lanjutkan	ดำเนินการต่อต่อไป
+Sertifikat tidak bisa diizinkan. Muat ulang halamannya dulu.	ใบรับรองไม่ได้รับอนุญาต โหลดหน้านี้ซ้ำก่อน
+Coba lagi	ลองอีกครั้ง
+Cari namanya	ค้นหาชื่อของมัน
+Cari versi arsip	ค้นหาสำเนาที่เก็บถาวร
+Buka pengaturan	เปิดการตั้งค่า
+Ke beranda	ไปที่หน้าแรก
+Tab dan jendela	แท็บและหน้าต่าง
+Tab Angin, privat dan hilang sendiri	แท็บสายลม ส่วนตัว และหายไปเอง
+Tutup tab	ปิดแท็บ
+Buka lagi tab yang ditutup	เปิดแท็บที่ปิดไว้อีกครั้ง
+Tutup tab kembar	ปิดแท็บที่ซ้ำกัน
+Grupkan tab per situs	จัดกลุ่มแท็บตามไซต์
+Tab berikutnya	แท็บถัดไป
+Tab sebelumnya	แท็บก่อนหน้า
+Lepas tab ke jendela baru	ย้ายแท็บไปที่หน้าต่างใหม่
+Kembalikan tab ke jendela utama	กลับแท็บไปที่หน้าต่างหลัก
+Lepas tab lain dari memori	ยกเลิกการโหลดแท็บอื่นจากหน่วยความจำ
+Navigasi	การนำทาง
+Ke address bar	ไปที่แถบที่อยู่
+Tunjuk video yang mau diunduh	ชี้ไปที่วิดีโอเพื่อดาวน์โหลด
+Buat kode QR	สร้างรหัส QR
+Salin tautan bersih	คัดลอกลิงก์ที่สะอาด
+Alt+Kiri	Alt+Left
+Alt+Kanan	Alt+Right
+Muat ulang tanpa cache	โหลดซ้ำโดยไม่มีแคช
+Halaman	หน้าหนังสือ
+Terjemahkan halaman, atau kembalikan aslinya	แปลหน้าหรือคืนค่าต้นฉบับ
+Tangkap layar halaman	ถ่ายภาพหน้าจอของเพจ
+Simpan atau hapus bookmark	เพิ่มหรือลบบุ๊กมาร์ก
+Lihat kode sumber	ดูซอร์สโค้ดของหน้า
+Perbesar	ซูมเข้า
+Perkecil	ซูมออก
+Ukuran normal	ขนาดปกติ
+Ganti tema terang atau gelap	สลับระหว่างแสงและความมืด
+Tentang Flow	เกี่ยวกับ Flow
+Tab ini	แท็บนี้
+Tidak ada yang cocok. Coba kata lain.	ไม่มีการแข่งขัน ลองคำอื่นสิ
+Buka artikel dulu, lalu nyalakan mode baca.	เปิดบทความก่อน จากนั้นจึงเปิดโหมดการอ่าน
+Halaman ini tidak punya artikel yang cukup panjang untuk mode baca.	หน้านี้ไม่มีบทความที่ยาวพอสำหรับโหมดการอ่าน
+Kecilkan teks	ข้อความขนาดเล็กลง
+Besarkan teks	ข้อความขนาดใหญ่ขึ้น
+Dari {0}, sekitar {1} menit baca	จาก {0} ใช้เวลาประมาณ {1} นาทีในการอ่าน
+Disimpan ke folder unduhan: {0}	บันทึกลงในโฟลเดอร์ดาวน์โหลด: {0}
+Tangkapan layar gagal disimpan. Periksa folder unduhan.	ไม่สามารถบันทึกภาพหน้าจอได้ ตรวจสอบโฟลเดอร์ดาวน์โหลด
+Tidak ada video di halaman ini.	ไม่มีวิดีโอในหน้านี้
+Video ini tidak bisa dibuat mengambang.	วิดีโอนี้ไม่สามารถลอยได้
+Flow memakai {0} memori untuk semua jendela. Tutup tab yang berat untuk meringankan komputer.	Flow ใช้หน่วยความจำ {0} สำหรับหน้าต่างทั้งหมด ปิดแท็บที่มีน้ำหนักมากเพื่อแบ่งเบาภาระ
+Tidak aktif	ไม่ได้ใช้งาน
+Namanya dari udara yang mengalir, logonya kipas dengan empat bilah. Kipas yang baik terasa anginnya, bukan bunyinya; browser ini maunya begitu juga. Dulu namanya Pufutara Browser.	ชื่อมาจากลมพัด โลโก้คือ พัดลมสี่ใบพัด เมื่อมีพัดลมที่ดี คุณจะรู้สึกถึงสายลม ไม่ใช่เสียงรบกวน เบราว์เซอร์นี้ต้องการที่จะเหมือนกัน เมื่อก่อนเรียกว่า Pufutara Browser
+Versi {0}. Dibuat oleh Putra Azzam Elfathin, ditulis dengan Rust dan berjalan di atas mesin Chromium milik Windows (WebView2). Lisensi MIT.	เวอร์ชัน {0}. สร้างโดย Putra Azzam Elfathin เขียนด้วยภาษา Rust และทำงานบนกลไก Chromium ที่มาพร้อมกับ Windows (WebView2) ใบอนุญาตเอ็มไอที
+Lihat pintasan	แสดงแป้นพิมพ์ลัด
+Periksa pembaruan	ตรวจสอบการอัปเดต
+Putar kipas	หมุนพัดลม
+Halaman Flow ini tidak ada	ไม่มีหน้า Flow นี้
+Yang tersedia: pengaturan, riwayat, bookmark, unduhan, extension, pintasan, tugas, profil, sambutan, game, dan tentang. Tulis setelah flow://	พร้อมใช้งาน: การตั้งค่า ประวัติ บุ๊กมาร์ก ดาวน์โหลด ส่วนขยาย ทางลัด งาน โปรไฟล์ ยินดีต้อนรับ เกม และเกี่ยวกับ พิมพ์หลังจาก flow://
+Tanpa judul	ไม่มีชื่อ
+Tidak ada tab yang bisa dibuka kembali.	ไม่มีแท็บให้เปิดอีกครั้ง
+Bunyikan tab	เปิดเสียงแท็บ
+Bisukan tab	ปิดเสียงแท็บ
+Tab dibisukan.	ปิดเสียงแท็บแล้ว
+Suara tab diaktifkan.	เสียงของแท็บเปิดอยู่
+Belum ada bookmark. Tekan Ctrl+D untuk menambahkan halaman ini.	ยังไม่มีบุ๊กมาร์ก กด Ctrl+D เพื่อเพิ่มหน้านี้
+Hapus bookmark (Ctrl+D)	ลบบุ๊กมาร์ก (Ctrl+D)
+Bookmark halaman ini (Ctrl+D)	บุ๊คมาร์คหน้านี้ (Ctrl+D)
+Halaman ini tidak bisa di-bookmark.	หน้านี้ไม่สามารถบุ๊กมาร์กได้
+Bookmark ditambahkan.	เพิ่มบุ๊กมาร์กแล้ว
+Kembalikan {0} tab sebelumnya?	คืนค่า {0} แท็บก่อนหน้าหรือไม่
+, dan {0} lainnya	และอีก {0} รายการ
+Kembalikan	กู้คืน
+Ini hanya untuk halaman web.	ใช้งานได้เฉพาะบนหน้าเว็บเท่านั้น
+Halaman ini tidak punya pencarian.	หน้านี้ไม่มีการค้นหา
+Gagal membuka dialog cetak.	ไม่สามารถเปิดกล่องโต้ตอบการพิมพ์ได้
+Halaman disimpan.	บันทึกหน้าแล้ว
+Situs ini	เว็บไซต์นี้
+{0} mau membuka jendela baru	{0} ต้องการเปิดหน้าต่างใหม่
+Ditahan karena muncul tanpa kamu klik.	ระงับไว้เพราะมันปรากฏขึ้นโดยไม่ต้องคลิก
+Abaikan	ไม่สนใจ
+Bawaan	ค่าเริ่มต้น
+Isian itu belum benar, jadi tidak disimpan.	รายการนั้นไม่ถูกต้อง ดังนั้นจึงไม่ได้รับการบันทึก
+Terang, gelap, atau mengikuti Windows.	สว่าง มืด หรือเหมือนกับ Windows
+Ikuti Windows	ตาม Windows
+Terang	สว่าง
+Gelap	มืด
+Hapus data penjelajahan?	ล้างข้อมูลการท่องเว็บใช่ไหม
+Riwayat, cache, cookie, dan data situs akan dihapus. Tindakan ini tidak bisa dibatalkan.	ประวัติ แคช คุกกี้ และข้อมูลไซต์จะถูกลบ สิ่งนี้ไม่สามารถยกเลิกได้
+Data penjelajahan dihapus.	ล้างข้อมูลการท่องเว็บแล้ว
+Kembalikan tampilan bawaan?	คืนค่ารูปลักษณ์เริ่มต้นหรือไม่
+Warna, bentuk, dan tata letak kembali seperti awal. Data dan akunmu tidak berubah.	สี รูปร่าง และเค้าโครงย้อนกลับไปที่จุดเริ่มต้น ข้อมูลและบัญชีของคุณไม่เปลี่ยนแปลง
+DNS Windows	Windows DNS
+Cloudflare Keluarga	ครอบครัวคลาวด์แฟลร์
+AdGuard (tahan iklan)	AdGuard (บล็อกโฆษณา)
+AdGuard Keluarga	ครอบครัว AdGuard
+Buka ulang Flow?	รีสตาร์ท Flow ไหม
+DNS baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	DNS ใหม่จะถูกใช้หลังจาก Flow รีสตาร์ท แท็บเดียวกันจะเปิดขึ้นอีกครั้ง
+Memeriksa server DNS...	กำลังตรวจสอบเซิร์ฟเวอร์ DNS...
+Server itu tidak menjawab, jadi tidak dipakai. {0}	เซิร์ฟเวอร์นั้นไม่ตอบ ดังนั้นจึงไม่ได้ใช้ {0}
+Server DNS menjawab dalam {0} ms.	เซิร์ฟเวอร์ DNS ตอบกลับภายใน {0} มิลลิวินาที
+Alamat sendiri	ที่อยู่ที่กำหนดเอง
+Alamat server DNS	ที่อยู่เซิร์ฟเวอร์ DNS
+Alamat DNS lewat HTTPS dari penyediamu, misalnya NextDNS.	ที่อยู่ DNS ผ่าน HTTPS จากผู้ให้บริการของคุณ เช่น NextDNS
+Periksa dan pakai	ตรวจสอบและใช้งาน
+DNS terenkripsi	DNS ที่เข้ารหัส
+Nama situs yang kamu buka tidak terbaca oleh penyedia internet, tapi terlihat oleh penyedia DNS pilihanmu.	ผู้ให้บริการอินเทอร์เน็ตของคุณไม่สามารถอ่านชื่อของเว็บไซต์ที่คุณเปิดได้ แต่ผู้ให้บริการ DNS ที่คุณเลือกสามารถอ่านได้
+Letak tab	ตำแหน่งแท็บ
+Di atas	ที่ด้านบน
+Di samping kiri	ที่ด้านซ้าย
+Mode performa	โหมดประสิทธิภาพ
+Versi	เวอร์ชัน
+Periksa	ตรวจสอบ
+Dipakai sekarang	ใช้งานอยู่ครับ
+Menghitung...	กำลังคำนวณ...
+Ringankan	เพิ่มหน่วยความจำ
+{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	{0} สำหรับหน้าต่างและแท็บทั้งหมด Lighten ยกเลิกการโหลดแท็บอื่นๆ โดยไม่ต้องปิด
+Belum bisa dihitung.	ยังไม่สามารถวัดได้
+Grafis dan game 3D	กราฟิกและเกมสามมิติ
+Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	ดูว่าการ์ดกราฟิกใดที่ใช้และเกม 3D สามารถรันได้หรือไม่
+Utama	ทั่วไป
+Yang paling sering dicari: browser utama, saat dibuka, dan pembaruan.	สิ่งที่ผู้คนมองหามากที่สุด: เบราว์เซอร์เริ่มต้น การเริ่มต้นระบบ และการอัปเดต
+Tab terakhir	แทป จากครั้งที่แล้ว
+Yang dilakukan dengan tab sebelumnya saat Flow dibuka.	จะทำอย่างไรกับแท็บก่อนหน้าเมื่อ Flow เปิดขึ้น
+Tanya dulu	ถามก่อน
+Langsung buka	เปิดแท็บ
+Jangan buka	อย่าเปิดแท็บ
+Ukuran halaman	ขนาดหน้า
+Zoom untuk situs yang belum kamu ubah sendiri.	ซูมหาไซต์ที่คุณไม่ได้เปลี่ยนแปลงตัวเอง
+Perbarui otomatis	อัปเดตอัตโนมัติ
+Versi baru dipasang diam-diam dan dipakai saat Flow dibuka lagi.	เวอร์ชันใหม่จะติดตั้งอย่างเงียบๆ และจะถูกใช้ในครั้งถัดไปที่เปิด Flow
+Ulangi langkah awal dan pengenalan fiturnya.	ทำซ้ำขั้นตอนแรกและทัวร์ชมฟีเจอร์
+Putar	เล่น
+Versi {0}, pembuat, dan mesin web.	เวอร์ชัน {0}, ผู้สร้าง และเว็บเอ็นจิ้น
+Tampilan	หน้าตา
+Terang atau gelap, warna, huruf, dan bentuk.	สว่างหรือมืด สี แบบอักษร และรูปร่าง
+Warna tombol	สีของปุ่ม
+Untuk tombol utama, saklar, dan penanda.	สำหรับปุ่มหลัก สวิตช์ และเครื่องหมาย
+Warna jendela	สีหน้าต่าง
+Mewarnai bar judul, tab, dan toolbar.	ใส่สีให้กับแถบชื่อเรื่อง แท็บ และแถบเครื่องมือ
+Gelapkan semua situs	โหมดมืดสำหรับทุกเว็บไซต์
+Situs tanpa mode gelap ikut digelapkan. Beberapa gambar bisa tampak aneh.	ไซต์ที่ไม่มีโหมดมืดก็จะมืดลงเช่นกัน ภาพบางภาพอาจจะดูแปลกๆ
+Sudut	มุม
+Bentuk sudut tombol, kartu, dan menu.	รูปร่างมุมของปุ่ม การ์ด และเมนู
+Bulat	มน
+Sedang	กลาง
+Kotak	เหลี่ยม
+Kerapatan	ความหนาแน่นของอินเทอร์เฟซ
+Rapat memberi ruang lebih untuk halaman.	ขนาดกะทัดรัดทำให้มีพื้นที่สำหรับเพจมากขึ้น
+Lega	โปร่ง
+Rapat	กระชับ
+Huruf	แบบอักษร
+Huruf untuk Flow, bukan untuk situs.	แบบอักษรสำหรับ Flow ไม่ใช่สำหรับไซต์
+Tulisan tangan	การเขียนด้วยลายมือ
+Ukuran tampilan	ขนาดอินเทอร์เฟซ
+Memperbesar tab, tombol, dan menu.	ทำให้แท็บ ปุ่ม และเมนูมีขนาดใหญ่ขึ้น
+Tampilan bawaan	ลักษณะที่ปรากฏเริ่มต้น
+Mengembalikan semua warna, bentuk, dan tata letak.	คืนค่าสี รูปร่าง และเค้าโครงทั้งหมด
+Letak dan bentuk tab, serta Tab Angin.	ตำแหน่งและรูปร่างของแท็บ และ แท็บสายลม
+Bentuk tab	รูปร่างแท็บ
+Hanya untuk tab di atas.	สำหรับแท็บด้านบนเท่านั้น
+Menyatu dengan toolbar	เข้าร่วมกับแถบเครื่องมือ
+Pil terpisah	แยกรูปทรงโค้งมน
+Garis bawah	ขีดเส้นใต้
+Tombol tutup tab	ปุ่มที่ปิดแท็บ
+Tanda silang di tiap tab.	กากบาทในแต่ละแท็บ
+Selalu tampil	มองเห็นได้เสมอ
+Saat disentuh kursor	เมื่อตัวชี้เมาส์อยู่เหนือมัน
+Tab baru dibuka	ที่แท็บใหม่เปิดขึ้น
+Tautan selalu dibuka di sebelah halaman asalnya.	ลิงก์จะเปิดถัดจากหน้าที่ลิงก์มาเสมอ
+Di paling ujung	ในตอนท้ายสุด
+Di sebelah tab ini	ถัดจากแท็บนี้
+Lebar tab di atas	ความกว้างของแท็บด้านบน
+Tab mengecil sendiri kalau banyak.	แท็บจะหดตัวเองเมื่อมีจำนวนมาก
+Lebar tab di samping	ความกว้างของแถบด้านข้าง
+Dipakai kalau tab di samping kiri.	ใช้เมื่อแท็บอยู่ทางด้านซ้าย
+Lewat, lalu hilang	ผ่านไปแล้วก็จากไป
+Tab privat di jendela biasa. Menutup dirinya sendiri, tanpa riwayat dan cookie. Ctrl+Shift+K.	แท็บส่วนตัวในหน้าต่างปกติ ปิดตัวเองโดยไม่มีประวัติหรือคุกกี้ Ctrl+Shift+K
+Buka Tab Angin	เปิดแท็บสายลม
+Hilang setelah	หายไปหลังจากเวลานี้
+Berlaku untuk Tab Angin berikutnya.	ใช้กับตัวถัดไป แท็บสายลม
+5 menit	5 นาที
+10 menit	10 นาที
+30 menit	30 นาที
+1 jam	1 ชั่วโมง
+Tombol dan alamat	ปุ่มและที่อยู่
+Pilih tombol yang tampil di atas. Yang disembunyikan tetap bisa dipakai dari menu.	เลือกปุ่มที่แสดงด้านบน สิ่งที่ซ่อนไว้ยังคงใช้งานได้จากเมนู
+Kembali ke halaman awal. Alt+Home tetap jalan.	ไปที่หน้าแรก Alt+Home ยังคงใช้งานได้
+Alt+Kanan tetap jalan.	Alt+Right ยังคงใช้งานได้
+Ctrl+R tetap jalan.	Ctrl+R ยังคงใช้งานได้
+Bintang di kotak alamat. Ctrl+D tetap jalan.	ดาวในแถบที่อยู่ Ctrl+D ยังคงใช้งานได้
+Blokir situs, kunci, kode QR, layar terbagi, dan lainnya.	บล็อกไซต์ ล็อค รหัส QR แยกหน้าจอ และอื่นๆ
+Muncul di situs video yang dikenal.	ปรากฏบนไซต์วิดีโอที่รู้จัก
+Daftar berkas yang diunduh. Ctrl+J tetap jalan.	รายการไฟล์ที่ดาวน์โหลด Ctrl+J ยังคงใช้งานได้
+Hanya yang kamu sematkan di halaman Extension.	เฉพาะอันที่คุณปักหมุดบนหน้าส่วนขยายเท่านั้น
+Jumlah tab di pojok kanan atas, untuk mencari dan mengelompokkan.	จำนวนแท็บที่มุมขวาบนสำหรับการค้นหาและการจัดกลุ่ม
+Pemakaian memori saat ini. Klik untuk melepas tab lain.	การใช้หน่วยความจำในปัจจุบัน คลิกเพื่อยกเลิกการโหลดแท็บอื่น
+Tampil di samping gambar profil.	ปรากฏถัดจากรูปโปรไฟล์
+Kotak alamat	แถบที่อยู่
+Isi kotak alamat	เนื้อหาแถบที่อยู่
+Alamat lengkap muncul lagi saat kotaknya diklik.	ที่อยู่แบบเต็มจะกลับมาเมื่อคุณคลิกแถบ
+Nama situs jelas, sisanya abu-abu	ชื่อไซต์ชัดเจน ที่เหลือเป็นสีเทา
+Bersih, hanya nama situs	สะอาด ชื่อไซต์เท่านั้น
+Alamat lengkap	ที่อยู่เว็บแบบเต็ม
+Letak tulisan	ตำแหน่งข้อความ
+Saat kotaknya tidak sedang diketik.	ขณะที่คุณไม่ได้พิมพ์ลงไป
+Rata kiri	จัดชิดซ้าย
+Di tengah	อยู่ตรงกลาง
+Deretan bookmark di bawah kotak alamat. Ctrl+Shift+B.	แถวบุ๊กมาร์กด้านล่างแถบที่อยู่ Ctrl+Shift+B
+Ikon saja	ไอคอนเท่านั้น
+Nama disembunyikan supaya muat lebih banyak.	ซ่อนชื่อเพื่อให้พอดีมากขึ้น
+Latar dan isi halaman yang muncul saat membuka tab baru.	พื้นหลังและเนื้อหาของหน้าที่แสดงในแท็บใหม่
+Redupkan latar	หรี่แสงพื้นหลัง
+Supaya tulisan tetap terbaca.	ช่วยให้ข้อความสามารถอ่านได้
+Tata letak	เค้าโครง
+Letak jam, pencarian, dan pintasan.	นาฬิกา การค้นหา และทางลัดไปอยู่ที่ไหน
+Menu titik tiga	เมนูสามจุด
+Aplikasi yang tampil duluan di pojok kanan atas.	แอพที่แสดงเป็นอันดับแรกที่มุมขวาบน
+Aplikasi Google	แอปของ Google
+Ekosistem Pufutara	ระบบนิเวศ Pufutara
+Jam	นาฬิกา
+Jam besar di atas kotak pencarian.	นาฬิกาขนาดใหญ่เหนือช่องค้นหา
+Format 24 jam	รูปแบบ 24 ชั่วโมง
+Matikan untuk 1 sampai 12.	ปิดเป็นเวลา 1 ถึง 12
+Sapaan	ข้อความทักทาย
+Selamat pagi, siang, sore, atau malam.	สวัสดีตอนเช้า บ่าย หรือเย็น
+Sapaan sendiri	คำทักทายของคุณเอง
+Kosongkan untuk sapaan sesuai jam.	เว้นว่างไว้สำหรับคำทักทายที่ตามเวลา
+Semangat hari ini.	มีวันที่ดี
+Pintasan situs	ทางลัดเว็บไซต์
+Deretan ikon situs favorit.	แถวของไอคอนไซต์โปรด
+Diambil dari riwayat di komputer ini.	นำมาจากประวัติบนคอมพิวเตอร์เครื่องนี้
+Kotak catatan yang tersimpan sendiri.	กล่องบันทึกย่อที่ช่วยตัวเอง
+Bentuk pencarian	รูปร่างของช่องค้นหา
+Sudut kotak pencarian.	มุมของช่องค้นหา
+Ukuran pintasan	ขนาดทางลัด
+Besar ikon situs.	ขนาดของไอคอนไซต์
+Kecil	เล็ก
+Besar	ใหญ่
+Pakai situs lain	ใช้เว็บไซต์อื่น
+Isi alamat kalau tab baru mau langsung membuka situs tertentu.	ป้อนที่อยู่หากควรเปิดแท็บใหม่ในบางไซต์
+Pencarian dan saran	ค้นหาและข้อเสนอแนะ
+Mesin pencari, saran saat mengetik, dan AI.	เครื่องมือค้นหา คำแนะนำในขณะที่คุณพิมพ์ และ AI
+Dari mesin pencari	จากเครื่องมือค้นหา
+Yang kamu ketik dikirim ke mesin pencari pilihanmu. Jendela privat tidak pernah mengirimnya.	สิ่งที่คุณพิมพ์จะถูกส่งไปยังเครื่องมือค้นหาที่คุณเลือก หน้าต่างส่วนตัวไม่เคยส่งมัน
+Sumber saran	แหล่งแนะนำ
+Mesin pencari buatan sendiri tidak punya saran, jadi pilih sumbernya di sini.	เครื่องมือค้นหาของคุณเองไม่มีข้อเสนอแนะ ดังนั้นให้เลือกแหล่งที่มาที่นี่
+Ikuti mesin pencari	เช่นเดียวกับเครื่องมือค้นหา
+Dari riwayat	จากประวัติการเรียกดู
+Satu baris bisa dihapus langsung dari daftar saran, atau dengan Shift+Delete.	คุณสามารถลบบรรทัดในรายการคำแนะนำได้เลย หรือใช้ Shift+Delete
+Dari bookmark	จากบุ๊กมาร์ก
+Bookmark yang cocok muncul paling atas.	บุ๊กมาร์กที่ตรงกันจะปรากฏที่ด้านบน
+Pindah ke tab	สลับไปที่แท็บนี้
+Tab yang sudah terbuka muncul di saran, jadi tidak dibuka dua kali.	แท็บที่เปิดอยู่แล้วจะปรากฏในคำแนะนำ ดังนั้นจึงไม่สามารถเปิดได้สองครั้ง
+Lengkapi alamat	ที่อยู่ที่สมบูรณ์
+Ketik "you", Enter, langsung ke YouTube kalau kamu sering membukanya.	พิมพ์ “คุณ” Enter และตรงไปที่ YouTube หากคุณเปิดบ่อยๆ
+AI dan jalan pintas	AI และทางลัด
+Tombol Tanya AI	ปุ่ม “ถาม AI”
+Dipakai di tab baru dan saat mengetik !ai.	ใช้ในแท็บใหม่และเมื่อคุณพิมพ์ !ai
+Alamat AI	ที่อยู่เว็บเอไอ
+Tulis %s di tempat pertanyaan kalau situsnya mendukung.	ใส่ %s ตรงที่คำถามหากไซต์รองรับ
+Jalan pintas tanda seru	ทางลัดเครื่องหมายอัศเจรีย์
+!yt untuk YouTube, !ig, !w, dan ribuan lain. Kode yang tidak dikenal diteruskan ke Brave Search.	!yt for YouTube, !ig, !w, and thousands more. Unknown codes are passed on to Brave Search.
+Performa	ประสิทธิภาพ
+Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	พัดลมหมุนเร็วแค่ไหน: บันทึกหน่วยความจำ สมดุล หรือเต็มกำลัง
+Kecepatan kipas	ความเร็วพัดลม
+Keadaan sekarang	สถานะปัจจุบัน
+Tab paling berat	แท็บที่ใช้หน่วยความจำมากที่สุด
+Memori tiap tab, dari yang terbesar.	หน่วยความจำต่อแท็บ ใหญ่ที่สุดก่อน
+Atur sendiri	การตั้งค่าด้วยตนเอง
+Tidurkan tab	วางแท็บเข้าสู่โหมดสลีป
+Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	แท็บที่คุณไม่ได้เปิดมาระยะหนึ่งแล้วหยุดใช้โปรเซสเซอร์ แท็บที่เล่นเสียงจะตื่นอยู่เสมอ
+Setelah 1 jam	หลังจากผ่านไป 1 ชั่วโมง
+Batas memori	ขีดจำกัดหน่วยความจำ
+Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	เมื่อเกินแท็บที่คุณไม่ได้ดูนานที่สุดจะถูกยกเลิกการโหลดและโหลดอีกครั้งเมื่อเปิด แท็บที่ปักหมุด แท็บที่เล่นเสียง หรือแท็บที่ถูกเติมไว้จะปลอดภัย
+Tanpa batas	ไม่มีขีดจำกัด
+1,5 GB	1.5 กิกะไบต์
+Hemat memori kartu grafis	บันทึกหน่วยความจำกราฟิก
+Matikan kalau gulir terasa berat di layar 4K. Game 3D tetap memakai kartu grafis. Berlaku setelah dibuka ulang.	ปิดหากรู้สึกว่าการเลื่อนดูหนักหน่วงบนหน้าจอ 4K เกม 3D ยังคงใช้การ์ดจอ ใช้หลังจากรีสตาร์ท
+Tahan putar otomatis	หยุดเล่นอัตโนมัติ
+Video dan suara menunggu sampai halamannya kamu klik. Berlaku setelah dibuka ulang.	ภาพและเสียงรอจนกว่าคุณจะคลิกหน้า ใช้หลังจากรีสตาร์ท
+Situs yang tidak pernah tidur	เว็บไซต์ที่ไม่เคยหลับใหล
+Satu alamat per baris. Untuk musik, chat, atau halaman yang harus tetap jalan.	หนึ่งที่อยู่ต่อบรรทัด สำหรับเพลง แชท หรือเพจที่ต้องดำเนินการต่อไป
+Privasi	ความเป็นส่วนตัว
+Iklan, pelacak, DNS, dan jejak penjelajahan.	โฆษณา ตัวติดตาม DNS และการติดตามการสืบค้น
+Iklan dan pelacak	โฆษณาและเครื่องมือติดตาม
+Blokir iklan dan pelacak	บล็อกโฆษณาและเครื่องมือติดตาม
+Situs yang boleh beriklan	ไซต์ได้รับอนุญาตให้แสดงโฆษณา
+Satu alamat per baris.	หนึ่งที่อยู่ต่อบรรทัด
+Alamat iklan tambahan	ที่อยู่โฆษณาเพิ่มเติม
+Ikut disaring di semua situs. Satu alamat per baris.	กรองในทุกไซต์ด้วย หนึ่งที่อยู่ต่อบรรทัด
+Situs dan jaringan	ไซต์และเครือข่าย
+Situs yang diblokir	เว็บไซต์ที่ถูกบล็อก
+Tidak bisa dibuka sama sekali. Satu alamat per baris, subdomainnya ikut.	ไม่สามารถเปิดได้เลย หนึ่งที่อยู่ต่อบรรทัด รวมโดเมนย่อย
+Wajib lewat DNS ini	ต้องใช้ DNS นี้เสมอ
+Kalau server DNS-nya mati, situs tidak bisa dibuka. Kalau dimatikan, DNS Windows dipakai sebagai cadangan.	หากเซิร์ฟเวอร์ DNS หยุดทำงาน จะไม่สามารถเปิดไซต์ได้ เมื่อปิด Windows DNS จะถูกใช้เป็นทางเลือก
+Riwayat, cache, cookie, dan data situs.	ประวัติ แคช คุกกี้ และข้อมูลไซต์
+Hapus data	ลบข้อมูลการท่องเว็บ
+Kata sandi untuk profil dan situs, dan mode fokus untuk belajar.	รหัสผ่านสำหรับโปรไฟล์และไซต์ และโหมดโฟกัสสำหรับการเรียน
+Kunci dan mode fokus	ล็อคและโหมดโฟกัส
+Kunci dengan kata sandi, atau tahan situs pengganggu selama belajar.	ล็อคด้วยรหัสผ่านหรือระงับไซต์ที่รบกวนสมาธิในขณะที่คุณเรียน
+Kata sandi tersimpan	รหัสผ่านที่บันทึกไว้
+Lihat, impor, dan ubah sandi yang disimpan Flow.	ดู นำเข้า และแก้ไขรหัสผ่านที่ Flow บันทึกไว้
+Biarkan aplikasi AI menjelajah lewat Flow, bukan Chrome. Mati sampai kamu menyalakannya.	ให้แอป AI เรียกดูผ่าน Flow แทน Chrome ปิดจนกว่าคุณจะเปิดเครื่อง
+Tempat simpan dan kecepatan unduhan.	การดาวน์โหลดไปอยู่ที่ไหนและเร็วแค่ไหน
+Folder unduhan	โฟลเดอร์ดาวน์โหลด
+Folder Downloads milik Windows.	โฟลเดอร์ดาวน์โหลดของ Windows
+Tanya lokasi	ถามว่าจะเก็บที่ไหน
+Pilih tempat simpan setiap kali mengunduh.	เลือกสถานที่สำหรับการดาวน์โหลดทุกครั้ง
+Unduhan cepat	การดาวน์โหลดที่รวดเร็ว
+Berkas di atas 3 MB diambil lewat beberapa jalur sekaligus. Kalau servernya tidak mendukung, dipakai cara biasa.	ไฟล์ที่มีขนาดเกิน 3 MB จะถูกดึงมาจากการเชื่อมต่อหลายรายการพร้อมกัน หากเซิร์ฟเวอร์ไม่รองรับ ก็จะใช้วิธีปกติ
+Mati	ปิด
+4 jalur	4 การเชื่อมต่อ
+8 jalur	8 การเชื่อมต่อ
+16 jalur	16 การเชื่อมต่อ
+Bagian pengaturan	ส่วนการตั้งค่า
+Cari pengaturan	ค้นหาการตั้งค่า
+Tidak ada pengaturan yang cocok. Coba kata lain, misalnya "tab" atau "iklan".	ไม่มีการตั้งค่าที่ตรงกัน ลองใช้คำอื่น เช่น “tab” หรือ “ads”
+Pembaruan	อัพเดท
+Lainnya	เพิ่มเติม
+Bentuk	รูปทรง
+Letak	ตำแหน่ง
+Tab gagal dibuka: {0}	ไม่สามารถเปิดแท็บได้: {0}
+Tab baru di sebelahnya	แท็บใหม่อยู่ข้างๆ
+Duplikat	ทำซ้ำแท็บนี้
+Lepas sematan	เลิกปักหมุด
+Sematkan tab	ปักหมุดแท็บ
+Masukkan ke grup baru	เพิ่มในกลุ่มใหม่
+grup tanpa nama	กลุ่มที่ไม่มีชื่อ
+Masukkan ke {0}	เพิ่มในกลุ่ม {0}
+Keluarkan dari grup	ลบออกจากกลุ่ม
+Tukar sisi	สลับทั้งสองด้าน
+Akhiri layar terbagi	สิ้นสุดการแบ่งหน้าจอ
+Layar terbagi dengan tab baru	แยกหน้าจอด้วยแท็บใหม่
+Layar terbagi dengan tab ini	แยกหน้าจอด้วยแท็บนี้
+Lepas ke jendela baru	ย้ายไปที่หน้าต่างใหม่
+Kembalikan ke jendela utama	กลับไปที่หน้าต่างหลัก
+Tutup tab lain	ปิดแท็บอื่นๆ
+Tutup tab di sebelah kanan	ปิดแท็บทางด้านขวา
+Buka di tab baru	เปิดในแท็บใหม่
+Buka di latar belakang	เปิดในพื้นหลัง
+{0}. Klik untuk membuka.	{0}. คลิกเพื่อเปิด
+Tab Angin tidak bisa dipindah ke jendela lain.	ไม่สามารถย้าย แท็บสายลม ไปยังหน้าต่างอื่นได้
+Jendela ini hanya punya satu tab.	หน้าต่างนี้มีเพียงแท็บเดียวเท่านั้น
+Google Gambar	Google รูปภาพ
+Google Berita	Google ข่าวสาร
+Google Terjemahan	Google แปลภาษา
+Wikipedia Indonesia	วิกิพีเดียชาวอินโดนีเซีย
+Wikipedia Inggris	วิกิพีเดียภาษาอังกฤษ
+https://translate.google.com/?sl=auto&tl=id&text=%s	https://translate.google.com/?sl=auto&tl=th&text=%s
+Taruh di kotak untuk diubah	วางไว้ในแถบเพื่อแก้ไข
+Hapus dari riwayat	ลบออกจากประวัติ
+Grup	กลุ่ม
+{0}: {1} tab. Klik untuk {2}, klik kanan untuk mengubah.	{0}: {1} แท็บ คลิกเพื่อ {2} คลิกขวาเพื่อแก้ไข
+membuka	ขยาย
+melipat	พับ
+Nama grup	ชื่อกลุ่ม
+Warna {0}	สี {0}
+Grup tab	กลุ่มของแท็บ
+Tab baru di grup ini	แท็บใหม่ในกลุ่มนี้
+Bubarkan grup	ลบแท็บออกจากกลุ่ม
+Tutup grup	ปิดกลุ่มนี้
+{0} tab kembar ditutup. Ctrl+Shift+T untuk membukanya lagi.	ปิดแท็บที่ซ้ำกัน {0} รายการแล้ว Ctrl+Shift+T เพื่อเปิดใหม่อีกครั้ง
+Tidak ada tab kembar.	ไม่มีแท็บที่ซ้ำกัน
+{0} grup dibuat.	สร้างแล้ว {0} กลุ่ม
+Belum ada dua tab dari situs yang sama di luar grup.	ยังไม่มีสองแท็บจากไซต์เดียวกันภายนอกกลุ่ม
+Cari tab	ค้นหาแท็บ
+Tidak ada tab yang cocok.	ไม่มีแท็บที่ตรงกัน
+Baru ditutup	แท็บที่เพิ่งปิดไป
+{0} tab terbuka	เปิดแท็บ {0} แท็บ
+Grupkan per situs	จัดกลุ่มแท็บตามเว็บไซต์
+Tutup yang kembar	ปิดแท็บที่ซ้ำกัน
+Lepas dari memori	ยกเลิกการโหลดจากหน่วยความจำ
+Bisukan atau bunyikan	เปิดหรือปิดเสียง
+Tegel	กระเบื้องปูพื้น
+Kertas	กระดาษ
+Kipas	พัดลม
+Bukit	เนินเขา
+Kota	เส้นขอบฟ้าของเมือง
+Fajar	พระอาทิตย์ขึ้น
+Laguna	ลากูน
+Malam	กลางคืน
+Gambar sendiri	รูปภาพของคุณเอง
+Halaman Flow	หน้าของเบราว์เซอร์ Flow
+Ini bagian dari browsernya, bukan situs web. Isinya ada di komputermu.	นี่เป็นส่วนหนึ่งของเบราว์เซอร์ ไม่ใช่เว็บไซต์ เนื้อหาอยู่ในคอมพิวเตอร์ของคุณ
+Koneksi aman	การเชื่อมต่อที่ปลอดภัย
+Yang kamu kirim ke situs ini, seperti kata sandi, dienkripsi di perjalanan. Ini tidak menjamin pemilik situsnya jujur.	สิ่งที่คุณส่งไปยังไซต์นี้ เช่น รหัสผ่าน จะถูกเข้ารหัสระหว่างทาง นั่นไม่ได้รับประกันว่าเจ้าของเว็บไซต์จะซื่อสัตย์
+Komputer ini	คอมพิวเตอร์เครื่องนี้
+Server di komputer ini	เซิร์ฟเวอร์บนคอมพิวเตอร์เครื่องนี้
+Halaman ini datang dari komputermu sendiri dan tidak lewat internet. Isi kata sandi hanya kalau kamu tahu program yang menjalankannya.	หน้านี้มาจากคอมพิวเตอร์ของคุณเอง ไม่ใช่ทางอินเทอร์เน็ต ป้อนรหัสผ่านเฉพาะในกรณีที่คุณรู้จักโปรแกรมที่อยู่เบื้องหลังเท่านั้น
+Jaringan lokal	เครือข่ายท้องถิ่น
+Jaringan lokal, jangan isi sandi penting	เครือข่ายท้องถิ่น ไม่ต้องใส่รหัสผ่านที่สำคัญ
+Koneksi jaringan lokal, tidak dienkripsi	การเชื่อมต่อเครือข่ายท้องถิ่น ไม่ได้เข้ารหัส
+Orang lain di Wi-Fi yang sama bisa membaca yang kamu ketik. Jangan isi kata sandi yang kamu pakai di tempat lain.	คนอื่นๆ ที่ใช้ Wi-Fi เดียวกันสามารถอ่านสิ่งที่คุณพิมพ์ได้ อย่าป้อนรหัสผ่านที่คุณใช้ที่อื่น
+Tidak aman	การเชื่อมต่อไม่ปลอดภัย
+Tidak aman, jangan isi sandi	ไม่ปลอดภัย ไม่ต้องใส่รหัสผ่าน
+Koneksi tidak aman	การเชื่อมต่อไม่ปลอดภัย
+Situs ini tidak mengenkripsi data. Kata sandi atau nomor kartu yang kamu kirim bisa dibaca orang lain.	ไซต์นี้ไม่ได้เข้ารหัสข้อมูล บุคคลอื่นสามารถอ่านรหัสผ่านหรือหมายเลขบัตรที่คุณส่งได้
+Sertifikat tidak dikenal	ใบรับรองที่ไม่รู้จัก
+Kamu memilih tetap membuka situs ini walau sertifikatnya tidak bisa diverifikasi. Bisa jadi yang menjawab bukan situs aslinya.	คุณเลือกที่จะเปิดไซต์นี้แม้ว่าจะไม่สามารถยืนยันใบรับรองได้ก็ตาม คุณอาจไม่ได้พูดคุยกับเว็บไซต์จริง
+Diizinkan	อนุญาต
+Ditolak	ปฏิเสธ
+{0}: {1}. Klik untuk mengganti.	{0}: {1} คลิกเพื่อเปลี่ยนแปลง
+Hapus cookie dan data yang disimpan situs ini	ลบคุกกี้และข้อมูลที่เว็บไซต์นี้เก็บไว้
+Semua setelan situs ini	การตั้งค่าทั้งหมดสำหรับไซต์นี้
+Blokir iklan di sini	บล็อกโฆษณาที่นี่
+Cookie	คุกกี้
+{0} cookie tersimpan	จัดเก็บคุกกี้ไว้ {0}
+Tidak ada cookie	ไม่มีคุกกี้
+Hapus data {0}?	ล้างข้อมูลของ {0}?
+Kamu akan keluar dari akun di situs ini, dan data yang disimpannya di komputer ini hilang.	คุณจะออกจากระบบไซต์นี้ และข้อมูลที่เก็บไว้ในคอมพิวเตอร์เครื่องนี้จะหายไป
+Data situs dihapus.	ล้างข้อมูลไซต์แล้ว
+Kamera	กล้อง
+Mikrofon	ไมโครโฟน
+Lokasi	การเข้าถึงตำแหน่ง
+Notifikasi	การแจ้งเตือน
+Papan klip	คลิปบอร์ด
+Banyak unduhan	ดาวน์โหลดหลายรายการ
+Ubah berkas	แก้ไขไฟล์
+Atur jendela	จัดการหน้าต่างแอป
+Daftar huruf	รายการแบบอักษร
+Alat MIDI	อุปกรณ์ MIDI
+Sensor gerak	เซ็นเซอร์ตรวจจับความเคลื่อนไหว
+Mode tamu tidak punya kunci situs.	โหมดผู้เยี่ยมชมไม่มีการล็อคไซต์
+Buat dulu kata sandi kuncinya, lalu kunci situs ini.	สร้างรหัสผ่านล็อคก่อน จากนั้นจึงล็อคไซต์นี้
+{0} terkunci. Buka dengan kata sandi kunci.	{0} ถูกล็อค เปิดด้วยรหัสผ่านล็อค
+Situs yang diatur	ไซต์ที่มีการตั้งค่า
+Diblokir	ถูกบล็อก
+{0} izin diatur	ตั้งค่าสิทธิ์แล้ว {0}
+Belum diatur	ไม่ได้กำหนดค่า
+Blokir situs ini	บล็อกเว็บไซต์นี้
+Tidak bisa dibuka sampai blokirnya dilepas.	ไม่สามารถเปิดได้จนกว่าคุณจะปลดล็อค
+Kunci dengan kata sandi	ล็อคด้วยรหัสผ่าน
+Lepas lewat halaman Kunci dan fokus.	ลบออกบนหน้าล็อคและโฟกัส
+Kata sandi kunci diminta sebelum situs terbuka.	มีการถามรหัสผ่านล็อคก่อนที่ไซต์จะเปิดขึ้น
+Atur	กำหนดค่า
+Jangan pernah tidurkan	ไม่เคยหลับใหล
+Tabnya tetap jalan di latar, untuk musik, chat, atau halaman yang lama.	แท็บต่างๆ ยังคงทำงานในพื้นหลัง สำหรับเพลง แชท หรือเพจที่ช้า
+Boleh beriklan	อนุญาตโฆษณาบนเว็บไซต์นี้
+Pemblokir iklan dimatikan khusus di situs ini.	ตัวบล็อกโฆษณาถูกปิดบนไซต์นี้เท่านั้น
+Klik sebuah izin untuk menggantinya: tanya dulu, diizinkan, atau ditolak.	คลิกการอนุญาตเพื่อเปลี่ยนแปลง: ถามก่อน อนุญาต หรือปฏิเสธ
+Tautan disalin tanpa penanda pelacak.	คัดลอกลิงก์โดยไม่มีแท็กติดตาม
+{0} diblokir.	{0} ถูกบล็อก
+{0} bisa dibuka lagi.	{0} สามารถเปิดได้อีกครั้ง
+Buka blokir situs	เลิกบล็อกเว็บไซต์
+Kunci situs ini	ล็อคเว็บไซต์นี้ด้วยรหัสผ่าน
+Terjemahkan	แปล
+Sembunyikan tombol Alat	ซ่อนปุ่มเครื่องมือ
+Tombol Alat disembunyikan. Alatnya tetap ada di menu titik tiga, dan tombolnya bisa dimunculkan lagi di Pengaturan.	ปุ่มเครื่องมือซ่อนอยู่ เครื่องมือยังอยู่ในเมนูสามจุด และคุณสามารถแสดงปุ่มได้อีกครั้งในการตั้งค่า
+Tautan atau tulisan	ลิงค์หรือข้อความ
+Isi kode QR	เนื้อหารหัส QR
+Kode QR	รหัส QR
+Salin gambar	คัดลอกรูปภาพ
+Gambar kode QR disalin.	คัดลอกรูปภาพรหัส QR แล้ว
+Gambar tidak bisa disalin.	ไม่สามารถคัดลอกรูปภาพได้
+Buka dulu halaman yang mau diterjemahkan.	เปิดหน้าที่คุณต้องการแปลก่อน
+Teks asli dikembalikan.	กู้คืนข้อความต้นฉบับแล้ว
+Menerjemahkan. Teks halaman ini dikirim ke Google Translate.	กำลังแปล ข้อความของหน้านี้ถูกส่งไปยัง Google แปลภาษา
+Penerjemah tidak menjawab. Coba lagi nanti.	ผู้แปลไม่ตอบ ลองอีกครั้งในภายหลัง
+Halaman ini tidak bisa diterjemahkan.	หน้านี้ไม่สามารถแปลได้
+Buka dulu halaman yang ada videonya.	เปิดหน้าที่มีวิดีโอก่อน
+Klik video yang mau diunduh. Esc untuk batal.	คลิกวิดีโอที่คุณต้องการดาวน์โหลด Esc เพื่อยกเลิก
+Buka link di tab baru	เปิดลิงก์ในแท็บใหม่
+Cari	ค้นหา
+Terjemahkan halaman	แปลหน้า
+Lihat sumber halaman	ดูซอร์สโค้ดของหน้า
+Tinggalkan halaman ini?	ออกจากหน้านี้?
+Perubahan yang belum disimpan bisa hilang.	การเปลี่ยนแปลงที่ไม่ได้บันทึกอาจสูญหาย
+Pilih gambar latar beranda	เลือกภาพพื้นหลังบ้าน
+Pilih folder extension (berisi manifest.json)	เลือกโฟลเดอร์ส่วนขยาย (พร้อม manifest.json)
+Pilih berkas extension	เลือกไฟล์นามสกุล
+Flow tidak bisa dibuka. Pastikan Microsoft Edge WebView2 Runtime terpasang.	ไม่สามารถเริ่ม Flow ได้ ตรวจสอบให้แน่ใจว่าได้ติดตั้ง Microsoft Edge WebView2 Runtime แล้ว
+Sambungan terputus.	การเชื่อมต่อขาดหายไป
+Server menjawab {0}.	เซิร์ฟเวอร์ตอบ {0}
+server menjawab {0}	เซิร์ฟเวอร์ตอบ {0}
+Berkas di server berubah.	ไฟล์บนเซิร์ฟเวอร์มีการเปลี่ยนแปลง
+Berkas ini ditolak oleh pemindai Windows.	เครื่องสแกน Windows ปฏิเสธไฟล์นี้
+Daftar isi alat tidak terbaca.	ไม่สามารถอ่านรายการไฟล์ของเครื่องมือได้
+Isi alat pengunduh tidak cocok, jadi tidak dipasang.	เครื่องมือดาวน์โหลดไม่ตรงกับผลรวมตรวจสอบ ดังนั้นจึงไม่ได้ติดตั้ง
+Alat pengunduh tidak bisa disimpan.	ไม่สามารถบันทึกเครื่องมือดาวน์โหลดได้
+Situsnya meminta login, jadi video ini tidak bisa diambil.	ไซต์ขอให้ลงชื่อเข้าใช้ ดังนั้นจึงไม่สามารถดึงวิดีโอนี้ได้
+Tidak ada video yang bisa diunduh di halaman itu.	ไม่มีวิดีโอให้ดาวน์โหลดในหน้านั้น
+Halaman itu tidak bisa dibuka. Periksa tautan dan internetmu.	ไม่สามารถเปิดหน้านั้นได้ ตรวจสอบลิงค์และอินเทอร์เน็ตของคุณ
+Video ini dilindungi DRM dan tidak bisa diunduh.	วิดีโอนี้ได้รับการปกป้องโดย DRM และไม่สามารถดาวน์โหลดได้
+Unduhan gagal.	การดาวน์โหลดล้มเหลว
+Alat pengunduh tidak bisa dijalankan.	ไม่สามารถเริ่มเครื่องมือดาวน์โหลดได้
+Menyiapkan alat pengunduh	กำลังเตรียมเครื่องมือดาวน์โหลด
+Folder unduhan tidak bisa ditulis.	ไม่สามารถเขียนโฟลเดอร์ดาวน์โหลดลงไปได้
+Menggabungkan gambar dan suara	รวมภาพและเสียง
+Gambar dan suara gagal digabung ({0}).	ไม่สามารถรวมภาพและเสียง ({0})
+Berkas tidak bisa dipindah ke folder unduhan.	ไม่สามารถย้ายไฟล์ไปยังโฟลเดอร์ดาวน์โหลดได้
+Mencari video	กำลังมองหาวิดีโอ
+berkas .crx rusak	ไฟล์ .crx เสียหาย
+isinya terlalu besar	เนื้อหามีขนาดใหญ่เกินไป
+tidak ada manifest.json yang sah	ไม่มี manifest.json ที่ถูกต้อง
+Extension tidak bisa dipasang: {0}.	ไม่สามารถติดตั้งส่วนขยาย: {0}
+Folder itu bukan extension: manifest.json tidak ada.	โฟลเดอร์นั้นไม่ใช่ส่วนขยาย: manifest.json หายไป
+Tautan itu bukan alamat web.	ลิงก์นั้นไม่ใช่ที่อยู่เว็บ
+Alamat harus diawali https://.	ที่อยู่ต้องขึ้นต้นด้วย https://
+Berkas itu bukan skrip pengguna.	ไฟล์นั้นไม่ใช่สคริปต์ผู้ใช้
+Unduhan dari Web Store gagal: {0}	การดาวน์โหลดจากเว็บสโตร์ล้มเหลว: {0}
+Mesin web menolak extension ini ({0}).	เว็บเอ็นจิ้นปฏิเสธส่วนขยายนี้ ({0})
+Tautan itu bukan halaman extension Chrome Web Store.	ลิงก์นั้นไม่ใช่หน้าส่วนขยายของ Chrome เว็บสโตร์
+alamat tidak sah	ที่อยู่ไม่ถูกต้อง
+tidak diizinkan: {0}	ไม่ได้รับอนุญาต: {0}
+pengalihan tidak sah	การเปลี่ยนเส้นทางไม่ถูกต้อง
+pengalihan ke http ditolak	เปลี่ยนเส้นทางไปยัง http ถูกปฏิเสธ
+pengalihan ke situs lain ditolak	เปลี่ยนเส้นทางไปยังไซต์อื่นถูกปฏิเสธ
+terlalu banyak pengalihan	มีการเปลี่ยนเส้นทางมากเกินไป
+jawaban terlalu besar	คำตอบนั้นใหญ่เกินไป
+Alamat DNS tidak sah.	ที่อยู่ DNS ไม่ถูกต้อง
+Server DNS tidak memberi alamat.	เซิร์ฟเวอร์ DNS ไม่ได้ให้ที่อยู่
+Ini bukan skrip pengguna: blok ==UserScript== dan @name tidak ada.	นี่ไม่ใช่สคริปต์ผู้ใช้: บล็อก ==UserScript== และ @name หายไป
+Skrip tidak bisa disimpan.	ไม่สามารถบันทึกสคริปต์ได้
+isi skrip bukan teks	สคริปต์ไม่ใช่ข้อความ
+Tidak bisa menghubungi server pembaruan.	ไม่สามารถเข้าถึงเซิร์ฟเวอร์การอัพเดต
+Berkas pembaruan terlalu besar.	ไฟล์อัพเดตมีขนาดใหญ่เกินไป
+Folder aplikasi tidak bisa ditulis.	ไม่สามารถเขียนโฟลเดอร์แอพลงไปได้
+Aplikasi sedang dipakai program lain.	มีการใช้งานแอปนี้โดยโปรแกรมอื่น
+Berkas baru gagal dipasang; versi lama tetap dipakai.	ไม่สามารถติดตั้งไฟล์ใหม่ได้ รุ่นเก่ายังใช้อยู่
+Pembaruan sedang dipasang oleh profil lain.	โปรไฟล์อื่นกำลังติดตั้งการอัปเดต
+Info pembaruan tidak terbaca.	ไม่สามารถอ่านข้อมูลการอัพเดตได้
+Alamat pembaruan tidak sah.	ที่อยู่การอัปเดตไม่ถูกต้อง
+Isi pembaruan tidak cocok, jadi tidak dipasang.	การอัปเดตไม่ตรงกับผลรวมตรวจสอบ ดังนั้นจึงไม่ได้ติดตั้ง
+Bahasa baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	ภาษาใหม่จะถูกใช้หลังจากที่ Flow รีสตาร์ท แท็บเดียวกันจะเปิดขึ้นอีกครั้ง
+Bahasa (Language)	ภาษา (Language)
+Untuk menu, pengaturan, dan pesan Flow. Isi situs tidak berubah.	สำหรับเมนู การตั้งค่า และข้อความของ Flow เนื้อหาของเว็บไซต์ไม่เปลี่ยนแปลง
+Gagal memuat	โหลดไม่สำเร็จ
+Tombol	ปุ่ม
+Latar	พื้นหลัง
+Isi	เนื้อหา
+Jejak	การสืบค้นร่องรอย
+Halaman diterjemahkan, termasuk halaman lain di situs ini. Alt+T untuk kembali ke aslinya.	แปลหน้าที่แล้ว รวมถึงหน้าอื่นๆ บนเว็บไซต์นี้ กด Alt+T เพื่อกลับไปยังต้นฉบับ
+Halaman ini sudah berbahasa {0}.	หน้านี้อยู่ใน {0} แล้ว
+Terjemahkan halaman ke	แปลหน้าเป็น
+Dipakai saat menekan Alt+T di situs berbahasa asing.	ใช้เมื่อคุณกด Alt+T บนไซต์ในภาษาอื่น
+Gambar profil di samping menu. Ctrl+Shift+M tetap jalan.	รูปโปรไฟล์ข้างเมนู Ctrl+Shift+M ยังคงใช้งานได้
+Tampilkan teks asli	แสดงข้อความต้นฉบับ
+Tampilkan semua	แสดงทั้งหมด
+Buka gambar di tab baru	เปิดภาพในแท็บใหม่
+Bahasa ini belum bisa diunduh. Periksa internet, lalu coba lagi.	ไม่สามารถดาวน์โหลดภาษานี้ได้ ตรวจสอบอินเทอร์เน็ตของคุณแล้วลองอีกครั้ง
+Bahasa ini tidak dikenal.	ภาษาที่ไม่รู้จัก
+Folder bookmark	โฟลเดอร์บุ๊กมาร์ก
+Tambah bookmark	เพิ่มบุ๊กมาร์ก
+Impor	นำเข้า
+Ekspor	ส่งออก
+Judul	ชื่อ
+Folder	โฟลเดอร์
+Tanpa folder	ไม่มีโฟลเดอร์
+Buka semua	เปิดทั้งหมด
+Ubah nama	เปลี่ยนชื่อ
+Ubah nama folder	เปลี่ยนชื่อโฟลเดอร์
+Kosongkan untuk membubarkan foldernya. Bookmark di dalamnya tetap ada.	ปล่อยว่างไว้เพื่อลบโฟลเดอร์ บุ๊กมาร์กข้างในถูกเก็บไว้
+Seret bookmark untuk mengurutkan atau memindahkannya ke folder lain.	ลากบุ๊กมาร์กเพื่อเรียงลำดับใหม่หรือย้ายไปยังโฟลเดอร์อื่น
+Belum ada bookmark. Tekan Ctrl+D pada halaman yang ingin disimpan, atau impor dari browser lama.	ยังไม่มีบุ๊กมาร์ก กด Ctrl+D บนเพจที่คุณต้องการเก็บไว้ หรือนำเข้าจากเบราว์เซอร์เก่าของคุณ
+Alamatnya harus alamat web, misalnya https://contoh.com.	ที่อยู่จะต้องเป็นที่อยู่เว็บ เช่น https://example.com
+Alamat ini sudah ada di bookmark.	ที่อยู่นี้ถูกบุ๊กมาร์กไว้แล้ว
+Bookmark disimpan.	บันทึกบุ๊กมาร์กแล้ว
+Tidak ada bookmark di berkas itu. Pakai berkas HTML hasil ekspor bookmark dari browser lama.	ไฟล์นั้นไม่มีบุ๊กมาร์ก ใช้ไฟล์ HTML ที่ส่งออกโดยเบราว์เซอร์เก่าของคุณ
+{0} bookmark diimpor, {1} dilewati karena sudah ada.	นำเข้าบุ๊กมาร์ก {0} รายการ, {1} ข้ามไปเนื่องจากคุณมีแล้ว
+Bookmark diekspor. Berkasnya bisa dibuka browser lain.	ส่งออกบุ๊กมาร์กแล้ว เบราว์เซอร์อื่นสามารถเปิดไฟล์ได้
+Berkasnya tidak bisa ditulis di sana.	ไม่สามารถบันทึกไฟล์ที่นั่นได้
+Spasi	ช่องว่าง
+Kiri	ซ้าย
+Atas	ขึ้น
+Kanan	ขวา
+Bawah	ลง
+Tekan tombolnya	กดปุ่ม
+Pakai Ctrl atau Alt, supaya tidak bentrok dengan mengetik.	ใช้ Ctrl หรือ Alt เพื่อไม่ให้รบกวนการพิมพ์
+Ctrl+Alt dipakai untuk mengetik simbol. Pilih yang lain.	Ctrl+Alt ใช้สำหรับพิมพ์สัญลักษณ์ เลือกอันอื่น
+Tombol itu dipakai untuk menyalin dan menempel. Pilih yang lain.	ปุ่มเหล่านั้นใช้เพื่อคัดลอกและวาง เลือกคนอื่นๆ
+{0} sudah dipakai untuk "{1}".	{0} ถูกใช้สำหรับ “{1}” แล้ว
+{0} sudah dipakai Flow.	{0} ถูกใช้โดย Flow แล้ว
+Kembalikan bawaan	คืนค่าเริ่มต้น
+Klik sebuah tombol, lalu tekan kombinasi barunya. Backspace mematikannya, Esc membatalkan.	คลิกคีย์ จากนั้นกดชุดค่าผสมใหม่ Backspace ปิดการทำงาน Esc ยกเลิก
+belum ada pintasan	ยังไม่มีทางลัด
+Pakai EasyList dan EasyPrivacy	ใช้ EasyList และ EasyPrivacy
+Daftar iklan dan pelacak buatan komunitas, diperbarui sendiri tiap 4 hari dari easylist.to. Ukurannya sekitar 4 MB. Kalau dimatikan, daftar pendek bawaan Flow yang dipakai.	รายการโฆษณาและเครื่องมือติดตามที่สร้างโดยชุมชน อัปเดตอัตโนมัติทุก 4 วันจาก easylist.to ประมาณ 4 เมกะไบต์ เมื่อปิด Flow จะใช้รายการสั้นของตัวเอง
+Tab samping saat tidak dipakai	แถบด้านข้างเมื่อไม่ได้ใช้งาน
+Muncul lagi saat kursor menyentuh tepi jendela di sisi tab.	โดยจะกลับมาเมื่อตัวชี้แตะขอบหน้าต่างด้านแท็บ
+Mengecil jadi ikon	ย่อขนาดเป็นไอคอน
+Hilang sepenuhnya	ซ่อนอย่างสมบูรณ์
+Selalu terbuka	เปิดอยู่เสมอ
+Bookmark, riwayat, dan setelan disimpan di folder khusus Flow di Google Drive-mu. Flow tidak bisa membuka berkas Drive yang lain, dan sandi tidak ikut.	บุ๊กมาร์ก ประวัติ และการตั้งค่าจะถูกจัดเก็บไว้ในโฟลเดอร์ Flow ส่วนตัวใน Google Drive ของคุณ Flow ไม่สามารถเปิดไฟล์อื่นๆ ในไดรฟ์ได้ และไม่รวมรหัสผ่าน
+{0}, terakhir {1}	{0}, ซิงค์ครั้งล่าสุด {1}
+Menyinkronkan...	กำลังซิงค์...
+Pilih akunmu di tab Google yang terbuka.	เลือกบัญชีของคุณในแท็บ Google ที่เปิดขึ้นมา
+Sinkronisasi menyala. Masuk dengan akun yang sama di komputer lain.	การซิงค์เปิดอยู่ ลงชื่อเข้าใช้ด้วยบัญชีเดียวกันบนคอมพิวเตอร์เครื่องอื่นของคุณ
+Berhenti menyinkronkan?	หยุดการซิงค์ใช่ไหม
+Bookmark, riwayat, dan setelan di komputer ini tetap ada. Salinannya di Google Drive juga tetap ada untuk komputer lain.	บุ๊กมาร์ก ประวัติ และการตั้งค่าบนคอมพิวเตอร์เครื่องนี้จะถูกเก็บไว้ สำเนาใน Google ไดรฟ์จะยังคงอยู่ในคอมพิวเตอร์เครื่องอื่นๆ ของคุณด้วย
+Berhenti	หยุด
+Hapus salinan di Google Drive?	ลบสำเนาใน Google Drive หรือไม่
+Salinan di Drive dihapus permanen dan sinkronisasi di komputer ini berhenti. Isi di komputer ini tetap ada.	สำเนาของไดรฟ์จะถูกลบอย่างถาวร และการซิงค์จะหยุดลงในคอมพิวเตอร์เครื่องนี้ ทุกอย่างในคอมพิวเตอร์เครื่องนี้จะถูกเก็บไว้
+Hapus salinan	ลบสำเนา
+Sinkronkan	ซิงค์เลย
+Masuk dengan Google	ลงชื่อเข้าใช้งานด้วย Google
+Sinkronisasi	ซิงค์
+Salinan di Google Drive	คัดลอกใน Google Drive
+Hapus kalau tidak ingin memakai sinkronisasi lagi.	ลบออกหากคุณไม่ต้องการใช้การซิงค์อีกต่อไป
+Akun	บัญชี
+Google tidak bisa dihubungi. Periksa internet.	ไม่สามารถเข้าถึง Google ได้ ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตของคุณ
+Login Google sudah tidak berlaku. Masuk lagi.	การลงชื่อเข้าใช้ Google ของคุณใช้ไม่ได้อีกต่อไป ลงชื่อเข้าใช้อีกครั้ง
+Google menolak permintaan ini. Coba lagi nanti.	Google ปฏิเสธคำขอนี้ ลองอีกครั้งในภายหลัง
+Sinkronisasi belum tersedia di versi ini.	การซิงค์ยังไม่พร้อมใช้งานในเวอร์ชันนี้
+Google tidak memberi kunci masuk. Coba lagi.	Google ไม่ได้ส่งคืนรหัสการลงชื่อเข้าใช้ ลองอีกครั้ง
+Login Google tidak diselesaikan.	การลงชื่อเข้าใช้ Google ไม่เสร็จสมบูรณ์
+Login Google dibatalkan.	การลงชื่อเข้าใช้ Google ถูกยกเลิก
+Flow sudah tersambung. Tab ini boleh ditutup.	เชื่อมต่อ Flow แล้ว คุณสามารถปิดแท็บนี้ได้
+Salinan di Google Drive dibuat Flow yang lebih baru. Perbarui Flow dulu.	สำเนา Google Drive จัดทำโดย Flow ที่ใหม่กว่า อัพเดต Flow ก่อน
+Agen AI bisa memakai Flow.	เจ้าหน้าที่ AI สามารถใช้ Flow ได้
+Lewat MCP, Claude, Cursor, dan aplikasi AI lain bisa membuka situs, membaca, mengeklik, dan mengetik di tabnya sendiri. Sandi dan kartu tidak bisa diisinya.	Claude, Cursor และแอป AI อื่นๆ สามารถเปิดไซต์ อ่าน คลิก และพิมพ์ในแท็บของตนเองผ่าน MCP พวกเขาไม่สามารถกรอกรหัสผ่านหรือบัตรได้
+Agen AI: diizinkan	ตัวแทน AI: ได้รับอนุญาต
+Agen AI: mati	ตัวแทน AI: ปิด
+Salin perintah Claude Code	คัดลอกคำสั่ง Claude Code
+Satu tombol, banyak alat.	ปุ่มเดียว เครื่องมือมากมาย
+Jadikan Flow browser utama	ทำให้ Flow เป็นเบราว์เซอร์เริ่มต้นของคุณ
+Terjemahkan halaman ini (Alt+T)	แปลหน้านี้ (Alt+T)
+Terjemahkan halaman ini	แปลหน้านี้
+Tampilkan teks asli (Alt+T)	แสดงข้อความต้นฉบับ (Alt+T)
+Di ujung kotak alamat. Alt+T tetap jalan.	ที่ส่วนท้ายของแถบที่อยู่ Alt+T ยังคงใช้งานได้
+Sehari-hari	ทุกวัน
+Perlindungan	การป้องกัน
+Alat untuk situs ini	เครื่องมือสำหรับไซต์นี้
+Alat untuk situs ini (Alt+A)	เครื่องมือสำหรับไซต์นี้ (Alt+A)
+Halaman ini	หน้านี้
+Ganti akun	สลับบัญชี
+Tambah akun	เพิ่มบัญชี
+Kelola akun	จัดการบัญชี
+Sedang dipakai	ปัจจุบันมีการใช้งาน
+Begini tampilnya nanti	มันจะมีลักษณะเช่นนี้
+Semua unduhan	การดาวน์โหลดทั้งหมด
+Berkas dan video yang kamu unduh muncul di sini.	ไฟล์และวิดีโอที่คุณดาวน์โหลดจะแสดงที่นี่
+Video dan tautan	วิดีโอและลิงก์
+Atur situs dan fokus	การควบคุมไซต์และการมุ่งเน้น
+Paling jelas	ภาพที่คมชัดที่สุด
+Pas untuk laptop	พอดีกับหน้าจอแล็ปท็อป
+Hemat kuota	บันทึกข้อมูลมือถือ
+Suara	เสียง
+Tanpa gambar	ไม่มีวิดีโอ
+Tempel tautan videonya di bawah	วางลิงค์วิดีโอด้านล่าง
+Menyaring alamat pengiklan dan pelacak yang dikenal. {0} diblokir sejak Flow dibuka.	กรองที่อยู่โฆษณาและตัวติดตามที่รู้จัก {0} ถูกบล็อกนับตั้งแต่เปิด Flow
+Tekan Alt+A di halaman mana pun, atau klik tombol Alat. Tanpa extension.	กด Alt+A บนหน้าใดก็ได้ หรือคลิกปุ่มเครื่องมือ ไม่จำเป็นต้องขยาย
+Unduhan lewat banyak jalur.	ดาวน์โหลดผ่านการเชื่อมต่อหลายรายการ
+Berkas di atas 3 MB dibagi ke beberapa sambungan sekaligus, seperti IDM. Sudah ada di dalam Flow, tanpa aplikasi tambahan.	ไฟล์ที่มีขนาดเกิน 3 MB จะถูกแบ่งออกเป็นหลายการเชื่อมต่อพร้อมกัน เช่น IDM สร้างขึ้นใน Flow โดยไม่ต้องใช้แอปเพิ่มเติม
+Jumlah jalur unduhan	จำนวนการเชื่อมต่อการดาวน์โหลด
+Mulai ulang	รีสตาร์ท
+{0} dimulai ulang.	{0} ถูกรีสตาร์ทแล้ว
+Matikan	ปิดเครื่อง
+{0} dimatikan. Nyalakan lagi dari tombol Alat, Extension.	{0} ถูกปิด เปิดอีกครั้งจากปุ่มเครื่องมือ ส่วนขยาย
+Lepas dari toolbar	เลิกปักหมุดจากแถบเครื่องมือ
+Lepas tab yang tidak dilihat	ปล่อยแท็บที่คุณไม่ได้ดู
+Sembunyikan tombol ini	ซ่อนปุ่มนี้
+Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	ปุ่มซ่อนอยู่ แสดงอีกครั้งในการตั้งค่า ปุ่ม และที่อยู่
+Atur tombol toolbar	ปรับแต่งปุ่มแถบเครื่องมือ
+Buka ulang Flow	เริ่ม Flow อีกครั้ง
+Tutup jendela ini	ปิดหน้าต่างนี้
+Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	การคลิกขวาที่ปุ่มแถบเครื่องมือจะเป็นการเปิดเมนูแทนที่จะซ่อนทันที
+Klik kanan ikon extension untuk membuka, memulai ulang, mematikan, atau melepasnya.	คลิกขวาที่ไอคอนส่วนขยายเพื่อเปิด รีสตาร์ท ปิด หรือนำออกจากแถบเครื่องมือ
+Mematikan extension tidak lagi menghapus datanya.	การปิดส่วนขยายจะไม่ลบข้อมูลอีกต่อไป
+Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	แท็บใหม่มีน้ำหนักเบากว่า: ใช้เวลาประมวลผลน้อยลงมากในขณะที่ไม่ได้ใช้งาน

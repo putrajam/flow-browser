@@ -1,0 +1,1280 @@
+Tab {0} terbuka: {1}	Sekme {0} açıldı: {1}
+Agen AI	Yapay zekâ aracısı
+Izinkan agen AI	AI aracılarına izin ver
+Claude, Cursor, dan aplikasi AI lain di komputer ini bisa membuka dan memakai situs lewat Flow, termasuk situs tempat kamu sudah masuk.	Bu bilgisayardaki Claude, Cursor ve diğer AI uygulamaları, oturum açtığınız siteler de dahil olmak üzere Flow aracılığıyla siteleri açabilir ve kullanabilir.
+Sambungkan	Bağlamak
+Salin, lalu jalankan sekali di terminal.	Kopyalayın ve ardından bir terminalde bir kez çalıştırın.
+Salin perintah	Komutu kopyala
+Perintah disalin. Tempel di terminal.	Komut kopyalandı. Bir terminale yapıştırın.
+Claude Desktop, Cursor, dan lainnya	Claude Masaüstü, İmleç ve diğerleri
+Tempel ke berkas pengaturan MCP aplikasinya.	Bunu uygulamanın MCP ayarları dosyasına yapıştırın.
+Salin setelan	Ayarları kopyala
+Setelan MCP disalin.	MCP ayarları kopyalandı.
+Batasnya	Sınırlamalar
+Tab sendiri	Kendi sekmeleri
+Agen hanya melihat tab di grup "Agen AI" yang ia buka. Tab lain milikmu tidak terlihat.	Temsilci yalnızca “AI aracısı” grubunda açtığı sekmeleri görür. Diğer sekmeleriniz ondan gizli kalır.
+Sandi dan kartu	Şifreler ve kartlar
+Kolom sandi dan kartu tidak bisa diisi agen. Situs yang kamu kunci atau blokir tetap tertutup.	Temsilci şifre veya kart alanlarını dolduramaz. Kilitlediğiniz veya engellediğiniz siteler kapalı kalır.
+Tetap awasi	Ona göz kulak ol
+Situs bisa menyelipkan perintah palsu untuk agen. Matikan kalau sedang tidak dipakai.	Siteler temsilciye sahte talimatlar verebilir. Kullanmadığınız zamanlarda bunu kapatın.
+Buka profil {0}{1}	Profili aç {0}{1}
+Mesin pencari utama	Varsayılan arama motoru
+Dipakai di kotak alamat dan beranda.	Adres çubuğunda ve ana sayfada kullanılır.
+Jadikan utama	Varsayılan olarak ayarla
+Ubah	Düzenle
+Hapus	Sil
+Mesin pencari sendiri	Kendi arama motorlarınız
+Situs apa saja yang punya pencarian. Kodenya bisa langsung dipakai, misalnya !toko sepatu.	Arama sayfası olan herhangi bir site. Kod hemen çalışır; örneğin !shop ayakkabıları.
+Tambah	Ekle
+Tokoku	Mağazam
+toko	mağaza
+https://tokoku.id/cari?q=%s	https://myshop.com/search?q=%s
+Simpan	Kaydet
+Batal	İptal
+Nama	İsim
+Kode	Kod
+Alamat pencarian, dengan %s di tempat kata kunci	Arama kelimelerinin gittiği %s ile birlikte arama adresi
+Kode hanya boleh huruf, angka, titik, atau garis, tanpa spasi.	Bir kodda boşluk olmadan yalnızca harf, rakam, nokta veya tire kullanılabilir.
+Kode !{0} sudah dipakai.	Kod! {0} zaten kullanılıyor.
+Cari sesuatu di situsnya, salin alamat hasilnya, lalu ganti kata kuncinya dengan %s.	Sitede bir şey arayın, sonuç adresini kopyalayın ve ardından arama sözcüklerini %s ile değiştirin.
+Alamat harus diawali https:// dan nama situs yang benar.	Adres https:// ve geçerli bir site adıyla başlamalıdır.
+Di jendela Setelan Windows, pilih Flow Browser, lalu tekan "Atur default".	Windows Ayarlarında Flow Tarayıcısı'nı seçin ve ardından “Varsayılanı ayarla”ya basın.
+Windows menolak pendaftarannya. Coba pasang ulang Flow.	Windows kaydı reddetti. Flow'u yeniden yüklemeyi deneyin.
+Browser utama Windows	Varsayılan Windows tarayıcısı
+Memeriksa.	Denetleniyor.
+Tautan dari program lain sudah terbuka di Flow.	Diğer programların bağlantıları zaten Flow'da açık.
+Tautan dari WhatsApp, email, dan program lain belum terbuka di Flow.	WhatsApp, e-posta ve diğer programlardan gelen bağlantılar henüz Flow'da açılmıyor.
+Jadikan Flow browser utama?	Flow'u varsayılan tarayıcınız yapmak ister misiniz?
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di sini.	WhatsApp, e-posta ve diğer programlardan gelen bağlantılar tam burada açılacaktır.
+Jangan tanya lagi	Bana bir daha sorma
+Nanti	Sonra
+Melihat alamat dan judul semua tab	Her sekmenin adresini ve başlığını görün
+Membaca dan mengubah riwayat	Geçmişinizi okuyun ve değiştirin
+Membaca dan mengubah bookmark	Yer işaretlerinizi okuyun ve değiştirin
+Mengatur unduhan	İndirilenleri yönet
+Membaca dan mengubah cookie	Çerezleri okuyun ve değiştirin
+Membaca papan klip	Panoyu oku
+Mengisi papan klip	Panoya yaz
+Melihat lalu lintas jaringan	Ağ trafiğini görün
+Menahan atau mengubah lalu lintas jaringan	Ağ trafiğini engelleme veya değiştirme
+Memblokir alamat tertentu	Belirli adresleri engelle
+Memblokir atau mengubah permintaan situs	Site isteklerini engelleme veya değiştirme
+Menjalankan kode di halaman	Sayfalarda kod çalıştırma
+Menjalankan skrip buatan pengguna	Kullanıcı komut dosyalarını çalıştır
+Mengetahui lokasimu	Konumunuzu bilin
+Mengirim notifikasi	Bildirim gönder
+Berbicara dengan program di komputermu	Bilgisayarınızdaki programlarla konuşun
+Mengatur proxy internet	İnternet proxy'nizi kontrol edin
+Mengelola extension lain	Diğer uzantıları yönet
+Mengubah setelan privasi	Gizlilik ayarlarını değiştirin
+Mengendalikan halaman lewat alat pengembang	Sayfaları geliştirici araçları aracılığıyla kontrol edin
+Melihat perpindahan halaman	Hangi sayfalar arasında geçiş yaptığınızı görün
+Merekam layar	Ekranı kaydedin
+Merekam isi tab	Sekme içeriğini kaydet
+Meminta login akun	Hesapta oturum açmayı isteyin
+Menambah menu klik kanan	Sağ tıklama menüsü öğeleri ekleme
+Membaca tab saat kamu mengkliknya	Tıkladığınızda bir sekmeyi okuyun
+Menyimpan data	Verileri bilgisayarda saklayın
+Hanya di {0}	Yalnızca {0} web sitesinde
+Membaca dan mengubah semua situs	Tüm siteleri okuyun ve değiştirin
+dan {0} lainnya	ve {0} kişi daha
+Membaca dan mengubah {0}{1}	{0}{1} okuyun ve değiştirin
+Tidak membaca situs mana pun	Hiçbir siteyi okumuyor
+Aktifkan {0}?	{0} etkinleştirilsin mi?
+Extension ini bisa:	Bu uzantı şunları yapabilir:
+Aktifkan	Etkinleştir
+Jangan pasang	Yüklemeyin
+Terpasang, tetapi mesin WebView2 tidak menyediakan izin skrip untuk extension. Pasang skripnya lewat bagian Skrip pengguna.	Yüklendi, ancak WebView2 motoru uzantılara komut dosyası izni sunmuyor. Komut dosyasını bunun yerine Kullanıcı komut dosyaları altına yükleyin.
+{0} terpasang. Pakai dari tombol Alat, Extension, atau sematkan di toolbar.	{0} yüklü. Bunu Araçlar düğmesinden veya Uzantılar'dan kullanın veya araç çubuğuna sabitleyin.
+Pasang dari Chrome Web Store	Chrome Web Mağazası'ndan yükleyin
+Tempel tautan halaman extension di Chrome Web Store.	Bağlantıyı Chrome Web Mağazası'ndaki bir uzantı sayfasına yapıştırın.
+Pasang	Yükle
+Mengunduh extension.	Uzantı indiriliyor.
+Situs untuk {0}	{0} için web siteleri
+Tulis situs yang boleh dibaca, pisahkan dengan koma. Kosongkan untuk kembali ke izin aslinya.	Okuyabileceği siteleri virgülle ayırarak listeleyin. Orijinal izinlerine geri dönmek için boş bırakın.
+"{0}" bukan alamat situs, jadi tidak ada yang diubah.	“{0}” bir site adresi olmadığından hiçbir şey değişmedi.
+Izin situs disimpan. Muat ulang tab untuk menerapkan.	Site erişimi kaydedildi. Uygulamak için sekmelerinizi yeniden yükleyin.
+tidak ada situs	web sitesi yok
+Berjalan di: {0}	Çalıştırılma tarihi: {0}
+situs yang sedang dibuka, selain itu bertanya dulu	açtığınız site; önce başkasını ister
+Menghubungi: {0}	Şuraya bağlanılıyor: {0}
+Menyimpan data di komputer ini	Verileri bu bilgisayarda depolar
+Skrip bisa membaca dan mengubah halaman di situs itu, termasuk yang kamu ketik. Pasang hanya dari pembuat yang kamu percaya.	Komut dosyaları, yazdıklarınız da dahil olmak üzere bu sitelerdeki sayfaları okuyabilir ve değiştirebilir. Yalnızca güvendiğiniz yazarların komut dosyalarını yükleyin.
+Perbarui	Güncelleme
+{0} skrip {1}?	{0} komut dosyası {1}?
+{0} terpasang. Muat ulang tab untuk menjalankannya.	{0} yüklü. Çalıştırmak için sekmelerinizi yeniden yükleyin.
+Skrip dipasang dari jendela biasa, karena jendela privat tidak menjalankannya.	Komut dosyalarını normal bir pencereden yükleyin çünkü özel pencereler bunları çalıştırmaz.
+Membaca skrip.	Senaryoyu okumak.
+Isi skrip	Komut dosyası kodu
+Skrip baru	Yeni kullanıcı komut dosyası
+Buka Web Store	Web Mağazasını açın
+Dari tautan	Bir bağlantıdan
+Dari .crx	.crx'ten
+Dari folder	Bir klasörden
+Extension Chrome jalan di Flow, kecuali yang butuh fitur milik Google Chrome seperti sinkronisasi akun. Extension dan skrip tidak jalan di jendela privat.	Hesap senkronizasyonu gibi Google Chrome'un kendi özelliklerine ihtiyaç duyanlar dışında Chrome uzantıları Flow'da çalışır. Uzantılar ve komut dosyaları özel pencerelerde çalışmaz.
+Belum ada extension. Buka Web Store, salin tautan halaman extension-nya, lalu pilih Dari tautan.	Henüz uzantı yok. Web Mağazası'nı açın, bağlantıyı bir uzantı sayfasına kopyalayın ve ardından Bağlantıdan'ı seçin.
+Opsi	Seçenekler
+Hapus {0}?	{0} silinsin mi?
+Berkas extension ini dihapus dari Flow.	Bu uzantının dosyaları Flow'dan silinecek.
+Extension dihapus. Muat ulang tab.	Uzantı silindi. Sekmelerinizi yeniden yükleyin.
+Muat ulang tab untuk menerapkan.	Uygulamak için sekmelerinizi yeniden yükleyin.
+Aktifkan {0}	{0} etkinleştir
+Sematkan di toolbar	Araç çubuğuna sabitle
+Kalau tidak, tetap bisa dibuka dari tombol Alat, Extension.	Değilse yine de Araçlar düğmesi Uzantılar'dan açabilirsiniz.
+Extension ini tidak punya jendela kecil, jadi jalan sendiri.	Bu uzantının açılır penceresi yoktur, bu nedenle kendi başına çalışır.
+Izin situs	Web sitesi erişimi
+Semua situs	Tüm web siteleri
+Atur situs	Web sitelerini seçin
+Izin lain	Diğer izinler
+Skrip di extension ini tidak jalan	Bu uzantıdaki komut dosyaları çalışmıyor
+Mesin WebView2 tidak memberi izin itu ke extension. Pasang skripnya di Skrip pengguna, di bawah.	WebView2 motoru uzantılara bu izni vermez. Komut dosyasını aşağıdaki Kullanıcı komut dosyaları altına yükleyin.
+Skrip pengguna	Kullanıcı komut dosyaları
+Skrip .user.js dari Greasy Fork dan sejenisnya, format yang sama dengan Tampermonkey. Klik tombol pasang di situsnya, dan Flow menawarkan untuk memasangnya.	Greasy Fork ve benzeri sitelerdeki .user.js komut dosyaları, Tampermonkey ile aynı formattadır. Sitede yükle'yi tıkladığınızda Flow, yüklemeyi önerecektir.
+Cari di Greasy Fork	Greasy Fork'a göz atın
+Tulis skrip	Bir senaryo yaz
+Cabut izin	Erişimi iptal et
+Izin situs tambahan dicabut.	Ekstra site erişimi iptal edildi.
+Hapus skrip {0}?	{0} komut dosyası silinsin mi?
+Skrip dan data yang disimpannya dihapus.	Komut dosyası ve sakladığı veriler silinecek.
+Ikon extension disembunyikan. Extension tetap jalan, dan ikonnya bisa dimunculkan lagi di Pengaturan.	Uzantı simgeleri gizlendi. Uzantılar çalışmaya devam eder ve simgeleri Ayarlar'da tekrar gösterebilirsiniz.
+{0} dilepas dari toolbar. Buka lagi dari tombol Alat, Extension.	{0} ın sabitlemesi kaldırıldı. Araçlar düğmesi Uzantılar'dan açın.
+Muat ulang tab yang sedang dipakai supaya {0} jalan di sana.	{0} ın orada çalışabilmesi için kullandığınız sekmeyi yeniden yükleyin.
+Lepas {0} dari toolbar	{0} araç çubuğundaki sabitlemesini kaldırın
+Sematkan {0} di toolbar	{0} öğesini araç çubuğuna sabitleyin
+Panel samping {0}	Yan panel: {0}
+Kelola extension	Uzantıları yönet
+Sembunyikan ikon extension	Uzantı simgelerini gizle
+Tautan video	Video bağlantısı
+Isi tautan videonya dulu.	Önce video bağlantısını girin.
+Unduh alat yt-dlp?	Yt-dlp aracı indirilsin mi?
+Flow memakai yt-dlp, program sumber terbuka, untuk mengambil video. Ukurannya sekitar 23 MB, diunduh sekali dari github.com/yt-dlp dan isinya dicek sebelum dipakai. Setelah itu diperbarui sendiri.	Flow, videoları getirmek için açık kaynaklı bir program olan yt-dlp'yi kullanır. Yaklaşık 23 MB boyutundadır, github.com/yt-dlp adresinden bir kez indirildi ve kullanılmadan önce kontrol edildi. Sonrasında kendini güncelliyor.
+Unduh alatnya	Aracı indirin
+Unduh video	Videoyu indir
+Tunjuk video di halaman	Sayfadaki bir videonun üzerine gelin
+Pemakaian pertama mengunduh alat 23 MB.	İlk kullanımda 23 MB'lık bir araç indirilir.
+Unduh hanya yang boleh kamu simpan. Sebagian situs, termasuk YouTube, melarangnya di aturan mereka.{0}	Yalnızca saklamanıza izin verilenleri indirin. YouTube dahil bazı siteler bunu kendi şartlarında yasaklıyor. {0}
+15 menit	15 dakika
+25 menit	25 dakika
+50 menit	50 dakika
+1,5 jam	1,5 saat
+3 jam	3 saat
+Kunci ini menahan orang yang memakai browsermu. Berkas profil di komputer tidak ikut dienkripsi; untuk sandi, pakai brankas.	Bu kilit, tarayıcınızı kullanan kişileri durdurur. Bilgisayardaki profil dosyaları şifrelenmez; şifreler için kasayı kullanın.
+{0} detik	{0} saniye
+{0} menit	{0} dakika
+Terlalu banyak percobaan. Coba lagi {0} lagi.	Çok fazla deneme. {0} içinde tekrar deneyin.
+Kata sandinya salah.	Yanlış şifre.
+Profil terkunci	Profil kilitlendi
+Minimalkan	Küçült
+Tutup	Kapat
+Kata sandi kunci	Kilit için şifre
+Buka	Aç
+Profil ini terkunci.	Bu profil kilitli.
+Mode tamu	Misafir modu
+Profil lain	Başka bir kullanıcı profili
+Profil {0} terkunci.	{0} profili kilitli.
+Situs terkunci sudah dikunci lagi.	Kilitli siteler tekrar kilitlenir.
+Nyalakan dulu kunci profil, atau tambahkan situs.	Önce profil kilidini açın veya bir site ekleyin.
+Buat dulu kata sandi kuncinya.	Önce kilit şifresini oluşturun.
+Beranda	Ana sayfa
+Ke halaman lain	Başka bir sayfaya git
+Hentikan fokus	Odaklanma modunu durdur
+Buka blokirnya	Bloğu kaldır
+Buka situs	Web sitesini aç
+Sesi fokus selesai.	Odaklanma oturumu bitti.
+Fokus {0} mnt	Odaklanma modu, {0} dk
+Mode fokus sampai {0}	{0} tarihine kadar odak modu
+Fokus ketat {0}?	{0} için kesin olarak odaklanılsın mı?
+Sesi ini tidak bisa dihentikan sebelum waktunya habis, juga dengan membuka ulang Flow.	Bu oturum, Flow yeniden başlatılsa bile süre dolmadan durdurulamaz.
+Mulai	Başla
+Fokus dimulai, sampai {0}.	Odaklanma, {0} tarihine kadar başladı.
+Isi dulu situs yang mau ditahan.	Önce tutulacak siteleri girin.
+Fokus ketat berjalan sampai {0}.	{0} tarihine kadar sıkı bir şekilde odaklanılacaktır.
+Hentikan fokus sekarang?	Odaklanma modu şimdi durdurulsun mu?
+Masih ada {0} menit lagi.	{0} dakika kaldı.
+Hentikan	Durmak
+Lanjut fokus	Odak moduna devam et
+Ganti kata sandi kunci	Kilit şifresini değiştir
+Tulis kata sandi yang sekarang.	Geçerli şifreyi girin.
+Lanjut	İleri
+Kata sandi baru	Yeni Şifre
+Minimal 4 karakter.	En az 4 karakter.
+Kata sandi baru minimal 4 karakter.	Yeni şifre en az 4 karakterden oluşmalıdır.
+Ulangi kata sandi baru	Yeni şifreyi tekrarlayın
+Ganti	Değiştir
+Dua isian tidak sama, jadi tidak diganti.	İki giriş eşleşmiyor, dolayısıyla hiçbir şey değişmedi.
+Kata sandi kunci diganti.	Kilit şifresi değiştirildi.
+Minimal 4 karakter	En az 4 karakter
+Ketik ulang	Şifreyi tekrar yazın
+Ulangi	Şifreyi tekrarla
+Dua isian tidak sama.	İki giriş eşleşmiyor.
+Kunci gagal dibuat.	Kilit oluşturulamadı.
+contoh.com	example.com
+Situs yang mau dikunci	Kilitlenecek web sitesi
+Kunci situs	Web sitesini kilitle
+Tulis alamat situsnya, misalnya contoh.com.	Site adresini girin; örneğin example.com.
+Lepas	Kaldır
+Lepas kunci {0}?	{0} üzerindeki kilit kaldırılsın mı?
+Situs ini bisa dibuka lagi tanpa kata sandi.	Bu site tekrar şifre gerekmeden açılabilir.
+Fokus sampai {0}	{0} tarihine kadar odak modu
+Sesi ketat, jadi tidak bisa dihentikan.	Oturum katı olduğundan durdurulamaz.
+{0} situs ditahan. {1}	{0} site durduruldu. {1}
+Lama sesi	Oturum süresi
+Situs yang ditahan	Geri tutulacak siteler
+Satu alamat per baris. Subdomainnya ikut tertahan.	Her satıra bir adres. Alt alanlar da geri tutulur.
+Ketat	Sıkı
+Sesi tidak bisa dihentikan sebelum waktunya habis.	Süre dolmadan oturum durdurulamaz.
+Mulai fokus	Odak modunu başlat
+Tab yang sudah terbuka ikut ditutup layar, tapi isinya tidak hilang.	Zaten açık olan sekmeler de kapsanmaktadır ancak içlerindeki hiçbir şey kaybolmaz.
+Mode fokus	Odaklanma modu
+Kunci	Kilit
+{0} Lupa kata sandinya berarti kamu tidak bisa membukanya dari Flow.	{0} Şifreyi unutursanız Flow'dan açamazsınız.
+Buat kata sandi	Şifre oluştur
+Kunci profil ini	Bu profili kilitle
+Kata sandi diminta tiap kali profil ini dibuka.	Bu profil her açıldığında şifre sorulur.
+Matikan kunci profil?	Profil kilidi kapatılsın mı?
+Siapa pun yang memakai komputer ini bisa membuka profil ini.	Bu bilgisayarı kullanan herkes bu profili açabilecek.
+Kunci otomatis	Otomatik olarak kilitle
+Saat komputer tidak disentuh. Tidak berlaku selama ada tab yang bersuara.	Bilgisayar yalnız kaldığında. Bir sekme ses çalarken geçerli değildir.
+Jangan	Asla
+Setelah 1 menit	1 dakika sonra
+Setelah 5 menit	5 dakika sonra
+Setelah 15 menit	15 dakika sonra
+Setelah 30 menit	30 dakika sonra
+Longgarkan kunci otomatis?	Otomatik kilitleme gevşetilsin mi?
+Kunci sekarang	Şimdi kilitle
+Hapus kunci	Kilidi kaldır
+Melepas kunci profil dan semua situs.	Kilidi profilden ve tüm sitelerden kaldırır.
+Hapus semua kunci?	Tüm kilitler kaldırılsın mı?
+Profil dan situsmu bisa dibuka lagi tanpa kata sandi.	Profiliniz ve siteleriniz tekrar şifre gerekmeden açılabilir.
+Situs terkunci	Kilitli web siteleri
+Kata sandi diminta sekali, lalu situsnya terbuka sampai Flow ditutup atau dikunci lagi. Berlaku di profil ini, bukan di mode tamu atau browser lain.	Şifre bir kez sorulur, ardından Flow kapanana veya tekrar kilitlenene kadar site açık kalır. Bu profil için geçerlidir, misafir modu veya diğer tarayıcılar için geçerli değildir.
+id-ID	tr-TR
+Ganti latar	Arka planı değiştir
+Latar tab baru	Yeni sekme arka planı
+Redupkan	Resmi karart
+Isi di tengah	İçerik merkezli
+Isi di kiri	Soldaki içerik
+Aplikasi	Uygulamalar
+Aplikasi Google dan Pufutara	Google ve Pufutara uygulamaları
+Ganti profil	Profili değiştir
+Cari, ketik alamat, atau !yt lagu	Arayın, bir adres yazın veya !yt müziği
+Cari atau ketik alamat	Bir adres arayın veya yazın
+Saran	Öneriler
+Riwayat, cookie, dan tab di jendela ini tidak disimpan setelah ditutup. Berkas yang kamu unduh dan bookmark yang kamu buat tetap ada. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	Bu penceredeki geçmiş, çerezler ve sekmeler siz pencereyi kapattıktan sonra saklanmaz. İndirdiğiniz dosyalar ve yaptığınız yer işaretleri kalır. İnternet sağlayıcınız ve açtığınız siteler ziyaretlerinizi görmeye devam edebilir.
+Sering dibuka	Sık ziyaret edilenler
+Catatan	Notlar
+Tersimpan otomatis di komputer ini	Bu bilgisayara otomatik olarak kaydedildi
+Tambah situs	Web sitesi ekle
+Alamat	Web adresi
+Dokumen	Dokümanlar
+Slide	Slaytlar
+Kalender	Takvim
+Foto	Fotoğraflar
+Terjemahan	Çevir
+Formulir	Formlar
+Kelola akun Google	Google hesabını yönet
+Lihat Ekosistem Pufutara	Pufutara ekosistemini görün
+Tanya {0}	Asistana {0} sorun
+Mode tamu. Semua dihapus saat ditutup.	Misafir modu. Kapatıldığında her şey silinir.
+Profil: {0}. Klik untuk ganti.	Profil: {0}. Geçiş yapmak için tıklayın.
+Ubah situs	Web sitesini düzenle
+Ubah atau hapus {0}	{0} i düzenleyin veya silin
+Selamat pagi.	Günaydın.
+Selamat siang.	İyi günler.
+Selamat sore.	İyi günler.
+Selamat malam.	İyi akşamlar.
+Cari di web	Web'de arama yapın
+Isi nama dan alamat yang benar, misalnya youtube.com.	Geçerli bir ad ve adres girin; örneğin youtube.com.
+Nama itu sudah dipakai. Pilih nama lain.	Bu isim zaten kullanılıyor. Başka birini seç.
+Jendela privat	Gizli pencere
+Tab Angin	Esinti sekmesi
+Lewat, lalu hilang. Tab ini tidak menulis riwayat, dan menutup dirinya sendiri saat waktunya habis; sisa menitnya ada di tabnya. Cookie dan login di sini terpisah dari tab lain dan ikut hilang. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	Geçiyor, sonra gidiyor. Bu sekme herhangi bir tarih yazmaz ve süre dolduğunda kendini kapatır; kalan dakikalar sekmede gösterilir. Buradaki çerezler ve oturum açma işlemleri diğer sekmelerden ayrıdır ve onunla birlikte kaybolur. İnternet sağlayıcınız ve açtığınız siteler ziyaretlerinizi görmeye devam edebilir.
+Tab baru (Ctrl+T)	Yeni sekme (Ctrl+T)
+Tab baru	Yeni sekme
+Daftar tab	Sekme listesi
+Perbesar / Pulihkan	Büyüt / Geri Yükle
+Kembali (Alt+Kiri)	Geri (Alt+Left)
+Kembali	Geri
+Maju (Alt+Kanan)	İleri (Alt+Right)
+Maju	İleri
+Muat ulang (Ctrl+R)	Yeniden yükle (Ctrl+R)
+Muat ulang	Yenile
+Beranda (Alt+Home)	Ana Sayfa (Alt+Home)
+Informasi situs	Web sitesi bilgileri
+Unduh video di halaman ini	Bu sayfadaki videoyu indirin
+Unduhan (Ctrl+J)	İndirilenler (Ctrl+J)
+Unduhan	İndirilenler
+Versi baru sudah siap	Yeni bir sürüm hazır
+Pemakaian memori. Klik untuk melepas tab lain	Bellek kullanımı. Diğer sekmeleri kaldırmak için tıklayın
+Memori	Bilgisayar belleği
+Profil (Ctrl+Shift+M)	Profil (Ctrl+Shift+M)
+Profil	Profil
+Menu Flow	Flow Menüsü
+Buka ulang untuk memperbarui	Güncellemek için yeniden başlatın
+Jendela baru	Yeni pencere
+Riwayat	Geçmiş
+Kata sandi	Parolalar
+Kunci dan fokus	Kilit ve odak
+Perkecil zoom	Uzaklaştır
+Perbesar zoom	Yakınlaştır
+Layar penuh	Tam ekran
+Bar bookmark	Yer imleri çubuğu
+Layar terbagi	Bölünmüş ekran
+Mode baca	Okuma modu
+Tangkap layar	Ekran görüntüsü
+Video mengambang	Kayan video
+Temukan di halaman	Sayfada bul
+Cetak	Yazdır
+Simpan halaman	Sayfayı kaydet
+Cari tab dan perintah	Sekmeleri ve komutları arayın
+Pengelola tab	Sekme yöneticisi
+Pintasan keyboard	Klavye kısayolları
+Alat pengembang	Geliştirici araçları
+Hapus data penjelajahan	Tarama verilerini temizle
+Pengaturan	Ayarlar
+Keluar	Çıkış
+Alat	Araçlar
+Info situs	Web sitesi bilgileri
+Buka folder	Klasörü aç
+Kelola bookmark	Yer işaretlerini yönet
+Sebelumnya (Shift+Enter)	Önceki (Shift+Enter)
+Berikutnya (Enter)	Sonraki (Giriş)
+Tutup (Esc)	Kapat (Esc)
+Geser batas layar terbagi	Bölmeyi yeniden boyutlandırmak için sürükleyin
+Geser lebar panel samping	Yan paneli yeniden boyutlandırmak için sürükleyin
+Tutup panel samping	Yan paneli kapat
+Izinkan akses?	Erişime izin verilsin mi?
+Blokir	Engelle
+Sekali saja	Yalnızca bu kez
+Selalu izinkan	Her zaman izin ver
+Konfirmasi	Onay
+Blokir dialog halaman ini	Bu sayfadaki diyalogları engelle
+Lanjutkan	Devam et
+Cari tab, bookmark, atau perintah	Sekmeleri, yer işaretlerini veya komutları arayın
+Polos	Düz renk
+Laut	Okyanus
+Hutan	Orman
+Senja	Akşam alacakaranlık
+Anggur	Üzüm
+Tinta	Mürekkep
+Langit	Gökyüzü
+Bata	Tuğla
+Zaitun	Zeytin
+Mawar	Gül
+Madu	Bal
+Batu	Taş
+Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	Bellek {0} idi, şimdi {1}. Ses çalan veya doldurulan sekmeler yalnız bırakıldı.
+Hemat	Tasarruf
+Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	Sekmeler 5 dakika uzakta kaldıktan sonra uyku moduna geçer, hafıza 1 GB ile sınırlıdır.
+Seimbang	Dengeli
+Tab ditinggal 30 menit tidur, memori tidak dibatasi.	Sekmeler 30 dakika uzakta kaldıktan sonra uyku moduna geçer, hafıza sınırlı değildir.
+Kencang	Tam hız
+Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	Sekmeler asla uyumaz, sayfalar grafik kartı tarafından çizilir. Güçlü bilgisayarlar ve oyunlar için.
+Cara menggambar halaman berubah setelah Flow dibuka ulang.	Flow yeniden başlatıldıktan sonra sayfaların çizilme şekli değişir.
+WebGL mati, jadi game 3D tidak jalan. Coba perbarui driver kartu grafismu.	WebGL kapalı olduğundan 3D oyunlar çalışmayacaktır. Grafik sürücünüzü güncellemeyi deneyin.
+Digambar prosesor ({0}), jadi game 3D akan berat. Coba perbarui driver kartu grafismu.	İşlemci ({0}) tarafından çizildiği için 3D oyunlar yavaş olacaktır. Grafik sürücünüzü güncellemeyi deneyin.
+, WebGPU menyala	, WebGPU açık
+{0}. WebGL 2 menyala{1}. Siap untuk game 3D.	{0}. WebGL 2 {1} üzerinde. 3D oyunlara hazır.
+Tab Angin: hilang sendiri dalam {0} menit, tanpa riwayat	Esinti sekmesi: {0} dakika içinde kayboluyor, tarih bırakmıyor
+Tab Angin sudah berlalu. Riwayat dan cookie-nya ikut hilang.	Esinti sekmesi geçti. Geçmişi ve çerezleri de gitti.
+Gambar latar dipasang.	Arka plan resmi seti.
+baru	yeni
+Versi {0} sudah terpasang. Dipakai saat Flow dibuka lagi.	{0} sürümü yüklü. Flow'un bir sonraki açılışında kullanılacaktır.
+Versi {0} sudah terpasang. Buka ulang untuk memakainya.	{0} sürümü yüklü. Kullanmak için yeniden başlatın.
+Versi {0} sudah yang terbaru.	Sürüm {0} en son sürümdür.
+Memeriksa pembaruan.	Güncellemeler kontrol ediliyor.
+Versi {0}.	Sürüm {0}.
+Flow diperbarui ke {0}	Flow {0} olarak güncellendi
+{0}\n\nLogin, bookmark, dan sandimu tidak berubah.	{0}\n \n Oturum açma bilgileriniz, yer işaretleriniz ve şifreleriniz değişmedi.
+Lihat panduan	Kılavuzu göster
+Pasang versi {0} sekarang?	{0} sürümü şimdi yüklensin mi?
+Flow ditutup sebentar lalu terbuka lagi dengan tab yang sama. Login tetap ada. Kalau ada formulir yang belum dikirim, kirim dulu.	Flow kısa bir süreliğine kapanır ve ardından aynı sekmelerle yeniden açılır. Oturumunuz açık kalsın. Gönderilmemiş bir formunuz varsa önce onu gönderin.
+Buka ulang	Yeniden başlat
+resep nasi goreng	kızarmış pilav tarifi
+Jelaskan inflasi pakai contoh warung	Enflasyonu yiyecek tezgahı kullanarak açıklayın
+Kemarin gorengan 1.000, sekarang 1.500. Uangnya sama, dapatnya lebih sedikit.	Dün bir atıştırmalık 1.000, bugün 1.500'dü. Aynı para, daha az atıştırmalık.
+{1}Tab Angin	{1}Esinti sekmesi
+Selamat datang di Flow.	Flow'a hoş geldiniz.
+Beberapa langkah pendek, satu hal di tiap langkah. Semuanya bisa diubah lagi di Pengaturan.	Birkaç kısa adım, her seferinde bir şey. Hepsini daha sonra Ayarlar'dan değiştirebilirsiniz.
+Terang atau gelap?	Açık tema mı, koyu tema mı?
+Jendela ini langsung ikut berubah.	Bu pencere hemen değişir.
+Pilih warnanya.	Rengi seçin.
+Warna tombol dan jendela. Warna lain bisa dibuat sendiri nanti.	Düğmelerin ve pencerelerin rengi. Daha sonra kendiniz yapabilirsiniz.
+Tab di mana?	Sekmeler nereye gitmeli?
+Di samping lebih lega kalau tabmu banyak.	Çok sayıda sekme tutarsanız yan tarafta daha fazla yer vardır.
+Bar bookmark: {0}	Yer işaretleri çubuğu: {0}
+tampil	görünür
+sembunyi	gizlenmiş
+Seberapa kencang kipasnya?	Fan ne kadar hızlı dönmeli?
+Hemat untuk RAM kecil, Kencang untuk game dan komputer kuat.	Az miktarda RAM için tasarruf, Oyunlar ve güçlü bilgisayarlar için Tam hız.
+Mencari lewat apa?	Hangi arama motoru?
+Mesin pencari	Arama motoru
+Bertanya ke AI mana?	Hangi yapay zekayı soruyorsunuz?
+Jadi tombol di beranda. Akunnya tetap akunmu sendiri di situs itu.	Ana sayfada bir buton haline gelir. O sitede kendi hesabınızı kullanıyorsunuz.
+Tombol Tanya AI membuka	AI'ya Sor düğmesi açılır
+Ketik !yt, langsung ke YouTube.	!yt yazın ve doğrudan YouTube'a gidin.
+Tanda seru dan kode situs, namanya bang. Coba di sini.	Bir ünlem işareti ve bir site kodu: bu bir patlama. Burada deneyin.
+!yt lagu tidur	!yt sleep music
+Coba bang	Bang dene
+Mencari "{0}" di {1}.	{1} üzerinde “{0}” aranıyor.
+Membuka pengunduh video untuk tautan itu.	Söz konusu bağlantı için video indiriciyi açar.
+Membuka {0}.	{0} ı açar.
+!ig kucing	!ig cats
+!shopee sepatu	!shopee shoes
+!ai jelaskan inflasi	!ai explain inflation
+AI pilihanmu	Seçtiğiniz yapay zeka
+Unduh video dari halamannya.	Sayfadaki videoları indirin.
+Di YouTube, Instagram, TikTok, dan situs video lain, tombol unduh muncul di kotak alamat. Pemakaian pertama mengunduh alatnya, 23 MB.	YouTube, Instagram, TikTok ve diğer video sitelerinde adres çubuğunda bir indirme düğmesi görünür. İlk kullanımda araç indirilir, 23 MB.
+Tab Angin: lewat, lalu hilang.	Esinti sekmesi: geçer, sonra gider.
+Ctrl+Shift+K membuka tab privat yang menutup dirinya sendiri setelah 10 menit. Riwayat dan cookie-nya tidak tersisa.	Ctrl+Shift+K, 10 dakika sonra kendi kendine kapanan özel bir sekme açar. Hiçbir geçmiş veya çerez kalmadı.
+Extension Chrome bisa dipasang.	Chrome uzantıları burada çalışır.
+Salin alamatnya dari Chrome Web Store, lalu buka menu, Extension, Dari tautan. Baca izin yang diminta sebelum mengaktifkan.	Adresi Chrome Web Mağazası'ndan kopyalayın ve ardından Uzantı, Bir bağlantıdan menüsünü açın. Açmadan önce izinleri okuyun.
+Jadikan browser utama?	Varsayılan tarayıcınız yapılsın mı?
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di Flow. Windows membuka halamannya, kamu yang memilih di sana.	WhatsApp, e-posta ve diğer programlardan gelen bağlantılar Flow'da açılır. Windows sayfayı açar ve seçimi orada yaparsınız.
+Buka Setelan Windows	Windows Ayarlarını Aç
+Profil dan situs bisa dikunci.	Profiller ve siteler kilitlenebilir.
+Kata sandi diminta sebelum profil atau situs pilihanmu terbuka. Kalau mau memakainya, atur nanti di Pengaturan, Kunci dan fokus.	Seçtiğiniz profil veya siteler açılmadan önce şifre sorulur. Daha sonra Ayarlar, Kilitle ve odaklan bölümünden ayarlayın.
+Langkah {0} dari {1}	{1} adımının {0} adımı
+Mulai menjelajah	Web'de gezinmeye başlayın
+Sambutan	Hoş geldin
+Lewati	Atla
+Permainan Orbit Dodge	Yörünge Dodge oyunu
+Main Orbit Dodge	Orbit Dodge oyna
+Terbaik {0}	En iyi skor {0}
+Main lagi	Oyunu tekrar oyna
+Setelan situs	Web sitesi ayarları
+Tentang	Hakkında
+Halaman tidak ada	Sayfa bulunamadı
+Hari ini	Bugün
+Kemarin	Dün
+Cari di riwayat...	Arama geçmişi...
+Hapus semua	Her şeyi sil
+Hapus semua riwayat?	Tüm geçmiş silinsin mi?
+Seluruh riwayat penjelajahan akan dihapus permanen.	Tarama geçmişinizin tamamı kalıcı olarak silinecek.
+Riwayat dibersihkan.	Geçmiş temizlendi.
+Belum ada riwayat yang cocok.	Henüz eşleşen bir geçmiş yok.
+Belum ada berkas yang diunduh.	Henüz indirilen dosya yok.
+Jeda	Duraklat
+Tampilkan	Göster
+Berkas tanpa nama	Adsız dosya
+{0} detik lagi	{0} saniye kaldı
+{0} menit lagi	{0} dakika kaldı
+{0} jam {1} menit lagi	{0} saat {1} dakika kaldı
+Selesai	Bitti
+Selesai • {0}	Bitti • {0}
+Dibatalkan	İndirme iptal edildi
+Terganggu	İndirme işlemi kesintiye uğradı
+lewat {0} jalur	{0} dan fazla bağlantı
+, {0}/dtk{1}	, {0}/s{1}
+{0} dari {1}{2}{3}	{0} / {1}{2}{3}
+{0} diunduh	{0} indirildi
+Belum ada unduhan	Henüz indirme yok
+Ya	Evet
+Oke	Tamam
+Tidak	Hayır
+Izinkan skrip menghubungi situs ini?	Komut dosyasının bu siteyle iletişim kurmasına izin verilsin mi?
+Sebuah skrip pengguna ingin mengambil atau mengirim data ke situs yang tidak ada di daftarnya.	Bir kullanıcı komut dosyası, listesinde olmayan bir siteye veri almak veya bu siteye veri göndermek ister.
+Izinkan akses kamera?	Kamera erişimine izin verilsin mi?
+Situs ini ingin menggunakan kamera kamu untuk mengambil gambar atau video.	Bu site fotoğraf veya video çekmek için kameranızı kullanmak istiyor.
+Izinkan akses mikrofon?	Mikrofon erişimine izin verilsin mi?
+Situs ini ingin menggunakan mikrofon kamu untuk merekam suara.	Bu site ses kaydetmek için mikrofonunuzu kullanmak istiyor.
+Izinkan kamera & mikrofon?	Kamera ve mikrofona izin verilsin mi?
+Situs ini ingin menggunakan kamera dan mikrofon kamu.	Bu site kameranızı ve mikrofonunuzu kullanmak istiyor.
+Izinkan lokasi kamu?	Konumunuza izin verilsin mi?
+Situs ini ingin mengetahui lokasi kamu saat ini.	Bu site mevcut konumunuzu bilmek istiyor.
+Izinkan notifikasi?	Bildirimlere izin verilsin mi?
+Situs ini ingin mengirim notifikasi ke perangkat kamu.	Bu site cihazınıza bildirim göndermek istiyor.
+Izinkan membaca papan klip?	Panonun okunmasına izin verilsin mi?
+Situs ini ingin membaca isi papan klip kamu.	Bu site panonuzu okumak istiyor.
+Izinkan perangkat MIDI?	MIDI cihazlarına izin verilsin mi?
+Situs ini ingin mengakses perangkat MIDI.	Bu site MIDI cihazlarına erişmek istiyor.
+Izinkan mode layar penuh?	Tam ekrana izin verilsin mi?
+Situs ini ingin ditampilkan dalam mode layar penuh.	Bu site tam ekranda gösterilmek istiyor.
+Izinkan kunci penunjuk?	İşaretçi kilidine izin verilsin mi?
+Situs ini ingin mengunci penunjuk tetikus kamu.	Bu site fare işaretçinizi kilitlemek istiyor.
+Izinkan berbagi layar?	Ekran paylaşımına izin verilsin mi?
+Situs ini ingin menampilkan atau merekam layar kamu.	Bu site ekranınızı göstermek veya kaydetmek istiyor.
+Izinkan membuka aplikasi?	Bir uygulamanın açılmasına izin verilsin mi?
+Situs ini ingin membuka aplikasi eksternal.	Bu site harici bir uygulama açmak istiyor.
+Situs ini meminta izin "{0}".	Bu site “{0}” iznini istiyor.
+Skrip {0} ke {1}	{0} dan {1} a komut dosyası
+Permintaan dari: {0}	Talep eden kişi: {0}
+Permintaan dari situs ini	Bu siteden istek
+Ubah bookmark	Yer işaretini düzenle
+Bookmark dihapus.	Yer işareti silindi.
+Riwayat dihapus.	Geçmiş girişi silindi.
+Buat kata sandi utama. Semua sandi dikunci dengannya dan tak bisa dibuka tanpa itu, bahkan oleh program lain di komputer ini. Lupa kata sandi utama = semua sandi hilang dan tidak bisa dipulihkan.	Bir ana şifre oluşturun. Tüm şifreler onunla kilitlenir ve bu bilgisayardaki diğer programlar tarafından bile onsuz açılamaz. Ana şifreyi unutun = tüm şifreler kaybolur ve kurtarılamaz.
+Minimal 8 karakter	En az 8 karakter
+Buat kata sandi utama	Ana şifre oluştur
+Kata sandi utama minimal 8 karakter.	Ana şifre en az 8 karakterden oluşmalıdır.
+Brankas sandi dibuat.	Şifre kasası oluşturuldu.
+Gagal membuat brankas.	Kasa oluşturulamadı.
+Kata sandi utama	Ana şifre
+Masukkan kata sandi utama untuk membuka brankas.	Kasayı açmak için ana şifreyi girin.
+Brankas terbuka.	Kasanın kilidi açıldı.
+Kata sandi utama salah.	Yanlış ana şifre.
+Ubah sandi	Şifreyi düzenle
+Tambah sandi	Şifre ekle
+Nama pengguna atau email	Kullanıcı adı veya e-posta
+Sandi	Parola
+Lihat	Göster
+Sembunyikan	Gizle
+Sandi tidak boleh kosong.	Şifre boş olamaz.
+Sandi disimpan.	Şifre kaydedildi.
+Alamat situs	Site adresi
+Nama pengguna	Kullanıcı adı
+Berkas itu bukan ekspor sandi yang dikenal. Kolomnya harus memuat url, username, dan password.	Bu dosya bilinen bir parola aktarımı değil. Sütunları URL'yi, kullanıcı adını ve şifreyi içermelidir.
+{0} sandi diimpor	{0} şifre içe aktarıldı
+{0} dilewati karena sudah ada. Hapus berkas CSV-nya sekarang: isinya sandi yang bisa dibaca siapa saja.	{0} zaten mevcut olduğundan atlandı. CSV dosyasını şimdi silin: herkesin okuyabileceği şifreleri barındırır.
+Mengerti	Anladım
+Impor CSV	CSV'yi içe aktar
+Sandi tersimpan terenkripsi. Saat kamu login di sebuah situs, Flow menawarkan menyimpannya, lalu mengisinya otomatis saat kamu kembali.	Şifreler şifrelenmiş olarak saklanır. Bir sitede oturum açtığınızda Flow, parolayı kaydetmeyi önerir ve geri döndüğünüzde parolayı doldurur.
+Belum ada sandi tersimpan.	Henüz kayıtlı şifre yok.
+Salin	Kopyala
+Sandi disalin. Tempel segera; papan klip bisa dibaca aplikasi lain.	Şifre kopyalandı. Yakında yapıştırın; diğer uygulamalar panoyu okuyabilir.
+Hapus sandi {0}?	{0} şifresi silinsin mi?
+Sandi ini dihapus permanen dari brankas.	Bu şifre kasadan kalıcı olarak silinecek.
+Ganti kata sandi utama	Ana şifreyi değiştir
+Masukkan kata sandi utama sekarang.	Geçerli ana parolayı girin.
+Kata sandi utama baru	Yeni ana şifre
+Minimal 8 karakter. Catat baik-baik; lupa = semua sandi hilang.	En az 8 karakter. Bunu yazın; unut gitsin = tüm şifreler kayboldu.
+Gagal: kata sandi baru minimal 8 karakter.	Başarısız: Yeni şifrenin en az 8 karakter içermesi gerekiyor.
+Kata sandi utama diganti.	Ana şifre değiştirildi.
+Gagal: kata sandi utama sekarang salah.	Başarısız: mevcut ana şifre yanlış.
+Perbarui sandi {0}?	{0} şifresi güncellensin mi?
+Simpan sandi {0}?	{0} şifresi kaydedilsin mi?
+Sandi disimpan di brankas.	Şifre kasaya kaydedildi.
+foto yang hilang	eksik bir fotoğraf
+papan jalannya kosong	yön tabelası boş
+pintunya ditutup	kapı kapalı
+nunggunya kelamaan	çok uzun süre bekledim
+gemboknya nggak cocok	asma kilit uymuyor
+servernya lagi pusing	sunucunun başı dönüyor
+nggak boleh lewat	Girilmez
+digembok pemiliknya	sahibi tarafından asma kilitle kilitlendi
+sebentar lagi kok	neredeyse orada
+Aduh	Ah
+yah, sobek	ah hayır yırtık
+kabelnya lepas	kablo gevşedi
+Pilih profil	Bir profil seçin
+Buka sebagai siapa?	Tarayıcıyı kim kullanıyor?
+Nama, misalnya Sekolah	Ad, örneğin Okul
+Nama profil	Profil adı
+Buat dan buka	Oluşturun ve açın
+Tambah profil	Profil ekle
+Semua jejaknya dihapus saat ditutup	Kapatıldığında her iz silinir
+Tanyakan setiap kali dibuka	Her açıldığında sor
+Sedang terbuka	Zaten açık
+Terkunci	Kilitli
+Tekan Enter untuk membuka	Açmak için Enter'a basın
+Tamu	Misafir
+Privat	Gizli
+Profil: {0} (Ctrl+Shift+M)	Profil: {0} (Ctrl+Shift+M)
+Semua dihapus saat ditutup	Kapatıldığında her şey silinir
+Tutup mode tamu	Misafir modundan çık
+Kelola profil	Profilleri yönet
+Ubah profil	Profili düzenle
+Warna	Renk
+Gambar	Resim
+Profil baru	Yeni profil
+Isi dulu nama profilnya.	Önce profil adını girin.
+Profil gagal disimpan.	Profil kaydedilemedi.
+Hapus profil {0}?	{0} profili silinsin mi?
+Login, bookmark, riwayat, dan pengaturan profil ini dihapus permanen. Berkas di folder unduhan tetap ada.	Bu profilin oturum açma işlemleri, yer işaretleri, geçmişi ve ayarları kalıcı olarak silinecek. İndirilenler klasöründeki dosyalar kalır.
+Profil {0} dihapus.	{0} profili silindi.
+{0} terkunci. Buka profil itu dan hapus kuncinya dulu.	{0} kilitli. Önce o profili açın ve kilidini kaldırın.
+Tutup dulu semua jendela {0}, lalu hapus lagi.	Önce {0} ın tüm pencerelerini kapatın, ardından tekrar silin.
+Profil ini tidak bisa dihapus.	Bu profil silinemez.
+Pakai profil berbeda untuk sekolah, pribadi, atau orang lain di komputer ini. Klik namanya untuk membuka. Profil bisa dikunci dengan kata sandi lewat menu, Kunci dan fokus.	Okul, kişisel kullanım veya bu bilgisayardaki diğer kişiler için farklı profiller kullanın. Açmak için bir adı tıklayın. Profiller, Kilitle ve odaklan menüsünden bir parola ile kilitlenebilir.
+Tanyakan profil saat dibuka	Başlangıçta bir profil isteyin
+Pemilih profil muncul kalau ada lebih dari satu profil.	Birden fazla profil olduğunda profil seçici görünür.
+Sedang dipakai di jendela ini	Bu pencerede kullanımda
+Ubah nama dan warna	Adı ve rengi değiştir
+Tidak ada internet	İnternet bağlantısı yok
+Periksa Wi-Fi atau kabel jaringan. Halaman dimuat ulang sendiri begitu koneksi kembali.	Wi-Fi veya ağ kablonuzu kontrol edin. Tekrar çevrimiçi olduğunuzda sayfa kendi kendine yeniden yüklenir.
+Alamat ini tidak ditemukan	Bu adres bulunamadı
+Tidak ada situs di {0}. Periksa ejaannya, atau cari namanya.	{0} adresinde site yok. Yazımı kontrol edin veya adını arayın.
+Situs menolak tersambung	Site bağlanmayı reddetti
+{0} ada, tapi tidak menerima sambungan. Coba lagi beberapa saat lagi.	{0} mevcut ancak bağlantıları kabul etmiyor. Bir süre sonra tekrar deneyin.
+Situs terlalu lama menjawab	Sitenin yanıt vermesi çok uzun sürdü
+{0} tidak merespons. Situsnya mungkin sedang ramai, atau koneksimu lambat.	{0} yanıt vermiyor. Site meşgul olabilir veya bağlantınız yavaş olabilir.
+Koneksi ke situs ini tidak aman	Bu siteye bağlantı güvenli değil
+Sertifikat {0} tidak bisa diverifikasi. Sandi atau data yang kamu kirim bisa dibaca orang lain.	{0} sertifikası doğrulanamadı. Diğer kişiler gönderdiğiniz şifreleri veya verileri okuyabilir.
+Halaman ini diblokir	Bu sayfa engellendi
+Pemblokir iklan menahan {0}. Matikan di Pengaturan kalau kamu memang ingin membukanya.	Reklam engelleyici {0} yi durdurdu. Gerçekten açmak istiyorsanız Ayarlar'dan kapatın.
+Halaman ini tidak ada	Bu sayfa mevcut değil
+Mungkin alamatnya salah ketik, atau {0} sudah memindahkan halamannya.	Adres yanlış yazılmış olabilir veya {0} sayfayı taşımış olabilir.
+Situs sedang bermasalah	Site sorun yaşıyor
+Server {0} gagal memproses permintaan. Masalahnya bukan di komputermu.	{0} sunucusu isteği işleyemedi. Sorun bilgisayarınız değil.
+Kamu tidak punya akses	Erişiminiz yok
+{0} tidak mengizinkan halaman ini dibuka. Mungkin kamu perlu masuk dulu.	{0} bu sayfanın açılmasına izin vermiyor. İlk önce oturum açmanız gerekebilir.
+Halaman ini berhenti	Bu sayfa durduruldu
+Prosesnya kehabisan memori atau mengalami gangguan. Tab lain tidak terpengaruh.	İşleminin belleği tükendi veya çöktü. Diğer sekmeler etkilenmez.
+Situs ini terkunci	Bu site kilitli
+Masukkan kata sandi kunci untuk membuka {0}.	{0} açmak için kilit şifresini girin.
+Nanti dulu, kamu sedang fokus	Şimdi değil, odaklanıyorsun
+{0} ditahan sampai {1}.	{0} {1} tarihine kadar bekletilir.
+Kamu memblokir situs ini	Bu siteyi engellediniz
+{0} tidak dibuka karena ada di daftar blokirmu.	{0} engellenenler listenizde olduğundan açılmadı.
+Halaman tidak bisa dibuka	Sayfa açılamıyor
+Sambungan ke {0} terputus sebelum halaman selesai dimuat.	Sayfanın yüklenmesi tamamlanmadan {0} ile olan bağlantı kesildi.
+spasi atau klik untuk balik arah	yönünü değiştirmek için boşluk bırakın veya tıklayın
+situs ini	bu web sitesi
+Kembali ke aman	Güvenliğe dönüş
+Tetap lanjutkan	Yine de devam et
+Sertifikat tidak bisa diizinkan. Muat ulang halamannya dulu.	Sertifikaya izin verilemedi. Önce sayfayı yeniden yükleyin.
+Coba lagi	Tekrar deneyin
+Cari namanya	Adını arayın
+Cari versi arsip	Arşivlenmiş bir kopyayı arayın
+Buka pengaturan	Ayarları aç
+Ke beranda	Ana sayfaya git
+Tab dan jendela	Sekmeler ve pencereler
+Tab Angin, privat dan hilang sendiri	Esinti sekmesi, özel ve kendi kendine gitti
+Tutup tab	Sekmeyi kapat
+Buka lagi tab yang ditutup	Kapatılan sekmeyi yeniden aç
+Tutup tab kembar	Yinelenen sekmeleri kapat
+Grupkan tab per situs	Sekmeleri siteye göre gruplandırma
+Tab berikutnya	Sonraki sekme
+Tab sebelumnya	Önceki sekme
+Lepas tab ke jendela baru	Sekmeyi yeni bir pencereye taşı
+Kembalikan tab ke jendela utama	Sekmeyi ana pencereye döndür
+Lepas tab lain dari memori	Diğer sekmeleri bellekten kaldır
+Navigasi	Navigasyon
+Ke address bar	Adres çubuğuna git
+Tunjuk video yang mau diunduh	İndirilecek bir videonun üzerine gelin
+Buat kode QR	QR kodu oluştur
+Salin tautan bersih	Temiz bağlantıyı kopyala
+Alt+Kiri	Alt+Left
+Alt+Kanan	Alt+Right
+Muat ulang tanpa cache	Önbellek olmadan yeniden yükle
+Halaman	Sayfa
+Terjemahkan halaman, atau kembalikan aslinya	Sayfayı çevirin veya orijinali geri yükleyin
+Tangkap layar halaman	Sayfanın ekran görüntüsünü alın
+Simpan atau hapus bookmark	Yer işareti ekle veya kaldır
+Lihat kode sumber	Sayfa kaynak kodunu görüntüle
+Perbesar	Yakınlaştır
+Perkecil	Uzaklaştır
+Ukuran normal	Normal boyut
+Ganti tema terang atau gelap	Açık ve karanlık arasında geçiş yapın
+Tentang Flow	Flow hakkında
+Tab ini	Bu sekme
+Tidak ada yang cocok. Coba kata lain.	Eşleşme yok. Başka bir kelime dene.
+Buka artikel dulu, lalu nyalakan mode baca.	Önce bir makale açın, ardından okuma modunu açın.
+Halaman ini tidak punya artikel yang cukup panjang untuk mode baca.	Bu sayfada okuma moduna yetecek uzunlukta makale bulunmamaktadır.
+Kecilkan teks	Daha küçük metin
+Besarkan teks	Daha büyük metin
+Dari {0}, sekitar {1} menit baca	{0} tarihinden itibaren, okumak için yaklaşık {1} dakika
+Disimpan ke folder unduhan: {0}	İndirilenler klasörüne kaydedildi: {0}
+Tangkapan layar gagal disimpan. Periksa folder unduhan.	Ekran görüntüsü kaydedilemedi. İndirilenler klasörünü kontrol edin.
+Tidak ada video di halaman ini.	Bu sayfada video bulunmamaktadır.
+Video ini tidak bisa dibuat mengambang.	Bu video yüzemez.
+Flow memakai {0} memori untuk semua jendela. Tutup tab yang berat untuk meringankan komputer.	Flow, tüm pencereler için {0} bellek kullanır. Yükü hafifletmek için ağır tırnakları kapatın.
+Tidak aktif	Etkin değil
+Namanya dari udara yang mengalir, logonya kipas dengan empat bilah. Kipas yang baik terasa anginnya, bukan bunyinya; browser ini maunya begitu juga. Dulu namanya Pufutara Browser.	Adı akan havadan geliyor, logo ise dört kanatlı bir fan. İyi bir vantilatörle gürültüyü değil, esintiyi hissedersiniz; bu tarayıcı aynı olmak istiyor. Eskiden Pufutara Tarayıcı olarak adlandırılıyordu.
+Versi {0}. Dibuat oleh Putra Azzam Elfathin, ditulis dengan Rust dan berjalan di atas mesin Chromium milik Windows (WebView2). Lisensi MIT.	Sürüm {0}. Putra Azzam Elfathin tarafından yapılmıştır, Rust'ta yazılmıştır ve Windows ile birlikte gelen Chromium motorunda (WebView2) çalışmaktadır. MİT lisansı.
+Lihat pintasan	Klavye kısayollarını göster
+Periksa pembaruan	Güncellemeleri kontrol edin
+Putar kipas	Vantilatörü döndür
+Halaman Flow ini tidak ada	Bu Flow sayfası mevcut değil
+Yang tersedia: pengaturan, riwayat, bookmark, unduhan, extension, pintasan, tugas, profil, sambutan, game, dan tentang. Tulis setelah flow://	Mevcut: ayarlar, geçmiş, yer imleri, indirilenler, uzantılar, kısayollar, görevler, profiller, hoş geldiniz, oyun ve hakkında. Bunları flow://
+Tanpa judul	İsimsiz
+Tidak ada tab yang bisa dibuka kembali.	Yeniden açılacak sekme yok.
+Bunyikan tab	Sekmenin sesini aç
+Bisukan tab	Sekmenin sesini kapat
+Tab dibisukan.	Sekmenin sesi kapatıldı.
+Suara tab diaktifkan.	Sekmenin sesi açık.
+Belum ada bookmark. Tekan Ctrl+D untuk menambahkan halaman ini.	Henüz yer işareti yok. Bu sayfayı eklemek için Ctrl+D tuşlarına basın.
+Hapus bookmark (Ctrl+D)	Yer işaretini kaldır (Ctrl+D)
+Bookmark halaman ini (Ctrl+D)	Bu sayfayı yer imlerine ekleyin (Ctrl+D)
+Halaman ini tidak bisa di-bookmark.	Bu sayfa yer imlerine eklenemez.
+Bookmark ditambahkan.	Yer işareti eklendi.
+Kembalikan {0} tab sebelumnya?	{0} önceki sekme geri yüklensin mi?
+, dan {0} lainnya	, ve {0} kişi daha
+Kembalikan	Geri yükle
+Ini hanya untuk halaman web.	Bu yalnızca web sayfalarında çalışır.
+Halaman ini tidak punya pencarian.	Bu sayfada arama yok.
+Gagal membuka dialog cetak.	Yazdırma iletişim kutusu açılamadı.
+Halaman disimpan.	Sayfa kaydedildi.
+Situs ini	Bu web sitesi
+{0} mau membuka jendela baru	{0} yeni bir pencere açmak istiyor
+Ditahan karena muncul tanpa kamu klik.	Tıklama olmadan göründüğü için geri çekildi.
+Abaikan	Yok say
+Bawaan	Varsayılan
+Isian itu belum benar, jadi tidak disimpan.	Bu giriş geçerli olmadığından kaydedilmedi.
+Terang, gelap, atau mengikuti Windows.	Açık, karanlık veya Windows ile aynı.
+Ikuti Windows	Windows ile aynı
+Terang	Açık
+Gelap	Koyu
+Hapus data penjelajahan?	Tarama verileri temizlensin mi?
+Riwayat, cache, cookie, dan data situs akan dihapus. Tindakan ini tidak bisa dibatalkan.	Geçmiş, önbellek, çerezler ve site verileri silinecektir. Bu geri alınamaz.
+Data penjelajahan dihapus.	Tarama verileri temizlendi.
+Kembalikan tampilan bawaan?	Varsayılan görünüm geri yüklensin mi?
+Warna, bentuk, dan tata letak kembali seperti awal. Data dan akunmu tidak berubah.	Renkler, şekiller ve düzen başlangıçtaki haline geri döner. Verileriniz ve hesaplarınız değişmez.
+DNS Windows	Windows DNS'si
+Cloudflare Keluarga	Cloudflare Ailesi
+AdGuard (tahan iklan)	AdGuard (reklamları engeller)
+AdGuard Keluarga	AdGuard Ailesi
+Buka ulang Flow?	Flow yeniden başlatılsın mı?
+DNS baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	Yeni DNS, Flow yeniden başlatıldıktan sonra kullanılır. Aynı sekmeler tekrar açılacaktır.
+Memeriksa server DNS...	DNS sunucusu kontrol ediliyor...
+Server itu tidak menjawab, jadi tidak dipakai. {0}	Bu sunucu yanıt vermedi, dolayısıyla kullanılmıyor. {0}
+Server DNS menjawab dalam {0} ms.	DNS sunucusu {0} ms içinde yanıt verdi.
+Alamat sendiri	Özel adres
+Alamat server DNS	DNS sunucu adresi
+Alamat DNS lewat HTTPS dari penyediamu, misalnya NextDNS.	Sağlayıcınızdan gelen HTTPS üzerinden DNS adresi (örneğin NextDNS).
+Periksa dan pakai	Kontrol edin ve kullanın
+DNS terenkripsi	Şifreli DNS
+Nama situs yang kamu buka tidak terbaca oleh penyedia internet, tapi terlihat oleh penyedia DNS pilihanmu.	İnternet sağlayıcınız açtığınız sitelerin adlarını okuyamaz ancak seçtiğiniz DNS sağlayıcısı okuyabilir.
+Letak tab	Sekme konumu
+Di atas	En üstte
+Di samping kiri	Sol tarafta
+Mode performa	Performans modu
+Versi	Sürüm
+Periksa	Denetle
+Dipakai sekarang	Şu anda kullanımda
+Menghitung...	Hesaplanıyor...
+Ringankan	Belleği boşaltın
+{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	Tüm pencereler ve sekmeler için {0}. Lighten, diğer sekmeleri kapatmadan kaldırır.
+Belum bisa dihitung.	Henüz ölçülemez.
+Grafis dan game 3D	Grafikler ve 3D oyunlar
+Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	Hangi grafik kartının kullanıldığını ve 3D oyunların çalışıp çalışmadığını görün.
+Utama	Genel
+Yang paling sering dicari: browser utama, saat dibuka, dan pembaruan.	İnsanların en çok aradığı şey: varsayılan tarayıcı, başlangıç ve güncellemeler.
+Tab terakhir	Geçen seferki sekmeler
+Yang dilakukan dengan tab sebelumnya saat Flow dibuka.	Flow açıldığında önceki sekmelerle ne yapılmalı?
+Tanya dulu	Önce sor
+Langsung buka	Sekmeleri aç
+Jangan buka	Sekmeleri açmayın
+Ukuran halaman	Sayfa boyutu
+Zoom untuk situs yang belum kamu ubah sendiri.	Kendiniz değiştirmediğiniz siteleri yakınlaştırın.
+Perbarui otomatis	Otomatik olarak güncelle
+Versi baru dipasang diam-diam dan dipakai saat Flow dibuka lagi.	Yeni sürümler sessizce yüklenir ve Flow'un bir sonraki açılışında kullanılır.
+Ulangi langkah awal dan pengenalan fiturnya.	İlk adımları ve özellik turunu tekrarlayın.
+Putar	Oynat
+Versi {0}, pembuat, dan mesin web.	Sürüm {0}, oluşturucu ve web motoru.
+Tampilan	Görünüm
+Terang atau gelap, warna, huruf, dan bentuk.	Açık veya koyu, renkler, yazı tipleri ve şekiller.
+Warna tombol	Düğme rengi
+Untuk tombol utama, saklar, dan penanda.	Ana düğmeler, anahtarlar ve işaretleyiciler için.
+Warna jendela	Pencere rengi
+Mewarnai bar judul, tab, dan toolbar.	Başlık çubuğunu, sekmeleri ve araç çubuğunu renklendirir.
+Gelapkan semua situs	Tüm web siteleri için karanlık mod
+Situs tanpa mode gelap ikut digelapkan. Beberapa gambar bisa tampak aneh.	Karanlık modu olmayan siteler de karartılır. Bazı resimler tuhaf görünebilir.
+Sudut	Köşeler
+Bentuk sudut tombol, kartu, dan menu.	Düğmelerin, kartların ve menülerin köşe şekli.
+Bulat	Yuvarlak
+Sedang	Orta
+Kotak	Köşeli
+Kerapatan	Arayüz yoğunluğu
+Rapat memberi ruang lebih untuk halaman.	Kompakt sayfa için daha fazla yer bırakır.
+Lega	Geniş
+Rapat	Sıkı
+Huruf	Yazı tipi
+Huruf untuk Flow, bukan untuk situs.	Siteler için değil, Flow için yazı tipi.
+Tulisan tangan	El yazısı
+Ukuran tampilan	Arayüz boyutu
+Memperbesar tab, tombol, dan menu.	Sekmeleri, düğmeleri ve menüleri büyütür.
+Tampilan bawaan	Varsayılan görünüm
+Mengembalikan semua warna, bentuk, dan tata letak.	Tüm renkleri, şekilleri ve düzeni geri yükler.
+Letak dan bentuk tab, serta Tab Angin.	Sekme konumu ve şekli ile Esinti sekmesi.
+Bentuk tab	Sekme şekli
+Hanya untuk tab di atas.	Yalnızca üstteki sekmeler için.
+Menyatu dengan toolbar	Araç çubuğuna katıldı
+Pil terpisah	Ayrı yuvarlak şekil
+Garis bawah	Altı çizili
+Tombol tutup tab	Sekmeyi kapatan düğme
+Tanda silang di tiap tab.	Her sekmedeki çarpı işareti.
+Selalu tampil	Her zaman görünür
+Saat disentuh kursor	Fare işaretçisi bunun üzerine geldiğinde
+Tab baru dibuka	Yeni sekmelerin açıldığı yer
+Tautan selalu dibuka di sebelah halaman asalnya.	Bağlantılar her zaman geldikleri sayfanın yanında açılır.
+Di paling ujung	En sonunda
+Di sebelah tab ini	Bu sekmenin yanında
+Lebar tab di atas	Üstteki sekmelerin genişliği
+Tab mengecil sendiri kalau banyak.	Sekmeler çok sayıda olduğunda kendiliğinden küçülür.
+Lebar tab di samping	Yan sekmelerin genişliği
+Dipakai kalau tab di samping kiri.	Sekmeler sol tarafta olduğunda kullanılır.
+Lewat, lalu hilang	Geçiyor, sonra gidiyor
+Tab privat di jendela biasa. Menutup dirinya sendiri, tanpa riwayat dan cookie. Ctrl+Shift+K.	Normal bir pencerede özel bir sekme. Hiçbir geçmiş veya çerez olmadan kendini kapatır. Ctrl+Shift+K.
+Buka Tab Angin	Esinti sekmesi aç
+Hilang setelah	Bu saatten sonra kaybolur
+Berlaku untuk Tab Angin berikutnya.	Bir sonraki Esinti sekmesi için geçerlidir.
+5 menit	5 dakika
+10 menit	10 dakika
+30 menit	30 dakika
+1 jam	1 saat
+Tombol dan alamat	Düğmeler ve adres
+Pilih tombol yang tampil di atas. Yang disembunyikan tetap bisa dipakai dari menu.	Üstte hangi düğmelerin gösterileceğini seçin. Gizli olanlar hala menüden çalışıyor.
+Kembali ke halaman awal. Alt+Home tetap jalan.	Ana sayfaya gider. Alt+Home hâlâ çalışıyor.
+Alt+Kanan tetap jalan.	Alt+Right hâlâ çalışıyor.
+Ctrl+R tetap jalan.	Ctrl+R hala çalışıyor.
+Bintang di kotak alamat. Ctrl+D tetap jalan.	Adres çubuğundaki yıldız. Ctrl+D hala çalışıyor.
+Blokir situs, kunci, kode QR, layar terbagi, dan lainnya.	Siteleri, kilitleri, QR kodlarını, bölünmüş ekranı ve daha fazlasını engelleyin.
+Muncul di situs video yang dikenal.	Bilinen video sitelerinde görünür.
+Daftar berkas yang diunduh. Ctrl+J tetap jalan.	İndirilen dosyaların listesi. Ctrl+J hala çalışıyor.
+Hanya yang kamu sematkan di halaman Extension.	Yalnızca Uzantılar sayfasına sabitlediklerinizi.
+Jumlah tab di pojok kanan atas, untuk mencari dan mengelompokkan.	Arama ve gruplama için sağ üst köşedeki sekme sayısı.
+Pemakaian memori saat ini. Klik untuk melepas tab lain.	Mevcut hafıza kullanımı. Diğer sekmeleri kaldırmak için tıklayın.
+Tampil di samping gambar profil.	Profil resminin yanında gösterilir.
+Kotak alamat	Adres çubuğu
+Isi kotak alamat	Adres çubuğu içeriği
+Alamat lengkap muncul lagi saat kotaknya diklik.	Çubuğa tıkladığınızda tam adres geri gelir.
+Nama situs jelas, sisanya abu-abu	Site adı temiz, geri kalanı gri
+Bersih, hanya nama situs	Temiz, yalnızca site adı
+Alamat lengkap	Tam web adresi
+Letak tulisan	Metin konumu
+Saat kotaknya tidak sedang diketik.	Siz yazmadığınız halde.
+Rata kiri	Sola hizala
+Di tengah	Merkezde
+Deretan bookmark di bawah kotak alamat. Ctrl+Shift+B.	Adres çubuğunun altındaki yer işaretleri satırı. Ctrl+Shift+B.
+Ikon saja	Yalnızca simgeler
+Nama disembunyikan supaya muat lebih banyak.	Daha fazlasının sığması için adları gizler.
+Latar dan isi halaman yang muncul saat membuka tab baru.	Sayfanın arka planı ve içeriği yeni bir sekmede gösterilir.
+Redupkan latar	Arka planı karart
+Supaya tulisan tetap terbaca.	Metnin okunabilir olmasını sağlar.
+Tata letak	Düzen
+Letak jam, pencarian, dan pintasan.	Saatin, aramanın ve kısayolların gittiği yer.
+Menu titik tiga	Üç noktalı menü
+Aplikasi yang tampil duluan di pojok kanan atas.	Sağ üst köşede ilk olarak gösterilen uygulamalar.
+Aplikasi Google	Google uygulamaları
+Ekosistem Pufutara	Pufutara ekosistemi
+Jam	Saat
+Jam besar di atas kotak pencarian.	Arama kutusunun üzerindeki büyük saat.
+Format 24 jam	24 saatlik format
+Matikan untuk 1 sampai 12.	1'den 12'ye kadar kapatın.
+Sapaan	Tebrik metni
+Selamat pagi, siang, sore, atau malam.	Günaydın, öğleden sonra veya akşam.
+Sapaan sendiri	Kendi selamlaman
+Kosongkan untuk sapaan sesuai jam.	Zamanı takip eden bir selamlama için boş bırakın.
+Semangat hari ini.	İyi günler.
+Pintasan situs	Web sitesi kısayolları
+Deretan ikon situs favorit.	Favori site simgelerinin satırı.
+Diambil dari riwayat di komputer ini.	Bu bilgisayardaki geçmişten alınmıştır.
+Kotak catatan yang tersimpan sendiri.	Kendini kurtaran bir not kutusu.
+Bentuk pencarian	Arama kutusunun şekli
+Sudut kotak pencarian.	Arama kutusunun köşeleri.
+Ukuran pintasan	Kısayol boyutu
+Besar ikon situs.	Site simgelerinin boyutu.
+Kecil	Küçük
+Besar	Büyük
+Pakai situs lain	Başka bir web sitesi kullan
+Isi alamat kalau tab baru mau langsung membuka situs tertentu.	Yeni sekmelerin belirli bir siteyi açması gerekiyorsa bir adres girin.
+Pencarian dan saran	Arama ve öneriler
+Mesin pencari, saran saat mengetik, dan AI.	Arama motoru, yazarken öneriler ve yapay zeka.
+Dari mesin pencari	Arama motorundan
+Yang kamu ketik dikirim ke mesin pencari pilihanmu. Jendela privat tidak pernah mengirimnya.	Yazdıklarınız seçtiğiniz arama motoruna gönderilir. Özel pencereler asla göndermez.
+Sumber saran	Öneri kaynağı
+Mesin pencari buatan sendiri tidak punya saran, jadi pilih sumbernya di sini.	Kendi arama motorlarınızın hiçbir önerisi yoktur, bu nedenle kaynağı buradan seçin.
+Ikuti mesin pencari	Arama motoruyla aynı
+Dari riwayat	Tarama geçmişinden
+Satu baris bisa dihapus langsung dari daftar saran, atau dengan Shift+Delete.	Bir satırı doğrudan öneri listesinden veya Shift+Delete tuşlarına basarak silebilirsiniz.
+Dari bookmark	Yer işaretlerinden
+Bookmark yang cocok muncul paling atas.	Eşleşen yer imleri üstte görünür.
+Pindah ke tab	Bu sekmeye geç
+Tab yang sudah terbuka muncul di saran, jadi tidak dibuka dua kali.	Zaten açık olan sekmeler önerilerde göründüğünden iki kez açılmazlar.
+Lengkapi alamat	Adresleri tamamlayın
+Ketik "you", Enter, langsung ke YouTube kalau kamu sering membukanya.	“Siz” yazın, Enter'layın ve sık sık açıyorsanız doğrudan YouTube'a gidin.
+AI dan jalan pintas	Yapay zeka ve kısayollar
+Tombol Tanya AI	“Yapay zekaya sor” düğmesi
+Dipakai di tab baru dan saat mengetik !ai.	Yeni sekmelerde ve !ai yazdığınızda kullanılır.
+Alamat AI	AI web adresi
+Tulis %s di tempat pertanyaan kalau situsnya mendukung.	Site destekliyorsa %s sorunun gideceği yere koyun.
+Jalan pintas tanda seru	Ünlem işareti kısayolları
+!yt untuk YouTube, !ig, !w, dan ribuan lain. Kode yang tidak dikenal diteruskan ke Brave Search.	!yt for YouTube, !ig, !w, and thousands more. Unknown codes are passed on to Brave Search.
+Performa	Performans
+Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	Fanın dönme hızı: bellekten, dengeli veya tam güçten tasarruf edin.
+Kecepatan kipas	Vantilatör hızı
+Keadaan sekarang	Mevcut durum
+Tab paling berat	En fazla belleği kullanan sekmeler
+Memori tiap tab, dari yang terbesar.	Sekme başına bellek, önce en büyüğü.
+Atur sendiri	Manuel ayarlar
+Tidurkan tab	Sekmeleri uyku moduna geçirin
+Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	Bir süredir açmadığınız sekmeler işlemciyi kullanmayı bırakır. Ses çalan sekmeler uyanık kalır.
+Setelah 1 jam	1 saat sonra
+Batas memori	Bellek sınırı
+Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	Aşıldığında uzun süre bakmadığınız sekmeler boşaltılır ve açıldığında tekrar yüklenir. Sabitlenmiş sekmeler, ses çalan sekmeler veya doldurulan sekmeler güvenlidir.
+Tanpa batas	Sınır yok
+1,5 GB	1,5 GB
+Hemat memori kartu grafis	Grafik belleğinden tasarruf edin
+Matikan kalau gulir terasa berat di layar 4K. Game 3D tetap memakai kartu grafis. Berlaku setelah dibuka ulang.	4K ekranda kaydırma işlemi ağır geliyorsa kapatın. 3D oyunlar hala grafik kartını kullanıyor. Yeniden başlatmanın ardından geçerlidir.
+Tahan putar otomatis	Otomatik oynatmayı durdur
+Video dan suara menunggu sampai halamannya kamu klik. Berlaku setelah dibuka ulang.	Siz sayfayı tıklayana kadar video ve ses bekleyin. Yeniden başlatmanın ardından uygulanır.
+Situs yang tidak pernah tidur	Hiç uyumayan siteler
+Satu alamat per baris. Untuk musik, chat, atau halaman yang harus tetap jalan.	Her satıra bir adres. Müzik, sohbet veya yayınlanmaya devam etmesi gereken sayfalar için.
+Privasi	Gizlilik
+Iklan, pelacak, DNS, dan jejak penjelajahan.	Reklamlar, izleyiciler, DNS ve tarama izleri.
+Iklan dan pelacak	Reklamlar ve izleyiciler
+Blokir iklan dan pelacak	Reklamları ve izleyicileri engelle
+Situs yang boleh beriklan	Reklam göstermesine izin verilen siteler
+Satu alamat per baris.	Her satıra bir adres.
+Alamat iklan tambahan	Ekstra reklam adresleri
+Ikut disaring di semua situs. Satu alamat per baris.	Tüm sitelerde de filtrelendi. Her satıra bir adres.
+Situs dan jaringan	Siteler ve ağ
+Situs yang diblokir	Engellenen web siteleri
+Tidak bisa dibuka sama sekali. Satu alamat per baris, subdomainnya ikut.	Hiçbir şekilde açılamaz. Her satıra bir adres, alt alanlar dahildir.
+Wajib lewat DNS ini	Her zaman bu DNS'yi gerektir
+Kalau server DNS-nya mati, situs tidak bisa dibuka. Kalau dimatikan, DNS Windows dipakai sebagai cadangan.	DNS sunucusu kapalıysa siteler açılamaz. Kapalıyken Windows DNS yedek olarak kullanılır.
+Riwayat, cache, cookie, dan data situs.	Geçmiş, önbellek, çerezler ve site verileri.
+Hapus data	Tarama verilerini silin
+Kata sandi untuk profil dan situs, dan mode fokus untuk belajar.	Profiller ve siteler için şifreler ve ders çalışmak için odaklanma modu.
+Kunci dan mode fokus	Kilitler ve odak modu
+Kunci dengan kata sandi, atau tahan situs pengganggu selama belajar.	Bir şifreyle kilitleyin veya ders çalışırken dikkatinizi dağıtan siteleri uzak tutun.
+Kata sandi tersimpan	Kayıtlı şifreler
+Lihat, impor, dan ubah sandi yang disimpan Flow.	Flow'un kaydettiği şifreleri görüntüleyin, içe aktarın ve düzenleyin.
+Biarkan aplikasi AI menjelajah lewat Flow, bukan Chrome. Mati sampai kamu menyalakannya.	AI uygulamalarının Chrome yerine Flow'a göz atmasına izin verin. Siz açana kadar kapalı.
+Tempat simpan dan kecepatan unduhan.	İndirme işlemlerinin nereye gittiği ve ne kadar hızlı oldukları.
+Folder unduhan	İndirilenler klasörü
+Folder Downloads milik Windows.	Windows İndirilenler klasörü.
+Tanya lokasi	Nereye kaydedileceğini sorun
+Pilih tempat simpan setiap kali mengunduh.	Her indirme için bir yer seçin.
+Unduhan cepat	Hızlı indirmeler
+Berkas di atas 3 MB diambil lewat beberapa jalur sekaligus. Kalau servernya tidak mendukung, dipakai cara biasa.	3 MB'ın üzerindeki dosyalar aynı anda birden fazla bağlantı üzerinden getirilir. Sunucu desteklemiyorsa normal yol kullanılır.
+Mati	Kapalı
+4 jalur	4 bağlantı
+8 jalur	8 bağlantı
+16 jalur	16 bağlantı
+Bagian pengaturan	Ayarlar bölümleri
+Cari pengaturan	Ayarlarda ara
+Tidak ada pengaturan yang cocok. Coba kata lain, misalnya "tab" atau "iklan".	Eşleşen ayar yok. Başka bir kelimeyi deneyin, örneğin “sekme” veya “reklamlar”.
+Pembaruan	Güncellemeler
+Lainnya	Daha fazla
+Bentuk	Şekil
+Letak	Konum
+Tab gagal dibuka: {0}	Sekme açılamadı: {0}
+Tab baru di sebelahnya	Yanında yeni sekme
+Duplikat	Bu sekmeyi çoğalt
+Lepas sematan	Sabitlemeyi kaldır
+Sematkan tab	Sekmeyi sabitle
+Masukkan ke grup baru	Yeni bir gruba ekle
+grup tanpa nama	isimsiz grup
+Masukkan ke {0}	{0} grubuna ekle
+Keluarkan dari grup	Gruptan kaldır
+Tukar sisi	İki tarafı değiştir
+Akhiri layar terbagi	Bölünmüş ekranı sonlandır
+Layar terbagi dengan tab baru	Yeni bir sekmeyle bölünmüş ekran
+Layar terbagi dengan tab ini	Bu sekmeyle ekranı böl
+Lepas ke jendela baru	Yeni bir pencereye taşı
+Kembalikan ke jendela utama	Ana pencereye dön
+Tutup tab lain	Diğer sekmeleri kapat
+Tutup tab di sebelah kanan	Sağdaki sekmeleri kapat
+Buka di tab baru	Yeni sekmede aç
+Buka di latar belakang	Arka planda aç
+{0}. Klik untuk membuka.	{0}. Açmak için tıklayın.
+Tab Angin tidak bisa dipindah ke jendela lain.	Esinti sekmesi başka bir pencereye taşınamaz.
+Jendela ini hanya punya satu tab.	Bu pencerede yalnızca bir sekme bulunur.
+Google Gambar	Google Görseller
+Google Berita	Google Haberler
+Google Terjemahan	Google Çeviri
+Wikipedia Indonesia	Endonezce Vikipedi
+Wikipedia Inggris	İngilizce Vikipedi
+https://translate.google.com/?sl=auto&tl=id&text=%s	https://translate.google.com/?sl=auto&tl=tr&text=%s
+Taruh di kotak untuk diubah	Düzenlemek için çubuğa koyun
+Hapus dari riwayat	Geçmişten kaldır
+Grup	Grup
+{0}: {1} tab. Klik untuk {2}, klik kanan untuk mengubah.	{0}: {1} sekme. {2} için tıklayın, düzenlemek için sağ tıklayın.
+membuka	genişletmek
+melipat	katlamak
+Nama grup	Grup adı
+Warna {0}	Renk {0}
+Grup tab	Sekme grubu
+Tab baru di grup ini	Bu gruptaki yeni sekme
+Bubarkan grup	Gruptan sekmeleri kaldır
+Tutup grup	Bu grubu kapat
+{0} tab kembar ditutup. Ctrl+Shift+T untuk membukanya lagi.	{0} yinelenen sekme kapatıldı. Yeniden açmak için Ctrl+Shift+T.
+Tidak ada tab kembar.	Yinelenen sekme yok.
+{0} grup dibuat.	{0} grup oluşturuldu.
+Belum ada dua tab dari situs yang sama di luar grup.	Henüz aynı siteden bir grup dışında iki sekme yok.
+Cari tab	Sekme ara
+Tidak ada tab yang cocok.	Eşleşen sekme yok.
+Baru ditutup	Yakın zamanda kapatılan sekmeler
+{0} tab terbuka	{0} sekme açık
+Grupkan per situs	Sekmeleri web sitesine göre gruplandırma
+Tutup yang kembar	Yinelenen sekmeleri kapat
+Lepas dari memori	Bellekten kaldır
+Bisukan atau bunyikan	Sesi aç veya kapat
+Tegel	Yer karoları
+Kertas	Kağıt
+Kipas	Vantilatör
+Bukit	Tepeler
+Kota	Şehir manzarası
+Fajar	Gün doğumu
+Laguna	Lagün
+Malam	Gece
+Gambar sendiri	Kendi resmin
+Halaman Flow	Tarayıcı Flow sayfası
+Ini bagian dari browsernya, bukan situs web. Isinya ada di komputermu.	Bu bir web sitesinin değil, tarayıcının bir parçasıdır. İçeriği bilgisayarınızdadır.
+Koneksi aman	Güvenli bağlantı
+Yang kamu kirim ke situs ini, seperti kata sandi, dienkripsi di perjalanan. Ini tidak menjamin pemilik situsnya jujur.	Bu siteye gönderdiğiniz şifreler gibi şeyler yolda şifrelenir. Bu, site sahibinin dürüst olduğunu garanti etmez.
+Komputer ini	Bu bilgisayar
+Server di komputer ini	Bu bilgisayardaki sunucu
+Halaman ini datang dari komputermu sendiri dan tidak lewat internet. Isi kata sandi hanya kalau kamu tahu program yang menjalankannya.	Bu sayfa internet üzerinden değil kendi bilgisayarınızdan gelmektedir. Yalnızca arkasındaki programı biliyorsanız şifreleri girin.
+Jaringan lokal	Yerel ağ
+Jaringan lokal, jangan isi sandi penting	Yerel ağ, önemli şifreleri girmeyin
+Koneksi jaringan lokal, tidak dienkripsi	Yerel ağ bağlantısı, şifrelenmemiş
+Orang lain di Wi-Fi yang sama bisa membaca yang kamu ketik. Jangan isi kata sandi yang kamu pakai di tempat lain.	Aynı Wi-Fi üzerindeki diğer kişiler yazdıklarınızı okuyabilir. Başka yerlerde kullandığınız şifreleri girmeyiniz.
+Tidak aman	Bağlantı güvenli değil
+Tidak aman, jangan isi sandi	Güvenli değil, şifre girmeyin
+Koneksi tidak aman	Bağlantı güvenli değil
+Situs ini tidak mengenkripsi data. Kata sandi atau nomor kartu yang kamu kirim bisa dibaca orang lain.	Bu site verileri şifrelemez. Diğer kişiler gönderdiğiniz şifreleri veya kart numaralarını okuyabilir.
+Sertifikat tidak dikenal	Bilinmeyen sertifika
+Kamu memilih tetap membuka situs ini walau sertifikatnya tidak bisa diverifikasi. Bisa jadi yang menjawab bukan situs aslinya.	Sertifikası doğrulanamadığı halde bu siteyi açmayı seçtiniz. Gerçek siteyle konuşmuyor olabilirsiniz.
+Diizinkan	İzin verildi
+Ditolak	Reddedildi
+{0}: {1}. Klik untuk mengganti.	{0}: {1}. Değiştirmek için tıklayın.
+Hapus cookie dan data yang disimpan situs ini	Bu sitenin sakladığı çerezleri ve verileri silin
+Semua setelan situs ini	Bu site için tüm ayarlar
+Blokir iklan di sini	Reklamları burada engelleyin
+Cookie	Çerezler
+{0} cookie tersimpan	{0} çerez saklandı
+Tidak ada cookie	Çerez yok
+Hapus data {0}?	{0} verileri temizlensin mi?
+Kamu akan keluar dari akun di situs ini, dan data yang disimpannya di komputer ini hilang.	Bu sitedeki oturumunuz kapatılacak ve sitenin bu bilgisayarda depoladığı veriler silinecek.
+Data situs dihapus.	Site verileri temizlendi.
+Kamera	Kamera
+Mikrofon	Mikrofon
+Lokasi	Konum erişimi
+Notifikasi	Bildirimler
+Papan klip	Pano
+Banyak unduhan	Çoklu indirmeler
+Ubah berkas	Dosyaları düzenle
+Atur jendela	Uygulama pencerelerini yönet
+Daftar huruf	Yazı tipleri listesi
+Alat MIDI	MIDI cihazları
+Sensor gerak	Hareket sensörleri
+Mode tamu tidak punya kunci situs.	Misafir modunda site kilidi yoktur.
+Buat dulu kata sandi kuncinya, lalu kunci situs ini.	Önce kilit şifresini oluşturun, ardından bu siteyi kilitleyin.
+{0} terkunci. Buka dengan kata sandi kunci.	{0} kilitli. Kilit şifresi ile açın.
+Situs yang diatur	Ayarları olan siteler
+Diblokir	Engellendi
+{0} izin diatur	{0} izin ayarlandı
+Belum diatur	Yapılandırılmadı
+Blokir situs ini	Bu web sitesini engelle
+Tidak bisa dibuka sampai blokirnya dilepas.	Engellemeyi kaldırana kadar açılamaz.
+Kunci dengan kata sandi	Şifreyle kilitle
+Lepas lewat halaman Kunci dan fokus.	Kilitle ve odaklan sayfasından kaldırın.
+Kata sandi kunci diminta sebelum situs terbuka.	Site açılmadan önce kilit şifresi sorulmaktadır.
+Atur	Yapılandır
+Jangan pernah tidurkan	Asla uyutma
+Tabnya tetap jalan di latar, untuk musik, chat, atau halaman yang lama.	Sekmeleri müzik, sohbet veya yavaş sayfalar için arka planda çalışmaya devam eder.
+Boleh beriklan	Bu web sitesinde reklamlara izin ver
+Pemblokir iklan dimatikan khusus di situs ini.	Reklam engelleyici yalnızca bu sitede kapalı.
+Klik sebuah izin untuk menggantinya: tanya dulu, diizinkan, atau ditolak.	Değiştirmek için bir izni tıklayın: önce sor, izin verildi veya reddedildi.
+Tautan disalin tanpa penanda pelacak.	Bağlantı, izleme etiketleri olmadan kopyalandı.
+{0} diblokir.	{0} engellendi.
+{0} bisa dibuka lagi.	{0} tekrar açılabilir.
+Buka blokir situs	Web sitesinin engellemesini kaldırın
+Kunci situs ini	Bu web sitesini bir şifreyle kilitleyin
+Terjemahkan	Çevir
+Sembunyikan tombol Alat	Araçlar düğmesini gizle
+Tombol Alat disembunyikan. Alatnya tetap ada di menu titik tiga, dan tombolnya bisa dimunculkan lagi di Pengaturan.	Araçlar düğmesi gizlendi. Araçlar hala üç noktalı menüdedir ve düğmeyi Ayarlar'da tekrar gösterebilirsiniz.
+Tautan atau tulisan	Bağlantı veya metin
+Isi kode QR	QR kod içerikleri
+Kode QR	QR kodu
+Salin gambar	Resmi kopyala
+Gambar kode QR disalin.	QR kod resmi kopyalandı.
+Gambar tidak bisa disalin.	Resim kopyalanamadı.
+Buka dulu halaman yang mau diterjemahkan.	Önce çevirmek istediğiniz sayfayı açın.
+Teks asli dikembalikan.	Orijinal metin geri yüklendi.
+Menerjemahkan. Teks halaman ini dikirim ke Google Translate.	Çeviriyorum. Bu sayfanın metni Google Çeviri'ye gönderilir.
+Penerjemah tidak menjawab. Coba lagi nanti.	Çevirmen cevap vermedi. Daha sonra tekrar deneyin.
+Halaman ini tidak bisa diterjemahkan.	Bu sayfa çevrilemez.
+Buka dulu halaman yang ada videonya.	Önce video içeren bir sayfa açın.
+Klik video yang mau diunduh. Esc untuk batal.	İndirmek istediğiniz videoya tıklayın. İptal etmek için Esc'ye basın.
+Buka link di tab baru	Bağlantıyı yeni sekmede aç
+Cari	Ara
+Terjemahkan halaman	Sayfayı çevir
+Lihat sumber halaman	Sayfa kaynak kodunu görüntüle
+Tinggalkan halaman ini?	Bu sayfadan ayrılmak mı istiyorsunuz?
+Perubahan yang belum disimpan bisa hilang.	Kaydedilmemiş değişiklikler kaybolabilir.
+Pilih gambar latar beranda	Bir ev arka plan resmi seçin
+Pilih folder extension (berisi manifest.json)	Uzantı klasörünü seçin (manifest.json ile)
+Pilih berkas extension	Uzantı dosyasını seçin
+Flow tidak bisa dibuka. Pastikan Microsoft Edge WebView2 Runtime terpasang.	Flow başlatılamadı. Microsoft Edge WebView2 Runtime'ın kurulu olduğundan emin olun.
+Sambungan terputus.	Bağlantı kesildi.
+Server menjawab {0}.	Sunucu {0} yanıtını verdi.
+server menjawab {0}	sunucu {0} yanıtını verdi
+Berkas di server berubah.	Sunucudaki dosya değişti.
+Berkas ini ditolak oleh pemindai Windows.	Windows tarayıcı bu dosyayı reddetti.
+Daftar isi alat tidak terbaca.	Aracın dosya listesi okunamadı.
+Isi alat pengunduh tidak cocok, jadi tidak dipasang.	İndirme aracı sağlama toplamı ile eşleşmediğinden yüklenmedi.
+Alat pengunduh tidak bisa disimpan.	İndirme aracı kaydedilemedi.
+Situsnya meminta login, jadi video ini tidak bisa diambil.	Site oturum açmanızı istediğinden bu video getirilemiyor.
+Tidak ada video yang bisa diunduh di halaman itu.	Bu sayfada indirilecek video yok.
+Halaman itu tidak bisa dibuka. Periksa tautan dan internetmu.	O sayfa açılamadı. Bağlantıyı ve internetinizi kontrol edin.
+Video ini dilindungi DRM dan tidak bisa diunduh.	Bu video DRM tarafından korunmaktadır ve indirilemez.
+Unduhan gagal.	İndirme başarısız oldu.
+Alat pengunduh tidak bisa dijalankan.	İndirme aracı başlatılamadı.
+Menyiapkan alat pengunduh	İndirme aracının hazırlanması
+Folder unduhan tidak bisa ditulis.	İndirilenler klasörüne yazılamıyor.
+Menggabungkan gambar dan suara	Görüntü ve sesin birleştirilmesi
+Gambar dan suara gagal digabung ({0}).	Resim ve ses birleştirilemedi ({0}).
+Berkas tidak bisa dipindah ke folder unduhan.	Dosya indirilenler klasörüne taşınamadı.
+Mencari video	Videoyu arıyorum
+berkas .crx rusak	.crx dosyası hasarlı
+isinya terlalu besar	içeriği çok büyük
+tidak ada manifest.json yang sah	geçerli bir manifest.json yok
+Extension tidak bisa dipasang: {0}.	Uzantı yüklenemedi: {0}.
+Folder itu bukan extension: manifest.json tidak ada.	Bu klasör bir uzantı değil: manifest.json eksik.
+Tautan itu bukan alamat web.	Bu bağlantı bir web adresi değil.
+Alamat harus diawali https://.	Adres https:// ile başlamalıdır.
+Berkas itu bukan skrip pengguna.	Bu dosya bir kullanıcı komut dosyası değil.
+Unduhan dari Web Store gagal: {0}	Web Mağazasından indirme başarısız oldu: {0}
+Mesin web menolak extension ini ({0}).	Web motoru bu uzantıyı reddetti ({0}).
+Tautan itu bukan halaman extension Chrome Web Store.	Bu bağlantı bir Chrome Web Mağazası uzantı sayfası değil.
+alamat tidak sah	geçersiz adres
+tidak diizinkan: {0}	izin verilmiyor: {0}
+pengalihan tidak sah	geçersiz yönlendirme
+pengalihan ke http ditolak	http'ye yönlendirme reddedildi
+pengalihan ke situs lain ditolak	başka bir siteye yönlendirme reddedildi
+terlalu banyak pengalihan	çok fazla yönlendirme
+jawaban terlalu besar	cevap çok büyük
+Alamat DNS tidak sah.	Geçersiz DNS adresi.
+Server DNS tidak memberi alamat.	DNS sunucusu adres vermedi.
+Ini bukan skrip pengguna: blok ==UserScript== dan @name tidak ada.	Bu bir kullanıcı betiği değil: ==UserScript== bloğu ve @name eksik.
+Skrip tidak bisa disimpan.	Komut dosyası kaydedilemedi.
+isi skrip bukan teks	senaryo metin değil
+Tidak bisa menghubungi server pembaruan.	Güncelleme sunucusuna ulaşılamadı.
+Berkas pembaruan terlalu besar.	Güncelleme dosyası çok büyük.
+Folder aplikasi tidak bisa ditulis.	Uygulama klasörüne yazılamıyor.
+Aplikasi sedang dipakai program lain.	Uygulama başka bir program tarafından kullanılıyor.
+Berkas baru gagal dipasang; versi lama tetap dipakai.	Yeni dosya yüklenemedi; eski sürüm kullanımda kalır.
+Pembaruan sedang dipasang oleh profil lain.	Başka bir profil güncellemeyi yüklüyor.
+Info pembaruan tidak terbaca.	Güncelleme bilgileri okunamadı.
+Alamat pembaruan tidak sah.	Geçersiz güncelleme adresi.
+Isi pembaruan tidak cocok, jadi tidak dipasang.	Güncelleme sağlama toplamı ile eşleşmediğinden yüklenmedi.
+Bahasa baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	Yeni dil, Flow yeniden başlatıldıktan sonra kullanılır. Aynı sekmeler tekrar açılacaktır.
+Bahasa (Language)	Dil (Language)
+Untuk menu, pengaturan, dan pesan Flow. Isi situs tidak berubah.	Flow'un menüleri, ayarları ve mesajları için. Site içeriği değişmez.
+Gagal memuat	Yüklenemedi
+Tombol	Düğmeler
+Latar	Arka plan
+Isi	İçerik
+Jejak	İzlere göz atılıyor
+Halaman diterjemahkan, termasuk halaman lain di situs ini. Alt+T untuk kembali ke aslinya.	Bu sitedeki diğer sayfalar da dahil olmak üzere sayfa çevrildi. Orijinale geri dönmek için Alt+T tuşlarına basın.
+Halaman ini sudah berbahasa {0}.	Bu sayfa zaten {0} içinde.
+Terjemahkan halaman ke	Sayfaları şuraya çevir:
+Dipakai saat menekan Alt+T di situs berbahasa asing.	Başka dildeki bir sitede Alt+T tuşlarına bastığınızda kullanılır.
+Gambar profil di samping menu. Ctrl+Shift+M tetap jalan.	Menünün yanındaki profil resmi. Ctrl+Shift+M hala çalışıyor.
+Tampilkan teks asli	Orijinal metni göster
+Tampilkan semua	Tümünü göster
+Buka gambar di tab baru	Resmi yeni sekmede aç
+Bahasa ini belum bisa diunduh. Periksa internet, lalu coba lagi.	Bu dil indirilemedi. İnternetinizi kontrol edip tekrar deneyin.
+Bahasa ini tidak dikenal.	Bilinmeyen dil.
+Folder bookmark	Yer imi klasörü
+Tambah bookmark	Yer işareti ekle
+Impor	İçe aktarmak
+Ekspor	İhracat
+Judul	Başlık
+Folder	Dosya
+Tanpa folder	Klasör yok
+Buka semua	Tümünü aç
+Ubah nama	Yeniden isimlendirmek
+Ubah nama folder	Klasörü yeniden adlandır
+Kosongkan untuk membubarkan foldernya. Bookmark di dalamnya tetap ada.	Klasörü kaldırmak için boş bırakın. İçerideki yer imleri saklanır.
+Seret bookmark untuk mengurutkan atau memindahkannya ke folder lain.	Yer imlerini yeniden sıralamak veya başka bir klasöre taşımak için sürükleyin.
+Belum ada bookmark. Tekan Ctrl+D pada halaman yang ingin disimpan, atau impor dari browser lama.	Henüz yer işareti yok. Saklamak istediğiniz sayfada Ctrl+D tuşlarına basın veya bunları eski tarayıcınızdan içe aktarın.
+Alamatnya harus alamat web, misalnya https://contoh.com.	Adres, https://example.com gibi bir web adresi olmalıdır.
+Alamat ini sudah ada di bookmark.	Bu adres zaten favorilere eklendi.
+Bookmark disimpan.	Yer işareti kaydedildi.
+Tidak ada bookmark di berkas itu. Pakai berkas HTML hasil ekspor bookmark dari browser lama.	Bu dosyanın yer imi yok. Eski tarayıcınız tarafından dışa aktarılan HTML dosyasını kullanın.
+{0} bookmark diimpor, {1} dilewati karena sudah ada.	{0} yer işareti içe aktarıldı, {1} tanesi zaten mevcut olduğundan atlandı.
+Bookmark diekspor. Berkasnya bisa dibuka browser lain.	Yer işaretleri dışa aktarıldı. Diğer tarayıcılar dosyayı açabilir.
+Berkasnya tidak bisa ditulis di sana.	Dosya oraya kaydedilemedi.
+Spasi	Uzay
+Kiri	Sol
+Atas	Yukarı
+Kanan	Sağ
+Bawah	Aşağı
+Tekan tombolnya	Tuşlara basın
+Pakai Ctrl atau Alt, supaya tidak bentrok dengan mengetik.	Yazmaya engel olmaması için Ctrl veya Alt tuşlarını kullanın.
+Ctrl+Alt dipakai untuk mengetik simbol. Pilih yang lain.	Sembolleri yazmak için Ctrl+Alt kullanılır. Başka bir tane seç.
+Tombol itu dipakai untuk menyalin dan menempel. Pilih yang lain.	Bu tuşlar kopyalama ve yapıştırma için kullanılır. Başkalarını seçin.
+{0} sudah dipakai untuk "{1}".	{0} zaten “{1}” için kullanılıyor.
+{0} sudah dipakai Flow.	{0} zaten Flow tarafından kullanılıyor.
+Kembalikan bawaan	Varsayılanları geri yükle
+Klik sebuah tombol, lalu tekan kombinasi barunya. Backspace mematikannya, Esc membatalkan.	Bir tuşa tıklayın, ardından yeni kombinasyona basın. Backspace kapatır, Esc iptal eder.
+belum ada pintasan	henüz kısayol yok
+Pakai EasyList dan EasyPrivacy	EasyList ve EasyPrivacy'yi kullanın
+Daftar iklan dan pelacak buatan komunitas, diperbarui sendiri tiap 4 hari dari easylist.to. Ukurannya sekitar 4 MB. Kalau dimatikan, daftar pendek bawaan Flow yang dipakai.	Easylist.to'dan her 4 günde bir otomatik olarak güncellenen, topluluk tarafından oluşturulan reklam ve izleyici listeleri. Yaklaşık 4MB. Flow kapalıyken kendi kısa listesini kullanır.
+Tab samping saat tidak dipakai	Kullanılmadığı zaman yan tırnaklar
+Muncul lagi saat kursor menyentuh tepi jendela di sisi tab.	İşaretçi sekme tarafındaki pencere kenarına dokunduğunda geri gelirler.
+Mengecil jadi ikon	Simgelere küçült
+Hilang sepenuhnya	Tamamen gizle
+Selalu terbuka	Her zaman açık
+Bookmark, riwayat, dan setelan disimpan di folder khusus Flow di Google Drive-mu. Flow tidak bisa membuka berkas Drive yang lain, dan sandi tidak ikut.	Yer işaretleri, geçmiş ve ayarlar Google Drive'ınızdaki özel bir Flow klasöründe saklanır. Flow başka bir Drive dosyasını açamaz ve şifreler dahil değildir.
+{0}, terakhir {1}	{0}, son senkronize edilen {1}
+Menyinkronkan...	Senkronize ediliyor...
+Pilih akunmu di tab Google yang terbuka.	Açılan Google sekmesinde hesabınızı seçin.
+Sinkronisasi menyala. Masuk dengan akun yang sama di komputer lain.	Senkronizasyon açık. Diğer bilgisayarlarınızda da aynı hesapla oturum açın.
+Berhenti menyinkronkan?	Senkronizasyon durdurulsun mu?
+Bookmark, riwayat, dan setelan di komputer ini tetap ada. Salinannya di Google Drive juga tetap ada untuk komputer lain.	Bu bilgisayardaki yer işaretleri, geçmiş ve ayarlar saklanır. Google Drive'daki kopya diğer bilgisayarlarınızda da kalır.
+Berhenti	Durmak
+Hapus salinan di Google Drive?	Google Drive'daki kopya silinsin mi?
+Salinan di Drive dihapus permanen dan sinkronisasi di komputer ini berhenti. Isi di komputer ini tetap ada.	Drive kopyası kalıcı olarak silinir ve bu bilgisayarda senkronizasyon durdurulur. Bu bilgisayardaki her şey saklanıyor.
+Hapus salinan	Kopyayı sil
+Sinkronkan	Şimdi senkronize et
+Masuk dengan Google	Google ile oturum açın
+Sinkronisasi	Senkronizasyon
+Salinan di Google Drive	Google Drive'a kopyala
+Hapus kalau tidak ingin memakai sinkronisasi lagi.	Artık senkronizasyonu kullanmak istemiyorsanız silin.
+Akun	Hesap
+Google tidak bisa dihubungi. Periksa internet.	Google'a ulaşılamadı. İnternet bağlantınızı kontrol edin.
+Login Google sudah tidak berlaku. Masuk lagi.	Google oturum açma işleminiz artık geçerli değil. Tekrar oturum açın.
+Google menolak permintaan ini. Coba lagi nanti.	Google bu isteği reddetti. Daha sonra tekrar deneyin.
+Sinkronisasi belum tersedia di versi ini.	Senkronizasyon henüz bu sürümde mevcut değil.
+Google tidak memberi kunci masuk. Coba lagi.	Google bir oturum açma anahtarı döndürmedi. Tekrar deneyin.
+Login Google tidak diselesaikan.	Google'da oturum açma işlemi tamamlanmadı.
+Login Google dibatalkan.	Google'da oturum açma işlemi iptal edildi.
+Flow sudah tersambung. Tab ini boleh ditutup.	Flow bağlı. Bu sekmeyi kapatabilirsiniz.
+Salinan di Google Drive dibuat Flow yang lebih baru. Perbarui Flow dulu.	Google Drive kopyası daha yeni bir Flow tarafından oluşturuldu. Önce Flow güncelleyin.
+Agen AI bisa memakai Flow.	AI aracıları Flow'u kullanabilir.
+Lewat MCP, Claude, Cursor, dan aplikasi AI lain bisa membuka situs, membaca, mengeklik, dan mengetik di tabnya sendiri. Sandi dan kartu tidak bisa diisinya.	MCP aracılığıyla Claude, Cursor ve diğer yapay zeka uygulamaları siteleri açabilir, okuyabilir, tıklayabilir ve kendi sekmelerinde yazabilir. Şifreleri veya kartları dolduramazlar.
+Agen AI: diizinkan	Yapay zeka aracıları: izin verildi
+Agen AI: mati	AI aracıları: kapalı
+Salin perintah Claude Code	Claude Kodunu Kopyala komutu
+Satu tombol, banyak alat.	Tek tuş, birçok araç.
+Jadikan Flow browser utama	Flow'u varsayılan tarayıcınız yapın
+Terjemahkan halaman ini (Alt+T)	Bu sayfayı çevir (Alt+T)
+Terjemahkan halaman ini	Bu sayfayı çevir
+Tampilkan teks asli (Alt+T)	Orijinal metni göster (Alt+T)
+Di ujung kotak alamat. Alt+T tetap jalan.	Adres çubuğunun sonunda. Alt+T hâlâ çalışıyor.
+Sehari-hari	Her gün
+Perlindungan	Koruma
+Alat untuk situs ini	Bu site için araçlar
+Alat untuk situs ini (Alt+A)	Bu siteye yönelik araçlar (Alt+A)
+Halaman ini	Bu sayfa
+Ganti akun	Hesap değiştir
+Tambah akun	Hesap ekle
+Kelola akun	Hesapları yönet
+Sedang dipakai	Şu anda kullanımda
+Begini tampilnya nanti	Bu şekilde görünecek
+Semua unduhan	Tüm indirmeler
+Berkas dan video yang kamu unduh muncul di sini.	İndirdiğiniz dosyalar ve videolar burada gösterilir.
+Video dan tautan	Video ve bağlantılar
+Atur situs dan fokus	Site kontrolleri ve odaklanma
+Paling jelas	En keskin resim
+Pas untuk laptop	Dizüstü bilgisayar ekranlarına uygundur
+Hemat kuota	Mobil verileri kaydeder
+Suara	Ses
+Tanpa gambar	Video olmadan
+Tempel tautan videonya di bawah	Video bağlantısını aşağıya yapıştırın
+Menyaring alamat pengiklan dan pelacak yang dikenal. {0} diblokir sejak Flow dibuka.	Bilinen reklam ve izleyici adreslerini filtreler. {0} Flow açıldığından beri engellendi.
+Tekan Alt+A di halaman mana pun, atau klik tombol Alat. Tanpa extension.	Herhangi bir sayfada Alt+A tuşlarına basın veya Araçlar düğmesini tıklayın. Uzantıya gerek yok.
+Unduhan lewat banyak jalur.	Birkaç bağlantı üzerinden indirmeler.
+Berkas di atas 3 MB dibagi ke beberapa sambungan sekaligus, seperti IDM. Sudah ada di dalam Flow, tanpa aplikasi tambahan.	3 MB'ın üzerindeki dosyalar, IDM gibi aynı anda birden fazla bağlantıya bölünür. Flow'da yerleşiktir, ekstra uygulamaya gerek yoktur.
+Jumlah jalur unduhan	İndirme bağlantısı sayısı
+Mulai ulang	Tekrar başlat
+{0} dimulai ulang.	{0} yeniden başlatıldı.
+Matikan	Kapamak
+{0} dimatikan. Nyalakan lagi dari tombol Alat, Extension.	{0} kapatıldı. Araçlar düğmesi Uzantılar'dan tekrar açın.
+Lepas dari toolbar	Araç çubuğundaki sabitlemeyi kaldır
+Lepas tab yang tidak dilihat	Görüntülemediğiniz sekmeleri serbest bırakın
+Sembunyikan tombol ini	Bu düğmeyi gizle
+Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	Düğme gizlendi. Ayarlar, Düğmeler ve adreste tekrar gösterin.
+Atur tombol toolbar	Araç çubuğu düğmelerini özelleştirme
+Buka ulang Flow	Flow Yeniden Başlat
+Tutup jendela ini	Bu pencereyi kapat
+Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Bir araç çubuğu düğmesine sağ tıklandığında artık menüyü hemen gizlemek yerine açılıyor.
+Klik kanan ikon extension untuk membuka, memulai ulang, mematikan, atau melepasnya.	Bir uzantı simgesini sağ tıklayarak açın, yeniden başlatın, kapatın veya araç çubuğundan kaldırın.
+Mematikan extension tidak lagi menghapus datanya.	Bir uzantının kapatılması artık onun verilerini silmez.
+Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	Yeni sekmeler daha hafiftir: Boştayken çok daha az işlemci süresi kullanırlar.

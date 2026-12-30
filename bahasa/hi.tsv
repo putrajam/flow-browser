@@ -1,0 +1,1280 @@
+Tab {0} terbuka: {1}	टैब {0} खोला गया: {1}
+Agen AI	AI एजेंट
+Izinkan agen AI	एआई एजेंटों को अनुमति दें
+Claude, Cursor, dan aplikasi AI lain di komputer ini bisa membuka dan memakai situs lewat Flow, termasuk situs tempat kamu sudah masuk.	इस कंप्यूटर पर क्लाउड, कर्सर और अन्य AI ऐप्स Flow के माध्यम से साइटों को खोल और उपयोग कर सकते हैं, जिनमें वे साइटें भी शामिल हैं जिन पर आपने साइन इन किया है।
+Sambungkan	जोड़ना
+Salin, lalu jalankan sekali di terminal.	इसे कॉपी करें, फिर इसे टर्मिनल में एक बार चलाएं।
+Salin perintah	आदेश कॉपी करें
+Perintah disalin. Tempel di terminal.	कमांड कॉपी किया गया. इसे किसी टर्मिनल में चिपकाएँ.
+Claude Desktop, Cursor, dan lainnya	क्लाउड डेस्कटॉप, कर्सर, और अन्य
+Tempel ke berkas pengaturan MCP aplikasinya.	इसे ऐप की MCP सेटिंग फ़ाइल में पेस्ट करें।
+Salin setelan	सेटिंग्स कॉपी करें
+Setelan MCP disalin.	एमसीपी सेटिंग्स कॉपी की गईं।
+Batasnya	सीमाएँ
+Tab sendiri	इसके अपने टैब हैं
+Agen hanya melihat tab di grup "Agen AI" yang ia buka. Tab lain milikmu tidak terlihat.	एजेंट केवल “एआई एजेंट” समूह में अपने द्वारा खोले गए टैब देखता है। आपके अन्य टैब इससे छिपे रहते हैं.
+Sandi dan kartu	पासवर्ड और कार्ड
+Kolom sandi dan kartu tidak bisa diisi agen. Situs yang kamu kunci atau blokir tetap tertutup.	एजेंट पासवर्ड या कार्ड फ़ील्ड नहीं भर सकता। आपके द्वारा लॉक या ब्लॉक की गई साइटें बंद रहेंगी।
+Tetap awasi	इस पर नजर रखें
+Situs bisa menyelipkan perintah palsu untuk agen. Matikan kalau sedang tidak dipakai.	एजेंट के लिए साइटें नकली निर्देश दे सकती हैं। जब आप इसका उपयोग नहीं कर रहे हों तो इसे बंद कर दें।
+Buka profil {0}{1}	प्रोफ़ाइल खोलें {0}{1}
+Mesin pencari utama	डिफ़ॉल्ट खोज इंजन
+Dipakai di kotak alamat dan beranda.	एड्रेस बार और होम पेज पर उपयोग किया जाता है।
+Jadikan utama	डिफाल्ट के रूप में सेट
+Ubah	बदलें
+Hapus	हटाएं
+Mesin pencari sendiri	आपके अपने खोज इंजन
+Situs apa saja yang punya pencarian. Kodenya bisa langsung dipakai, misalnya !toko sepatu.	खोज पृष्ठ वाली कोई भी साइट. कोड तुरंत काम करता है, उदाहरण के लिए !shop जूते।
+Tambah	जोड़ें
+Tokoku	मेरी दुकान
+toko	इकट्ठा करना
+https://tokoku.id/cari?q=%s	https://myshop.com/search?q=%s
+Simpan	सहेजें
+Batal	रद्द करें
+Nama	नाम
+Kode	कोड
+Alamat pencarian, dengan %s di tempat kata kunci	खोज पता, %s के साथ जहां खोज शब्द जाते हैं
+Kode hanya boleh huruf, angka, titik, atau garis, tanpa spasi.	एक कोड केवल अक्षरों, संख्याओं, बिंदुओं या डैश का उपयोग कर सकता है, बिना रिक्त स्थान के।
+Kode !{0} sudah dipakai.	कोड! {0} पहले से ही उपयोग में है.
+Cari sesuatu di situsnya, salin alamat hasilnya, lalu ganti kata kuncinya dengan %s.	साइट पर कुछ खोजें, परिणाम पता कॉपी करें, फिर खोज शब्दों को %s से बदलें।
+Alamat harus diawali https:// dan nama situs yang benar.	पता https:// और वैध साइट नाम से शुरू होना चाहिए।
+Di jendela Setelan Windows, pilih Flow Browser, lalu tekan "Atur default".	Windows सेटिंग्स में, Flow ब्राउज़र चुनें, फिर “डिफ़ॉल्ट सेट करें” दबाएँ।
+Windows menolak pendaftarannya. Coba pasang ulang Flow.	Windows पंजीकरण से इनकार कर दिया। Flow पुनः स्थापित करने का प्रयास करें।
+Browser utama Windows	डिफ़ॉल्ट Windows ब्राउज़र
+Memeriksa.	जाँच हो रही है।
+Tautan dari program lain sudah terbuka di Flow.	अन्य प्रोग्रामों के लिंक Flow में पहले से ही खुले हैं।
+Tautan dari WhatsApp, email, dan program lain belum terbuka di Flow.	व्हाट्सएप, ईमेल और अन्य कार्यक्रमों के लिंक अभी तक Flow में नहीं खुलते हैं।
+Jadikan Flow browser utama?	Flow अपना डिफ़ॉल्ट ब्राउज़र बनाएं?
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di sini.	व्हाट्सएप, ईमेल और अन्य कार्यक्रमों के लिंक यहीं खुलेंगे।
+Jangan tanya lagi	फिर मुझे मत पूछो
+Nanti	बाद में
+Melihat alamat dan judul semua tab	प्रत्येक टैब का पता और शीर्षक देखें
+Membaca dan mengubah riwayat	अपना इतिहास पढ़ें और बदलें
+Membaca dan mengubah bookmark	अपने बुकमार्क पढ़ें और बदलें
+Mengatur unduhan	डाउनलोड प्रबंधित करें
+Membaca dan mengubah cookie	कुकीज़ पढ़ें और बदलें
+Membaca papan klip	क्लिपबोर्ड पढ़ें
+Mengisi papan klip	क्लिपबोर्ड पर लिखें
+Melihat lalu lintas jaringan	नेटवर्क ट्रैफ़िक देखें
+Menahan atau mengubah lalu lintas jaringan	नेटवर्क ट्रैफ़िक को ब्लॉक करें या बदलें
+Memblokir alamat tertentu	कुछ पते ब्लॉक करें
+Memblokir atau mengubah permintaan situs	साइट अनुरोधों को ब्लॉक करें या बदलें
+Menjalankan kode di halaman	पृष्ठों पर कोड चलाएँ
+Menjalankan skrip buatan pengguna	उपयोगकर्ता स्क्रिप्ट चलाएँ
+Mengetahui lokasimu	अपना स्थान जानें
+Mengirim notifikasi	सूचनाएं भेजें
+Berbicara dengan program di komputermu	अपने कंप्यूटर पर प्रोग्राम से बात करें
+Mengatur proxy internet	अपने इंटरनेट प्रॉक्सी को नियंत्रित करें
+Mengelola extension lain	अन्य एक्सटेंशन प्रबंधित करें
+Mengubah setelan privasi	गोपनीयता सेटिंग बदलें
+Mengendalikan halaman lewat alat pengembang	डेवलपर टूल के माध्यम से पृष्ठों को नियंत्रित करें
+Melihat perpindahan halaman	देखें कि आप किन पृष्ठों के बीच घूमते हैं
+Merekam layar	स्क्रीन रिकॉर्ड करें
+Merekam isi tab	टैब सामग्री रिकॉर्ड करें
+Meminta login akun	खाता साइन-इन के लिए पूछें
+Menambah menu klik kanan	मेनू आइटम पर राइट-क्लिक करें जोड़ें
+Membaca tab saat kamu mengkliknya	जब आप किसी टैब पर क्लिक करते हैं तो उसे पढ़ें
+Menyimpan data	कंप्यूटर पर डेटा स्टोर करें
+Hanya di {0}	केवल वेबसाइट {0} पर
+Membaca dan mengubah semua situs	सभी साइटें पढ़ें और बदलें
+dan {0} lainnya	और {0} अन्य
+Membaca dan mengubah {0}{1}	पढ़ें और बदलें {0}{1}
+Tidak membaca situs mana pun	कोई साइट नहीं पढ़ता
+Aktifkan {0}?	{0} चालू करें?
+Extension ini bisa:	यह एक्सटेंशन यह कर सकता है:
+Aktifkan	चालू करें
+Jangan pasang	इंस्टॉल न करें
+Terpasang, tetapi mesin WebView2 tidak menyediakan izin skrip untuk extension. Pasang skripnya lewat bagian Skrip pengguna.	स्थापित है, लेकिन WebView2 इंजन एक्सटेंशन को स्क्रिप्ट की अनुमति नहीं देता है। इसके बजाय उपयोगकर्ता स्क्रिप्ट के अंतर्गत स्क्रिप्ट स्थापित करें।
+{0} terpasang. Pakai dari tombol Alat, Extension, atau sematkan di toolbar.	{0} स्थापित है. इसे टूल बटन, एक्सटेंशन से उपयोग करें, या टूलबार पर पिन करें।
+Pasang dari Chrome Web Store	Chrome वेब स्टोर से इंस्टॉल करें
+Tempel tautan halaman extension di Chrome Web Store.	Chrome वेब स्टोर पर एक एक्सटेंशन पृष्ठ का लिंक चिपकाएँ।
+Pasang	इंस्टॉल करें
+Mengunduh extension.	एक्सटेंशन डाउनलोड हो रहा है.
+Situs untuk {0}	{0} के लिए वेबसाइटें
+Tulis situs yang boleh dibaca, pisahkan dengan koma. Kosongkan untuk kembali ke izin aslinya.	जिन साइटों को वह पढ़ सकता है, उन्हें अल्पविराम से अलग करके सूचीबद्ध करें। इसकी मूल अनुमतियों पर वापस जाने के लिए इसे खाली छोड़ दें।
+"{0}" bukan alamat situs, jadi tidak ada yang diubah.	“{0}” साइट का पता नहीं है, इसलिए कुछ भी नहीं बदला गया।
+Izin situs disimpan. Muat ulang tab untuk menerapkan.	साइट पहुंच सहेजी गई. इसे लागू करने के लिए अपने टैब पुनः लोड करें।
+tidak ada situs	कोई वेबसाइट नहीं
+Berjalan di: {0}	चलता है: {0}
+situs yang sedang dibuka, selain itu bertanya dulu	जो साइट आपने खोली है; यह पहले किसी अन्य के लिए पूछता है
+Menghubungi: {0}	इससे जुड़ता है: {0}
+Menyimpan data di komputer ini	इस कंप्यूटर पर डेटा संग्रहीत करता है
+Skrip bisa membaca dan mengubah halaman di situs itu, termasuk yang kamu ketik. Pasang hanya dari pembuat yang kamu percaya.	स्क्रिप्ट्स उन साइटों पर पृष्ठों को पढ़ और बदल सकती हैं, जिसमें आप जो भी लिखते हैं वह भी शामिल है। केवल उन्हीं लेखकों की स्क्रिप्ट इंस्टॉल करें जिन पर आपको भरोसा है।
+Perbarui	अद्यतन
+{0} skrip {1}?	{0} स्क्रिप्ट {1}?
+{0} terpasang. Muat ulang tab untuk menjalankannya.	{0} स्थापित है. इसे चलाने के लिए अपने टैब पुनः लोड करें।
+Skrip dipasang dari jendela biasa, karena jendela privat tidak menjalankannya.	स्क्रिप्ट को सामान्य विंडो से इंस्टॉल करें, क्योंकि निजी विंडो उन्हें नहीं चलाती हैं।
+Membaca skrip.	स्क्रिप्ट पढ़ना.
+Isi skrip	स्क्रिप्ट कोड
+Skrip baru	नई उपयोगकर्ता स्क्रिप्ट
+Buka Web Store	वेब स्टोर खोलें
+Dari tautan	एक लिंक से
+Dari .crx	.crx से
+Dari folder	एक फ़ोल्डर से
+Extension Chrome jalan di Flow, kecuali yang butuh fitur milik Google Chrome seperti sinkronisasi akun. Extension dan skrip tidak jalan di jendela privat.	क्रोम एक्सटेंशन Flow में काम करते हैं, सिवाय उन एक्सटेंशन के जिन्हें Google Chrome की अपनी सुविधाओं जैसे खाता सिंक की आवश्यकता होती है। एक्सटेंशन और स्क्रिप्ट निजी विंडो में नहीं चलते हैं.
+Belum ada extension. Buka Web Store, salin tautan halaman extension-nya, lalu pilih Dari tautan.	अभी तक कोई एक्सटेंशन नहीं. वेब स्टोर खोलें, लिंक को एक एक्सटेंशन पेज पर कॉपी करें, फिर लिंक से चुनें।
+Opsi	विकल्प
+Hapus {0}?	{0} हटाएं?
+Berkas extension ini dihapus dari Flow.	इस एक्सटेंशन की फ़ाइलें Flow से हटा दी जाएंगी.
+Extension dihapus. Muat ulang tab.	एक्सटेंशन हटा दिया गया. अपने टैब पुनः लोड करें.
+Muat ulang tab untuk menerapkan.	इसे लागू करने के लिए अपने टैब पुनः लोड करें।
+Aktifkan {0}	{0} चालू करें
+Sematkan di toolbar	टूलबार पर पिन करें
+Kalau tidak, tetap bisa dibuka dari tombol Alat, Extension.	यदि नहीं, तो आप इसे अभी भी टूल बटन, एक्सटेंशन से खोल सकते हैं।
+Extension ini tidak punya jendela kecil, jadi jalan sendiri.	इस एक्सटेंशन में कोई पॉपअप नहीं है, इसलिए यह अपने आप काम करता है।
+Izin situs	वेबसाइट का उपयोग
+Semua situs	सभी वेबसाइटें
+Atur situs	वेबसाइटें चुनें
+Izin lain	अन्य अनुमतियाँ
+Skrip di extension ini tidak jalan	इस एक्सटेंशन में स्क्रिप्ट नहीं चलतीं
+Mesin WebView2 tidak memberi izin itu ke extension. Pasang skripnya di Skrip pengguna, di bawah.	WebView2 इंजन एक्सटेंशन को वह अनुमति नहीं देता है। नीचे उपयोगकर्ता स्क्रिप्ट के अंतर्गत स्क्रिप्ट स्थापित करें।
+Skrip pengguna	उपयोगकर्ता स्क्रिप्ट
+Skrip .user.js dari Greasy Fork dan sejenisnya, format yang sama dengan Tampermonkey. Klik tombol pasang di situsnya, dan Flow menawarkan untuk memasangnya.	ग्रीसी फोर्क और इसी तरह की साइटों से .user.js स्क्रिप्ट, टैम्परमॉन्की के समान प्रारूप में। साइट पर इंस्टॉल पर क्लिक करें और Flow इसे इंस्टॉल करने की पेशकश करेगा।
+Cari di Greasy Fork	ग्रीसी फोर्क ब्राउज़ करें
+Tulis skrip	एक स्क्रिप्ट लिखें
+Cabut izin	एक्सेस अक्षम करें
+Izin situs tambahan dicabut.	अतिरिक्त साइट पहुंच निरस्त कर दी गई.
+Hapus skrip {0}?	स्क्रिप्ट हटाएं {0}?
+Skrip dan data yang disimpannya dihapus.	स्क्रिप्ट और उसमें संग्रहीत डेटा हटा दिया जाएगा.
+Ikon extension disembunyikan. Extension tetap jalan, dan ikonnya bisa dimunculkan lagi di Pengaturan.	एक्सटेंशन चिह्न छिपा हुआ. एक्सटेंशन चलते रहते हैं, और आप सेटिंग्स में फिर से आइकन दिखा सकते हैं।
+{0} dilepas dari toolbar. Buka lagi dari tombol Alat, Extension.	{0} अनपिन कर दिया गया. इसे टूल्स बटन, एक्सटेंशन से खोलें।
+Muat ulang tab yang sedang dipakai supaya {0} jalan di sana.	आप जिस टैब का उपयोग कर रहे हैं उसे पुनः लोड करें ताकि {0} वहां काम करे।
+Lepas {0} dari toolbar	टूलबार से {0} अनपिन करें
+Sematkan {0} di toolbar	टूलबार पर {0} पिन करें
+Panel samping {0}	साइड पैनल: {0}
+Kelola extension	एक्सटेंशन प्रबंधित करें
+Sembunyikan ikon extension	एक्सटेंशन आइकन छुपाएं
+Tautan video	वीडियो लिंक
+Isi tautan videonya dulu.	सबसे पहले वीडियो लिंक दर्ज करें.
+Unduh alat yt-dlp?	Yt-dlp टूल डाउनलोड करें?
+Flow memakai yt-dlp, program sumber terbuka, untuk mengambil video. Ukurannya sekitar 23 MB, diunduh sekali dari github.com/yt-dlp dan isinya dicek sebelum dipakai. Setelah itu diperbarui sendiri.	Flow वीडियो लाने के लिए yt-dlp, एक ओपन सोर्स प्रोग्राम का उपयोग करता है। यह लगभग 23 एमबी का है, एक बार github.com/yt-dlp से डाउनलोड किया गया और उपयोग से पहले जांचा गया। इसके बाद यह खुद को अपडेट कर लेता है.
+Unduh alatnya	टूल डाउनलोड करें
+Unduh video	वीडियो डाउनलोड करें
+Tunjuk video di halaman	पृष्ठ पर एक वीडियो की ओर इंगित करें
+Pemakaian pertama mengunduh alat 23 MB.	पहले उपयोग के लिए 23 एमबी का टूल डाउनलोड करें।
+Unduh hanya yang boleh kamu simpan. Sebagian situs, termasuk YouTube, melarangnya di aturan mereka.{0}	केवल वही डाउनलोड करें जिसे रखने की आपको अनुमति है। YouTube सहित कुछ साइटें अपनी शर्तों के अनुसार इसे प्रतिबंधित करती हैं। {0}
+15 menit	15 मिनटों
+25 menit	25 मिनट
+50 menit	50 मिनट
+1,5 jam	1.5 घंटे
+3 jam	3 घंटे
+Kunci ini menahan orang yang memakai browsermu. Berkas profil di komputer tidak ikut dienkripsi; untuk sandi, pakai brankas.	यह लॉक उन लोगों को रोकता है जो आपके ब्राउज़र का उपयोग करते हैं। कंप्यूटर पर प्रोफ़ाइल फ़ाइलें एन्क्रिप्टेड नहीं हैं; पासवर्ड के लिए, वॉल्ट का उपयोग करें।
+{0} detik	{0} सेकंड
+{0} menit	{0} मिनट
+Terlalu banyak percobaan. Coba lagi {0} lagi.	बहुत अधिक प्रयास. {0} में पुनः प्रयास करें।
+Kata sandinya salah.	ग़लत पासवर्ड.
+Profil terkunci	प्रोफ़ाइल लॉक कर दी गई
+Minimalkan	छोटा करना
+Tutup	बंद करें
+Kata sandi kunci	लॉक के लिए पासवर्ड
+Buka	खोलें
+Profil ini terkunci.	यह प्रोफ़ाइल लॉक है.
+Mode tamu	अतिथि विधा
+Profil lain	अन्य उपयोगकर्ता प्रोफ़ाइल
+Profil {0} terkunci.	प्रोफ़ाइल {0} लॉक है.
+Situs terkunci sudah dikunci lagi.	लॉक की गई साइटें फिर से लॉक हो गई हैं।
+Nyalakan dulu kunci profil, atau tambahkan situs.	पहले प्रोफ़ाइल लॉक चालू करें, या कोई साइट जोड़ें।
+Buat dulu kata sandi kuncinya.	सबसे पहले लॉक पासवर्ड बनाएं.
+Beranda	होम
+Ke halaman lain	दूसरे पेज पर जाएं
+Hentikan fokus	फ़ोकस मोड बंद करें
+Buka blokirnya	ब्लॉक हटाओ
+Buka situs	वेबसाइट खोलें
+Sesi fokus selesai.	फोकस सत्र समाप्त हुआ.
+Fokus {0} mnt	फोकस मोड, {0} मिनट
+Mode fokus sampai {0}	{0} तक फ़ोकस मोड
+Fokus ketat {0}?	{0} के लिए सख्त फोकस?
+Sesi ini tidak bisa dihentikan sebelum waktunya habis, juga dengan membuka ulang Flow.	इस सत्र को समय समाप्त होने से पहले नहीं रोका जा सकता, यहां तक कि Flow पुनः प्रारंभ करके भी नहीं।
+Mulai	शुरू करें
+Fokus dimulai, sampai {0}.	फोकस शुरू हुआ, {0} तक।
+Isi dulu situs yang mau ditahan.	पहले रुकने के लिए साइटें दर्ज करें।
+Fokus ketat berjalan sampai {0}.	{0} तक सख्त फोकस है।
+Hentikan fokus sekarang?	फ़ोकस मोड अभी बंद करें?
+Masih ada {0} menit lagi.	{0} मिनट बचे हैं.
+Hentikan	रुकना
+Lanjut fokus	फ़ोकस मोड जारी रखें
+Ganti kata sandi kunci	लॉक पासवर्ड बदलें
+Tulis kata sandi yang sekarang.	वर्तमान पासवर्ड दर्ज करें.
+Lanjut	आगे
+Kata sandi baru	नया पासवर्ड
+Minimal 4 karakter.	कम से कम 4 अक्षर.
+Kata sandi baru minimal 4 karakter.	नए पासवर्ड के लिए कम से कम 4 अक्षर आवश्यक हैं।
+Ulangi kata sandi baru	नया पासवर्ड दोहराएँ
+Ganti	बदलें
+Dua isian tidak sama, jadi tidak diganti.	दोनों प्रविष्टियाँ मेल नहीं खातीं, इसलिए कुछ भी नहीं बदला गया।
+Kata sandi kunci diganti.	लॉक पासवर्ड बदल गया.
+Minimal 4 karakter	कम से कम 4 अक्षर
+Ketik ulang	पासवर्ड दोबारा टाइप करें
+Ulangi	पासवर्ड दोहराएँ
+Dua isian tidak sama.	दोनों प्रविष्टियाँ मेल नहीं खातीं.
+Kunci gagal dibuat.	लॉक नहीं बनाया जा सका.
+contoh.com	example.com
+Situs yang mau dikunci	वेबसाइट लॉक करने के लिए
+Kunci situs	वेबसाइट लॉक करें
+Tulis alamat situsnya, misalnya contoh.com.	उदाहरण के लिए example.com, साइट का पता दर्ज करें।
+Lepas	हटाएं
+Lepas kunci {0}?	{0} पर लॉक हटाएं?
+Situs ini bisa dibuka lagi tanpa kata sandi.	इस साइट को बिना पासवर्ड के दोबारा खोला जा सकता है।
+Fokus sampai {0}	{0} तक फ़ोकस मोड
+Sesi ketat, jadi tidak bisa dihentikan.	सख्त सत्र, इसलिए इसे रोका नहीं जा सकता.
+{0} situs ditahan. {1}	{0} साइटें रोक दी गईं। {1}
+Lama sesi	सत्र अवधि
+Situs yang ditahan	रोके जाने योग्य साइटें
+Satu alamat per baris. Subdomainnya ikut tertahan.	प्रति पंक्ति एक पता. उपडोमेन को भी रोक कर रखा गया है।
+Ketat	कठोर
+Sesi tidak bisa dihentikan sebelum waktunya habis.	समय समाप्त होने से पहले सत्र को रोका नहीं जा सकता।
+Mulai fokus	फ़ोकस मोड प्रारंभ करें
+Tab yang sudah terbuka ikut ditutup layar, tapi isinya tidak hilang.	पहले से खुले हुए टैब भी ढंके हुए हैं, लेकिन उनमें कुछ भी नष्ट नहीं हुआ है।
+Mode fokus	फोकस मोड
+Kunci	लॉक
+{0} Lupa kata sandinya berarti kamu tidak bisa membukanya dari Flow.	{0} यदि आप पासवर्ड भूल जाते हैं, तो आप इसे Flow से नहीं खोल सकते।
+Buat kata sandi	पासवर्ड बनाएं
+Kunci profil ini	इस प्रोफ़ाइल को लॉक करें
+Kata sandi diminta tiap kali profil ini dibuka.	जब भी यह प्रोफ़ाइल खुलती है तो पासवर्ड मांगा जाता है।
+Matikan kunci profil?	प्रोफ़ाइल लॉक बंद करें?
+Siapa pun yang memakai komputer ini bisa membuka profil ini.	इस कंप्यूटर का उपयोग करने वाला कोई भी व्यक्ति इस प्रोफ़ाइल को खोल सकेगा.
+Kunci otomatis	स्वचालित रूप से लॉक करें
+Saat komputer tidak disentuh. Tidak berlaku selama ada tab yang bersuara.	जब कंप्यूटर को अकेला छोड़ दिया जाए. जब कोई टैब ध्वनि चला रहा हो तो यह लागू नहीं होता है।
+Jangan	कभी नहीं
+Setelah 1 menit	1 मिनट बाद
+Setelah 5 menit	5 मिनिट बाद
+Setelah 15 menit	पंद्रह मिनट के बाद
+Setelah 30 menit	30 मिनट के बाद
+Longgarkan kunci otomatis?	स्वचालित लॉकिंग ढीला करें?
+Kunci sekarang	अभी लॉक करें
+Hapus kunci	ताला हटाओ
+Melepas kunci profil dan semua situs.	प्रोफ़ाइल और सभी साइटों से लॉक हटा देता है।
+Hapus semua kunci?	सभी ताले हटा दें?
+Profil dan situsmu bisa dibuka lagi tanpa kata sandi.	आपकी प्रोफ़ाइल और साइटें बिना पासवर्ड के दोबारा खोली जा सकती हैं.
+Situs terkunci	लॉक की गई वेबसाइटें
+Kata sandi diminta sekali, lalu situsnya terbuka sampai Flow ditutup atau dikunci lagi. Berlaku di profil ini, bukan di mode tamu atau browser lain.	एक बार पासवर्ड मांगा जाता है, फिर साइट तब तक खुली रहती है जब तक कि Flow बंद न हो जाए या दोबारा लॉक न हो जाए। इस प्रोफ़ाइल पर लागू होता है, अतिथि मोड या अन्य ब्राउज़र पर नहीं।
+id-ID	hi-IN
+Ganti latar	पृष्ठिका बदलो
+Latar tab baru	नया टैब पृष्ठभूमि
+Redupkan	चित्र को मंद करें
+Isi di tengah	सामग्री केन्द्रित
+Isi di kiri	बाईं ओर सामग्री
+Aplikasi	अनुप्रयोग
+Aplikasi Google dan Pufutara	गूगल और Pufutara ऐप्स
+Ganti profil	प्रोफ़ाइल स्विच करें
+Cari, ketik alamat, atau !yt lagu	खोजें, एक पता टाइप करें, या !yt संगीत
+Cari atau ketik alamat	कोई पता खोजें या टाइप करें
+Saran	सुझाव
+Riwayat, cookie, dan tab di jendela ini tidak disimpan setelah ditutup. Berkas yang kamu unduh dan bookmark yang kamu buat tetap ada. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	आपके द्वारा इसे बंद करने के बाद इस विंडो में इतिहास, कुकीज़ और टैब नहीं रखे जाते हैं। आपके द्वारा डाउनलोड की गई फ़ाइलें और आपके द्वारा बनाए गए बुकमार्क बने रहते हैं। आपका इंटरनेट प्रदाता और आपके द्वारा खोली गई साइटें अभी भी आपकी विज़िट देख सकती हैं।
+Sering dibuka	बार-बार दौरा किया
+Catatan	नोट
+Tersimpan otomatis di komputer ini	इस कंप्यूटर पर स्वचालित रूप से सहेजा गया
+Tambah situs	वेबसाइट जोड़ें
+Alamat	वेब पते
+Dokumen	डॉक्स
+Slide	स्लाइड्स
+Kalender	कैलेंडर
+Foto	तस्वीरें
+Terjemahan	अनुवाद
+Formulir	फार्म
+Kelola akun Google	Google खाता प्रबंधित करें
+Lihat Ekosistem Pufutara	Pufutara पारिस्थितिकी तंत्र देखें
+Tanya {0}	सहायक से पूछें {0}
+Mode tamu. Semua dihapus saat ditutup.	अतिथि विधा. बंद करने पर सब कुछ हटा दिया जाता है.
+Profil: {0}. Klik untuk ganti.	प्रोफ़ाइल: {0}. स्विच करने के लिए क्लिक करें.
+Ubah situs	वेबसाइट संपादित करें
+Ubah atau hapus {0}	{0} संपादित करें या हटाएं
+Selamat pagi.	सुप्रभात।
+Selamat siang.	नमस्कार।
+Selamat sore.	नमस्कार।
+Selamat malam.	शुभ संध्या।
+Cari di web	वेब खोज
+Isi nama dan alamat yang benar, misalnya youtube.com.	एक मान्य नाम और पता दर्ज करें, उदाहरण के लिए youtube.com।
+Nama itu sudah dipakai. Pilih nama lain.	वह नाम पहले से ही प्रयोग में है. दुसरे का चयन करें।
+Jendela privat	निजी विंडो
+Tab Angin	हवा टैब
+Lewat, lalu hilang. Tab ini tidak menulis riwayat, dan menutup dirinya sendiri saat waktunya habis; sisa menitnya ada di tabnya. Cookie dan login di sini terpisah dari tab lain dan ikut hilang. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	गुजरता है, फिर चला जाता है। यह टैब कोई इतिहास नहीं लिखता और समय समाप्त होने पर स्वयं बंद हो जाता है; बचे हुए मिनट टैब पर दिखाई देते हैं। यहां कुकीज़ और साइन-इन अन्य टैब से अलग हैं और इसके साथ गायब हो जाते हैं। आपका इंटरनेट प्रदाता और आपके द्वारा खोली गई साइटें अभी भी आपकी विज़िट देख सकती हैं।
+Tab baru (Ctrl+T)	नया टैब (Ctrl+T)
+Tab baru	नया टैब
+Daftar tab	टैब सूची
+Perbesar / Pulihkan	अधिकतमीकरण/पुनर्स्थापना
+Kembali (Alt+Kiri)	पीछे (Alt+Left)
+Kembali	वापस
+Maju (Alt+Kanan)	अग्रेषित (Alt+Right)
+Maju	आगे
+Muat ulang (Ctrl+R)	पुनः लोड करें (Ctrl+R)
+Muat ulang	फिर लोड करें
+Beranda (Alt+Home)	होम (Alt+Home)
+Informasi situs	वेबसाइट की जानकारी
+Unduh video di halaman ini	इस पेज पर वीडियो डाउनलोड करें
+Unduhan (Ctrl+J)	डाउनलोड (Ctrl+J)
+Unduhan	डाउनलोड
+Versi baru sudah siap	एक नया संस्करण तैयार है
+Pemakaian memori. Klik untuk melepas tab lain	मेमोरी का उपयोग. अन्य टैब अनलोड करने के लिए क्लिक करें
+Memori	स्मृति
+Profil (Ctrl+Shift+M)	प्रोफ़ाइल (Ctrl+Shift+M)
+Profil	प्रोफ़ाइल
+Menu Flow	Flow का मेनू
+Buka ulang untuk memperbarui	अद्यतन करने के लिए पुनः प्रारंभ करें
+Jendela baru	नई विंडो
+Riwayat	इतिहास
+Kata sandi	पासवर्ड
+Kunci dan fokus	लॉक और फ़ोकस
+Perkecil zoom	ज़ूम आउट
+Perbesar zoom	ज़ूम इन
+Layar penuh	पूरी स्क्रीन
+Bar bookmark	बुकमार्क बार
+Layar terbagi	स्प्लिट स्क्रीन
+Mode baca	पढ़ने का मोड
+Tangkap layar	स्क्रीनशॉट
+Video mengambang	फ़्लोटिंग वीडियो
+Temukan di halaman	पेज में खोजें
+Cetak	प्रिंट करें
+Simpan halaman	पृष्ठ सहेजें
+Cari tab dan perintah	टैब और कमांड खोजें
+Pengelola tab	टैब मैनेजर
+Pintasan keyboard	कुंजीपटल अल्प मार्ग
+Alat pengembang	डेवलपर उपकरण
+Hapus data penjelajahan	समस्त ब्राउज़िंग डेटा साफ़ करें
+Pengaturan	सेटिंग
+Keluar	बाहर निकलें
+Alat	टूल
+Info situs	वेबसाइट की जानकारी
+Buka folder	फोल्डर खोलें
+Kelola bookmark	बुकमार्क प्रबंधित करें
+Sebelumnya (Shift+Enter)	पिछला (Shift+Enter)
+Berikutnya (Enter)	अगला (प्रवेश करें)
+Tutup (Esc)	बंद करें (Esc)
+Geser batas layar terbagi	विभाजन का आकार बदलने के लिए खींचें
+Geser lebar panel samping	साइड पैनल का आकार बदलने के लिए खींचें
+Tutup panel samping	साइड पैनल बंद करें
+Izinkan akses?	उपयोग की अनुमति दें?
+Blokir	ब्लॉक करें
+Sekali saja	सिर्फ़ इस बार
+Selalu izinkan	हमेशा अनुमति दें
+Konfirmasi	पुष्टीकरण
+Blokir dialog halaman ini	इस पृष्ठ से संवाद अवरोधित करें
+Lanjutkan	जारी रखें
+Cari tab, bookmark, atau perintah	टैब, बुकमार्क, या कमांड खोजें
+Polos	ठोस रंग
+Laut	महासागर
+Hutan	जंगल
+Senja	शाम का धुंधलका
+Anggur	अंगूर
+Tinta	आईएनके
+Langit	आकाश
+Bata	ईंट
+Zaitun	जैतून
+Mawar	गुलाब
+Madu	शहद
+Batu	पत्थर
+Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	मेमोरी {0} थी, अब {1} है। ध्वनि बजाने वाले या भरे जाने वाले टैब अकेले छोड़ दिए गए थे।
+Hemat	बचत
+Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	टैब 5 मिनट की दूरी के बाद सो जाते हैं, मेमोरी 1 जीबी पर सीमित है।
+Seimbang	संतुलित
+Tab ditinggal 30 menit tidur, memori tidak dibatasi.	टैब 30 मिनट की दूरी के बाद सो जाते हैं, मेमोरी सीमित नहीं होती है।
+Kencang	पूरी रफ़्तार
+Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	टैब कभी नहीं सोते, पन्ने ग्राफ़िक्स कार्ड द्वारा खींचे जाते हैं। मजबूत कंप्यूटर और गेम के लिए.
+Cara menggambar halaman berubah setelah Flow dibuka ulang.	Flow पुनरारंभ होने के बाद पृष्ठों को बनाने का तरीका बदल जाता है।
+WebGL mati, jadi game 3D tidak jalan. Coba perbarui driver kartu grafismu.	WebGL बंद है, इसलिए 3D गेम नहीं चलेंगे. अपने ग्राफ़िक्स ड्राइवर को अपडेट करने का प्रयास करें.
+Digambar prosesor ({0}), jadi game 3D akan berat. Coba perbarui driver kartu grafismu.	प्रोसेसर ({0}) द्वारा खींचा गया, इसलिए 3डी गेम धीमे होंगे। अपने ग्राफ़िक्स ड्राइवर को अपडेट करने का प्रयास करें.
+, WebGPU menyala	, वेबजीपीयू चालू है
+{0}. WebGL 2 menyala{1}. Siap untuk game 3D.	{0}. WebGL 2 {1} पर है। 3डी गेम के लिए तैयार.
+Tab Angin: hilang sendiri dalam {0} menit, tanpa riwayat	हवा टैब: {0} मिनट में गायब हो जाता है, कोई इतिहास नहीं छोड़ता
+Tab Angin sudah berlalu. Riwayat dan cookie-nya ikut hilang.	हवा टैब पारित हो गया है. इसका इतिहास और कुकीज़ भी ख़त्म हो गए हैं।
+Gambar latar dipasang.	पृष्ठभूमि छवि सेट.
+baru	नया
+Versi {0} sudah terpasang. Dipakai saat Flow dibuka lagi.	संस्करण {0} स्थापित है. अगली बार Flow खुलने पर इसका उपयोग किया जाएगा.
+Versi {0} sudah terpasang. Buka ulang untuk memakainya.	संस्करण {0} स्थापित है. इसका उपयोग करने के लिए पुनः प्रारंभ करें.
+Versi {0} sudah yang terbaru.	संस्करण {0} नवीनतम है.
+Memeriksa pembaruan.	अपडेट के लिए जांच कर रहा है।
+Versi {0}.	संस्करण {0}.
+Flow diperbarui ke {0}	Flow {0} पर अद्यतन किया गया
+{0}\n\nLogin, bookmark, dan sandimu tidak berubah.	{0}\n \n आपके साइन-इन, बुकमार्क और पासवर्ड अपरिवर्तित रहेंगे।
+Lihat panduan	गाइड दिखाओ
+Pasang versi {0} sekarang?	संस्करण {0} अभी स्थापित करें?
+Flow ditutup sebentar lalu terbuka lagi dengan tab yang sama. Login tetap ada. Kalau ada formulir yang belum dikirim, kirim dulu.	Flow थोड़ी देर के लिए बंद हो जाता है, फिर उसी टैब के साथ फिर से खुल जाता है। आप साइन इन रहें। यदि आपके पास कोई न भेजा गया फॉर्म है, तो पहले उसे भेजें।
+Buka ulang	फिर शुरू करें
+resep nasi goreng	तले हुए चावल की रेसिपी
+Jelaskan inflasi pakai contoh warung	फ़ूड स्टॉल का उपयोग करके मुद्रास्फीति की व्याख्या करें
+Kemarin gorengan 1.000, sekarang 1.500. Uangnya sama, dapatnya lebih sedikit.	कल एक नाश्ते की कीमत 1,000 थी, आज 1,500 है। वही पैसा, कम नाश्ता।
+{1}Tab Angin	{1}हवा टैब
+Selamat datang di Flow.	Flow में आपका स्वागत है।
+Beberapa langkah pendek, satu hal di tiap langkah. Semuanya bisa diubah lagi di Pengaturan.	कुछ छोटे कदम, एक समय में एक चीज़। आप इसे बाद में सेटिंग्स में बदल सकते हैं।
+Terang atau gelap?	लाइट थीम या डार्क थीम?
+Jendela ini langsung ikut berubah.	यह विंडो तुरंत बदल जाती है.
+Pilih warnanya.	रंग चुनें.
+Warna tombol dan jendela. Warna lain bisa dibuat sendiri nanti.	बटनों और खिड़कियों का रंग. आप बाद में अपना स्वयं का बना सकते हैं.
+Tab di mana?	टैब कहाँ जाने चाहिए?
+Di samping lebih lega kalau tabmu banyak.	यदि आप कई टैब रखते हैं तो साइड में अधिक जगह होती है।
+Bar bookmark: {0}	बुकमार्क बार: {0}
+tampil	दृश्यमान
+sembunyi	छिपा हुआ
+Seberapa kencang kipasnya?	पंखा कितनी तेजी से घूमना चाहिए?
+Hemat untuk RAM kecil, Kencang untuk game dan komputer kuat.	कम रैम के लिए सेवर, गेम और मजबूत कंप्यूटर के लिए पूर्ण गति।
+Mencari lewat apa?	कौन सा सर्च इंजन?
+Mesin pencari	खोज इंजन
+Bertanya ke AI mana?	आप कौन सा एआई पूछते हैं?
+Jadi tombol di beranda. Akunnya tetap akunmu sendiri di situs itu.	यह होम पेज पर एक बटन बन जाता है। आप उस साइट पर अपना स्वयं का खाता उपयोग करते हैं.
+Tombol Tanya AI membuka	आस्क एआई बटन खुलता है
+Ketik !yt, langsung ke YouTube.	!yt टाइप करें, सीधे YouTube पर जाएं।
+Tanda seru dan kode situs, namanya bang. Coba di sini.	एक विस्मयादिबोधक चिह्न और एक साइट कोड: यह बहुत बढ़िया है। इसे यहां आज़माएं.
+!yt lagu tidur	!yt sleep music
+Coba bang	बैंग आज़माएं
+Mencari "{0}" di {1}.	{1} पर “{0}” खोज रहे हैं।
+Membuka pengunduh video untuk tautan itu.	उस लिंक के लिए वीडियो डाउनलोडर खोलता है।
+Membuka {0}.	{0} खुलता है.
+!ig kucing	!ig cats
+!shopee sepatu	!shopee shoes
+!ai jelaskan inflasi	!ai explain inflation
+AI pilihanmu	आपने जो AI चुना है
+Unduh video dari halamannya.	पेज से वीडियो डाउनलोड करें.
+Di YouTube, Instagram, TikTok, dan situs video lain, tombol unduh muncul di kotak alamat. Pemakaian pertama mengunduh alatnya, 23 MB.	यूट्यूब, इंस्टाग्राम, टिकटॉक और अन्य वीडियो साइटों पर, एड्रेस बार में एक डाउनलोड बटन दिखाई देता है। पहले उपयोग के लिए टूल डाउनलोड करें, 23 एमबी।
+Tab Angin: lewat, lalu hilang.	हवा टैब: गुजरता है, फिर चला जाता है।
+Ctrl+Shift+K membuka tab privat yang menutup dirinya sendiri setelah 10 menit. Riwayat dan cookie-nya tidak tersisa.	Ctrl+Shift+K एक निजी टैब खोलता है जो 10 मिनट के बाद स्वयं बंद हो जाता है। कोई इतिहास या कुकीज़ नहीं बची हैं.
+Extension Chrome bisa dipasang.	क्रोम एक्सटेंशन यहां काम करते हैं।
+Salin alamatnya dari Chrome Web Store, lalu buka menu, Extension, Dari tautan. Baca izin yang diminta sebelum mengaktifkan.	Chrome वेब स्टोर से पता कॉपी करें, फिर मेनू, एक्सटेंशन, एक लिंक से खोलें। इसे चालू करने से पहले अनुमतियाँ पढ़ें।
+Jadikan browser utama?	इसे अपना डिफ़ॉल्ट ब्राउज़र बनाएं?
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di Flow. Windows membuka halamannya, kamu yang memilih di sana.	व्हाट्सएप, ईमेल और अन्य कार्यक्रमों के लिंक Flow में खुलते हैं। Windows पेज खोलता है, और आप वहां चुनाव करते हैं।
+Buka Setelan Windows	Windows सेटिंग्स खोलें
+Profil dan situs bisa dikunci.	प्रोफ़ाइल और साइटें लॉक की जा सकती हैं.
+Kata sandi diminta sebelum profil atau situs pilihanmu terbuka. Kalau mau memakainya, atur nanti di Pengaturan, Kunci dan fokus.	आपके द्वारा चुनी गई प्रोफ़ाइल या साइटें खुलने से पहले एक पासवर्ड मांगा जाता है। इसे बाद में सेटिंग्स, लॉक और फोकस में सेट करें।
+Langkah {0} dari {1}	{1} का चरण {0}
+Mulai menjelajah	वेब ब्राउज़ करना प्रारंभ करें
+Sambutan	स्वागत
+Lewati	छोड़ें
+Permainan Orbit Dodge	ऑर्बिट डॉज गेम
+Main Orbit Dodge	ऑर्बिट डॉज खेलें
+Terbaik {0}	सर्वोत्तम स्कोर {0}
+Main lagi	गेम फिर से खेलें
+Setelan situs	वेबसाइट सेटिंग
+Tentang	परिचय
+Halaman tidak ada	पृष्ठ नहीं मिला
+Hari ini	आज
+Kemarin	कल
+Cari di riwayat...	खोज इतिहास...
+Hapus semua	सब कुछ मिटा दो
+Hapus semua riwayat?	सारा इतिहास हटा दें?
+Seluruh riwayat penjelajahan akan dihapus permanen.	आपका संपूर्ण ब्राउज़िंग इतिहास स्थायी रूप से हटा दिया जाएगा.
+Riwayat dibersihkan.	इतिहास साफ हो गया.
+Belum ada riwayat yang cocok.	अभी तक कोई मेल खाता इतिहास नहीं.
+Belum ada berkas yang diunduh.	अभी तक कोई फ़ाइल डाउनलोड नहीं हुई है.
+Jeda	रोकें
+Tampilkan	दिखाएं
+Berkas tanpa nama	अनाम फ़ाइल
+{0} detik lagi	{0} सेकंड शेष
+{0} menit lagi	{0} मिनट शेष
+{0} jam {1} menit lagi	{0} घंटे {1} मिनट शेष हैं
+Selesai	हो गया
+Selesai • {0}	हो गया • {0}
+Dibatalkan	डाउनलोड रद्द कर दिया गया
+Terganggu	डाउनलोड बाधित
+lewat {0} jalur	{0} से अधिक कनेक्शन
+, {0}/dtk{1}	, {0}/s{1}
+{0} dari {1}{2}{3}	{1} में से {0} {2}{3}
+{0} diunduh	{0} डाउनलोड किया गया
+Belum ada unduhan	अभी तक कोई डाउनलोड नहीं
+Ya	हाँ
+Oke	ठीक है
+Tidak	नहीं
+Izinkan skrip menghubungi situs ini?	स्क्रिप्ट को इस साइट से संपर्क करने दें?
+Sebuah skrip pengguna ingin mengambil atau mengirim data ke situs yang tidak ada di daftarnya.	एक उपयोगकर्ता स्क्रिप्ट उस साइट पर डेटा प्राप्त करना या भेजना चाहता है जो उसकी सूची में नहीं है।
+Izinkan akses kamera?	कैमरा एक्सेस की अनुमति दें?
+Situs ini ingin menggunakan kamera kamu untuk mengambil gambar atau video.	यह साइट चित्र या वीडियो लेने के लिए आपके कैमरे का उपयोग करना चाहती है।
+Izinkan akses mikrofon?	माइक्रोफ़ोन एक्सेस की अनुमति दें?
+Situs ini ingin menggunakan mikrofon kamu untuk merekam suara.	यह साइट ध्वनि रिकॉर्ड करने के लिए आपके माइक्रोफ़ोन का उपयोग करना चाहती है.
+Izinkan kamera & mikrofon?	कैमरा और माइक्रोफ़ोन की अनुमति दें?
+Situs ini ingin menggunakan kamera dan mikrofon kamu.	यह साइट आपके कैमरे और माइक्रोफ़ोन का उपयोग करना चाहती है.
+Izinkan lokasi kamu?	अपने स्थान की अनुमति दें?
+Situs ini ingin mengetahui lokasi kamu saat ini.	यह साइट आपका वर्तमान स्थान जानना चाहती है.
+Izinkan notifikasi?	सूचनाओं की अनुमति दें?
+Situs ini ingin mengirim notifikasi ke perangkat kamu.	यह साइट आपके डिवाइस पर सूचनाएं भेजना चाहती है.
+Izinkan membaca papan klip?	क्लिपबोर्ड पढ़ने की अनुमति दें?
+Situs ini ingin membaca isi papan klip kamu.	यह साइट आपका क्लिपबोर्ड पढ़ना चाहती है.
+Izinkan perangkat MIDI?	MIDI उपकरणों की अनुमति दें?
+Situs ini ingin mengakses perangkat MIDI.	यह साइट MIDI डिवाइस तक पहुंच बनाना चाहती है.
+Izinkan mode layar penuh?	पूर्ण स्क्रीन की अनुमति दें?
+Situs ini ingin ditampilkan dalam mode layar penuh.	यह साइट पूर्ण स्क्रीन में दिखाई जानी चाहती है.
+Izinkan kunci penunjuk?	पॉइंटर लॉक की अनुमति दें?
+Situs ini ingin mengunci penunjuk tetikus kamu.	यह साइट आपके माउस पॉइंटर को लॉक करना चाहती है.
+Izinkan berbagi layar?	स्क्रीन शेयरिंग की अनुमति दें?
+Situs ini ingin menampilkan atau merekam layar kamu.	यह साइट आपकी स्क्रीन दिखाना या रिकॉर्ड करना चाहती है.
+Izinkan membuka aplikasi?	ऐप खोलने की अनुमति दें?
+Situs ini ingin membuka aplikasi eksternal.	यह साइट एक बाहरी ऐप खोलना चाहती है.
+Situs ini meminta izin "{0}".	यह साइट “{0}” अनुमति मांगती है.
+Skrip {0} ke {1}	स्क्रिप्ट {0} से {1}
+Permintaan dari: {0}	यहां से अनुरोध करें: {0}
+Permintaan dari situs ini	इस साइट से अनुरोध करें
+Ubah bookmark	बुकमार्क संपादित करें
+Bookmark dihapus.	बुकमार्क हटा दिया गया.
+Riwayat dihapus.	इतिहास प्रविष्टि हटा दी गई.
+Buat kata sandi utama. Semua sandi dikunci dengannya dan tak bisa dibuka tanpa itu, bahkan oleh program lain di komputer ini. Lupa kata sandi utama = semua sandi hilang dan tidak bisa dipulihkan.	एक मास्टर पासवर्ड बनाएं. सभी पासवर्ड इसके साथ लॉक हैं और इसके बिना नहीं खोले जा सकते, यहां तक कि इस कंप्यूटर पर अन्य प्रोग्राम द्वारा भी नहीं। मास्टर पासवर्ड भूल जाएं = सभी पासवर्ड खो गए हैं और उन्हें पुनर्प्राप्त नहीं किया जा सकता है।
+Minimal 8 karakter	कम से कम 8 अक्षर
+Buat kata sandi utama	मास्टर पासवर्ड बनाएं
+Kata sandi utama minimal 8 karakter.	मास्टर पासवर्ड में कम से कम 8 अक्षर होने चाहिए।
+Brankas sandi dibuat.	पासवर्ड वॉल्ट बनाया गया.
+Gagal membuat brankas.	तिजोरी नहीं बनाई जा सकी.
+Kata sandi utama	मास्टर पासवर्ड
+Masukkan kata sandi utama untuk membuka brankas.	तिजोरी खोलने के लिए मास्टर पासवर्ड दर्ज करें।
+Brankas terbuka.	तिजोरी का ताला खुला.
+Kata sandi utama salah.	ग़लत मास्टर पासवर्ड.
+Ubah sandi	पासवर्ड संपादित करें
+Tambah sandi	पासवर्ड जोड़ें
+Nama pengguna atau email	उपयोगकर्ता का नाम या ईमेल
+Sandi	पासवर्ड
+Lihat	दिखाएं
+Sembunyikan	छिपाएं
+Sandi tidak boleh kosong.	पासवर्ड खाली नहीं हो सकता.
+Sandi disimpan.	पासवर्ड सहेजा गया.
+Alamat situs	साइट का पता
+Nama pengguna	उपयोगकर्ता नाम
+Berkas itu bukan ekspor sandi yang dikenal. Kolomnya harus memuat url, username, dan password.	वह फ़ाइल ज्ञात पासवर्ड निर्यात नहीं है. इसके कॉलम में यूआरएल, उपयोगकर्ता नाम और पासवर्ड शामिल होना चाहिए।
+{0} sandi diimpor	{0} पासवर्ड आयातित
+{0} dilewati karena sudah ada. Hapus berkas CSV-nya sekarang: isinya sandi yang bisa dibaca siapa saja.	{0} को छोड़ दिया गया क्योंकि वे पहले से मौजूद हैं। CSV फ़ाइल को अभी हटाएं: इसमें ऐसे पासवर्ड हैं जिन्हें कोई भी पढ़ सकता है।
+Mengerti	समझ गया
+Impor CSV	सीएसवी आयात करें
+Sandi tersimpan terenkripsi. Saat kamu login di sebuah situs, Flow menawarkan menyimpannya, lalu mengisinya otomatis saat kamu kembali.	पासवर्ड एन्क्रिप्टेड संग्रहीत हैं। जब आप किसी साइट पर साइन इन करते हैं, तो Flow पासवर्ड सहेजने की पेशकश करता है, फिर वापस लौटने पर इसे भर देता है।
+Belum ada sandi tersimpan.	अभी तक कोई पासवर्ड सहेजा नहीं गया.
+Salin	कॉपी करें
+Sandi disalin. Tempel segera; papan klip bisa dibaca aplikasi lain.	पासवर्ड कॉपी किया गया. इसे शीघ्र चिपकाएँ; अन्य ऐप्स क्लिपबोर्ड को पढ़ सकते हैं।
+Hapus sandi {0}?	{0} के लिए पासवर्ड हटाएं?
+Sandi ini dihapus permanen dari brankas.	यह पासवर्ड वॉल्ट से स्थायी रूप से हटा दिया जाएगा।
+Ganti kata sandi utama	मास्टर पासवर्ड बदलें
+Masukkan kata sandi utama sekarang.	वर्तमान मास्टर पासवर्ड दर्ज करें.
+Kata sandi utama baru	नया मास्टर पासवर्ड
+Minimal 8 karakter. Catat baik-baik; lupa = semua sandi hilang.	कम से कम 8 अक्षर. नीचे लिखें; इसे भूल जाओ = सभी पासवर्ड खो गए हैं।
+Gagal: kata sandi baru minimal 8 karakter.	विफल: नए पासवर्ड के लिए कम से कम 8 अक्षर आवश्यक हैं।
+Kata sandi utama diganti.	मास्टर पासवर्ड बदल गया.
+Gagal: kata sandi utama sekarang salah.	विफल: वर्तमान मास्टर पासवर्ड गलत है।
+Perbarui sandi {0}?	{0} के लिए पासवर्ड अपडेट करें?
+Simpan sandi {0}?	{0} के लिए पासवर्ड सहेजें?
+Sandi disimpan di brankas.	पासवर्ड तिजोरी में सहेजा गया.
+foto yang hilang	एक गायब तस्वीर
+papan jalannya kosong	साइनपोस्ट खाली है
+pintunya ditutup	दरवाजा बंद कर दिया गया है
+nunggunya kelamaan	बहुत देर तक इंतजार किया
+gemboknya nggak cocok	ताला फिट नहीं है
+servernya lagi pusing	सर्वर को चक्कर आ रहा है
+nggak boleh lewat	अंदर आना मन है
+digembok pemiliknya	उसके मालिक द्वारा ताला लगा दिया गया
+sebentar lagi kok	वहाँ लगभग
+Aduh	आहा
+yah, sobek	अरे नहीं, फट गया
+kabelnya lepas	केबल ढीली हो गई
+Pilih profil	एक प्रोफ़ाइल चुनें
+Buka sebagai siapa?	ब्राउज़र का उपयोग कौन कर रहा है?
+Nama, misalnya Sekolah	नाम, उदाहरण के लिए स्कूल
+Nama profil	प्रोफ़ाइल नाम
+Buat dan buka	बनाएं और खोलें
+Tambah profil	प्रोफ़ाइल जोड़ें
+Semua jejaknya dihapus saat ditutup	बंद करने पर प्रत्येक निशान हटा दिया जाता है
+Tanyakan setiap kali dibuka	हर बार खुलने पर पूछें
+Sedang terbuka	पहले से ही खुला
+Terkunci	लॉक है
+Tekan Enter untuk membuka	खोलने के लिए Enter दबाएँ
+Tamu	मेहमान
+Privat	निजी
+Profil: {0} (Ctrl+Shift+M)	प्रोफ़ाइल: {0} (Ctrl+Shift+M)
+Semua dihapus saat ditutup	बंद करने पर सब कुछ हटा दिया जाता है
+Tutup mode tamu	अतिथि मोड छोड़ें
+Kelola profil	प्रोफ़ाइल प्रबंधित करें
+Ubah profil	प्रोफ़ाइल संपादित करें
+Warna	रंग
+Gambar	चित्र
+Profil baru	नई प्रोफ़ाइल
+Isi dulu nama profilnya.	पहले प्रोफ़ाइल नाम दर्ज करें.
+Profil gagal disimpan.	प्रोफ़ाइल सहेजी नहीं जा सकी.
+Hapus profil {0}?	प्रोफ़ाइल हटाएं {0}?
+Login, bookmark, riwayat, dan pengaturan profil ini dihapus permanen. Berkas di folder unduhan tetap ada.	इस प्रोफ़ाइल के साइन-इन, बुकमार्क, इतिहास और सेटिंग्स स्थायी रूप से हटा दी जाएंगी। फ़ाइलें डाउनलोड फ़ोल्डर में रहती हैं.
+Profil {0} dihapus.	प्रोफ़ाइल {0} हटा दी गई.
+{0} terkunci. Buka profil itu dan hapus kuncinya dulu.	{0} लॉक है. उस प्रोफाइल को खोलें और सबसे पहले उसका लॉक हटा दें।
+Tutup dulu semua jendela {0}, lalu hapus lagi.	पहले {0} की सभी विंडो बंद करें, फिर इसे दोबारा हटाएं।
+Profil ini tidak bisa dihapus.	इस प्रोफ़ाइल को हटाया नहीं जा सकता.
+Pakai profil berbeda untuk sekolah, pribadi, atau orang lain di komputer ini. Klik namanya untuk membuka. Profil bisa dikunci dengan kata sandi lewat menu, Kunci dan fokus.	इस कंप्यूटर पर स्कूल, व्यक्तिगत उपयोग या अन्य लोगों के लिए अलग-अलग प्रोफ़ाइल का उपयोग करें। किसी नाम को खोलने के लिए उस पर क्लिक करें. प्रोफ़ाइल को मेनू, लॉक और फ़ोकस से पासवर्ड से लॉक किया जा सकता है।
+Tanyakan profil saat dibuka	प्रारंभ में प्रोफ़ाइल के लिए पूछें
+Pemilih profil muncul kalau ada lebih dari satu profil.	प्रोफ़ाइल पिकर तब प्रकट होता है जब एक से अधिक प्रोफ़ाइल हों।
+Sedang dipakai di jendela ini	इस विंडो में उपयोग में है
+Ubah nama dan warna	नाम और रंग बदलें
+Tidak ada internet	कोई इंटरनेट कनेक्शन नहीं
+Periksa Wi-Fi atau kabel jaringan. Halaman dimuat ulang sendiri begitu koneksi kembali.	अपना वाई-फाई या नेटवर्क केबल जांचें। आपके वापस ऑनलाइन होते ही पेज अपने आप पुनः लोड हो जाता है।
+Alamat ini tidak ditemukan	यह पता नहीं मिला
+Tidak ada situs di {0}. Periksa ejaannya, atau cari namanya.	{0} पर कोई साइट नहीं है। वर्तनी जाँचें, या उसका नाम खोजें।
+Situs menolak tersambung	साइट ने कनेक्ट करने से इनकार कर दिया
+{0} ada, tapi tidak menerima sambungan. Coba lagi beberapa saat lagi.	{0} मौजूद है लेकिन कनेक्शन स्वीकार नहीं करता. थोड़ी देर में पुनः प्रयास करें.
+Situs terlalu lama menjawab	साइट को उत्तर देने में बहुत अधिक समय लगा
+{0} tidak merespons. Situsnya mungkin sedang ramai, atau koneksimu lambat.	{0} जवाब नहीं दे रहा है. साइट व्यस्त हो सकती है, या आपका कनेक्शन धीमा हो सकता है।
+Koneksi ke situs ini tidak aman	इस साइट से कनेक्शन सुरक्षित नहीं है
+Sertifikat {0} tidak bisa diverifikasi. Sandi atau data yang kamu kirim bisa dibaca orang lain.	{0} का प्रमाणपत्र सत्यापित नहीं किया जा सका. अन्य लोग आपके द्वारा भेजे गए पासवर्ड या डेटा को पढ़ सकते हैं।
+Halaman ini diblokir	यह पृष्ठ अवरुद्ध है
+Pemblokir iklan menahan {0}. Matikan di Pengaturan kalau kamu memang ingin membukanya.	विज्ञापन अवरोधक बंद हो गया {0}. यदि आप वास्तव में इसे खोलना चाहते हैं तो इसे सेटिंग्स में बंद कर दें।
+Halaman ini tidak ada	यह पृष्ठ मौजूद नहीं है
+Mungkin alamatnya salah ketik, atau {0} sudah memindahkan halamannya.	पता ग़लत टाइप किया गया हो सकता है, या {0} ने पृष्ठ को स्थानांतरित कर दिया है।
+Situs sedang bermasalah	साइट में दिक्कत आ रही है
+Server {0} gagal memproses permintaan. Masalahnya bukan di komputermu.	{0} का सर्वर अनुरोध को संभालने में विफल रहा। समस्या आपका कंप्यूटर नहीं है.
+Kamu tidak punya akses	आपके पास पहुंच नहीं है
+{0} tidak mengizinkan halaman ini dibuka. Mungkin kamu perlu masuk dulu.	{0} इस पृष्ठ को खोलने की अनुमति नहीं देता है. आपको पहले साइन इन करना पड़ सकता है.
+Halaman ini berhenti	यह पेज बंद हो गया
+Prosesnya kehabisan memori atau mengalami gangguan. Tab lain tidak terpengaruh.	इसकी प्रक्रिया मेमोरी से बाहर हो गई या क्रैश हो गई. अन्य टैब प्रभावित नहीं होते.
+Situs ini terkunci	यह साइट लॉक है
+Masukkan kata sandi kunci untuk membuka {0}.	{0} खोलने के लिए लॉक पासवर्ड दर्ज करें।
+Nanti dulu, kamu sedang fokus	अभी नहीं, आप फोकस कर रहे हैं
+{0} ditahan sampai {1}.	{0} {1} तक रोका जाता है।
+Kamu memblokir situs ini	आपने इस साइट को ब्लॉक कर दिया है
+{0} tidak dibuka karena ada di daftar blokirmu.	{0} नहीं खोला गया क्योंकि यह आपकी ब्लॉक सूची में है।
+Halaman tidak bisa dibuka	पेज नहीं खोला जा सकता
+Sambungan ke {0} terputus sebelum halaman selesai dimuat.	पृष्ठ लोड होने से पहले ही {0} से कनेक्शन टूट गया था।
+spasi atau klik untuk balik arah	दिशा बदलने के लिए स्थान या क्लिक करें
+situs ini	यह वेबसाइट
+Kembali ke aman	सुरक्षा की ओर लौटें
+Tetap lanjutkan	फिर भी जारी रखें
+Sertifikat tidak bisa diizinkan. Muat ulang halamannya dulu.	प्रमाणपत्र की अनुमति नहीं दी जा सकी. पहले पृष्ठ पुनः लोड करें.
+Coba lagi	पुनः प्रयास करें
+Cari namanya	इसका नाम खोजें
+Cari versi arsip	एक संग्रहीत प्रति की तलाश करें
+Buka pengaturan	खुली सेटिंग
+Ke beranda	होम पेज़ पर जाएं
+Tab dan jendela	टैब और खिड़कियाँ
+Tab Angin, privat dan hilang sendiri	हवा टैब, निजी और अपने आप चला गया
+Tutup tab	टैब बंद करें
+Buka lagi tab yang ditutup	बंद टैब पुनः खोलें
+Tutup tab kembar	डुप्लिकेट टैब बंद करें
+Grupkan tab per situs	साइट के अनुसार टैब समूहित करें
+Tab berikutnya	अगला टैब
+Tab sebelumnya	पिछला टैब
+Lepas tab ke jendela baru	टैब को एक नई विंडो पर ले जाएं
+Kembalikan tab ke jendela utama	टैब को मुख्य विंडो पर लौटाएँ
+Lepas tab lain dari memori	मेमोरी से अन्य टैब अनलोड करें
+Navigasi	मार्गदर्शन
+Ke address bar	एड्रेस बार पर जाएं
+Tunjuk video yang mau diunduh	डाउनलोड करने के लिए किसी वीडियो की ओर इंगित करें
+Buat kode QR	एक क्यूआर कोड बनाएं
+Salin tautan bersih	साफ़ लिंक कॉपी करें
+Alt+Kiri	Alt+Left
+Alt+Kanan	Alt+Right
+Muat ulang tanpa cache	कैश के बिना पुनः लोड करें
+Halaman	पेज
+Terjemahkan halaman, atau kembalikan aslinya	पृष्ठ का अनुवाद करें, या मूल को पुनर्स्थापित करें
+Tangkap layar halaman	पेज का स्क्रीनशॉट लें
+Simpan atau hapus bookmark	बुकमार्क जोड़ें या हटाएँ
+Lihat kode sumber	पृष्ठ स्रोत कोड देखें
+Perbesar	ज़ूम इन
+Perkecil	ज़ूम आउट
+Ukuran normal	सामान्य आकार
+Ganti tema terang atau gelap	प्रकाश और अंधेरे के बीच स्विच करें
+Tentang Flow	Flow के बारे में
+Tab ini	यह टैब
+Tidak ada yang cocok. Coba kata lain.	कोई मेल नहीं। दूसरा शब्द आज़माएं.
+Buka artikel dulu, lalu nyalakan mode baca.	पहले एक लेख खोलें, फिर रीडिंग मोड चालू करें।
+Halaman ini tidak punya artikel yang cukup panjang untuk mode baca.	इस पेज पर पढ़ने के तरीके के लिए पर्याप्त लंबा कोई लेख नहीं है।
+Kecilkan teks	छोटा पाठ
+Besarkan teks	बड़ा पाठ
+Dari {0}, sekitar {1} menit baca	{0} से, पढ़ने के लिए लगभग {1} मिनट
+Disimpan ke folder unduhan: {0}	डाउनलोड फ़ोल्डर में सहेजा गया: {0}
+Tangkapan layar gagal disimpan. Periksa folder unduhan.	स्क्रीनशॉट सहेजा नहीं जा सका. डाउनलोड फ़ोल्डर की जाँच करें.
+Tidak ada video di halaman ini.	इस पेज पर कोई वीडियो नहीं है.
+Video ini tidak bisa dibuat mengambang.	यह वीडियो तैर नहीं सकता.
+Flow memakai {0} memori untuk semua jendela. Tutup tab yang berat untuk meringankan komputer.	Flow सभी विंडोज़ के लिए {0} मेमोरी का उपयोग करता है। भार हल्का करने के लिए भारी टैब बंद करें।
+Tidak aktif	निष्क्रिय
+Namanya dari udara yang mengalir, logonya kipas dengan empat bilah. Kipas yang baik terasa anginnya, bukan bunyinya; browser ini maunya begitu juga. Dulu namanya Pufutara Browser.	यह नाम बहती हवा से आया है, लोगो चार ब्लेड वाला एक पंखा है। एक अच्छे पंखे से आप हवा महसूस करते हैं, शोर नहीं; यह ब्राउज़र वैसा ही बनना चाहता है. इसे Pufutara ब्राउज़र कहा जाता था।
+Versi {0}. Dibuat oleh Putra Azzam Elfathin, ditulis dengan Rust dan berjalan di atas mesin Chromium milik Windows (WebView2). Lisensi MIT.	संस्करण {0}. पुत्रा अज़्ज़म एल्फाथिन द्वारा निर्मित, रस्ट में लिखा गया है और क्रोमियम इंजन पर चल रहा है जो Windows (वेबव्यू2) के साथ आता है। एमआईटी लाइसेंस.
+Lihat pintasan	कुंजीपटल शॉर्टकट दिखाएँ
+Periksa pembaruan	अद्यतन के लिए जाँच
+Putar kipas	पंखा घुमाएं
+Halaman Flow ini tidak ada	यह Flow पृष्ठ मौजूद नहीं है
+Yang tersedia: pengaturan, riwayat, bookmark, unduhan, extension, pintasan, tugas, profil, sambutan, game, dan tentang. Tulis setelah flow://	उपलब्ध: सेटिंग्स, इतिहास, बुकमार्क, डाउनलोड, एक्सटेंशन, शॉर्टकट, कार्य, प्रोफ़ाइल, स्वागत, गेम और इसके बारे में। flow://
+Tanpa judul	शीर्षकहीन
+Tidak ada tab yang bisa dibuka kembali.	दोबारा खोलने के लिए कोई टैब नहीं है.
+Bunyikan tab	टैब अनम्यूट करें
+Bisukan tab	टैब म्यूट करें
+Tab dibisukan.	टैब म्यूट किया गया.
+Suara tab diaktifkan.	टैब की ध्वनि चालू है.
+Belum ada bookmark. Tekan Ctrl+D untuk menambahkan halaman ini.	अभी तक कोई बुकमार्क नहीं. इस पेज को जोड़ने के लिए Ctrl+D दबाएँ।
+Hapus bookmark (Ctrl+D)	बुकमार्क हटाएं (Ctrl+D)
+Bookmark halaman ini (Ctrl+D)	इस पेज को बुकमार्क करें (Ctrl+D)
+Halaman ini tidak bisa di-bookmark.	इस पृष्ठ को बुकमार्क नहीं किया जा सकता.
+Bookmark ditambahkan.	बुकमार्क जोड़ा गया.
+Kembalikan {0} tab sebelumnya?	{0} पिछले टैब पुनर्स्थापित करें?
+, dan {0} lainnya	, और {0} अन्य
+Kembalikan	पहले जैसा करें
+Ini hanya untuk halaman web.	यह केवल वेब पेजों पर काम करता है।
+Halaman ini tidak punya pencarian.	इस पृष्ठ पर कोई खोज नहीं है.
+Gagal membuka dialog cetak.	प्रिंट संवाद नहीं खुल सका.
+Halaman disimpan.	पेज सहेजा गया.
+Situs ini	यह वेबसाइट
+{0} mau membuka jendela baru	{0} एक नई विंडो खोलना चाहता है
+Ditahan karena muncul tanpa kamu klik.	रोक दिया गया क्योंकि यह एक क्लिक के बिना दिखाई दिया।
+Abaikan	अनदेखा करें
+Bawaan	डिफ़ॉल्ट
+Isian itu belum benar, jadi tidak disimpan.	वह प्रविष्टि मान्य नहीं है, इसलिए उसे सहेजा नहीं गया.
+Terang, gelap, atau mengikuti Windows.	हल्का, अंधेरा, या Windows के समान।
+Ikuti Windows	Windows जैसा
+Terang	हल्का
+Gelap	गहरा
+Hapus data penjelajahan?	समस्त ब्राउज़िंग डेटा साफ़ करें?
+Riwayat, cache, cookie, dan data situs akan dihapus. Tindakan ini tidak bisa dibatalkan.	इतिहास, कैश, कुकीज़ और साइट डेटा हटा दिया जाएगा। इसे असंपादित नहीं किया जा सकता है।
+Data penjelajahan dihapus.	ब्राउज़िंग डेटा साफ़ किया गया.
+Kembalikan tampilan bawaan?	डिफ़ॉल्ट स्वरूप पुनर्स्थापित करें?
+Warna, bentuk, dan tata letak kembali seperti awal. Data dan akunmu tidak berubah.	रंग, आकार और लेआउट उसी तरह चलते हैं जैसे उनकी शुरुआत हुई थी। आपका डेटा और खाते अपरिवर्तित हैं.
+DNS Windows	Windows डीएनएस
+Cloudflare Keluarga	क्लाउडफ्लेयर परिवार
+AdGuard (tahan iklan)	एडगार्ड (विज्ञापनों को रोकता है)
+AdGuard Keluarga	एडगार्ड परिवार
+Buka ulang Flow?	Flow फिर शुरू करें?
+DNS baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	Flow पुनरारंभ होने के बाद नए DNS का उपयोग किया जाता है। वही टैब फिर से खुलेंगे.
+Memeriksa server DNS...	DNS सर्वर की जाँच हो रही है...
+Server itu tidak menjawab, jadi tidak dipakai. {0}	उस सर्वर ने उत्तर नहीं दिया, इसलिए उसका उपयोग नहीं किया गया. {0}
+Server DNS menjawab dalam {0} ms.	DNS सर्वर ने {0} एमएस में उत्तर दिया।
+Alamat sendiri	कस्टम पता
+Alamat server DNS	डीएनएस सर्वर पता
+Alamat DNS lewat HTTPS dari penyediamu, misalnya NextDNS.	आपके प्रदाता से HTTPS पते पर DNS, उदाहरण के लिए NextDNS।
+Periksa dan pakai	जांचें और उपयोग करें
+DNS terenkripsi	एन्क्रिप्टेड डीएनएस
+Nama situs yang kamu buka tidak terbaca oleh penyedia internet, tapi terlihat oleh penyedia DNS pilihanmu.	आपका इंटरनेट प्रदाता आपके द्वारा खोली गई साइटों के नाम नहीं पढ़ सकता है, लेकिन आपके द्वारा चुना गया DNS प्रदाता पढ़ सकता है।
+Letak tab	टैब स्थिति
+Di atas	शीर्ष पर
+Di samping kiri	बाईं ओर
+Mode performa	प्रदर्शन मोड
+Versi	संस्करण
+Periksa	जाँचें
+Dipakai sekarang	अभी उपयोग में है
+Menghitung...	हिसाब लगाया जा रहा है...
+Ringankan	स्मृति खाली करें
+{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	सभी विंडो और टैब के लिए {0} । लाइटन अन्य टैब को बंद किए बिना अनलोड करता है।
+Belum bisa dihitung.	अभी तक मापा नहीं जा सका.
+Grafis dan game 3D	ग्राफ़िक्स और 3डी गेम
+Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	देखें कि किस ग्राफ़िक्स कार्ड का उपयोग किया गया है और क्या 3D गेम चल सकते हैं।
+Utama	सामान्य
+Yang paling sering dicari: browser utama, saat dibuka, dan pembaruan.	लोग सबसे अधिक क्या खोजते हैं: डिफ़ॉल्ट ब्राउज़र, स्टार्टअप और अपडेट।
+Tab terakhir	पिछली बार के टैब
+Yang dilakukan dengan tab sebelumnya saat Flow dibuka.	Flow खुलने पर पिछले टैब के साथ क्या करें।
+Tanya dulu	पहले पूछें
+Langsung buka	टैब खोलें
+Jangan buka	टैब न खोलें
+Ukuran halaman	पृष्ठ का आकार
+Zoom untuk situs yang belum kamu ubah sendiri.	उन साइटों पर ज़ूम करें जिन्हें आपने स्वयं नहीं बदला है।
+Perbarui otomatis	स्वचालित रूप से अपडेट करें
+Versi baru dipasang diam-diam dan dipakai saat Flow dibuka lagi.	नए संस्करण चुपचाप इंस्टॉल हो जाते हैं और अगली बार Flow खुलने पर उपयोग किए जाते हैं।
+Ulangi langkah awal dan pengenalan fiturnya.	पहले चरण और फीचर टूर को दोहराएँ।
+Putar	चलाएं
+Versi {0}, pembuat, dan mesin web.	संस्करण {0}, निर्माता, और वेब इंजन।
+Tampilan	रूप
+Terang atau gelap, warna, huruf, dan bentuk.	हल्का या गहरा, रंग, फ़ॉन्ट और आकार।
+Warna tombol	बटन का रंग
+Untuk tombol utama, saklar, dan penanda.	मुख्य बटन, स्विच और मार्कर के लिए।
+Warna jendela	खिड़की का रंग
+Mewarnai bar judul, tab, dan toolbar.	शीर्षक पट्टी, टैब और टूलबार को रंग देता है।
+Gelapkan semua situs	सभी वेबसाइटों के लिए डार्क मोड
+Situs tanpa mode gelap ikut digelapkan. Beberapa gambar bisa tampak aneh.	बिना डार्क मोड वाली साइटें भी डार्क कर दी जाती हैं। कुछ तस्वीरें अजीब लग सकती हैं.
+Sudut	कोने
+Bentuk sudut tombol, kartu, dan menu.	बटन, कार्ड और मेनू के कोने का आकार।
+Bulat	गोल
+Sedang	मध्यम
+Kotak	चौकोर
+Kerapatan	इंटरफ़ेस घनत्व
+Rapat memberi ruang lebih untuk halaman.	कॉम्पैक्ट पेज के लिए अधिक जगह छोड़ता है।
+Lega	खुला
+Rapat	कसा हुआ
+Huruf	फ़ॉन्ट
+Huruf untuk Flow, bukan untuk situs.	Flow के लिए फ़ॉन्ट, साइटों के लिए नहीं।
+Tulisan tangan	लिखावट
+Ukuran tampilan	इंटरफ़ेस का आकार
+Memperbesar tab, tombol, dan menu.	टैब, बटन और मेनू को बड़ा बनाता है।
+Tampilan bawaan	डिफ़ॉल्ट उपस्थिति
+Mengembalikan semua warna, bentuk, dan tata letak.	सभी रंग, आकार और लेआउट पुनर्स्थापित करता है।
+Letak dan bentuk tab, serta Tab Angin.	टैब स्थिति और आकार, और हवा टैब ।
+Bentuk tab	टैब आकार
+Hanya untuk tab di atas.	केवल शीर्ष पर मौजूद टैब के लिए.
+Menyatu dengan toolbar	टूलबार से जुड़ गया
+Pil terpisah	अलग गोल आकार
+Garis bawah	रेखांकित
+Tombol tutup tab	वह बटन जो टैब बंद करता है
+Tanda silang di tiap tab.	प्रत्येक टैब पर क्रॉस.
+Selalu tampil	सदैव दृश्य
+Saat disentuh kursor	जब माउस पॉइंटर इसके ऊपर हो
+Tab baru dibuka	जहां नए टैब खुलते हैं
+Tautan selalu dibuka di sebelah halaman asalnya.	लिंक हमेशा उस पृष्ठ के बगल में खुलते हैं जहां से वे आए हैं।
+Di paling ujung	बिल्कुल अंत में
+Di sebelah tab ini	इस टैब के आगे
+Lebar tab di atas	शीर्ष पर टैब की चौड़ाई
+Tab mengecil sendiri kalau banyak.	टैब बहुत अधिक होने पर अपने आप सिकुड़ जाते हैं।
+Lebar tab di samping	साइड टैब की चौड़ाई
+Dipakai kalau tab di samping kiri.	इसका उपयोग तब किया जाता है जब टैब बाईं ओर हों।
+Lewat, lalu hilang	गुजरता है, फिर चला जाता है
+Tab privat di jendela biasa. Menutup dirinya sendiri, tanpa riwayat dan cookie. Ctrl+Shift+K.	सामान्य विंडो में एक निजी टैब. बिना किसी इतिहास या कुकीज़ के, स्वयं बंद हो जाता है। Ctrl+Shift+K.
+Buka Tab Angin	हवा टैब खोलें
+Hilang setelah	इस समय के बाद गायब हो जाता है
+Berlaku untuk Tab Angin berikutnya.	अगले हवा टैब पर लागू होता है।
+5 menit	5 मिनट
+10 menit	10 मिनटों
+30 menit	30 मिनट
+1 jam	1 घंटा
+Tombol dan alamat	बटन और पता
+Pilih tombol yang tampil di atas. Yang disembunyikan tetap bisa dipakai dari menu.	चुनें कि कौन से बटन शीर्ष पर दिखें. छिपे हुए लोग अभी भी मेनू से काम करते हैं।
+Kembali ke halaman awal. Alt+Home tetap jalan.	होम पेज पर जाता है. Alt+Home अभी भी काम करता है।
+Alt+Kanan tetap jalan.	Alt+Right अभी भी काम करता है।
+Ctrl+R tetap jalan.	Ctrl+R अभी भी काम करता है।
+Bintang di kotak alamat. Ctrl+D tetap jalan.	पता बार में तारा. Ctrl+D अभी भी काम करता है।
+Blokir situs, kunci, kode QR, layar terbagi, dan lainnya.	साइटों, लॉक, क्यूआर कोड, स्प्लिट स्क्रीन और बहुत कुछ को ब्लॉक करें।
+Muncul di situs video yang dikenal.	ज्ञात वीडियो साइटों पर दिखाई देता है.
+Daftar berkas yang diunduh. Ctrl+J tetap jalan.	डाउनलोड की गई फ़ाइलों की सूची. Ctrl+J अभी भी काम करता है।
+Hanya yang kamu sematkan di halaman Extension.	केवल वे ही जिन्हें आप एक्सटेंशन पृष्ठ पर पिन करते हैं।
+Jumlah tab di pojok kanan atas, untuk mencari dan mengelompokkan.	खोज और समूहीकरण के लिए शीर्ष दाएं कोने में टैब की गिनती होती है।
+Pemakaian memori saat ini. Klik untuk melepas tab lain.	वर्तमान स्मृति उपयोग. अन्य टैब अनलोड करने के लिए क्लिक करें.
+Tampil di samping gambar profil.	प्रोफ़ाइल चित्र के आगे दिखाया गया है.
+Kotak alamat	पता बार
+Isi kotak alamat	पता बार सामग्री
+Alamat lengkap muncul lagi saat kotaknya diklik.	जब आप बार पर क्लिक करते हैं तो पूरा पता वापस आ जाता है।
+Nama situs jelas, sisanya abu-abu	साइट का नाम साफ़, बाकी ग्रे
+Bersih, hanya nama situs	साफ़, केवल साइट का नाम
+Alamat lengkap	पूरा वेब पता
+Letak tulisan	पाठ स्थिति
+Saat kotaknya tidak sedang diketik.	जबकि आप इसमें टाइप नहीं कर रहे हैं.
+Rata kiri	बाईं ओर संरेखित करें
+Di tengah	केंद्र में
+Deretan bookmark di bawah kotak alamat. Ctrl+Shift+B.	पता बार के नीचे बुकमार्क की पंक्ति. Ctrl+Shift+B.
+Ikon saja	केवल प्रतीक
+Nama disembunyikan supaya muat lebih banyak.	नाम छुपाता है इसलिए और अधिक फिट होंगे।
+Latar dan isi halaman yang muncul saat membuka tab baru.	पृष्ठ की पृष्ठभूमि और सामग्री एक नए टैब में दिखाई गई है।
+Redupkan latar	पृष्ठभूमि मंद करें
+Supaya tulisan tetap terbaca.	पाठ को पठनीय रखता है.
+Tata letak	लेआउट
+Letak jam, pencarian, dan pintasan.	घड़ी, खोज और शॉर्टकट कहाँ जाते हैं।
+Menu titik tiga	तीन-बिंदु मेनू
+Aplikasi yang tampil duluan di pojok kanan atas.	ऐप्स सबसे पहले ऊपरी दाएं कोने में दिखाए गए हैं।
+Aplikasi Google	गूगल ऐप्स
+Ekosistem Pufutara	Pufutara पारिस्थितिकी तंत्र
+Jam	घड़ी
+Jam besar di atas kotak pencarian.	खोज बॉक्स के ऊपर बड़ी घड़ी.
+Format 24 jam	24 घंटे का प्रारूप
+Matikan untuk 1 sampai 12.	1 से 12 के लिए बंद कर दें।
+Sapaan	शुभकामना पाठ
+Selamat pagi, siang, sore, atau malam.	सुप्रभात, दोपहर, या शाम।
+Sapaan sendiri	आपका अपना अभिनंदन
+Kosongkan untuk sapaan sesuai jam.	समय के अनुरूप अभिवादन के लिए खाली छोड़ दें।
+Semangat hari ini.	आपका दिन अच्छा रहे।
+Pintasan situs	वेबसाइट शॉर्टकट
+Deretan ikon situs favorit.	पसंदीदा साइट आइकन की पंक्ति.
+Diambil dari riwayat di komputer ini.	इस कंप्यूटर के इतिहास से लिया गया.
+Kotak catatan yang tersimpan sendiri.	एक नोट बॉक्स जो खुद को बचाता है.
+Bentuk pencarian	खोज बॉक्स का आकार
+Sudut kotak pencarian.	खोज बॉक्स के कोने.
+Ukuran pintasan	शॉर्टकट आकार
+Besar ikon situs.	साइट आइकन का आकार.
+Kecil	छोटा
+Besar	बड़ा
+Pakai situs lain	किसी अन्य वेबसाइट का उपयोग करें
+Isi alamat kalau tab baru mau langsung membuka situs tertentu.	यदि नए टैब में कोई निश्चित साइट खुलनी चाहिए तो एक पता दर्ज करें।
+Pencarian dan saran	खोजें और सुझाव
+Mesin pencari, saran saat mengetik, dan AI.	खोज इंजन, आपके लिखते ही सुझाव और AI।
+Dari mesin pencari	सर्च इंजन से
+Yang kamu ketik dikirim ke mesin pencari pilihanmu. Jendela privat tidak pernah mengirimnya.	आप जो टाइप करते हैं वह आपके चुने हुए खोज इंजन को भेज दिया जाता है। निजी विंडोज़ इसे कभी नहीं भेजतीं।
+Sumber saran	सुझाव स्रोत
+Mesin pencari buatan sendiri tidak punya saran, jadi pilih sumbernya di sini.	आपके अपने खोज इंजनों के पास कोई सुझाव नहीं है, इसलिए यहां स्रोत चुनें।
+Ikuti mesin pencari	सर्च इंजन के समान
+Dari riwayat	ब्राउज़िंग इतिहास से
+Satu baris bisa dihapus langsung dari daftar saran, atau dengan Shift+Delete.	आप सीधे सुझाव सूची में या Shift+Delete से एक पंक्ति हटा सकते हैं।
+Dari bookmark	बुकमार्क से
+Bookmark yang cocok muncul paling atas.	मिलते-जुलते बुकमार्क शीर्ष पर दिखाई देते हैं.
+Pindah ke tab	इस टैब पर स्विच करें
+Tab yang sudah terbuka muncul di saran, jadi tidak dibuka dua kali.	पहले से खुले टैब सुझावों में दिखाई देते हैं, इसलिए उन्हें दो बार नहीं खोला जाता है।
+Lengkapi alamat	पूरा पता
+Ketik "you", Enter, langsung ke YouTube kalau kamu sering membukanya.	“आप” टाइप करें, एंटर करें और यदि आप इसे अक्सर खोलते हैं तो सीधे यूट्यूब पर जाएं।
+AI dan jalan pintas	एआई और शॉर्टकट
+Tombol Tanya AI	“एआई से पूछें” बटन
+Dipakai di tab baru dan saat mengetik !ai.	नए टैब में और जब आप !ai टाइप करते हैं तो उपयोग किया जाता है।
+Alamat AI	एआई वेब पता
+Tulis %s di tempat pertanyaan kalau situsnya mendukung.	यदि साइट इसका समर्थन करती है तो %s वहां रखें जहां प्रश्न जाता है।
+Jalan pintas tanda seru	विस्मयादिबोधक चिह्न शॉर्टकट
+!yt untuk YouTube, !ig, !w, dan ribuan lain. Kode yang tidak dikenal diteruskan ke Brave Search.	!yt for YouTube, !ig, !w, and thousands more. Unknown codes are passed on to Brave Search.
+Performa	प्रदर्शन
+Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	पंखा कितनी तेजी से घूमता है: मेमोरी बचाएं, संतुलित, या पूरी शक्ति।
+Kecepatan kipas	पंखे की रफ़्तार
+Keadaan sekarang	वर्तमान स्थिति
+Tab paling berat	सबसे अधिक मेमोरी का उपयोग करने वाले टैब
+Memori tiap tab, dari yang terbesar.	प्रति टैब मेमोरी, सबसे पहले।
+Atur sendiri	मैन्युअल सेटिंग्स
+Tidurkan tab	सोने के लिए टैब लगाएं
+Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	जो टैब आपने कुछ समय से नहीं खोले हैं वे प्रोसेसर का उपयोग बंद कर दें। ध्वनि बजाने वाले टैब जागते रहें।
+Setelah 1 jam	एक घण्टे बाद
+Batas memori	स्मृति सीमा
+Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	अधिक होने पर, जिन टैब को आपने लंबे समय तक नहीं देखा है वे अनलोड हो जाते हैं और खोले जाने पर फिर से लोड हो जाते हैं। पिन किए गए टैब, ध्वनि बजाने वाले टैब, या भरे जा रहे टैब सुरक्षित हैं।
+Tanpa batas	कोई सीमा नहीं
+1,5 GB	1.5 जीबी
+Hemat memori kartu grafis	ग्राफ़िक्स मेमोरी सहेजें
+Matikan kalau gulir terasa berat di layar 4K. Game 3D tetap memakai kartu grafis. Berlaku setelah dibuka ulang.	यदि 4K स्क्रीन पर स्क्रॉल करना भारी लगता है तो बंद कर दें। 3डी गेम अभी भी ग्राफ़िक्स कार्ड का उपयोग करते हैं। पुनरारंभ के बाद लागू होता है।
+Tahan putar otomatis	ऑटोप्ले बंद करें
+Video dan suara menunggu sampai halamannya kamu klik. Berlaku setelah dibuka ulang.	वीडियो और ध्वनि तब तक प्रतीक्षा करें जब तक आप पृष्ठ पर क्लिक न करें। पुनरारंभ के बाद लागू होता है।
+Situs yang tidak pernah tidur	ऐसी साइटें जो कभी नहीं सोतीं
+Satu alamat per baris. Untuk musik, chat, atau halaman yang harus tetap jalan.	प्रति पंक्ति एक पता. संगीत, चैट या पेजों के लिए जिन्हें चलते रहना चाहिए।
+Privasi	निजता
+Iklan, pelacak, DNS, dan jejak penjelajahan.	विज्ञापन, ट्रैकर, डीएनएस और ब्राउज़िंग ट्रेस।
+Iklan dan pelacak	विज्ञापन और ट्रैकर्स
+Blokir iklan dan pelacak	विज्ञापनों और ट्रैकर्स को ब्लॉक करें
+Situs yang boleh beriklan	साइटों को विज्ञापन दिखाने की अनुमति दी गई
+Satu alamat per baris.	प्रति पंक्ति एक पता.
+Alamat iklan tambahan	अतिरिक्त विज्ञापन पते
+Ikut disaring di semua situs. Satu alamat per baris.	सभी साइटों पर भी फ़िल्टर किया गया। प्रति पंक्ति एक पता.
+Situs dan jaringan	साइटें और नेटवर्क
+Situs yang diblokir	अवरुद्ध वेबसाइटें
+Tidak bisa dibuka sama sekali. Satu alamat per baris, subdomainnya ikut.	खोला ही नहीं जा सकता. प्रति पंक्ति एक पता, उपडोमेन शामिल।
+Wajib lewat DNS ini	इस DNS की हमेशा आवश्यकता होती है
+Kalau server DNS-nya mati, situs tidak bisa dibuka. Kalau dimatikan, DNS Windows dipakai sebagai cadangan.	यदि DNS सर्वर डाउन है, तो साइटें नहीं खोली जा सकतीं। बंद होने पर, Windows DNS को फ़ॉलबैक के रूप में उपयोग किया जाता है।
+Riwayat, cache, cookie, dan data situs.	इतिहास, कैश, कुकीज़ और साइट डेटा।
+Hapus data	ब्राउज़िंग डेटा हटाएँ
+Kata sandi untuk profil dan situs, dan mode fokus untuk belajar.	प्रोफाइल और साइटों के लिए पासवर्ड, और अध्ययन के लिए फोकस मोड।
+Kunci dan mode fokus	ताले और फोकस मोड
+Kunci dengan kata sandi, atau tahan situs pengganggu selama belajar.	पढ़ाई के दौरान ध्यान भटकाने वाली साइटों को पासवर्ड से लॉक कर दें या रोक कर रखें।
+Kata sandi tersimpan	सहेजे गए पासवर्ड
+Lihat, impor, dan ubah sandi yang disimpan Flow.	Flow द्वारा सहेजे गए पासवर्ड देखें, आयात करें और संपादित करें।
+Biarkan aplikasi AI menjelajah lewat Flow, bukan Chrome. Mati sampai kamu menyalakannya.	AI ऐप्स को Chrome के बजाय Flow के माध्यम से ब्राउज़ करने दें। जब तक आप इसे चालू न करें तब तक बंद रखें।
+Tempat simpan dan kecepatan unduhan.	डाउनलोड कहाँ होते हैं और वे कितने तेज़ होते हैं।
+Folder unduhan	डाउनलोड फ़ोल्डर
+Folder Downloads milik Windows.	Windows डाउनलोड फ़ोल्डर।
+Tanya lokasi	पूछें कि कहां सहेजना है
+Pilih tempat simpan setiap kali mengunduh.	प्रत्येक डाउनलोड के लिए एक स्थान चुनें.
+Unduhan cepat	तेज़ डाउनलोड
+Berkas di atas 3 MB diambil lewat beberapa jalur sekaligus. Kalau servernya tidak mendukung, dipakai cara biasa.	3 एमबी से अधिक की फ़ाइलें एक साथ कई कनेक्शनों पर लाई जाती हैं। यदि सर्वर इसका समर्थन नहीं करता है, तो सामान्य तरीके का उपयोग किया जाता है।
+Mati	बंद
+4 jalur	4 कनेक्शन
+8 jalur	8 कनेक्शन
+16 jalur	16 कनेक्शन
+Bagian pengaturan	सेटिंग्स अनुभाग
+Cari pengaturan	सेटिंग खोजें
+Tidak ada pengaturan yang cocok. Coba kata lain, misalnya "tab" atau "iklan".	कोई मेल खाती सेटिंग नहीं. कोई अन्य शब्द आज़माएँ, उदाहरण के लिए “टैब” या “विज्ञापन”।
+Pembaruan	अपडेट
+Lainnya	और
+Bentuk	आकार
+Letak	स्थान
+Tab gagal dibuka: {0}	टैब खोला नहीं जा सका: {0}
+Tab baru di sebelahnya	इसके आगे नया टैब
+Duplikat	इस टैब को डुप्लिकेट करें
+Lepas sematan	पिन हटाएं
+Sematkan tab	टैब पिन करें
+Masukkan ke grup baru	नये समूह में जोड़ें
+grup tanpa nama	अनाम समूह
+Masukkan ke {0}	समूह में जोड़ें {0}
+Keluarkan dari grup	समूह से हटाएँ
+Tukar sisi	दोनों पक्षों की अदला-बदली करें
+Akhiri layar terbagi	स्प्लिट स्क्रीन समाप्त करें
+Layar terbagi dengan tab baru	एक नए टैब के साथ विभाजित स्क्रीन
+Layar terbagi dengan tab ini	इस टैब के साथ स्क्रीन को विभाजित करें
+Lepas ke jendela baru	एक नई विंडो पर जाएँ
+Kembalikan ke jendela utama	मुख्य विंडो पर लौटें
+Tutup tab lain	अन्य टैब बंद करें
+Tutup tab di sebelah kanan	दाईं ओर के टैब बंद करें
+Buka di tab baru	वेब टेब में खोलें
+Buka di latar belakang	पृष्ठभूमि में खोलें
+{0}. Klik untuk membuka.	{0}. खोलने के लिए क्लिक करें.
+Tab Angin tidak bisa dipindah ke jendela lain.	एक हवा टैब दूसरी विंडो में नहीं ले जाया जा सकता।
+Jendela ini hanya punya satu tab.	इस विंडो में केवल एक टैब है.
+Google Gambar	गूगल छवियाँ
+Google Berita	गूगल समाचार
+Google Terjemahan	गूगल अनुवाद
+Wikipedia Indonesia	इंडोनेशियाई विकिपीडिया
+Wikipedia Inggris	अंग्रेजी विकिपीडिया
+https://translate.google.com/?sl=auto&tl=id&text=%s	https://translate.google.com/?sl=auto&tl=hi&text=%s
+Taruh di kotak untuk diubah	इसे संपादित करने के लिए बार में रखें
+Hapus dari riwayat	इतिहास से हटा
+Grup	समूह
+{0}: {1} tab. Klik untuk {2}, klik kanan untuk mengubah.	{0}: {1} टैब. {2} पर क्लिक करें, संपादित करने के लिए राइट-क्लिक करें।
+membuka	बढ़ाना
+melipat	तह करना
+Nama grup	समूह नाम
+Warna {0}	रंग {0}
+Grup tab	टैब का समूह
+Tab baru di grup ini	इस समूह में नया टैब
+Bubarkan grup	समूह से टैब हटाएँ
+Tutup grup	इस समूह को बंद करें
+{0} tab kembar ditutup. Ctrl+Shift+T untuk membukanya lagi.	{0} डुप्लिकेट टैब बंद हो गए. उन्हें पुनः खोलने के लिए Ctrl+Shift+T.
+Tidak ada tab kembar.	कोई डुप्लिकेट टैब नहीं.
+{0} grup dibuat.	{0} समूह बनाए गए.
+Belum ada dua tab dari situs yang sama di luar grup.	अभी तक एक समूह के बाहर एक ही साइट से दो टैब नहीं हैं।
+Cari tab	टैब खोजें
+Tidak ada tab yang cocok.	कोई मेल खाता टैब नहीं.
+Baru ditutup	हाल ही में बंद किए गए टैब
+{0} tab terbuka	{0} टैब खुले
+Grupkan per situs	वेबसाइट के अनुसार समूह टैब
+Tutup yang kembar	डुप्लिकेट टैब बंद करें
+Lepas dari memori	मेमोरी से अनलोड करें
+Bisukan atau bunyikan	ध्वनि चालू या बंद करें
+Tegel	फर्श की टाइलें
+Kertas	कागज़
+Kipas	पंखा
+Bukit	हिल्स
+Kota	शहर का क्षितिज
+Fajar	सूर्योदय
+Laguna	खाड़ी
+Malam	रात
+Gambar sendiri	आपकी अपनी तस्वीर
+Halaman Flow	ब्राउज़र का पृष्ठ Flow
+Ini bagian dari browsernya, bukan situs web. Isinya ada di komputermu.	यह ब्राउज़र का हिस्सा है, वेबसाइट का नहीं. इसकी सामग्री आपके कंप्यूटर पर है.
+Koneksi aman	सुरक्षित कनेक्शन
+Yang kamu kirim ke situs ini, seperti kata sandi, dienkripsi di perjalanan. Ini tidak menjamin pemilik situsnya jujur.	आप इस साइट पर जो भी भेजते हैं, जैसे पासवर्ड, वह रास्ते में एन्क्रिप्ट किया जाता है। यह इस बात की गारंटी नहीं देता कि साइट स्वामी ईमानदार है।
+Komputer ini	यह कंप्यूटर
+Server di komputer ini	इस कंप्यूटर पर सर्वर
+Halaman ini datang dari komputermu sendiri dan tidak lewat internet. Isi kata sandi hanya kalau kamu tahu program yang menjalankannya.	यह पेज आपके अपने कंप्यूटर से आता है, इंटरनेट पर नहीं। पासवर्ड केवल तभी दर्ज करें जब आप इसके पीछे के प्रोग्राम को जानते हों।
+Jaringan lokal	स्थानीय नेटवर्क
+Jaringan lokal, jangan isi sandi penting	स्थानीय नेटवर्क, महत्वपूर्ण पासवर्ड दर्ज न करें
+Koneksi jaringan lokal, tidak dienkripsi	स्थानीय नेटवर्क कनेक्शन, एन्क्रिप्टेड नहीं
+Orang lain di Wi-Fi yang sama bisa membaca yang kamu ketik. Jangan isi kata sandi yang kamu pakai di tempat lain.	आप जो टाइप करते हैं उसे उसी वाई-फ़ाई पर अन्य लोग पढ़ सकते हैं। वे पासवर्ड दर्ज न करें जिनका उपयोग आप कहीं और करते हैं।
+Tidak aman	कनेक्शन सुरक्षित नहीं है
+Tidak aman, jangan isi sandi	सुरक्षित नहीं है, पासवर्ड दर्ज न करें
+Koneksi tidak aman	कनेक्शन सुरक्षित नहीं है
+Situs ini tidak mengenkripsi data. Kata sandi atau nomor kartu yang kamu kirim bisa dibaca orang lain.	यह साइट डेटा एन्क्रिप्ट नहीं करती. अन्य लोग आपके द्वारा भेजे गए पासवर्ड या कार्ड नंबर पढ़ सकते हैं।
+Sertifikat tidak dikenal	अज्ञात प्रमाणपत्र
+Kamu memilih tetap membuka situs ini walau sertifikatnya tidak bisa diverifikasi. Bisa jadi yang menjawab bukan situs aslinya.	आपने इस साइट को खोलने का निर्णय लिया, भले ही इसका प्रमाणपत्र सत्यापित नहीं किया जा सका। हो सकता है कि आप वास्तविक साइट से बात न कर रहे हों।
+Diizinkan	अनुमति है
+Ditolak	अस्वीकृत
+{0}: {1}. Klik untuk mengganti.	{0}: {1}. बदलने के लिए क्लिक करें.
+Hapus cookie dan data yang disimpan situs ini	इस साइट द्वारा संग्रहीत कुकीज़ और डेटा को हटा दें
+Semua setelan situs ini	इस साइट के लिए सभी सेटिंग्स
+Blokir iklan di sini	यहां विज्ञापन ब्लॉक करें
+Cookie	कुकी
+{0} cookie tersimpan	{0} कुकीज़ संग्रहीत
+Tidak ada cookie	कोई कुकी नहीं
+Hapus data {0}?	{0} का डेटा साफ़ करें?
+Kamu akan keluar dari akun di situs ini, dan data yang disimpannya di komputer ini hilang.	आपको इस साइट से साइन आउट कर दिया जाएगा, और इस कंप्यूटर पर संग्रहीत डेटा चला जाएगा।
+Data situs dihapus.	साइट डेटा साफ़ किया गया.
+Kamera	कैमरा
+Mikrofon	माइक्रोफ़ोन
+Lokasi	स्थान पहुंच
+Notifikasi	सूचनाएं
+Papan klip	क्लिपबोर्ड
+Banyak unduhan	एकाधिक डाउनलोड
+Ubah berkas	फ़ाइलें संपादित करें
+Atur jendela	ऐप विंडो प्रबंधित करें
+Daftar huruf	फ़ॉन्ट की सूची
+Alat MIDI	मिडी उपकरण
+Sensor gerak	मोशन सेंसर
+Mode tamu tidak punya kunci situs.	गेस्ट मोड में कोई साइट लॉक नहीं है।
+Buat dulu kata sandi kuncinya, lalu kunci situs ini.	पहले लॉक पासवर्ड बनाएं, फिर इस साइट को लॉक करें।
+{0} terkunci. Buka dengan kata sandi kunci.	{0} लॉक है. इसे लॉक पासवर्ड से खोलें.
+Situs yang diatur	सेटिंग्स वाली साइटें
+Diblokir	ब्लॉक है
+{0} izin diatur	{0} अनुमतियाँ सेट
+Belum diatur	कॉन्फ़िगर नहीं किया गया
+Blokir situs ini	इस वेबसाइट को ब्लॉक करें
+Tidak bisa dibuka sampai blokirnya dilepas.	जब तक आप इसे अनब्लॉक नहीं करते तब तक इसे खोला नहीं जा सकता.
+Kunci dengan kata sandi	पासवर्ड से लॉक करें
+Lepas lewat halaman Kunci dan fokus.	इसे लॉक और फोकस पेज पर हटा दें।
+Kata sandi kunci diminta sebelum situs terbuka.	साइट खुलने से पहले लॉक पासवर्ड मांगा जाता है।
+Atur	कॉन्फ़िगर
+Jangan pernah tidurkan	कभी न सुलाएं
+Tabnya tetap jalan di latar, untuk musik, chat, atau halaman yang lama.	संगीत, चैट या धीमे पेजों के लिए इसके टैब पृष्ठभूमि में चलते रहते हैं।
+Boleh beriklan	इस वेबसाइट पर विज्ञापनों की अनुमति दें
+Pemblokir iklan dimatikan khusus di situs ini.	विज्ञापन अवरोधक केवल इस साइट पर बंद है।
+Klik sebuah izin untuk menggantinya: tanya dulu, diizinkan, atau ditolak.	इसे बदलने के लिए अनुमति पर क्लिक करें: पहले पूछें, अनुमति दें, या अस्वीकृत करें।
+Tautan disalin tanpa penanda pelacak.	ट्रैकिंग टैग के बिना लिंक कॉपी किया गया.
+{0} diblokir.	{0} अवरुद्ध है.
+{0} bisa dibuka lagi.	{0} दोबारा खोला जा सकता है.
+Buka blokir situs	वेबसाइट को अनब्लॉक करें
+Kunci situs ini	इस वेबसाइट को पासवर्ड से लॉक करें
+Terjemahkan	अनुवाद
+Sembunyikan tombol Alat	टूल्स बटन छुपाएं
+Tombol Alat disembunyikan. Alatnya tetap ada di menu titik tiga, dan tombolnya bisa dimunculkan lagi di Pengaturan.	टूल बटन छिपा हुआ है. उपकरण अभी भी तीन-बिंदु मेनू में हैं, और आप सेटिंग्स में बटन को फिर से दिखा सकते हैं।
+Tautan atau tulisan	लिंक या टेक्स्ट
+Isi kode QR	QR कोड सामग्री
+Kode QR	क्यू आर संहिता
+Salin gambar	नकल छवि
+Gambar kode QR disalin.	QR कोड छवि कॉपी की गई.
+Gambar tidak bisa disalin.	छवि की प्रतिलिपि नहीं बनाई जा सकी.
+Buka dulu halaman yang mau diterjemahkan.	सबसे पहले वह पेज खोलें जिसका आप अनुवाद करना चाहते हैं।
+Teks asli dikembalikan.	मूल पाठ पुनर्स्थापित किया गया.
+Menerjemahkan. Teks halaman ini dikirim ke Google Translate.	अनुवाद करना. इस पृष्ठ का पाठ Google Translate को भेजा जाता है.
+Penerjemah tidak menjawab. Coba lagi nanti.	अनुवादक ने उत्तर नहीं दिया. बाद में पुन: प्रयास।
+Halaman ini tidak bisa diterjemahkan.	इस पृष्ठ का अनुवाद नहीं किया जा सकता.
+Buka dulu halaman yang ada videonya.	सबसे पहले एक वीडियो वाला पेज खोलें।
+Klik video yang mau diunduh. Esc untuk batal.	उस वीडियो पर क्लिक करें जिसे आप डाउनलोड करना चाहते हैं। रद्द करने के लिए Esc.
+Buka link di tab baru	नए टैब में लिंक खोलें
+Cari	खोजें
+Terjemahkan halaman	पृष्ठ का अनुवाद करें
+Lihat sumber halaman	पृष्ठ स्रोत कोड देखें
+Tinggalkan halaman ini?	इस पृष्ठ को छोड़ो?
+Perubahan yang belum disimpan bisa hilang.	सहेजे न गए परिवर्तन खो सकते हैं.
+Pilih gambar latar beranda	एक घरेलू पृष्ठभूमि चित्र चुनें
+Pilih folder extension (berisi manifest.json)	एक्सटेंशन फ़ोल्डर चुनें (मेनिफेस्ट.जेसन के साथ)
+Pilih berkas extension	एक्सटेंशन फ़ाइल चुनें
+Flow tidak bisa dibuka. Pastikan Microsoft Edge WebView2 Runtime terpasang.	Flow प्रारंभ नहीं हो सका. सुनिश्चित करें कि Microsoft Edge WebView2 रनटाइम स्थापित है।
+Sambungan terputus.	कनेक्शन टूट गया।
+Server menjawab {0}.	सर्वर ने उत्तर दिया {0}.
+server menjawab {0}	सर्वर ने उत्तर दिया {0}
+Berkas di server berubah.	सर्वर पर फ़ाइल बदल गई.
+Berkas ini ditolak oleh pemindai Windows.	Windows स्कैनर ने इस फ़ाइल को अस्वीकार कर दिया।
+Daftar isi alat tidak terbaca.	टूल की फ़ाइल सूची पढ़ी नहीं जा सकी.
+Isi alat pengunduh tidak cocok, jadi tidak dipasang.	डाउनलोड टूल इसके चेकसम से मेल नहीं खाता, इसलिए इसे इंस्टॉल नहीं किया गया।
+Alat pengunduh tidak bisa disimpan.	डाउनलोड टूल सहेजा नहीं जा सका.
+Situsnya meminta login, jadi video ini tidak bisa diambil.	साइट साइन-इन मांगती है, इसलिए यह वीडियो नहीं लाया जा सकता।
+Tidak ada video yang bisa diunduh di halaman itu.	उस पेज पर डाउनलोड करने के लिए कोई वीडियो नहीं है।
+Halaman itu tidak bisa dibuka. Periksa tautan dan internetmu.	वह पेज खुल नहीं सका. लिंक और अपना इंटरनेट जांचें.
+Video ini dilindungi DRM dan tidak bisa diunduh.	यह वीडियो DRM द्वारा सुरक्षित है और इसे डाउनलोड नहीं किया जा सकता।
+Unduhan gagal.	डाउनलोड विफल रहा.
+Alat pengunduh tidak bisa dijalankan.	डाउनलोड टूल प्रारंभ नहीं किया जा सका.
+Menyiapkan alat pengunduh	डाउनलोड टूल तैयार किया जा रहा है
+Folder unduhan tidak bisa ditulis.	डाउनलोड फ़ोल्डर में नहीं लिखा जा सकता.
+Menggabungkan gambar dan suara	चित्र और ध्वनि को जोड़ना
+Gambar dan suara gagal digabung ({0}).	चित्र और ध्वनि को जोड़ा नहीं जा सका ({0})।
+Berkas tidak bisa dipindah ke folder unduhan.	फ़ाइल को डाउनलोड फ़ोल्डर में नहीं ले जाया जा सका.
+Mencari video	वीडियो ढूंढ रहे हैं
+berkas .crx rusak	.crx फ़ाइल क्षतिग्रस्त है
+isinya terlalu besar	इसकी सामग्री बहुत बड़ी है
+tidak ada manifest.json yang sah	कोई वैध मेनिफेस्ट.जेसन नहीं है
+Extension tidak bisa dipasang: {0}.	एक्सटेंशन इंस्टॉल नहीं किया जा सका: {0}.
+Folder itu bukan extension: manifest.json tidak ada.	वह फ़ोल्डर कोई एक्सटेंशन नहीं है: मैनिफ़ेस्ट.जेसन गायब है।
+Tautan itu bukan alamat web.	वह लिंक कोई वेब पता नहीं है.
+Alamat harus diawali https://.	पता https:// से शुरू होना चाहिए.
+Berkas itu bukan skrip pengguna.	वह फ़ाइल उपयोगकर्ता स्क्रिप्ट नहीं है.
+Unduhan dari Web Store gagal: {0}	वेब स्टोर से डाउनलोड विफल: {0}
+Mesin web menolak extension ini ({0}).	वेब इंजन ने इस एक्सटेंशन ({0}) को अस्वीकार कर दिया।
+Tautan itu bukan halaman extension Chrome Web Store.	वह लिंक क्रोम वेब स्टोर एक्सटेंशन पेज नहीं है।
+alamat tidak sah	अमान्य पता
+tidak diizinkan: {0}	अनुमति नहीं है: {0}
+pengalihan tidak sah	अमान्य पुनर्निर्देशन
+pengalihan ke http ditolak	http पर रीडायरेक्ट करने से इनकार कर दिया गया
+pengalihan ke situs lain ditolak	किसी अन्य साइट पर रीडायरेक्ट करने से इनकार कर दिया गया
+terlalu banyak pengalihan	बहुत अधिक रीडायरेक्ट
+jawaban terlalu besar	उत्तर बहुत बड़ा है
+Alamat DNS tidak sah.	अमान्य DNS पता.
+Server DNS tidak memberi alamat.	DNS सर्वर ने कोई पता नहीं दिया.
+Ini bukan skrip pengguna: blok ==UserScript== dan @name tidak ada.	यह उपयोगकर्ता स्क्रिप्ट नहीं है: ==UserScript== ब्लॉक और @नाम गायब हैं।
+Skrip tidak bisa disimpan.	स्क्रिप्ट सहेजी नहीं जा सकी.
+isi skrip bukan teks	स्क्रिप्ट टेक्स्ट नहीं है
+Tidak bisa menghubungi server pembaruan.	अद्यतन सर्वर तक नहीं पहुंच सका.
+Berkas pembaruan terlalu besar.	अद्यतन फ़ाइल बहुत बड़ी है.
+Folder aplikasi tidak bisa ditulis.	ऐप फ़ोल्डर में लिखा नहीं जा सकता.
+Aplikasi sedang dipakai program lain.	ऐप किसी अन्य प्रोग्राम द्वारा उपयोग में है.
+Berkas baru gagal dipasang; versi lama tetap dipakai.	नई फ़ाइल स्थापित नहीं की जा सकी; पुराना संस्करण उपयोग में रहता है.
+Pembaruan sedang dipasang oleh profil lain.	कोई अन्य प्रोफ़ाइल अपडेट इंस्टॉल कर रही है.
+Info pembaruan tidak terbaca.	अद्यतन जानकारी पढ़ी नहीं जा सकी.
+Alamat pembaruan tidak sah.	अमान्य अद्यतन पता.
+Isi pembaruan tidak cocok, jadi tidak dipasang.	अद्यतन इसके चेकसम से मेल नहीं खाता, इसलिए इसे स्थापित नहीं किया गया।
+Bahasa baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	Flow पुनरारंभ होने के बाद नई भाषा का उपयोग किया जाता है. वही टैब फिर से खुलेंगे.
+Bahasa (Language)	भाषा (Language)
+Untuk menu, pengaturan, dan pesan Flow. Isi situs tidak berubah.	Flow के मेनू, सेटिंग्स और संदेशों के लिए। साइट सामग्री नहीं बदलती.
+Gagal memuat	लोड करने में विफल
+Tombol	बटन
+Latar	पृष्ठभूमि
+Isi	सामग्री
+Jejak	ब्राउज़िंग निशान
+Halaman diterjemahkan, termasuk halaman lain di situs ini. Alt+T untuk kembali ke aslinya.	इस साइट पर अन्य पृष्ठों सहित अनुवादित पृष्ठ। मूल पर वापस जाने के लिए Alt+T दबाएँ।
+Halaman ini sudah berbahasa {0}.	यह पृष्ठ पहले से ही {0} में है।
+Terjemahkan halaman ke	पृष्ठों का अनुवाद करें
+Dipakai saat menekan Alt+T di situs berbahasa asing.	जब आप किसी अन्य भाषा की साइट पर Alt+T दबाते हैं तो इसका उपयोग किया जाता है।
+Gambar profil di samping menu. Ctrl+Shift+M tetap jalan.	मेनू के आगे प्रोफ़ाइल चित्र. Ctrl+Shift+M अभी भी काम करता है।
+Tampilkan teks asli	मूल पाठ दिखाएँ
+Tampilkan semua	सब दिखाएं
+Buka gambar di tab baru	छवि को नए टैब में खोलें
+Bahasa ini belum bisa diunduh. Periksa internet, lalu coba lagi.	यह भाषा डाउनलोड नहीं की जा सकी. अपना इंटरनेट जाँचें, फिर पुनः प्रयास करें।
+Bahasa ini tidak dikenal.	अज्ञात भाषा.
+Folder bookmark	बुकमार्क फ़ोल्डर
+Tambah bookmark	बुकमार्क जोड़ें
+Impor	आयात
+Ekspor	निर्यात
+Judul	शीर्षक
+Folder	फ़ोल्डर
+Tanpa folder	कोई फ़ोल्डर नहीं
+Buka semua	सब खोलो
+Ubah nama	नाम बदलें
+Ubah nama folder	फ़ोल्डर का नाम बदलें
+Kosongkan untuk membubarkan foldernya. Bookmark di dalamnya tetap ada.	फ़ोल्डर को हटाने के लिए इसे खाली छोड़ दें. अंदर बुकमार्क रखे हुए हैं.
+Seret bookmark untuk mengurutkan atau memindahkannya ke folder lain.	बुकमार्क को पुन: व्यवस्थित करने या किसी अन्य फ़ोल्डर में ले जाने के लिए खींचें।
+Belum ada bookmark. Tekan Ctrl+D pada halaman yang ingin disimpan, atau impor dari browser lama.	अभी तक कोई बुकमार्क नहीं. जिस पेज को आप रखना चाहते हैं उस पर Ctrl+D दबाएँ, या उन्हें अपने पुराने ब्राउज़र से आयात करें।
+Alamatnya harus alamat web, misalnya https://contoh.com.	पता एक वेब पता होना चाहिए, जैसे https://example.com.
+Alamat ini sudah ada di bookmark.	यह पता पहले से ही बुकमार्क किया हुआ है.
+Bookmark disimpan.	बुकमार्क सहेजा गया.
+Tidak ada bookmark di berkas itu. Pakai berkas HTML hasil ekspor bookmark dari browser lama.	उस फ़ाइल में कोई बुकमार्क नहीं है. अपने पुराने ब्राउज़र द्वारा निर्यात की गई HTML फ़ाइल का उपयोग करें।
+{0} bookmark diimpor, {1} dilewati karena sudah ada.	{0} बुकमार्क आयात किए गए, {1} छोड़ दिए गए क्योंकि वे पहले से ही आपके पास हैं।
+Bookmark diekspor. Berkasnya bisa dibuka browser lain.	बुकमार्क निर्यात किए गए. अन्य ब्राउज़र फ़ाइल खोल सकते हैं.
+Berkasnya tidak bisa ditulis di sana.	फ़ाइल वहां सहेजी नहीं जा सकी.
+Spasi	अंतरिक्ष
+Kiri	बाएं
+Atas	ऊपर
+Kanan	सही
+Bawah	नीचे
+Tekan tombolnya	कुंजियाँ दबाएँ
+Pakai Ctrl atau Alt, supaya tidak bentrok dengan mengetik.	Ctrl या Alt का उपयोग करें ताकि यह टाइपिंग के रास्ते में न आए।
+Ctrl+Alt dipakai untuk mengetik simbol. Pilih yang lain.	Ctrl+Alt का प्रयोग प्रतीकों को टाइप करने के लिए किया जाता है। दूसरा चुनें.
+Tombol itu dipakai untuk menyalin dan menempel. Pilih yang lain.	उन कुंजियों का उपयोग कॉपी और पेस्ट करने के लिए किया जाता है। दूसरों को चुनें.
+{0} sudah dipakai untuk "{1}".	{0} उपयोग पहले से ही “{1}” के लिए किया जा चुका है।
+{0} sudah dipakai Flow.	{0} का उपयोग Flow द्वारा पहले से ही किया जा रहा है।
+Kembalikan bawaan	डिफॉल्ट्स का पुनःस्थापन
+Klik sebuah tombol, lalu tekan kombinasi barunya. Backspace mematikannya, Esc membatalkan.	किसी कुंजी पर क्लिक करें, फिर नया संयोजन दबाएँ। बैकस्पेस इसे बंद कर देता है, Esc रद्द कर देता है।
+belum ada pintasan	अभी तक कोई शॉर्टकट नहीं
+Pakai EasyList dan EasyPrivacy	EasyList और EasyPrivacy का उपयोग करें
+Daftar iklan dan pelacak buatan komunitas, diperbarui sendiri tiap 4 hari dari easylist.to. Ukurannya sekitar 4 MB. Kalau dimatikan, daftar pendek bawaan Flow yang dipakai.	विज्ञापनों और ट्रैकर्स की समुदाय-निर्मित सूचियाँ, easylist.to से हर 4 दिन में स्वचालित रूप से अपडेट की जाती हैं। लगभग 4 एमबी. बंद होने पर, Flow अपनी छोटी सूची का उपयोग करता है।
+Tab samping saat tidak dipakai	उपयोग में न होने पर साइड टैब
+Muncul lagi saat kursor menyentuh tepi jendela di sisi tab.	जब पॉइंटर टैब साइड पर विंडो किनारे को छूता है तो वे वापस आ जाते हैं।
+Mengecil jadi ikon	चिह्नों को सिकोड़ें
+Hilang sepenuhnya	पूरी तरह छुप जाओ
+Selalu terbuka	हमेशा खुला
+Bookmark, riwayat, dan setelan disimpan di folder khusus Flow di Google Drive-mu. Flow tidak bisa membuka berkas Drive yang lain, dan sandi tidak ikut.	बुकमार्क, इतिहास और सेटिंग्स आपके Google ड्राइव में एक निजी Flow फ़ोल्डर में संग्रहीत हैं। Flow कोई अन्य ड्राइव फ़ाइल नहीं खोल सकता, और पासवर्ड शामिल नहीं हैं।
+{0}, terakhir {1}	{0}, अंतिम बार समन्वयित किया गया {1}
+Menyinkronkan...	सिंक हो रहा है...
+Pilih akunmu di tab Google yang terbuka.	खुलने वाले Google टैब में अपना खाता चुनें।
+Sinkronisasi menyala. Masuk dengan akun yang sama di komputer lain.	सिंक चालू है. अपने अन्य कंप्यूटरों पर उसी खाते से साइन इन करें।
+Berhenti menyinkronkan?	सिंक करना बंद करें?
+Bookmark, riwayat, dan setelan di komputer ini tetap ada. Salinannya di Google Drive juga tetap ada untuk komputer lain.	इस कंप्यूटर पर बुकमार्क, इतिहास और सेटिंग्स रखी जाती हैं। Google Drive में कॉपी आपके अन्य कंप्यूटरों के लिए भी रहती है।
+Berhenti	रुकना
+Hapus salinan di Google Drive?	Google Drive में कॉपी हटाएं?
+Salinan di Drive dihapus permanen dan sinkronisasi di komputer ini berhenti. Isi di komputer ini tetap ada.	ड्राइव कॉपी स्थायी रूप से हटा दी जाती है और इस कंप्यूटर पर सिंक करना बंद हो जाता है। इस कंप्यूटर पर सब कुछ रखा हुआ है.
+Hapus salinan	प्रतिलिपि हटाएँ
+Sinkronkan	अभी सिंक करें
+Masuk dengan Google	Google से साइन इन करें
+Sinkronisasi	साथ-साथ करना
+Salinan di Google Drive	गूगल ड्राइव में कॉपी करें
+Hapus kalau tidak ingin memakai sinkronisasi lagi.	यदि आप अब सिंक का उपयोग नहीं करना चाहते हैं तो इसे हटा दें।
+Akun	खाता
+Google tidak bisa dihubungi. Periksa internet.	Google तक नहीं पहुंचा जा सका. अपना इंटरनेट कनेक्शन जांचें.
+Login Google sudah tidak berlaku. Masuk lagi.	आपका Google साइन-इन अब मान्य नहीं है. पुनः साइन इन करें.
+Google menolak permintaan ini. Coba lagi nanti.	Google ने इस अनुरोध को अस्वीकार कर दिया. बाद में पुन: प्रयास।
+Sinkronisasi belum tersedia di versi ini.	इस संस्करण में अभी तक सिंक उपलब्ध नहीं है.
+Google tidak memberi kunci masuk. Coba lagi.	Google ने साइन-इन कुंजी वापस नहीं की. पुनः प्रयास करें।
+Login Google tidak diselesaikan.	Google साइन-इन पूरा नहीं हुआ.
+Login Google dibatalkan.	Google साइन-इन रद्द कर दिया गया.
+Flow sudah tersambung. Tab ini boleh ditutup.	Flow जुड़ा हुआ है. आप इस टैब को बंद कर सकते हैं.
+Salinan di Google Drive dibuat Flow yang lebih baru. Perbarui Flow dulu.	Google ड्राइव प्रतिलिपि एक नए Flow द्वारा बनाई गई थी। पहले Flow अपडेट करें.
+Agen AI bisa memakai Flow.	एआई एजेंट Flow उपयोग कर सकते हैं।
+Lewat MCP, Claude, Cursor, dan aplikasi AI lain bisa membuka situs, membaca, mengeklik, dan mengetik di tabnya sendiri. Sandi dan kartu tidak bisa diisinya.	एमसीपी, क्लाउड, कर्सर और अन्य एआई ऐप्स के माध्यम से साइटें खोल सकते हैं, पढ़ सकते हैं, क्लिक कर सकते हैं और अपने टैब में टाइप कर सकते हैं। वे पासवर्ड या कार्ड नहीं भर सकते.
+Agen AI: diizinkan	एआई एजेंट: अनुमति है
+Agen AI: mati	एआई एजेंट: बंद
+Salin perintah Claude Code	क्लाउड कोड कमांड कॉपी करें
+Satu tombol, banyak alat.	एक बटन, अनेक उपकरण।
+Jadikan Flow browser utama	Flow अपना डिफ़ॉल्ट ब्राउज़र बनाएं
+Terjemahkan halaman ini (Alt+T)	इस पृष्ठ का अनुवाद करें (Alt+T)
+Terjemahkan halaman ini	इस पृष्ठ का अनुवाद करें
+Tampilkan teks asli (Alt+T)	मूल पाठ दिखाएँ (Alt+T)
+Di ujung kotak alamat. Alt+T tetap jalan.	पता बार के अंत में. Alt+T अभी भी काम करता है.
+Sehari-hari	रोज रोज
+Perlindungan	सुरक्षा
+Alat untuk situs ini	इस साइट के लिए उपकरण
+Alat untuk situs ini (Alt+A)	इस साइट के लिए उपकरण (Alt+A)
+Halaman ini	यह पृष्ठ
+Ganti akun	खाता स्थानांतरित करें
+Tambah akun	खाता जोड़ें
+Kelola akun	खातों का प्रबंधन
+Sedang dipakai	वर्तमान में उपयोग में है
+Begini tampilnya nanti	यह इस तरह दिखेगा
+Semua unduhan	सभी डाउनलोड
+Berkas dan video yang kamu unduh muncul di sini.	आपके द्वारा डाउनलोड की गई फ़ाइलें और वीडियो यहां दिखाई देते हैं।
+Video dan tautan	वीडियो और लिंक
+Atur situs dan fokus	साइट नियंत्रण और फोकस
+Paling jelas	सबसे तीखी तस्वीर
+Pas untuk laptop	लैपटॉप स्क्रीन के लिए उपयुक्त
+Hemat kuota	मोबाइल डेटा बचाता है
+Suara	ऑडियो
+Tanpa gambar	बिना वीडियो के
+Tempel tautan videonya di bawah	नीचे वीडियो लिंक चिपकाएँ
+Menyaring alamat pengiklan dan pelacak yang dikenal. {0} diblokir sejak Flow dibuka.	ज्ञात विज्ञापन और ट्रैकर पते फ़िल्टर करें। Flow खुलने के बाद से {0} अवरुद्ध है।
+Tekan Alt+A di halaman mana pun, atau klik tombol Alat. Tanpa extension.	किसी भी पेज पर Alt+A दबाएँ, या टूल्स बटन पर क्लिक करें। किसी विस्तार की आवश्यकता नहीं.
+Unduhan lewat banyak jalur.	कई कनेक्शनों पर डाउनलोड होता है.
+Berkas di atas 3 MB dibagi ke beberapa sambungan sekaligus, seperti IDM. Sudah ada di dalam Flow, tanpa aplikasi tambahan.	3 एमबी से अधिक की फ़ाइलें IDM की तरह एक साथ कई कनेक्शनों में विभाजित हो जाती हैं। Flow में निर्मित, किसी अतिरिक्त ऐप की आवश्यकता नहीं है।
+Jumlah jalur unduhan	डाउनलोड कनेक्शन की संख्या
+Mulai ulang	पुनः आरंभ करें
+{0} dimulai ulang.	{0} पुनः प्रारंभ किया गया.
+Matikan	बंद करें
+{0} dimatikan. Nyalakan lagi dari tombol Alat, Extension.	{0} बंद कर दिया गया था. टूल्स बटन, एक्सटेंशन से इसे फिर से चालू करें।
+Lepas dari toolbar	टूलबार से अनपिन करें
+Lepas tab yang tidak dilihat	वे टैब रिलीज़ करें जिन्हें आप नहीं देख रहे हैं
+Sembunyikan tombol ini	इस बटन को छिपाएँ
+Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	बटन छिपा हुआ. इसे सेटिंग्स, बटन और पते में फिर से दिखाएं।
+Atur tombol toolbar	टूलबार बटन कस्टमाइज़ करें
+Buka ulang Flow	Flow पुनः प्रारंभ करें
+Tutup jendela ini	इस विंडो को बंद करें
+Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	टूलबार बटन पर राइट-क्लिक करने से अब उसे तुरंत छिपाने के बजाय एक मेनू खुल जाता है।
+Klik kanan ikon extension untuk membuka, memulai ulang, mematikan, atau melepasnya.	किसी एक्सटेंशन आइकन को खोलने, पुनः प्रारंभ करने, बंद करने या टूलबार से हटाने के लिए उस पर राइट-क्लिक करें।
+Mematikan extension tidak lagi menghapus datanya.	किसी एक्सटेंशन को बंद करने से उसका डेटा नहीं हटता।
+Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	नए टैब हल्के हैं: निष्क्रिय रहने पर वे बहुत कम प्रोसेसर समय का उपयोग करते हैं।

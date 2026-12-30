@@ -1,0 +1,8 @@
+const mk=require('./alat');let g=0;const ok=(n,v,x='')=>{if(!v)g++;console.log(v?'ok  ':'GAGAL',n,JSON.stringify(x))};
+const A=mk('sambut'+Date.now()%1e6,9821);
+(async()=>{A.start();await A.siap();
+ok('jendela kecil',(await A.ui('[innerWidth,innerHeight]'))+''==='640,520',await A.ui('[innerWidth,innerHeight]'));
+const n=await A.ui('ONBOARDING.length');for(let i=0;i<n;i++){const r=await A.ui("({h:document.querySelector('.onboarding-body h1').textContent,lebih:document.querySelector('.onboarding-body').scrollHeight-document.querySelector('.onboarding-body').clientHeight,kontrol:document.querySelectorAll('.onboarding-body fieldset,.onboarding-body .picture-pick,.onboarding-body .preset-grid,.bang-demo').length})");ok('langkah '+(i+1),r.lebih<=0&&r.kontrol<=1,r);{await A.sleep(1400);A.shot('o'+i)}if(await A.ui("!!document.querySelector('.adegan-jalur')")){await A.ui("void document.querySelector('.onboarding-body [data-value=\"16\"]').click()");await A.sleep(900);A.shot('o-16');ok('gambar jalur ikut',await A.ui("document.querySelectorAll('.adegan-jalur i').length")===16)}await A.ui("void document.querySelector('.onboarding-next').click()");await A.sleep(150)}
+await A.sleep(1200);ok('jalur unduhan terpilih',await A.ui("App.settings.downloadLanes")===16);ok('selesai, jendela biasa',(await A.ui('innerWidth'))>1000&&!(await A.ui("!!document.getElementById('onboarding')")),await A.ui('[innerWidth,innerHeight]'));
+ok('nama profil tidak tampil',await A.ui("getComputedStyle(document.querySelector('#profile-btn .profile-name')).display")==='none');A.shot('o-selesai');
+await A.ui('openOnboarding()');await A.sleep(900);A.shot('o-ulang');await A.stop();console.log('gagal',g);process.exit()})().catch(e=>{console.log(e);process.exit(1)});

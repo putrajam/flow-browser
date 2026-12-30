@@ -1,0 +1,1280 @@
+Tab {0} terbuka: {1}	Binuksan ang tab {0}: {1}
+Agen AI	AI agent
+Izinkan agen AI	Payagan ang mga ahente ng AI
+Claude, Cursor, dan aplikasi AI lain di komputer ini bisa membuka dan memakai situs lewat Flow, termasuk situs tempat kamu sudah masuk.	Maaaring magbukas at gumamit ng mga site si Claude, Cursor, at iba pang AI app sa computer na ito sa pamamagitan ng Flow, kabilang ang mga site kung saan ka naka-sign in.
+Sambungkan	Kumonekta
+Salin, lalu jalankan sekali di terminal.	Kopyahin ito, pagkatapos ay patakbuhin ito nang isang beses sa isang terminal.
+Salin perintah	Kopyahin ang utos
+Perintah disalin. Tempel di terminal.	Nakopya ang utos. I-paste ito sa isang terminal.
+Claude Desktop, Cursor, dan lainnya	Claude Desktop, Cursor, at iba pa
+Tempel ke berkas pengaturan MCP aplikasinya.	I-paste ito sa file ng mga setting ng MCP ng app.
+Salin setelan	Kopyahin ang mga setting
+Setelan MCP disalin.	Nakopya ang mga setting ng MCP.
+Batasnya	Mga Limitasyon
+Tab sendiri	Ang sarili nitong mga tab
+Agen hanya melihat tab di grup "Agen AI" yang ia buka. Tab lain milikmu tidak terlihat.	Nakikita lang ng ahente ang mga tab na binuksan nito, sa pangkat na “AI agent.” Ang iyong iba pang mga tab ay mananatiling nakatago mula dito.
+Sandi dan kartu	Mga password at card
+Kolom sandi dan kartu tidak bisa diisi agen. Situs yang kamu kunci atau blokir tetap tertutup.	Hindi maaaring punan ng ahente ang mga field ng password o card. Ang mga site na ni-lock o na-block mo ay mananatiling sarado.
+Tetap awasi	Bantayan ito
+Situs bisa menyelipkan perintah palsu untuk agen. Matikan kalau sedang tidak dipakai.	Maaaring madulas ang mga site sa mga pekeng tagubilin para sa ahente. I-off ito kapag hindi mo ito ginagamit.
+Buka profil {0}{1}	Buksan ang profile {0}{1}
+Mesin pencari utama	Default na search engine
+Dipakai di kotak alamat dan beranda.	Ginamit sa address bar at sa home page.
+Jadikan utama	Itakda bilang default
+Ubah	I-edit
+Hapus	Burahin
+Mesin pencari sendiri	Ang iyong sariling mga search engine
+Situs apa saja yang punya pencarian. Kodenya bisa langsung dipakai, misalnya !toko sepatu.	Anumang site na may pahina ng paghahanap. Gumagana kaagad ang code, halimbawa !shop shoes.
+Tambah	Magdagdag
+Tokoku	Ang aking tindahan
+toko	tindahan
+https://tokoku.id/cari?q=%s	https://myshop.com/search?q=%s
+Simpan	I-save
+Batal	Kanselahin
+Nama	Pangalan
+Kode	Code
+Alamat pencarian, dengan %s di tempat kata kunci	Maghanap ng address, na may %s kung saan napupunta ang mga salita sa paghahanap
+Kode hanya boleh huruf, angka, titik, atau garis, tanpa spasi.	Ang isang code ay maaari lamang gumamit ng mga titik, numero, tuldok, o gitling, nang walang mga puwang.
+Kode !{0} sudah dipakai.	Ang code! Ginagamit na ang {0}.
+Cari sesuatu di situsnya, salin alamat hasilnya, lalu ganti kata kuncinya dengan %s.	Maghanap ng isang bagay sa site, kopyahin ang address ng mga resulta, pagkatapos ay palitan ang mga salita sa paghahanap ng %s.
+Alamat harus diawali https:// dan nama situs yang benar.	Ang address ay dapat magsimula sa https:// at isang wastong pangalan ng site.
+Di jendela Setelan Windows, pilih Flow Browser, lalu tekan "Atur default".	Sa Mga Setting ng Windows, piliin ang Flow Browser, pagkatapos ay pindutin ang “Itakda ang default”.
+Windows menolak pendaftarannya. Coba pasang ulang Flow.	Tinanggihan ng Windows ang pagpaparehistro. Subukang i-install muli ang Flow.
+Browser utama Windows	Default na browser ng Windows
+Memeriksa.	Sinusuri.
+Tautan dari program lain sudah terbuka di Flow.	Ang mga link mula sa iba pang mga programa ay nakabukas na sa Flow.
+Tautan dari WhatsApp, email, dan program lain belum terbuka di Flow.	Hindi pa nagbubukas sa Flow ang mga link mula sa WhatsApp, email, at iba pang program.
+Jadikan Flow browser utama?	Gawin mong default na browser ang Flow?
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di sini.	Ang mga link mula sa WhatsApp, email, at iba pang mga programa ay magbubukas dito mismo.
+Jangan tanya lagi	Wag mo na akong tanungin ulit
+Nanti	Mamaya
+Melihat alamat dan judul semua tab	Tingnan ang address at pamagat ng bawat tab
+Membaca dan mengubah riwayat	Basahin at baguhin ang iyong kasaysayan
+Membaca dan mengubah bookmark	Basahin at palitan ang iyong mga bookmark
+Mengatur unduhan	Pamahalaan ang mga pag-download
+Membaca dan mengubah cookie	Basahin at palitan ang cookies
+Membaca papan klip	Basahin ang clipboard
+Mengisi papan klip	Sumulat sa clipboard
+Melihat lalu lintas jaringan	Tingnan ang trapiko sa network
+Menahan atau mengubah lalu lintas jaringan	I-block o baguhin ang trapiko sa network
+Memblokir alamat tertentu	I-block ang ilang partikular na address
+Memblokir atau mengubah permintaan situs	I-block o baguhin ang mga kahilingan sa site
+Menjalankan kode di halaman	Patakbuhin ang code sa mga pahina
+Menjalankan skrip buatan pengguna	Patakbuhin ang mga script ng user
+Mengetahui lokasimu	Alamin ang iyong lokasyon
+Mengirim notifikasi	Magpadala ng mga abiso
+Berbicara dengan program di komputermu	Makipag-usap sa mga program sa iyong computer
+Mengatur proxy internet	Kontrolin ang iyong internet proxy
+Mengelola extension lain	Pamahalaan ang iba pang mga extension
+Mengubah setelan privasi	Baguhin ang mga setting ng privacy
+Mengendalikan halaman lewat alat pengembang	Kontrolin ang mga pahina sa pamamagitan ng mga tool ng developer
+Melihat perpindahan halaman	Tingnan kung aling mga pahina ang iyong lilipatan
+Merekam layar	I-record ang screen
+Merekam isi tab	I-record ang mga nilalaman ng tab
+Meminta login akun	Humingi ng pag-sign in sa account
+Menambah menu klik kanan	Magdagdag ng mga item sa menu ng right-click
+Membaca tab saat kamu mengkliknya	Magbasa ng tab kapag na-click mo ito
+Menyimpan data	Mag-imbak ng data sa computer
+Hanya di {0}	Sa website lamang {0}
+Membaca dan mengubah semua situs	Basahin at baguhin ang lahat ng mga site
+dan {0} lainnya	at {0} iba pa
+Membaca dan mengubah {0}{1}	Basahin at baguhin {0}{1}
+Tidak membaca situs mana pun	Hindi nagbabasa ng anumang site
+Aktifkan {0}?	I-on ang {0}?
+Extension ini bisa:	Ang extension na ito ay maaaring:
+Aktifkan	I-on
+Jangan pasang	Huwag i-install
+Terpasang, tetapi mesin WebView2 tidak menyediakan izin skrip untuk extension. Pasang skripnya lewat bagian Skrip pengguna.	Naka-install, ngunit ang WebView2 engine ay hindi nag-aalok ng pahintulot ng script sa mga extension. Sa halip, i-install ang script sa ilalim ng Mga script ng User.
+{0} terpasang. Pakai dari tombol Alat, Extension, atau sematkan di toolbar.	Naka-install ang {0}. Gamitin ito mula sa button na Mga Tool, Mga Extension, o i-pin ito sa toolbar.
+Pasang dari Chrome Web Store	I-install mula sa Chrome Web Store
+Tempel tautan halaman extension di Chrome Web Store.	I-paste ang link sa isang extension page sa Chrome Web Store.
+Pasang	I-install
+Mengunduh extension.	Dina-download ang extension.
+Situs untuk {0}	Mga website para sa {0}
+Tulis situs yang boleh dibaca, pisahkan dengan koma. Kosongkan untuk kembali ke izin aslinya.	Ilista ang mga site na maaari nitong basahin, na pinaghihiwalay ng mga kuwit. Iwanang walang laman upang bumalik sa orihinal nitong mga pahintulot.
+"{0}" bukan alamat situs, jadi tidak ada yang diubah.	Ang “{0}” ay hindi isang address ng site, kaya walang nabago.
+Izin situs disimpan. Muat ulang tab untuk menerapkan.	Na-save ang access sa site. I-reload ang iyong mga tab para ilapat ito.
+tidak ada situs	walang mga website
+Berjalan di: {0}	Tumatakbo sa: {0}
+situs yang sedang dibuka, selain itu bertanya dulu	ang site na iyong binuksan; humihingi muna ito ng iba
+Menghubungi: {0}	Kumokonekta sa: {0}
+Menyimpan data di komputer ini	Nag-iimbak ng data sa computer na ito
+Skrip bisa membaca dan mengubah halaman di situs itu, termasuk yang kamu ketik. Pasang hanya dari pembuat yang kamu percaya.	Maaaring basahin at baguhin ng mga script ang mga pahina sa mga site na iyon, kasama ang iyong tina-type. Mag-install lamang ng mga script mula sa mga may-akda na pinagkakatiwalaan mo.
+Perbarui	Update
+{0} skrip {1}?	{0} ang script {1}?
+{0} terpasang. Muat ulang tab untuk menjalankannya.	Naka-install ang {0}. I-reload ang iyong mga tab upang patakbuhin ito.
+Skrip dipasang dari jendela biasa, karena jendela privat tidak menjalankannya.	Mag-install ng mga script mula sa isang normal na window, dahil hindi pinapatakbo ng mga pribadong window ang mga ito.
+Membaca skrip.	Nagbabasa ng script.
+Isi skrip	Code ng script
+Skrip baru	Bagong script ng user
+Buka Web Store	Buksan ang Web Store
+Dari tautan	Mula sa isang link
+Dari .crx	Mula sa .crx
+Dari folder	Mula sa isang folder
+Extension Chrome jalan di Flow, kecuali yang butuh fitur milik Google Chrome seperti sinkronisasi akun. Extension dan skrip tidak jalan di jendela privat.	Gumagana ang mga extension ng Chrome sa Flow, maliban sa mga nangangailangan ng sariling feature ng Google Chrome gaya ng pag-sync ng account. Ang mga extension at script ay hindi tumatakbo sa mga pribadong bintana.
+Belum ada extension. Buka Web Store, salin tautan halaman extension-nya, lalu pilih Dari tautan.	Wala pang extension. Buksan ang Web Store, kopyahin ang link sa isang pahina ng extension, pagkatapos ay piliin ang Mula sa isang link.
+Opsi	Mga pagpipilian
+Hapus {0}?	Burahin ang {0}?
+Berkas extension ini dihapus dari Flow.	Made-delete sa Flow ang mga file ng extension na ito.
+Extension dihapus. Muat ulang tab.	Tinanggal ang extension. I-reload ang iyong mga tab.
+Muat ulang tab untuk menerapkan.	I-reload ang iyong mga tab para ilapat ito.
+Aktifkan {0}	I-on ang {0}
+Sematkan di toolbar	I-pin sa toolbar
+Kalau tidak, tetap bisa dibuka dari tombol Alat, Extension.	Kung hindi, maaari mo pa rin itong buksan mula sa button na Mga Tool, Mga Extension.
+Extension ini tidak punya jendela kecil, jadi jalan sendiri.	Walang popup ang extension na ito, kaya gumagana ito nang mag-isa.
+Izin situs	Access sa website
+Semua situs	Lahat ng mga website
+Atur situs	Pumili ng mga website
+Izin lain	Iba pang mga pahintulot
+Skrip di extension ini tidak jalan	Ang mga script sa extension na ito ay hindi tumatakbo
+Mesin WebView2 tidak memberi izin itu ke extension. Pasang skripnya di Skrip pengguna, di bawah.	Ang WebView2 engine ay hindi nagbibigay ng mga extension ng pahintulot na iyon. I-install ang script sa ilalim ng Mga script ng User sa ibaba.
+Skrip pengguna	Mga script ng gumagamit
+Skrip .user.js dari Greasy Fork dan sejenisnya, format yang sama dengan Tampermonkey. Klik tombol pasang di situsnya, dan Flow menawarkan untuk memasangnya.	.user.js script mula sa Greasy Fork at mga katulad na site, sa parehong format tulad ng Tampermonkey. I-click ang i-install sa site at mag-aalok ang Flow na i-install ito.
+Cari di Greasy Fork	Mag-browse ng Greasy Fork
+Tulis skrip	Sumulat ng isang script
+Cabut izin	Bawiin ang access
+Izin situs tambahan dicabut.	Binawi ang dagdag na access sa site.
+Hapus skrip {0}?	Tanggalin ang script na {0}?
+Skrip dan data yang disimpannya dihapus.	Ang script at ang data na inimbak nito ay tatanggalin.
+Ikon extension disembunyikan. Extension tetap jalan, dan ikonnya bisa dimunculkan lagi di Pengaturan.	Nakatago ang mga icon ng extension. Patuloy na tumatakbo ang mga extension, at maaari mong ipakita muli ang mga icon sa Mga Setting.
+{0} dilepas dari toolbar. Buka lagi dari tombol Alat, Extension.	Na-unpin ang {0}. Buksan ito mula sa button na Mga Tool, Mga Extension.
+Muat ulang tab yang sedang dipakai supaya {0} jalan di sana.	I-reload ang tab na iyong ginagamit upang gumana ang {0} doon.
+Lepas {0} dari toolbar	I-unpin ang {0} mula sa toolbar
+Sematkan {0} di toolbar	I-pin ang {0} sa toolbar
+Panel samping {0}	Side panel: {0}
+Kelola extension	Pamahalaan ang mga extension
+Sembunyikan ikon extension	Itago ang mga icon ng extension
+Tautan video	Link ng video
+Isi tautan videonya dulu.	Ipasok muna ang link ng video.
+Unduh alat yt-dlp?	I-download ang yt-dlp tool?
+Flow memakai yt-dlp, program sumber terbuka, untuk mengambil video. Ukurannya sekitar 23 MB, diunduh sekali dari github.com/yt-dlp dan isinya dicek sebelum dipakai. Setelah itu diperbarui sendiri.	Gumagamit ang Flow ng yt-dlp, isang open source program, para kumuha ng mga video. Ito ay humigit-kumulang 23 MB, na-download nang isang beses mula sa github.com/yt-dlp at sinuri bago gamitin. Pagkatapos nito ay ina-update nito ang sarili.
+Unduh alatnya	I-download ang tool
+Unduh video	Mag-download ng video
+Tunjuk video di halaman	Ituro ang isang video sa page
+Pemakaian pertama mengunduh alat 23 MB.	Ang unang paggamit ay nagda-download ng 23 MB na tool.
+Unduh hanya yang boleh kamu simpan. Sebagian situs, termasuk YouTube, melarangnya di aturan mereka.{0}	I-download lamang ang pinapayagan kang panatilihin. Ang ilang mga site, kabilang ang YouTube, ay ipinagbabawal ito sa kanilang mga tuntunin. {0}
+15 menit	15 minuto
+25 menit	25 minuto
+50 menit	50 minuto
+1,5 jam	1.5 oras
+3 jam	3 oras
+Kunci ini menahan orang yang memakai browsermu. Berkas profil di komputer tidak ikut dienkripsi; untuk sandi, pakai brankas.	Pinipigilan ng lock na ito ang mga taong gumagamit ng iyong browser. Ang mga file ng profile sa computer ay hindi naka-encrypt; para sa mga password, gamitin ang vault.
+{0} detik	{0}) segundo
+{0} menit	{0} minuto
+Terlalu banyak percobaan. Coba lagi {0} lagi.	Masyadong maraming pagtatangka. Subukang muli sa {0}.
+Kata sandinya salah.	Maling password.
+Profil terkunci	Naka-lock ang profile
+Minimalkan	I-minimize
+Tutup	Isara
+Kata sandi kunci	Password para sa lock
+Buka	Buksan
+Profil ini terkunci.	Naka-lock ang profile na ito.
+Mode tamu	Guest mode
+Profil lain	Isa pang profile ng user
+Profil {0} terkunci.	Naka-lock ang profile {0}.
+Situs terkunci sudah dikunci lagi.	Naka-lock muli ang mga naka-lock na site.
+Nyalakan dulu kunci profil, atau tambahkan situs.	I-on muna ang lock ng profile, o magdagdag ng site.
+Buat dulu kata sandi kuncinya.	Gumawa muna ng lock password.
+Beranda	Home
+Ke halaman lain	Pumunta sa ibang page
+Hentikan fokus	Ihinto ang focus mode
+Buka blokirnya	Alisin ang bloke
+Buka situs	Buksan ang website
+Sesi fokus selesai.	Tapos na ang focus session.
+Fokus {0} mnt	Focus mode, {0} min
+Mode fokus sampai {0}	Focus mode hanggang {0}
+Fokus ketat {0}?	Mahigpit na pagtuon para sa {0}?
+Sesi ini tidak bisa dihentikan sebelum waktunya habis, juga dengan membuka ulang Flow.	Ang session na ito ay hindi maaaring ihinto bago matapos ang oras, kahit na sa pamamagitan ng pag-restart Flow.
+Mulai	Magsimula
+Fokus dimulai, sampai {0}.	Nagsimula ang pagtuon, hanggang {0}.
+Isi dulu situs yang mau ditahan.	Ipasok ang mga site na magpipigil muna.
+Fokus ketat berjalan sampai {0}.	Ang mahigpit na pagtutok ay nasa hanggang {0}.
+Hentikan fokus sekarang?	Ihinto ang focus mode ngayon?
+Masih ada {0} menit lagi.	May {0}) minuto ang natitira.
+Hentikan	Tumigil ka
+Lanjut fokus	Ipagpatuloy ang focus mode
+Ganti kata sandi kunci	Baguhin ang password ng lock
+Tulis kata sandi yang sekarang.	Ipasok ang kasalukuyang password.
+Lanjut	Susunod
+Kata sandi baru	Bagong password
+Minimal 4 karakter.	Hindi bababa sa 4 na character.
+Kata sandi baru minimal 4 karakter.	Ang bagong password ay nangangailangan ng hindi bababa sa 4 na character.
+Ulangi kata sandi baru	Ulitin ang bagong password
+Ganti	Palitan
+Dua isian tidak sama, jadi tidak diganti.	Hindi magkatugma ang dalawang entry, kaya walang nabago.
+Kata sandi kunci diganti.	Nabago ang password ng lock.
+Minimal 4 karakter	Hindi bababa sa 4 na character
+Ketik ulang	I-type muli ang password
+Ulangi	Ulitin ang password
+Dua isian tidak sama.	Hindi magkatugma ang dalawang entry.
+Kunci gagal dibuat.	Hindi magawa ang lock.
+contoh.com	example.com
+Situs yang mau dikunci	Website upang i-lock
+Kunci situs	I-lock ang website
+Tulis alamat situsnya, misalnya contoh.com.	Ilagay ang address ng site, halimbawa example.com.
+Lepas	Alisin
+Lepas kunci {0}?	Alisin ang lock sa {0}?
+Situs ini bisa dibuka lagi tanpa kata sandi.	Ang site na ito ay maaaring mabuksan nang walang password muli.
+Fokus sampai {0}	Focus mode hanggang {0}
+Sesi ketat, jadi tidak bisa dihentikan.	Mahigpit na session, kaya hindi ito mapipigilan.
+{0} situs ditahan. {1}	{0} mga site na pinigil. {1}
+Lama sesi	Tagal ng session
+Situs yang ditahan	Mga site upang pigilan
+Satu alamat per baris. Subdomainnya ikut tertahan.	Isang address bawat linya. Pinipigilan din ang mga subdomain.
+Ketat	Mahigpit
+Sesi tidak bisa dihentikan sebelum waktunya habis.	Hindi maaaring ihinto ang session bago matapos ang oras.
+Mulai fokus	Simulan ang focus mode
+Tab yang sudah terbuka ikut ditutup layar, tapi isinya tidak hilang.	Ang mga nakabukas na tab ay sakop din, ngunit wala sa mga ito ang nawala.
+Mode fokus	Focus mode
+Kunci	Lock
+{0} Lupa kata sandinya berarti kamu tidak bisa membukanya dari Flow.	{0} Kung nakalimutan mo ang password, hindi mo ito mabubuksan mula sa Flow.
+Buat kata sandi	Lumikha ng password
+Kunci profil ini	I-lock ang profile na ito
+Kata sandi diminta tiap kali profil ini dibuka.	Hinihiling ang password sa tuwing magbubukas ang profile na ito.
+Matikan kunci profil?	I-off ang lock ng profile?
+Siapa pun yang memakai komputer ini bisa membuka profil ini.	Ang sinumang gumagamit ng computer na ito ay magagawang buksan ang profile na ito.
+Kunci otomatis	Awtomatikong i-lock
+Saat komputer tidak disentuh. Tidak berlaku selama ada tab yang bersuara.	Kapag naiwang mag-isa ang kompyuter. Hindi nalalapat habang nagpe-play ng tunog ang isang tab.
+Jangan	Huwag kailanman
+Setelah 1 menit	Pagkatapos ng 1 minuto
+Setelah 5 menit	Pagkatapos ng 5 minuto
+Setelah 15 menit	Pagkatapos ng 15 minuto
+Setelah 30 menit	Pagkatapos ng 30 minuto
+Longgarkan kunci otomatis?	Maluwag ang awtomatikong pag-lock?
+Kunci sekarang	Lock ngayon
+Hapus kunci	Alisin ang lock
+Melepas kunci profil dan semua situs.	Tinatanggal ang lock sa profile at lahat ng site.
+Hapus semua kunci?	Alisin lahat ng lock?
+Profil dan situsmu bisa dibuka lagi tanpa kata sandi.	Ang iyong profile at mga site ay maaaring mabuksan nang walang password muli.
+Situs terkunci	Mga naka-lock na website
+Kata sandi diminta sekali, lalu situsnya terbuka sampai Flow ditutup atau dikunci lagi. Berlaku di profil ini, bukan di mode tamu atau browser lain.	Hiningi ang password nang isang beses, pagkatapos ay mananatiling bukas ang site hanggang sa magsara o mai-lock muli ang Flow. Nalalapat sa profile na ito, hindi sa guest mode o iba pang browser.
+id-ID	fil-PH
+Ganti latar	Baguhin ang background
+Latar tab baru	Bagong tab na background
+Redupkan	Dim ang larawan
+Isi di tengah	Nakasentro ang nilalaman
+Isi di kiri	Nilalaman sa kaliwa
+Aplikasi	Mga aplikasyon
+Aplikasi Google dan Pufutara	Google at Pufutara apps
+Ganti profil	Lumipat ng profile
+Cari, ketik alamat, atau !yt lagu	Maghanap, mag-type ng address, o !yt music
+Cari atau ketik alamat	Maghanap o mag-type ng address
+Saran	Mga mungkahi
+Riwayat, cookie, dan tab di jendela ini tidak disimpan setelah ditutup. Berkas yang kamu unduh dan bookmark yang kamu buat tetap ada. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	Ang kasaysayan, cookies, at mga tab sa window na ito ay hindi pinapanatili pagkatapos mong isara ito. Mga file na dina-download mo at mga bookmark na pinananatili mo. Makikita pa rin ng iyong internet provider at ng mga site na bubuksan mo ang iyong mga pagbisita.
+Sering dibuka	Madalas na binibisita
+Catatan	Mga tala
+Tersimpan otomatis di komputer ini	Awtomatikong na-save sa computer na ito
+Tambah situs	Magdagdag ng website
+Alamat	Web address
+Dokumen	Docs
+Slide	Mga slide
+Kalender	Kalendaryo
+Foto	Mga larawan
+Terjemahan	Isalin
+Formulir	Mga porma
+Kelola akun Google	Pamahalaan ang Google account
+Lihat Ekosistem Pufutara	Tingnan ang Pufutara ecosystem
+Tanya {0}	Tanungin ang katulong {0}
+Mode tamu. Semua dihapus saat ditutup.	Guest mode. Ang lahat ay tinanggal sa malapit.
+Profil: {0}. Klik untuk ganti.	Profile: {0}. I-click para lumipat.
+Ubah situs	I-edit ang website
+Ubah atau hapus {0}	I-edit o tanggalin ang {0}
+Selamat pagi.	Magandang umaga.
+Selamat siang.	Magandang tanghali.
+Selamat sore.	Magandang hapon.
+Selamat malam.	Magandang gabi.
+Cari di web	Maghanap sa web
+Isi nama dan alamat yang benar, misalnya youtube.com.	Maglagay ng wastong pangalan at address, halimbawa youtube.com.
+Nama itu sudah dipakai. Pilih nama lain.	Ginagamit na ang pangalang iyon. Pumili ng iba.
+Jendela privat	Pribadong window
+Tab Angin	Tab na Simoy
+Lewat, lalu hilang. Tab ini tidak menulis riwayat, dan menutup dirinya sendiri saat waktunya habis; sisa menitnya ada di tabnya. Cookie dan login di sini terpisah dari tab lain dan ikut hilang. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	Dumadaan, tapos wala na. Ang tab na ito ay hindi nagsusulat ng kasaysayan at isinasara ang sarili nito kapag naubos ang oras; ang natitirang minuto ay ipinapakita sa tab. Ang mga cookies at pag-sign in dito ay hiwalay sa iba pang mga tab at nawawala kasama nito. Makikita pa rin ng iyong internet provider at ng mga site na bubuksan mo ang iyong mga pagbisita.
+Tab baru (Ctrl+T)	Bagong tab (Ctrl+T)
+Tab baru	Bagong tab
+Daftar tab	Listahan ng tab
+Perbesar / Pulihkan	I-maximize / Ibalik
+Kembali (Alt+Kiri)	Bumalik (Alt+Left)
+Kembali	Bumalik
+Maju (Alt+Kanan)	Ipasa (Alt+Right)
+Maju	Sumulong
+Muat ulang (Ctrl+R)	I-reload (Ctrl+R)
+Muat ulang	I-reload
+Beranda (Alt+Home)	Home (Alt+Home)
+Informasi situs	Impormasyon sa website
+Unduh video di halaman ini	I-download ang video sa pahinang ito
+Unduhan (Ctrl+J)	Mga Download (Ctrl+J)
+Unduhan	Mga download
+Versi baru sudah siap	Ang isang bagong bersyon ay handa na
+Pemakaian memori. Klik untuk melepas tab lain	Paggamit ng memorya. I-click upang i-unload ang iba pang mga tab
+Memori	Memorya ng computer
+Profil (Ctrl+Shift+M)	Profile (Ctrl+Shift+M)
+Profil	Profile
+Menu Flow	Menu ng Flow
+Buka ulang untuk memperbarui	I-restart upang mag-update
+Jendela baru	Bagong window
+Riwayat	History
+Kata sandi	Mga password
+Kunci dan fokus	Lock at focus
+Perkecil zoom	Mag-zoom out
+Perbesar zoom	Mag-zoom in
+Layar penuh	Buong screen
+Bar bookmark	Bookmarks bar
+Layar terbagi	Hating screen
+Mode baca	Reading mode
+Tangkap layar	Screenshot
+Video mengambang	Lumulutang na video
+Temukan di halaman	Hanapin sa page
+Cetak	I-print
+Simpan halaman	I-save ang pahina
+Cari tab dan perintah	Maghanap ng mga tab at command
+Pengelola tab	Tagapamahala ng tab
+Pintasan keyboard	Mga keyboard shortcut
+Alat pengembang	Mga tool ng developer
+Hapus data penjelajahan	I-clear ang data sa pagba-browse
+Pengaturan	Mga setting
+Keluar	Lumabas
+Alat	Mga tool
+Info situs	Impormasyon sa website
+Buka folder	Buksan ang folder
+Kelola bookmark	Pamahalaan ang mga bookmark
+Sebelumnya (Shift+Enter)	Nakaraan (Shift+Enter)
+Berikutnya (Enter)	Susunod (Enter)
+Tutup (Esc)	Isara (Esc)
+Geser batas layar terbagi	I-drag upang i-resize ang split
+Geser lebar panel samping	I-drag upang i-resize ang side panel
+Tutup panel samping	Isara ang side panel
+Izinkan akses?	Payagan ang pag-access?
+Blokir	I-block
+Sekali saja	Ngayon lang
+Selalu izinkan	Laging payagan
+Konfirmasi	Kumpirmasyon
+Blokir dialog halaman ini	I-block ang mga dialog mula sa page na ito
+Lanjutkan	Magpatuloy
+Cari tab, bookmark, atau perintah	Maghanap ng mga tab, bookmark, o command
+Polos	Solid na kulay
+Laut	Karagatan
+Hutan	Kagubatan
+Senja	Takip-silim ng gabi
+Anggur	Ubas
+Tinta	Tinta
+Langit	Sky
+Bata	Brick
+Zaitun	Olive
+Mawar	Rose
+Madu	Honey
+Batu	Bato
+Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	Ang memorya noon ay {0}, ngayon ay {1}. Ang mga tab na nagpe-play ng tunog o pinupunan ay naiwang nag-iisa.
+Hemat	Matipid
+Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	Natutulog ang mga tab pagkalipas ng 5 minuto, ang memorya ay nililimitahan sa 1 GB.
+Seimbang	Balanse
+Tab ditinggal 30 menit tidur, memori tidak dibatasi.	Natutulog ang mga tab pagkalipas ng 30 minuto, hindi nalimitahan ang memorya.
+Kencang	Buong bilis
+Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	Ang mga tab ay hindi natutulog, ang mga pahina ay iginuhit ng graphics card. Para sa malakas na mga computer at laro.
+Cara menggambar halaman berubah setelah Flow dibuka ulang.	Ang paraan ng pagguhit ng mga pahina ay nagbabago pagkatapos mag-restart Flow.
+WebGL mati, jadi game 3D tidak jalan. Coba perbarui driver kartu grafismu.	Naka-off ang WebGL, kaya hindi tatakbo ang mga 3D na laro. Subukang i-update ang iyong graphics driver.
+Digambar prosesor ({0}), jadi game 3D akan berat. Coba perbarui driver kartu grafismu.	Iginuhit ng processor ({0}), kaya magiging mabagal ang mga 3D na laro. Subukang i-update ang iyong graphics driver.
+, WebGPU menyala	, naka-on ang WebGPU
+{0}. WebGL 2 menyala{1}. Siap untuk game 3D.	{0}. Ang WebGL 2 ay nasa {1}. Handa na para sa mga 3D na laro.
+Tab Angin: hilang sendiri dalam {0} menit, tanpa riwayat	Tab na Simoy: mawawala sa loob ng {0} minuto, walang iniiwan na kasaysayan
+Tab Angin sudah berlalu. Riwayat dan cookie-nya ikut hilang.	Lumipas na Tab na Simoy. Wala na rin ang history at cookies nito.
+Gambar latar dipasang.	Nakatakdang larawan sa background.
+baru	bago
+Versi {0} sudah terpasang. Dipakai saat Flow dibuka lagi.	Naka-install ang bersyon {0}. Gagamitin ito sa susunod na magbukas ang Flow.
+Versi {0} sudah terpasang. Buka ulang untuk memakainya.	Naka-install ang bersyon {0}. I-restart upang magamit ito.
+Versi {0} sudah yang terbaru.	Ang bersyon {0} ay ang pinakabago.
+Memeriksa pembaruan.	Sinusuri ang mga update.
+Versi {0}.	Bersyon {0}.
+Flow diperbarui ke {0}	Flow ay na-update sa {0}
+{0}\n\nLogin, bookmark, dan sandimu tidak berubah.	{0}\n \n Ang iyong mga pag-sign in, bookmark, at password ay hindi nagbabago.
+Lihat panduan	Ipakita ang gabay
+Pasang versi {0} sekarang?	I-install ang bersyon {0} ngayon?
+Flow ditutup sebentar lalu terbuka lagi dengan tab yang sama. Login tetap ada. Kalau ada formulir yang belum dikirim, kirim dulu.	Saglit na nagsasara Flow, pagkatapos ay magbubukas muli gamit ang parehong mga tab. Mananatili kang naka-sign in. Kung mayroon kang hindi naipadalang form, ipadala muna ito.
+Buka ulang	I-restart
+resep nasi goreng	recipe ng fried rice
+Jelaskan inflasi pakai contoh warung	Ipaliwanag ang inflation gamit ang food stall
+Kemarin gorengan 1.000, sekarang 1.500. Uangnya sama, dapatnya lebih sedikit.	Kahapon ang isang meryenda ay nagkakahalaga ng 1,000, ngayon ay 1,500. Parehong pera, mas kaunting meryenda.
+{1}Tab Angin	{1}Tab na Simoy
+Selamat datang di Flow.	Maligayang pagdating sa Flow.
+Beberapa langkah pendek, satu hal di tiap langkah. Semuanya bisa diubah lagi di Pengaturan.	Ilang maikling hakbang, isang bagay sa isang pagkakataon. Maaari mong baguhin ang lahat sa ibang pagkakataon sa Mga Setting.
+Terang atau gelap?	Banayad na tema o madilim na tema?
+Jendela ini langsung ikut berubah.	Ang window na ito ay nagbabago kaagad.
+Pilih warnanya.	Piliin ang kulay.
+Warna tombol dan jendela. Warna lain bisa dibuat sendiri nanti.	Ang kulay ng mga pindutan at bintana. Maaari kang gumawa ng iyong sarili mamaya.
+Tab di mana?	Saan dapat pumunta ang mga tab?
+Di samping lebih lega kalau tabmu banyak.	Mas maraming puwang ang gilid kung mananatili kang maraming tab.
+Bar bookmark: {0}	Bookmarks bar: {0}
+tampil	nakikita
+sembunyi	nakatago
+Seberapa kencang kipasnya?	Gaano kabilis dapat umikot ang fan?
+Hemat untuk RAM kecil, Kencang untuk game dan komputer kuat.	Saver para sa maliit na RAM, Full speed para sa mga laro at malakas na computer.
+Mencari lewat apa?	Aling search engine?
+Mesin pencari	Search engine
+Bertanya ke AI mana?	Aling AI ang tinatanong mo?
+Jadi tombol di beranda. Akunnya tetap akunmu sendiri di situs itu.	Ito ay nagiging isang pindutan sa home page. Ginagamit mo ang iyong sariling account sa site na iyon.
+Tombol Tanya AI membuka	Bubukas ang Ask AI button
+Ketik !yt, langsung ke YouTube.	I-type ang !yt, dumiretso sa YouTube.
+Tanda seru dan kode situs, namanya bang. Coba di sini.	Isang tandang padamdam at isang code ng site: iyon ay isang putok. Subukan ito dito.
+!yt lagu tidur	!yt sleep music
+Coba bang	Subukan ang bang
+Mencari "{0}" di {1}.	Hinahanap ang “{0}” sa {1}.
+Membuka pengunduh video untuk tautan itu.	Binubuksan ang video downloader para sa link na iyon.
+Membuka {0}.	Binubuksan ang {0}.
+!ig kucing	!ig cats
+!shopee sepatu	!shopee shoes
+!ai jelaskan inflasi	!ai explain inflation
+AI pilihanmu	Ang AI na pinili mo
+Unduh video dari halamannya.	Mag-download ng mga video mula sa page.
+Di YouTube, Instagram, TikTok, dan situs video lain, tombol unduh muncul di kotak alamat. Pemakaian pertama mengunduh alatnya, 23 MB.	Sa YouTube, Instagram, TikTok, at iba pang mga video site, may lalabas na button sa pag-download sa address bar. Unang paggamit ay nagda-download ng tool, 23 MB.
+Tab Angin: lewat, lalu hilang.	Tab na Simoy: dumadaan, tapos wala.
+Ctrl+Shift+K membuka tab privat yang menutup dirinya sendiri setelah 10 menit. Riwayat dan cookie-nya tidak tersisa.	Ang Ctrl+Shift+K ay nagbubukas ng pribadong tab na magsasara mismo pagkatapos ng 10 minuto. Walang natitirang kasaysayan o cookies.
+Extension Chrome bisa dipasang.	Gumagana dito ang mga extension ng Chrome.
+Salin alamatnya dari Chrome Web Store, lalu buka menu, Extension, Dari tautan. Baca izin yang diminta sebelum mengaktifkan.	Kopyahin ang address mula sa Chrome Web Store, pagkatapos ay buksan ang menu, Extension, Mula sa isang link. Basahin ang mga pahintulot bago ito i-on.
+Jadikan browser utama?	Gawin itong iyong default na browser?
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di Flow. Windows membuka halamannya, kamu yang memilih di sana.	Bukas sa Flow ang mga link mula sa WhatsApp, email, at iba pang mga program. Binubuksan ng Windows ang page, at doon ka makakapili.
+Buka Setelan Windows	Buksan ang Mga Setting ng Windows
+Profil dan situs bisa dikunci.	Maaaring i-lock ang mga profile at site.
+Kata sandi diminta sebelum profil atau situs pilihanmu terbuka. Kalau mau memakainya, atur nanti di Pengaturan, Kunci dan fokus.	Humihingi ng password bago mabuksan ang profile o mga site na pipiliin mo. I-set up ito sa ibang pagkakataon sa Settings, Lock at focus.
+Langkah {0} dari {1}	Hakbang {0} ng {1}
+Mulai menjelajah	Simulan ang pag-browse sa web
+Sambutan	Maligayang pagdating
+Lewati	Laktawan
+Permainan Orbit Dodge	Larong Orbit Dodge
+Main Orbit Dodge	Maglaro ng Orbit Dodge
+Terbaik {0}	Pinakamahusay na marka {0}
+Main lagi	Maglaro muli
+Setelan situs	Mga setting ng website
+Tentang	Tungkol
+Halaman tidak ada	Hindi nahanap ang page
+Hari ini	Ngayong araw
+Kemarin	Kahapon
+Cari di riwayat...	Kasaysayan ng paghahanap...
+Hapus semua	Tanggalin lahat
+Hapus semua riwayat?	Tanggalin ang lahat ng kasaysayan?
+Seluruh riwayat penjelajahan akan dihapus permanen.	Ang iyong buong kasaysayan ng pagba-browse ay permanenteng tatanggalin.
+Riwayat dibersihkan.	Nabura ang kasaysayan.
+Belum ada riwayat yang cocok.	Wala pang katugmang kasaysayan.
+Belum ada berkas yang diunduh.	Wala pang na-download na file.
+Jeda	I-pause
+Tampilkan	Ipakita
+Berkas tanpa nama	Walang pangalan na file
+{0} detik lagi	{0} segundo ang natitira
+{0} menit lagi	{0} minuto ang natitira
+{0} jam {1} menit lagi	{0} oras {1} minuto ang natitira
+Selesai	Tapos na
+Selesai • {0}	Tapos na • {0}
+Dibatalkan	Kinansela ang pag-download
+Terganggu	Naantala ang pag-download
+lewat {0} jalur	mahigit {0}) koneksyon
+, {0}/dtk{1}	, {0}/s{1}
+{0} dari {1}{2}{3}	{0} ng {1}{2}{3}
+{0} diunduh	Na-download ang {0}
+Belum ada unduhan	Wala pang mga download
+Ya	Oo
+Oke	OK
+Tidak	Hindi
+Izinkan skrip menghubungi situs ini?	Hayaang makipag-ugnayan ang script sa site na ito?
+Sebuah skrip pengguna ingin mengambil atau mengirim data ke situs yang tidak ada di daftarnya.	Gusto ng user script na makakuha o magpadala ng data sa isang site na wala sa listahan nito.
+Izinkan akses kamera?	Payagan ang access sa camera?
+Situs ini ingin menggunakan kamera kamu untuk mengambil gambar atau video.	Gustong gamitin ng site na ito ang iyong camera para kumuha ng mga larawan o video.
+Izinkan akses mikrofon?	Payagan ang pag-access sa mikropono?
+Situs ini ingin menggunakan mikrofon kamu untuk merekam suara.	Gustong gamitin ng site na ito ang iyong mikropono para mag-record ng tunog.
+Izinkan kamera & mikrofon?	Payagan ang camera at mikropono?
+Situs ini ingin menggunakan kamera dan mikrofon kamu.	Gustong gamitin ng site na ito ang iyong camera at mikropono.
+Izinkan lokasi kamu?	Payagan ang iyong lokasyon?
+Situs ini ingin mengetahui lokasi kamu saat ini.	Gustong malaman ng site na ito ang iyong kasalukuyang lokasyon.
+Izinkan notifikasi?	Payagan ang mga notification?
+Situs ini ingin mengirim notifikasi ke perangkat kamu.	Gusto ng site na ito na magpadala ng mga notification sa iyong device.
+Izinkan membaca papan klip?	Payagan ang pagbabasa ng clipboard?
+Situs ini ingin membaca isi papan klip kamu.	Gustong basahin ng site na ito ang iyong clipboard.
+Izinkan perangkat MIDI?	Payagan ang mga MIDI device?
+Situs ini ingin mengakses perangkat MIDI.	Gustong i-access ng site na ito ang mga MIDI device.
+Izinkan mode layar penuh?	Payagan ang full screen?
+Situs ini ingin ditampilkan dalam mode layar penuh.	Ang site na ito ay gustong ipakita sa buong screen.
+Izinkan kunci penunjuk?	Payagan ang pointer lock?
+Situs ini ingin mengunci penunjuk tetikus kamu.	Gusto ng site na ito na i-lock ang iyong mouse pointer.
+Izinkan berbagi layar?	Payagan ang pagbabahagi ng screen?
+Situs ini ingin menampilkan atau merekam layar kamu.	Gustong ipakita o i-record ng site na ito ang iyong screen.
+Izinkan membuka aplikasi?	Payagan ang pagbubukas ng app?
+Situs ini ingin membuka aplikasi eksternal.	Gusto ng site na ito na magbukas ng external na app.
+Situs ini meminta izin "{0}".	Ang site na ito ay humihingi ng pahintulot na “{0}”.
+Skrip {0} ke {1}	Script {0} hanggang {1}
+Permintaan dari: {0}	Kahilingan mula kay: {0}
+Permintaan dari situs ini	Kahilingan mula sa site na ito
+Ubah bookmark	I-edit ang bookmark
+Bookmark dihapus.	Tinanggal ang bookmark.
+Riwayat dihapus.	Ang entry sa kasaysayan ay tinanggal.
+Buat kata sandi utama. Semua sandi dikunci dengannya dan tak bisa dibuka tanpa itu, bahkan oleh program lain di komputer ini. Lupa kata sandi utama = semua sandi hilang dan tidak bisa dipulihkan.	Lumikha ng master password. Ang lahat ng mga password ay naka-lock kasama nito at hindi mabubuksan kung wala ito, kahit na ng ibang mga program sa computer na ito. Kalimutan ang master password = lahat ng password ay nawala at hindi na mababawi.
+Minimal 8 karakter	Hindi bababa sa 8 character
+Buat kata sandi utama	Lumikha ng master password
+Kata sandi utama minimal 8 karakter.	Ang master password ay nangangailangan ng hindi bababa sa 8 character.
+Brankas sandi dibuat.	Nagawa ang password vault.
+Gagal membuat brankas.	Hindi magawa ang vault.
+Kata sandi utama	Master password
+Masukkan kata sandi utama untuk membuka brankas.	Ilagay ang master password para buksan ang vault.
+Brankas terbuka.	Naka-unlock ang Vault.
+Kata sandi utama salah.	Maling master password.
+Ubah sandi	I-edit ang password
+Tambah sandi	Magdagdag ng password
+Nama pengguna atau email	Username o email
+Sandi	Password
+Lihat	Ipakita
+Sembunyikan	Itago
+Sandi tidak boleh kosong.	Hindi maaaring walang laman ang password.
+Sandi disimpan.	Na-save ang password.
+Alamat situs	Address ng site
+Nama pengguna	Username
+Berkas itu bukan ekspor sandi yang dikenal. Kolomnya harus memuat url, username, dan password.	Ang file na iyon ay hindi isang kilalang pag-export ng password. Ang mga column nito ay dapat magsama ng url, username, at password.
+{0} sandi diimpor	{0} na mga password ang na-import
+{0} dilewati karena sudah ada. Hapus berkas CSV-nya sekarang: isinya sandi yang bisa dibaca siapa saja.	Nilaktawan ang {0} dahil mayroon na sila. Tanggalin ang CSV file ngayon: naglalaman ito ng mga password na mababasa ng sinuman.
+Mengerti	Nakuha ko
+Impor CSV	Mag-import ng CSV
+Sandi tersimpan terenkripsi. Saat kamu login di sebuah situs, Flow menawarkan menyimpannya, lalu mengisinya otomatis saat kamu kembali.	Ang mga password ay naka-imbak na naka-encrypt. Kapag nag-sign in ka sa isang site, nag-aalok ang Flow na i-save ang password, pagkatapos ay punan ito kapag bumalik ka.
+Belum ada sandi tersimpan.	Wala pang naka-save na password.
+Salin	Kopyahin
+Sandi disalin. Tempel segera; papan klip bisa dibaca aplikasi lain.	Nakopya ang password. Idikit ito sa lalong madaling panahon; mababasa ng ibang mga app ang clipboard.
+Hapus sandi {0}?	Tanggalin ang password para sa {0}?
+Sandi ini dihapus permanen dari brankas.	Ang password na ito ay permanenteng tatanggalin mula sa vault.
+Ganti kata sandi utama	Baguhin ang master password
+Masukkan kata sandi utama sekarang.	Ipasok ang kasalukuyang master password.
+Kata sandi utama baru	Bagong master password
+Minimal 8 karakter. Catat baik-baik; lupa = semua sandi hilang.	Hindi bababa sa 8 character. Isulat ito; kalimutan ito = lahat ng password ay nawala.
+Gagal: kata sandi baru minimal 8 karakter.	Nabigo: ang bagong password ay nangangailangan ng hindi bababa sa 8 character.
+Kata sandi utama diganti.	Binago ang master password.
+Gagal: kata sandi utama sekarang salah.	Nabigo: mali ang kasalukuyang master password.
+Perbarui sandi {0}?	I-update ang password para sa {0}?
+Simpan sandi {0}?	I-save ang password para sa {0}?
+Sandi disimpan di brankas.	Naka-save ang password sa vault.
+foto yang hilang	isang nawawalang larawan
+papan jalannya kosong	blangko ang signpost
+pintunya ditutup	nakasara ang pinto
+nunggunya kelamaan	naghintay ng napakatagal
+gemboknya nggak cocok	hindi kasya ang padlock
+servernya lagi pusing	nahihilo ang server
+nggak boleh lewat	walang pasok
+digembok pemiliknya	naka-padlock ng may-ari nito
+sebentar lagi kok	halos doon na
+Aduh	Ouch
+yah, sobek	naku, napunit
+kabelnya lepas	kumalas ang cable
+Pilih profil	Pumili ng profile
+Buka sebagai siapa?	Sino ang gumagamit ng browser?
+Nama, misalnya Sekolah	Pangalan, halimbawa Paaralan
+Nama profil	Pangalan ng profile
+Buat dan buka	Lumikha at buksan
+Tambah profil	Magdagdag ng profile
+Semua jejaknya dihapus saat ditutup	Ang bawat bakas ay tinanggal sa malapit
+Tanyakan setiap kali dibuka	Magtanong sa tuwing magbubukas ito
+Sedang terbuka	Nakabukas na
+Terkunci	Naka-lock
+Tekan Enter untuk membuka	Pindutin ang Enter para buksan
+Tamu	Bisita
+Privat	Pribado
+Profil: {0} (Ctrl+Shift+M)	Profile: {0} (Ctrl+Shift+M)
+Semua dihapus saat ditutup	Ang lahat ay tinanggal sa malapit
+Tutup mode tamu	Umalis sa guest mode
+Kelola profil	Pamahalaan ang mga profile
+Ubah profil	I-edit ang profile
+Warna	Kulay
+Gambar	Larawan
+Profil baru	Bagong profile
+Isi dulu nama profilnya.	Ilagay muna ang pangalan ng profile.
+Profil gagal disimpan.	Hindi ma-save ang profile.
+Hapus profil {0}?	Tanggalin ang profile {0}?
+Login, bookmark, riwayat, dan pengaturan profil ini dihapus permanen. Berkas di folder unduhan tetap ada.	Ang mga pag-sign in, bookmark, kasaysayan, at mga setting ng profile na ito ay permanenteng tatanggalin. Ang mga file sa folder ng pag-download ay manatili.
+Profil {0} dihapus.	Ang profile na {0} ay tinanggal.
+{0} terkunci. Buka profil itu dan hapus kuncinya dulu.	Naka-lock ang {0}. Buksan ang profile na iyon at alisin muna ang lock nito.
+Tutup dulu semua jendela {0}, lalu hapus lagi.	Isara muna ang lahat ng window ng {0}, pagkatapos ay tanggalin itong muli.
+Profil ini tidak bisa dihapus.	Hindi matatanggal ang profile na ito.
+Pakai profil berbeda untuk sekolah, pribadi, atau orang lain di komputer ini. Klik namanya untuk membuka. Profil bisa dikunci dengan kata sandi lewat menu, Kunci dan fokus.	Gumamit ng iba't ibang profile para sa paaralan, personal na paggamit, o iba pang mga tao sa computer na ito. Mag-click ng pangalan para buksan ito. Maaaring i-lock ang mga profile gamit ang isang password mula sa menu, Lock at focus.
+Tanyakan profil saat dibuka	Humingi ng profile sa simula
+Pemilih profil muncul kalau ada lebih dari satu profil.	Lumilitaw ang tagapili ng profile kapag mayroong higit sa isang profile.
+Sedang dipakai di jendela ini	Ginagamit sa window na ito
+Ubah nama dan warna	Baguhin ang pangalan at kulay
+Tidak ada internet	Walang koneksyon sa internet
+Periksa Wi-Fi atau kabel jaringan. Halaman dimuat ulang sendiri begitu koneksi kembali.	Suriin ang iyong Wi-Fi o network cable. Nagre-reload ang page nang mag-isa kapag online ka na.
+Alamat ini tidak ditemukan	Hindi natagpuan ang address na ito
+Tidak ada situs di {0}. Periksa ejaannya, atau cari namanya.	Walang site sa {0}. Suriin ang spelling, o hanapin ang pangalan nito.
+Situs menolak tersambung	Tumangging kumonekta ang site
+{0} ada, tapi tidak menerima sambungan. Coba lagi beberapa saat lagi.	{0} ay umiiral ngunit hindi tumatanggap ng mga koneksyon. Subukan muli sa ilang sandali.
+Situs terlalu lama menjawab	Masyadong matagal bago sumagot ang site
+{0} tidak merespons. Situsnya mungkin sedang ramai, atau koneksimu lambat.	{0} ay hindi tumutugon. Maaaring abala ang site, o mabagal ang iyong koneksyon.
+Koneksi ke situs ini tidak aman	Ang koneksyon sa site na ito ay hindi secure
+Sertifikat {0} tidak bisa diverifikasi. Sandi atau data yang kamu kirim bisa dibaca orang lain.	Hindi ma-verify ang certificate ng {0}. Maaaring basahin ng ibang tao ang mga password o data na iyong ipinadala.
+Halaman ini diblokir	Naka-block ang page na ito
+Pemblokir iklan menahan {0}. Matikan di Pengaturan kalau kamu memang ingin membukanya.	Huminto ang ad blocker {0}. I-off ito sa Mga Setting kung gusto mo talaga itong buksan.
+Halaman ini tidak ada	Wala ang page na ito
+Mungkin alamatnya salah ketik, atau {0} sudah memindahkan halamannya.	Maaaring mali ang pagkaka-type ng address, o inilipat ni {0} ang pahina.
+Situs sedang bermasalah	Nagkakaproblema ang site
+Server {0} gagal memproses permintaan. Masalahnya bukan di komputermu.	Nabigo ang server ng {0} na pangasiwaan ang kahilingan. Ang problema ay hindi ang iyong computer.
+Kamu tidak punya akses	Wala kang access
+{0} tidak mengizinkan halaman ini dibuka. Mungkin kamu perlu masuk dulu.	Hindi pinapayagan {0} na mabuksan ang pahinang ito. Maaaring kailanganin mong mag-sign in muna.
+Halaman ini berhenti	Huminto ang page na ito
+Prosesnya kehabisan memori atau mengalami gangguan. Tab lain tidak terpengaruh.	Ang proseso nito ay naubusan ng memorya o nag-crash. Hindi apektado ang ibang mga tab.
+Situs ini terkunci	Naka-lock ang site na ito
+Masukkan kata sandi kunci untuk membuka {0}.	Ilagay ang lock password upang buksan ang {0}.
+Nanti dulu, kamu sedang fokus	Hindi ngayon, nakatutok ka
+{0} ditahan sampai {1}.	{0} ay pinigil hanggang {1}.
+Kamu memblokir situs ini	Hinarangan mo ang site na ito
+{0} tidak dibuka karena ada di daftar blokirmu.	{0} ay hindi binuksan dahil ito ay nasa iyong block list.
+Halaman tidak bisa dibuka	Hindi mabuksan ang pahina
+Sambungan ke {0} terputus sebelum halaman selesai dimuat.	Nawala ang koneksyon sa {0} bago matapos ang pag-load ng pahina.
+spasi atau klik untuk balik arah	space o i-click upang baguhin ang direksyon
+situs ini	ang website na ito
+Kembali ke aman	Bumalik sa kaligtasan
+Tetap lanjutkan	Magpatuloy pa rin
+Sertifikat tidak bisa diizinkan. Muat ulang halamannya dulu.	Hindi maaaring payagan ang sertipiko. I-reload muna ang page.
+Coba lagi	Subukan muli
+Cari namanya	Hanapin ang pangalan nito
+Cari versi arsip	Maghanap ng naka-archive na kopya
+Buka pengaturan	Buksan ang mga setting
+Ke beranda	Pumunta sa home page
+Tab dan jendela	Mga tab at bintana
+Tab Angin, privat dan hilang sendiri	Tab na Simoy, private and gone by itself
+Tutup tab	Isara ang tab
+Buka lagi tab yang ditutup	Muling buksan ang saradong tab
+Tutup tab kembar	Isara ang mga duplicate na tab
+Grupkan tab per situs	Igrupo ang mga tab ayon sa site
+Tab berikutnya	Susunod na tab
+Tab sebelumnya	Nakaraang tab
+Lepas tab ke jendela baru	Ilipat ang tab sa isang bagong window
+Kembalikan tab ke jendela utama	Ibalik ang tab sa pangunahing window
+Lepas tab lain dari memori	I-unload ang iba pang mga tab mula sa memorya
+Navigasi	Pag-navigate
+Ke address bar	Pumunta sa address bar
+Tunjuk video yang mau diunduh	Ituro ang isang video na ida-download
+Buat kode QR	Gumawa ng QR code
+Salin tautan bersih	Kopyahin ang malinis na link
+Alt+Kiri	Alt+Left
+Alt+Kanan	Alt+Right
+Muat ulang tanpa cache	I-reload nang walang cache
+Halaman	Pahina
+Terjemahkan halaman, atau kembalikan aslinya	Isalin ang pahina, o ibalik ang orihinal
+Tangkap layar halaman	Kumuha ng screenshot ng page
+Simpan atau hapus bookmark	Magdagdag o mag-alis ng bookmark
+Lihat kode sumber	Tingnan ang source code ng pahina
+Perbesar	Mag-zoom in
+Perkecil	Mag-zoom out
+Ukuran normal	Normal na sukat
+Ganti tema terang atau gelap	Lumipat sa pagitan ng liwanag at madilim
+Tentang Flow	Tungkol sa Flow
+Tab ini	Ang tab na ito
+Tidak ada yang cocok. Coba kata lain.	Walang tugma. Subukan ang isa pang salita.
+Buka artikel dulu, lalu nyalakan mode baca.	Magbukas muna ng artikulo, pagkatapos ay i-on ang reading mode.
+Halaman ini tidak punya artikel yang cukup panjang untuk mode baca.	Ang pahinang ito ay walang sapat na haba ng artikulo para sa mode ng pagbasa.
+Kecilkan teks	Mas maliit na text
+Besarkan teks	Mas malaking text
+Dari {0}, sekitar {1} menit baca	Mula sa {0}, humigit-kumulang {1} minuto upang basahin
+Disimpan ke folder unduhan: {0}	Nai-save sa folder ng mga download: {0}
+Tangkapan layar gagal disimpan. Periksa folder unduhan.	Hindi ma-save ang screenshot. Suriin ang folder ng pag-download.
+Tidak ada video di halaman ini.	Walang video sa page na ito.
+Video ini tidak bisa dibuat mengambang.	Hindi maaaring lumutang ang video na ito.
+Flow memakai {0} memori untuk semua jendela. Tutup tab yang berat untuk meringankan komputer.	Gumagamit ang Flow ng {0} ng memorya para sa lahat ng window. Isara ang mabibigat na tab para gumaan ang pagkarga.
+Tidak aktif	Hindi aktibo
+Namanya dari udara yang mengalir, logonya kipas dengan empat bilah. Kipas yang baik terasa anginnya, bukan bunyinya; browser ini maunya begitu juga. Dulu namanya Pufutara Browser.	Ang pangalan ay nagmula sa dumadaloy na hangin, ang logo ay isang fan na may apat na blades. Sa isang mahusay na fan, nararamdaman mo ang simoy ng hangin, hindi ang ingay; gusto ng browser na ito na maging pareho. Dati itong tinatawag na Pufutara Browser.
+Versi {0}. Dibuat oleh Putra Azzam Elfathin, ditulis dengan Rust dan berjalan di atas mesin Chromium milik Windows (WebView2). Lisensi MIT.	Bersyon {0}. Ginawa ni Putra Azzam Elfathin, nakasulat sa Rust at tumatakbo sa Chromium engine na kasama ng Windows (WebView2). Lisensya ng MIT.
+Lihat pintasan	Ipakita ang mga keyboard shortcut
+Periksa pembaruan	Tingnan ang mga update
+Putar kipas	Paikutin ang bentilador
+Halaman Flow ini tidak ada	Ang Flow page na ito ay wala
+Yang tersedia: pengaturan, riwayat, bookmark, unduhan, extension, pintasan, tugas, profil, sambutan, game, dan tentang. Tulis setelah flow://	Available: mga setting, history, bookmark, download, extension, shortcut, gawain, profile, welcome, laro, at tungkol sa. I-type ang mga ito pagkatapos flow://
+Tanpa judul	Walang pamagat
+Tidak ada tab yang bisa dibuka kembali.	Walang tab na muling bubuksan.
+Bunyikan tab	I-unmute ang tab
+Bisukan tab	I-mute ang tab
+Tab dibisukan.	Naka-mute ang tab.
+Suara tab diaktifkan.	Naka-on ang tunog ng tab.
+Belum ada bookmark. Tekan Ctrl+D untuk menambahkan halaman ini.	Wala pang bookmark. Pindutin ang Ctrl+D para idagdag ang page na ito.
+Hapus bookmark (Ctrl+D)	Alisin ang bookmark (Ctrl+D)
+Bookmark halaman ini (Ctrl+D)	I-bookmark ang pahinang ito (Ctrl+D)
+Halaman ini tidak bisa di-bookmark.	Hindi ma-bookmark ang page na ito.
+Bookmark ditambahkan.	Idinagdag ang bookmark.
+Kembalikan {0} tab sebelumnya?	Ibalik ang {0} mga nakaraang tab?
+, dan {0} lainnya	, at {0} iba pa
+Kembalikan	Ibalik
+Ini hanya untuk halaman web.	Gumagana lang ito sa mga web page.
+Halaman ini tidak punya pencarian.	Walang paghahanap ang page na ito.
+Gagal membuka dialog cetak.	Hindi mabuksan ang dialog ng pag-print.
+Halaman disimpan.	Na-save ang page.
+Situs ini	Ang website na ito
+{0} mau membuka jendela baru	Gusto ni {0} na magbukas ng bagong window
+Ditahan karena muncul tanpa kamu klik.	Nagpigil dahil lumabas ito nang walang pag-click.
+Abaikan	Huwag pansinin
+Bawaan	Default
+Isian itu belum benar, jadi tidak disimpan.	Walang bisa ang entry na iyon, kaya hindi ito nai-save.
+Terang, gelap, atau mengikuti Windows.	Maliwanag, madilim, o katulad ng Windows.
+Ikuti Windows	Katulad ng Windows
+Terang	Maliwanag
+Gelap	Madilim
+Hapus data penjelajahan?	I-clear ang data sa pagba-browse?
+Riwayat, cache, cookie, dan data situs akan dihapus. Tindakan ini tidak bisa dibatalkan.	Ang kasaysayan, cache, cookies, at data ng site ay tatanggalin. Hindi na ito maaaring bawiin.
+Data penjelajahan dihapus.	Na-clear ang data sa pagba-browse.
+Kembalikan tampilan bawaan?	Ibalik ang default na hitsura?
+Warna, bentuk, dan tata letak kembali seperti awal. Data dan akunmu tidak berubah.	Ang mga kulay, hugis, at layout ay bumalik sa kung paano sila nagsimula. Ang iyong data at mga account ay hindi nagbabago.
+DNS Windows	Windows DNS
+Cloudflare Keluarga	Pamilya Cloudflare
+AdGuard (tahan iklan)	AdGuard (bina-block ang mga ad)
+AdGuard Keluarga	Pamilya ng AdGuard
+Buka ulang Flow?	I-restart ang Flow?
+DNS baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	Ginagamit ang bagong DNS pagkatapos mag-restart Flow. Magbubukas muli ang parehong mga tab.
+Memeriksa server DNS...	Sinusuri ang DNS server...
+Server itu tidak menjawab, jadi tidak dipakai. {0}	Hindi sumagot ang server na iyon, kaya hindi ito ginagamit. {0}
+Server DNS menjawab dalam {0} ms.	Sumagot ang DNS server sa {0} ms.
+Alamat sendiri	Custom na address
+Alamat server DNS	Address ng DNS server
+Alamat DNS lewat HTTPS dari penyediamu, misalnya NextDNS.	Ang DNS over HTTPS address mula sa iyong provider, halimbawa NextDNS.
+Periksa dan pakai	Suriin at gamitin
+DNS terenkripsi	Naka-encrypt na DNS
+Nama situs yang kamu buka tidak terbaca oleh penyedia internet, tapi terlihat oleh penyedia DNS pilihanmu.	Hindi mabasa ng iyong internet provider ang mga pangalan ng mga site na bubuksan mo, ngunit mababasa ng DNS provider na iyong pipiliin.
+Letak tab	Posisyon ng tab
+Di atas	Sa taas
+Di samping kiri	Sa kaliwang bahagi
+Mode performa	Mode ng pagganap
+Versi	Bersyon
+Periksa	Suriin
+Dipakai sekarang	Ginagamit ngayon
+Menghitung...	Kinakalkula...
+Ringankan	Magbakante ng memorya
+{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	{0} para sa lahat ng window at tab. Ang Lighten ay naglalabas ng iba pang mga tab nang hindi isinasara ang mga ito.
+Belum bisa dihitung.	Hindi pa masusukat.
+Grafis dan game 3D	Mga graphic at 3D na laro
+Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	Tingnan kung aling graphics card ang ginagamit at kung maaaring tumakbo ang mga 3D na laro.
+Utama	Pangkalahatan
+Yang paling sering dicari: browser utama, saat dibuka, dan pembaruan.	Ang pinaka hinahanap ng mga tao: default na browser, startup, at mga update.
+Tab terakhir	Mga tab mula sa huling pagkakataon
+Yang dilakukan dengan tab sebelumnya saat Flow dibuka.	Ano ang gagawin sa mga nakaraang tab kapag nagbukas Flow.
+Tanya dulu	Magtanong muna
+Langsung buka	Buksan ang mga tab
+Jangan buka	Huwag buksan ang mga tab
+Ukuran halaman	Laki ng pahina
+Zoom untuk situs yang belum kamu ubah sendiri.	Mag-zoom para sa mga site na hindi mo binago sa iyong sarili.
+Perbarui otomatis	Awtomatikong i-update
+Versi baru dipasang diam-diam dan dipakai saat Flow dibuka lagi.	Ang mga bagong bersyon ay tahimik na nag-i-install at ginagamit sa susunod na pagbukas Flow.
+Ulangi langkah awal dan pengenalan fiturnya.	Ulitin ang mga unang hakbang at ang feature tour.
+Putar	I-play
+Versi {0}, pembuat, dan mesin web.	Bersyon {0}, gumagawa, at web engine.
+Tampilan	Hitsura
+Terang atau gelap, warna, huruf, dan bentuk.	Maliwanag o madilim, mga kulay, mga font, at mga hugis.
+Warna tombol	Kulay ng button
+Untuk tombol utama, saklar, dan penanda.	Para sa mga pangunahing button, switch, at marker.
+Warna jendela	Kulay ng bintana
+Mewarnai bar judul, tab, dan toolbar.	Kinukulayan ang title bar, mga tab, at toolbar.
+Gelapkan semua situs	Dark mode para sa lahat ng website
+Situs tanpa mode gelap ikut digelapkan. Beberapa gambar bisa tampak aneh.	Nagdidilim din ang mga site na walang dark mode. Ang ilang mga larawan ay maaaring mukhang kakaiba.
+Sudut	Mga sulok
+Bentuk sudut tombol, kartu, dan menu.	Sulok na hugis ng mga button, card, at menu.
+Bulat	Bilog
+Sedang	Katamtaman
+Kotak	Parisukat
+Kerapatan	Densidad ng interface
+Rapat memberi ruang lebih untuk halaman.	Ang compact ay nag-iiwan ng mas maraming puwang para sa pahina.
+Lega	Maluwag
+Rapat	Siksik
+Huruf	Font
+Huruf untuk Flow, bukan untuk situs.	Ang font para sa Flow, hindi para sa mga site.
+Tulisan tangan	Sulat-kamay
+Ukuran tampilan	Laki ng interface
+Memperbesar tab, tombol, dan menu.	Ginagawang mas malaki ang mga tab, button, at menu.
+Tampilan bawaan	Default na hitsura
+Mengembalikan semua warna, bentuk, dan tata letak.	Ibinabalik ang lahat ng kulay, hugis, at layout.
+Letak dan bentuk tab, serta Tab Angin.	Posisyon at hugis ng tab, at Tab na Simoy.
+Bentuk tab	Hugis ng tab
+Hanya untuk tab di atas.	Para lang sa mga tab sa itaas.
+Menyatu dengan toolbar	Sumali sa toolbar
+Pil terpisah	Paghiwalayin ang bilog na hugis
+Garis bawah	May salungguhit
+Tombol tutup tab	Button na nagsasara ng tab
+Tanda silang di tiap tab.	Ang krus sa bawat tab.
+Selalu tampil	Laging nakikita
+Saat disentuh kursor	Kapag ang mouse pointer ay nasa ibabaw nito
+Tab baru dibuka	Kung saan nagbubukas ang mga bagong tab
+Tautan selalu dibuka di sebelah halaman asalnya.	Palaging bukas ang mga link sa tabi ng pahina kung saan sila nanggaling.
+Di paling ujung	Sa pinakadulo
+Di sebelah tab ini	Sa tabi ng tab na ito
+Lebar tab di atas	Lapad ng mga tab sa itaas
+Tab mengecil sendiri kalau banyak.	Ang mga tab ay lumiliit nang mag-isa kapag marami.
+Lebar tab di samping	Lapad ng mga side tab
+Dipakai kalau tab di samping kiri.	Ginagamit kapag ang mga tab ay nasa kaliwang bahagi.
+Lewat, lalu hilang	Dumadaan, tapos wala
+Tab privat di jendela biasa. Menutup dirinya sendiri, tanpa riwayat dan cookie. Ctrl+Shift+K.	Isang pribadong tab sa isang normal na window. Isinasara ang sarili nito, nang walang kasaysayan o cookies. Ctrl+Shift+K.
+Buka Tab Angin	Buksan ang Tab na Simoy
+Hilang setelah	Mawawala pagkatapos ng oras na ito
+Berlaku untuk Tab Angin berikutnya.	Nalalapat sa susunod na Tab na Simoy.
+5 menit	5 minuto
+10 menit	10 minuto
+30 menit	30 minuto
+1 jam	1 oras
+Tombol dan alamat	Mga pindutan at address
+Pilih tombol yang tampil di atas. Yang disembunyikan tetap bisa dipakai dari menu.	Piliin kung aling mga button ang lalabas sa itaas. Gumagana pa rin ang mga nakatago mula sa menu.
+Kembali ke halaman awal. Alt+Home tetap jalan.	Pupunta sa home page. Gumagana pa rin ang Alt+Home.
+Alt+Kanan tetap jalan.	Gumagana pa rin ang Alt+Right.
+Ctrl+R tetap jalan.	Gumagana pa rin ang Ctrl+R.
+Bintang di kotak alamat. Ctrl+D tetap jalan.	Ang bituin sa address bar. Gumagana pa rin ang Ctrl+D.
+Blokir situs, kunci, kode QR, layar terbagi, dan lainnya.	I-block ang mga site, lock, QR code, split screen, at higit pa.
+Muncul di situs video yang dikenal.	Lumalabas sa mga kilalang video site.
+Daftar berkas yang diunduh. Ctrl+J tetap jalan.	Ang listahan ng mga na-download na file. Gumagana pa rin ang Ctrl+J.
+Hanya yang kamu sematkan di halaman Extension.	Tanging ang mga pin mo sa page ng Mga Extension.
+Jumlah tab di pojok kanan atas, untuk mencari dan mengelompokkan.	Ang bilang ng tab sa kanang sulok sa itaas, para sa paghahanap at pagpapangkat.
+Pemakaian memori saat ini. Klik untuk melepas tab lain.	Kasalukuyang paggamit ng memorya. I-click upang i-unload ang iba pang mga tab.
+Tampil di samping gambar profil.	Ipinapakita sa tabi ng larawan sa profile.
+Kotak alamat	Address bar
+Isi kotak alamat	Mga nilalaman ng address bar
+Alamat lengkap muncul lagi saat kotaknya diklik.	Babalik ang buong address kapag na-click mo ang bar.
+Nama situs jelas, sisanya abu-abu	Malinaw ang pangalan ng site, ang iba ay kulay abo
+Bersih, hanya nama situs	Malinis, pangalan ng site lang
+Alamat lengkap	Buong web address
+Letak tulisan	Posisyon ng teksto
+Saat kotaknya tidak sedang diketik.	Habang hindi ka nagta-type dito.
+Rata kiri	I-align sa kaliwa
+Di tengah	Sa gitna
+Deretan bookmark di bawah kotak alamat. Ctrl+Shift+B.	Ang hilera ng mga bookmark sa ibaba ng address bar. Ctrl+Shift+B.
+Ikon saja	Mga icon lamang
+Nama disembunyikan supaya muat lebih banyak.	Itinatago ang mga pangalan para mas magkasya.
+Latar dan isi halaman yang muncul saat membuka tab baru.	Background at mga nilalaman ng pahina na ipinapakita sa isang bagong tab.
+Redupkan latar	Dim ang background
+Supaya tulisan tetap terbaca.	Pinapanatiling nababasa ang teksto.
+Tata letak	Layout
+Letak jam, pencarian, dan pintasan.	Kung saan napupunta ang orasan, paghahanap, at mga shortcut.
+Menu titik tiga	Tatlong tuldok na menu
+Aplikasi yang tampil duluan di pojok kanan atas.	Ang mga app na unang ipinakita sa kanang sulok sa itaas.
+Aplikasi Google	Google apps
+Ekosistem Pufutara	Pufutara ecosystem
+Jam	Orasan
+Jam besar di atas kotak pencarian.	Ang malaking orasan sa itaas ng box para sa paghahanap.
+Format 24 jam	24 na oras na format
+Matikan untuk 1 sampai 12.	I-off para sa 1 hanggang 12.
+Sapaan	Text ng pagbati
+Selamat pagi, siang, sore, atau malam.	Magandang umaga, hapon, o gabi.
+Sapaan sendiri	Ang iyong sariling pagbati
+Kosongkan untuk sapaan sesuai jam.	Iwanang walang laman para sa isang pagbati na kasunod ng oras.
+Semangat hari ini.	Magkaroon ng magandang araw.
+Pintasan situs	Mga shortcut sa website
+Deretan ikon situs favorit.	Ang hilera ng mga paboritong icon ng site.
+Diambil dari riwayat di komputer ini.	Kinuha mula sa kasaysayan sa computer na ito.
+Kotak catatan yang tersimpan sendiri.	Isang kahon ng tala na nagliligtas sa sarili.
+Bentuk pencarian	Hugis ng box para sa paghahanap
+Sudut kotak pencarian.	Mga sulok ng box para sa paghahanap.
+Ukuran pintasan	Laki ng shortcut
+Besar ikon situs.	Sukat ng mga icon ng site.
+Kecil	Maliit
+Besar	Malaki
+Pakai situs lain	Gumamit ng ibang website
+Isi alamat kalau tab baru mau langsung membuka situs tertentu.	Maglagay ng address kung dapat magbukas ang mga bagong tab sa isang partikular na site.
+Pencarian dan saran	Maghanap at mga mungkahi
+Mesin pencari, saran saat mengetik, dan AI.	Search engine, mga mungkahi habang nagta-type ka, at AI.
+Dari mesin pencari	Mula sa search engine
+Yang kamu ketik dikirim ke mesin pencari pilihanmu. Jendela privat tidak pernah mengirimnya.	Ang iyong tina-type ay ipinapadala sa iyong napiling search engine. Ang mga pribadong bintana ay hindi kailanman nagpapadala nito.
+Sumber saran	Pinagmulan ng mungkahi
+Mesin pencari buatan sendiri tidak punya saran, jadi pilih sumbernya di sini.	Ang iyong sariling mga search engine ay walang mga mungkahi, kaya piliin ang pinagmulan dito.
+Ikuti mesin pencari	Pareho sa search engine
+Dari riwayat	Mula sa kasaysayan ng pagba-browse
+Satu baris bisa dihapus langsung dari daftar saran, atau dengan Shift+Delete.	Maaari kang magtanggal ng linya sa mismong listahan ng mungkahi, o gamit ang Shift+Delete.
+Dari bookmark	Mula sa mga bookmark
+Bookmark yang cocok muncul paling atas.	Lumilitaw ang mga katugmang bookmark sa itaas.
+Pindah ke tab	Lumipat sa tab na ito
+Tab yang sudah terbuka muncul di saran, jadi tidak dibuka dua kali.	Ang mga tab na nakabukas na ay lumalabas sa mga suhestyon, kaya hindi sila nabuksan nang dalawang beses.
+Lengkapi alamat	Kumpletong mga address
+Ketik "you", Enter, langsung ke YouTube kalau kamu sering membukanya.	I-type ang “ikaw”, Enter, at dumiretso sa YouTube kung madalas mo itong bubuksan.
+AI dan jalan pintas	AI at mga shortcut
+Tombol Tanya AI	Button na “Tanungin ang AI”
+Dipakai di tab baru dan saat mengetik !ai.	Ginagamit sa mga bagong tab at kapag nagta-type ka ng !ai.
+Alamat AI	AI web address
+Tulis %s di tempat pertanyaan kalau situsnya mendukung.	Ilagay %s kung saan napupunta ang tanong kung sinusuportahan ito ng site.
+Jalan pintas tanda seru	Mga shortcut sa tandang padamdam
+!yt untuk YouTube, !ig, !w, dan ribuan lain. Kode yang tidak dikenal diteruskan ke Brave Search.	!yt for YouTube, !ig, !w, and thousands more. Unknown codes are passed on to Brave Search.
+Performa	Performance
+Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	Gaano kabilis ang pag-ikot ng fan: makatipid ng memorya, balanse, o buong lakas.
+Kecepatan kipas	Bilis ng bentilador
+Keadaan sekarang	Kasalukuyang katayuan
+Tab paling berat	Mga tab na gumagamit ng pinakamaraming memorya
+Memori tiap tab, dari yang terbesar.	Memory bawat tab, pinakamalaki muna.
+Atur sendiri	Mga manu-manong setting
+Tidurkan tab	Itulog ang mga tab
+Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	Ang mga tab na matagal mo nang hindi nabubuksan ay huminto sa paggamit ng processor. Manatiling gising ang mga tab na nagpe-play ng tunog.
+Setelah 1 jam	Pagkatapos ng 1 oras
+Batas memori	Limitasyon ng memorya
+Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	Kapag nalampasan, ang mga tab na hindi mo na tinitingnan ng pinakamatagal ay dini-load at muling naglo-load kapag binuksan. Ang mga naka-pin na tab, tab na nagpe-play ng tunog, o mga tab na pinupunan ay ligtas.
+Tanpa batas	Walang limitasyon
+1,5 GB	1.5 GB
+Hemat memori kartu grafis	I-save ang graphics memory
+Matikan kalau gulir terasa berat di layar 4K. Game 3D tetap memakai kartu grafis. Berlaku setelah dibuka ulang.	I-off kung mabigat ang pag-scroll sa isang 4K na screen. Ginagamit pa rin ng mga 3D na laro ang graphics card. Nalalapat pagkatapos ng pag-restart.
+Tahan putar otomatis	Ihinto ang autoplay
+Video dan suara menunggu sampai halamannya kamu klik. Berlaku setelah dibuka ulang.	Maghintay ang video at tunog hanggang sa i-click mo ang page. Nalalapat pagkatapos ng pag-restart.
+Situs yang tidak pernah tidur	Mga site na hindi natutulog
+Satu alamat per baris. Untuk musik, chat, atau halaman yang harus tetap jalan.	Isang address bawat linya. Para sa musika, chat, o mga page na dapat patuloy na tumatakbo.
+Privasi	Privacy
+Iklan, pelacak, DNS, dan jejak penjelajahan.	Mga ad, tracker, DNS, at mga bakas ng pagba-browse.
+Iklan dan pelacak	Mga ad at tagasubaybay
+Blokir iklan dan pelacak	I-block ang mga ad at tracker
+Situs yang boleh beriklan	Mga site na pinapayagang magpakita ng mga ad
+Satu alamat per baris.	Isang address bawat linya.
+Alamat iklan tambahan	Mga karagdagang ad address
+Ikut disaring di semua situs. Satu alamat per baris.	Na-filter din sa lahat ng site. Isang address bawat linya.
+Situs dan jaringan	Mga site at network
+Situs yang diblokir	Mga naka-block na website
+Tidak bisa dibuka sama sekali. Satu alamat per baris, subdomainnya ikut.	Hindi mabuksan lahat. Isang address bawat linya, kasama ang mga subdomain.
+Wajib lewat DNS ini	Laging kailanganin ang DNS na ito
+Kalau server DNS-nya mati, situs tidak bisa dibuka. Kalau dimatikan, DNS Windows dipakai sebagai cadangan.	Kung down ang DNS server, hindi mabubuksan ang mga site. Kapag naka-off, ginagamit ang Windows DNS bilang fallback.
+Riwayat, cache, cookie, dan data situs.	Kasaysayan, cache, cookies, at data ng site.
+Hapus data	Tanggalin ang data sa pagba-browse
+Kata sandi untuk profil dan situs, dan mode fokus untuk belajar.	Mga password para sa mga profile at site, at isang focus mode para sa pag-aaral.
+Kunci dan mode fokus	Mga lock at focus mode
+Kunci dengan kata sandi, atau tahan situs pengganggu selama belajar.	I-lock gamit ang isang password, o pigilin ang mga nakakagambalang site habang nag-aaral ka.
+Kata sandi tersimpan	Mga naka-save na password
+Lihat, impor, dan ubah sandi yang disimpan Flow.	Tingnan, i-import, at i-edit ang mga password na na-save Flow.
+Biarkan aplikasi AI menjelajah lewat Flow, bukan Chrome. Mati sampai kamu menyalakannya.	Hayaang mag-browse ang AI app sa Flow sa halip na sa Chrome. I-off hanggang i-on mo ito.
+Tempat simpan dan kecepatan unduhan.	Saan napupunta ang mga pag-download at kung gaano kabilis ang mga ito.
+Folder unduhan	Mga folder ng pag-download
+Folder Downloads milik Windows.	Ang folder ng Windows Downloads.
+Tanya lokasi	Magtanong kung saan mag-iipon
+Pilih tempat simpan setiap kali mengunduh.	Pumili ng lugar para sa bawat pag-download.
+Unduhan cepat	Mabilis na pag-download
+Berkas di atas 3 MB diambil lewat beberapa jalur sekaligus. Kalau servernya tidak mendukung, dipakai cara biasa.	Ang mga file na higit sa 3 MB ay kinukuha sa maraming koneksyon nang sabay-sabay. Kung hindi ito sinusuportahan ng server, ginagamit ang karaniwang paraan.
+Mati	Naka-off
+4 jalur	4 na koneksyon
+8 jalur	8 koneksyon
+16 jalur	16 na koneksyon
+Bagian pengaturan	Mga seksyon ng mga setting
+Cari pengaturan	Maghanap ng setting
+Tidak ada pengaturan yang cocok. Coba kata lain, misalnya "tab" atau "iklan".	Walang tumutugmang setting. Subukan ang isa pang salita, halimbawa “tab” o “mga ad”.
+Pembaruan	Mga update
+Lainnya	Higit pa
+Bentuk	Hugis
+Letak	Posisyon
+Tab gagal dibuka: {0}	Hindi mabuksan ang tab: {0}
+Tab baru di sebelahnya	Bagong tab sa tabi nito
+Duplikat	I-duplicate ang tab na ito
+Lepas sematan	I-unpin
+Sematkan tab	I-pin ang tab
+Masukkan ke grup baru	Idagdag sa isang bagong grupo
+grup tanpa nama	grupong walang pangalan
+Masukkan ke {0}	Idagdag sa pangkat na {0}
+Keluarkan dari grup	Alisin sa grupo
+Tukar sisi	Pagpalitin ang dalawang panig
+Akhiri layar terbagi	Tapusin ang split screen
+Layar terbagi dengan tab baru	Hatiin ang screen gamit ang bagong tab
+Layar terbagi dengan tab ini	Hatiin ang screen gamit ang tab na ito
+Lepas ke jendela baru	Lumipat sa isang bagong window
+Kembalikan ke jendela utama	Bumalik sa pangunahing window
+Tutup tab lain	Isara ang iba pang mga tab
+Tutup tab di sebelah kanan	Isara ang mga tab sa kanan
+Buka di tab baru	Buksan sa bagong tab
+Buka di latar belakang	Buksan sa background
+{0}. Klik untuk membuka.	{0}. I-click para buksan.
+Tab Angin tidak bisa dipindah ke jendela lain.	Ang Tab na Simoy ay hindi maaaring ilipat sa ibang window.
+Jendela ini hanya punya satu tab.	Ang window na ito ay may isang tab lamang.
+Google Gambar	Mga Larawan ng Google
+Google Berita	Google News
+Google Terjemahan	Google Translate
+Wikipedia Indonesia	Wikipedia sa Indonesia
+Wikipedia Inggris	English Wikipedia
+https://translate.google.com/?sl=auto&tl=id&text=%s	https://translate.google.com/?sl=auto&tl=tl&text=%s
+Taruh di kotak untuk diubah	Ilagay ito sa bar para i-edit
+Hapus dari riwayat	Alisin sa kasaysayan
+Grup	Grupo
+{0}: {1} tab. Klik untuk {2}, klik kanan untuk mengubah.	{0}: {1} na mga tab. Mag-click sa {2}, i-right click upang i-edit.
+membuka	palawakin
+melipat	tiklop
+Nama grup	Pangalan ng grupo
+Warna {0}	Kulay {0}
+Grup tab	Grupo ng mga tab
+Tab baru di grup ini	Bagong tab sa pangkat na ito
+Bubarkan grup	Alisin ang mga tab sa pangkat
+Tutup grup	Isara ang grupong ito
+{0} tab kembar ditutup. Ctrl+Shift+T untuk membukanya lagi.	Isinara ang {0} duplicate na tab. Ctrl+Shift+T upang muling buksan ang mga ito.
+Tidak ada tab kembar.	Walang mga duplicate na tab.
+{0} grup dibuat.	{0} pangkat ang ginawa.
+Belum ada dua tab dari situs yang sama di luar grup.	Wala pang dalawang tab mula sa parehong site sa labas ng isang grupo.
+Cari tab	Maghanap ng tab
+Tidak ada tab yang cocok.	Walang tugmang tab.
+Baru ditutup	Mga tab na kamakailang isinara
+{0} tab terbuka	{0} tab na bukas
+Grupkan per situs	Igrupo ang mga tab ayon sa website
+Tutup yang kembar	Isara ang mga duplicate na tab
+Lepas dari memori	I-unload mula sa memorya
+Bisukan atau bunyikan	I-on o i-off ang tunog
+Tegel	Mga tile sa sahig
+Kertas	Papel
+Kipas	Bentilador
+Bukit	Mga burol
+Kota	Skyline ng lungsod
+Fajar	Pagsikat ng araw
+Laguna	Lagoon
+Malam	Gabi
+Gambar sendiri	Ang iyong sariling larawan
+Halaman Flow	Pahina ng Flow ng browser
+Ini bagian dari browsernya, bukan situs web. Isinya ada di komputermu.	Ito ay bahagi ng browser, hindi isang website. Ang mga nilalaman nito ay nasa iyong computer.
+Koneksi aman	Secure na koneksyon
+Yang kamu kirim ke situs ini, seperti kata sandi, dienkripsi di perjalanan. Ini tidak menjamin pemilik situsnya jujur.	Ang ipinadala mo sa site na ito, gaya ng mga password, ay naka-encrypt sa daan. Hindi nito ginagarantiya na tapat ang may-ari ng site.
+Komputer ini	Ang computer na ito
+Server di komputer ini	Server sa computer na ito
+Halaman ini datang dari komputermu sendiri dan tidak lewat internet. Isi kata sandi hanya kalau kamu tahu program yang menjalankannya.	Ang page na ito ay nagmula sa sarili mong computer, hindi sa internet. Ipasok lamang ang mga password kung alam mo ang programa sa likod nito.
+Jaringan lokal	Lokal na network
+Jaringan lokal, jangan isi sandi penting	Lokal na network, huwag maglagay ng mahahalagang password
+Koneksi jaringan lokal, tidak dienkripsi	Lokal na koneksyon sa network, hindi naka-encrypt
+Orang lain di Wi-Fi yang sama bisa membaca yang kamu ketik. Jangan isi kata sandi yang kamu pakai di tempat lain.	Mababasa ng ibang tao sa parehong Wi-Fi ang tina-type mo. Huwag maglagay ng mga password na ginagamit mo sa ibang lugar.
+Tidak aman	Hindi secure ang koneksyon
+Tidak aman, jangan isi sandi	Hindi secure, huwag maglagay ng mga password
+Koneksi tidak aman	Hindi secure ang koneksyon
+Situs ini tidak mengenkripsi data. Kata sandi atau nomor kartu yang kamu kirim bisa dibaca orang lain.	Ang site na ito ay hindi naka-encrypt ng data. Maaaring basahin ng ibang tao ang mga password o numero ng card na iyong ipinadala.
+Sertifikat tidak dikenal	Hindi kilalang sertipiko
+Kamu memilih tetap membuka situs ini walau sertifikatnya tidak bisa diverifikasi. Bisa jadi yang menjawab bukan situs aslinya.	Pinili mong buksan ang site na ito kahit na hindi ma-verify ang certificate nito. Maaaring hindi ka nakikipag-usap sa totoong site.
+Diizinkan	Pinayagan
+Ditolak	Tinanggihan
+{0}: {1}. Klik untuk mengganti.	{0}: {1}. I-click upang baguhin.
+Hapus cookie dan data yang disimpan situs ini	Tanggalin ang cookies at data na inimbak ng site na ito
+Semua setelan situs ini	Lahat ng mga setting para sa site na ito
+Blokir iklan di sini	I-block ang mga ad dito
+Cookie	Cookies
+{0} cookie tersimpan	{0} cookies ang nakaimbak
+Tidak ada cookie	Walang cookies
+Hapus data {0}?	I-clear ang data ng {0}?
+Kamu akan keluar dari akun di situs ini, dan data yang disimpannya di komputer ini hilang.	Masa-sign out ka sa site na ito, at mawawala ang data na inimbak nito sa computer na ito.
+Data situs dihapus.	Na-clear ang data ng site.
+Kamera	Camera
+Mikrofon	Mikropono
+Lokasi	Access sa lokasyon
+Notifikasi	Mga abiso
+Papan klip	Clipboard
+Banyak unduhan	Maramihang pag-download
+Ubah berkas	I-edit ang mga file
+Atur jendela	Pamahalaan ang mga window ng app
+Daftar huruf	Listahan ng mga font
+Alat MIDI	Mga aparatong MIDI
+Sensor gerak	Mga sensor ng paggalaw
+Mode tamu tidak punya kunci situs.	Ang guest mode ay walang mga lock ng site.
+Buat dulu kata sandi kuncinya, lalu kunci situs ini.	Gumawa muna ng lock password, pagkatapos ay i-lock ang site na ito.
+{0} terkunci. Buka dengan kata sandi kunci.	Naka-lock ang {0}. Buksan ito gamit ang lock password.
+Situs yang diatur	Mga site na may mga setting
+Diblokir	Naka-block
+{0} izin diatur	Itinakda ang {0} mga pahintulot
+Belum diatur	Hindi naka-configure
+Blokir situs ini	I-block ang website na ito
+Tidak bisa dibuka sampai blokirnya dilepas.	Hindi mabubuksan hanggang sa i-unblock mo ito.
+Kunci dengan kata sandi	I-lock gamit ang isang password
+Lepas lewat halaman Kunci dan fokus.	Alisin ito sa Lock and focus page.
+Kata sandi kunci diminta sebelum situs terbuka.	Ang lock password ay hinihingi bago magbukas ang site.
+Atur	I-configure
+Jangan pernah tidurkan	Huwag kailanman patulugin
+Tabnya tetap jalan di latar, untuk musik, chat, atau halaman yang lama.	Ang mga tab nito ay patuloy na tumatakbo sa background, para sa musika, chat, o mabagal na pahina.
+Boleh beriklan	Payagan ang mga ad sa website na ito
+Pemblokir iklan dimatikan khusus di situs ini.	Ang ad blocker ay naka-off sa site na ito lamang.
+Klik sebuah izin untuk menggantinya: tanya dulu, diizinkan, atau ditolak.	Mag-click ng pahintulot upang baguhin ito: magtanong muna, pinapayagan, o tinanggihan.
+Tautan disalin tanpa penanda pelacak.	Kinopya ang link nang walang mga tracking tag.
+{0} diblokir.	Naka-block ang {0}.
+{0} bisa dibuka lagi.	Maaaring mabuksan muli {0}.
+Buka blokir situs	I-unblock ang website
+Kunci situs ini	I-lock ang website na ito gamit ang isang password
+Terjemahkan	Isalin
+Sembunyikan tombol Alat	Itago ang Tools button
+Tombol Alat disembunyikan. Alatnya tetap ada di menu titik tiga, dan tombolnya bisa dimunculkan lagi di Pengaturan.	Nakatago ang button ng mga tool. Ang mga tool ay nasa menu na may tatlong tuldok, at maaari mong ipakita muli ang button sa Mga Setting.
+Tautan atau tulisan	Link o text
+Isi kode QR	Mga nilalaman ng QR code
+Kode QR	QR code
+Salin gambar	Kopyahin ang larawan
+Gambar kode QR disalin.	Nakopya ang imahe ng QR code.
+Gambar tidak bisa disalin.	Hindi makopya ang larawan.
+Buka dulu halaman yang mau diterjemahkan.	Buksan ang page na gusto mong isalin muna.
+Teks asli dikembalikan.	Na-restore ang orihinal na text.
+Menerjemahkan. Teks halaman ini dikirim ke Google Translate.	Pagsasalin. Ang teksto ng pahinang ito ay ipinadala sa Google Translate.
+Penerjemah tidak menjawab. Coba lagi nanti.	Hindi sumagot ang tagasalin. Subukan ulit mamaya.
+Halaman ini tidak bisa diterjemahkan.	Hindi maisasalin ang pahinang ito.
+Buka dulu halaman yang ada videonya.	Magbukas muna ng page na may video.
+Klik video yang mau diunduh. Esc untuk batal.	I-click ang video na gusto mong i-download. Esc para kanselahin.
+Buka link di tab baru	Buksan ang link sa bagong tab
+Cari	Maghanap
+Terjemahkan halaman	Isalin ang pahina
+Lihat sumber halaman	Tingnan ang source code ng pahina
+Tinggalkan halaman ini?	Umalis sa page na ito?
+Perubahan yang belum disimpan bisa hilang.	Maaaring mawala ang mga hindi na-save na pagbabago.
+Pilih gambar latar beranda	Pumili ng larawan sa background ng bahay
+Pilih folder extension (berisi manifest.json)	Piliin ang folder ng extension (na may manifest.json)
+Pilih berkas extension	Piliin ang extension file
+Flow tidak bisa dibuka. Pastikan Microsoft Edge WebView2 Runtime terpasang.	Hindi makapagsimula Flow. Tiyaking naka-install ang Microsoft Edge WebView2 Runtime.
+Sambungan terputus.	Nawala ang koneksyon.
+Server menjawab {0}.	Sinagot ng server {0}.
+server menjawab {0}	sumagot ang server {0}
+Berkas di server berubah.	Nagbago ang file sa server.
+Berkas ini ditolak oleh pemindai Windows.	Tinanggihan ng Windows scanner ang file na ito.
+Daftar isi alat tidak terbaca.	Hindi mabasa ang listahan ng file ng tool.
+Isi alat pengunduh tidak cocok, jadi tidak dipasang.	Ang tool sa pag-download ay hindi tumugma sa checksum nito, kaya hindi ito na-install.
+Alat pengunduh tidak bisa disimpan.	Hindi ma-save ang tool sa pag-download.
+Situsnya meminta login, jadi video ini tidak bisa diambil.	Humihingi ng pag-sign in ang site, kaya hindi makuha ang video na ito.
+Tidak ada video yang bisa diunduh di halaman itu.	Walang video na mada-download sa page na iyon.
+Halaman itu tidak bisa dibuka. Periksa tautan dan internetmu.	Hindi mabuksan ang pahinang iyon. Suriin ang link at ang iyong internet.
+Video ini dilindungi DRM dan tidak bisa diunduh.	Ang video na ito ay protektado ng DRM at hindi mada-download.
+Unduhan gagal.	Nabigo ang pag-download.
+Alat pengunduh tidak bisa dijalankan.	Hindi masimulan ang tool sa pag-download.
+Menyiapkan alat pengunduh	Inihahanda ang tool sa pag-download
+Folder unduhan tidak bisa ditulis.	Hindi maaaring sulatan ang folder ng mga pag-download.
+Menggabungkan gambar dan suara	Pagsasama ng larawan at tunog
+Gambar dan suara gagal digabung ({0}).	Hindi maaaring pagsamahin ang larawan at tunog ({0}).
+Berkas tidak bisa dipindah ke folder unduhan.	Hindi mailipat ang file sa folder ng mga download.
+Mencari video	Hinahanap ang video
+berkas .crx rusak	ang .crx file ay nasira
+isinya terlalu besar	masyadong malaki ang laman nito
+tidak ada manifest.json yang sah	walang wastong manifest.json
+Extension tidak bisa dipasang: {0}.	Hindi ma-install ang extension: {0}.
+Folder itu bukan extension: manifest.json tidak ada.	Hindi extension ang folder na iyon: nawawala ang manifest.json.
+Tautan itu bukan alamat web.	Ang link na iyon ay hindi isang web address.
+Alamat harus diawali https://.	Ang address ay dapat magsimula sa https://.
+Berkas itu bukan skrip pengguna.	Ang file na iyon ay hindi isang script ng gumagamit.
+Unduhan dari Web Store gagal: {0}	Nabigo ang pag-download mula sa Web Store: {0}
+Mesin web menolak extension ini ({0}).	Tinanggihan ng web engine ang extension na ito ({0}).
+Tautan itu bukan halaman extension Chrome Web Store.	Ang link na iyon ay hindi isang pahina ng extension ng Chrome Web Store.
+alamat tidak sah	hindi wastong address
+tidak diizinkan: {0}	hindi pinapayagan: {0}
+pengalihan tidak sah	di-wastong pag-redirect
+pengalihan ke http ditolak	tinanggihan ang pag-redirect sa http
+pengalihan ke situs lain ditolak	tinanggihan ang pag-redirect sa ibang site
+terlalu banyak pengalihan	masyadong maraming pag-redirect
+jawaban terlalu besar	ang sagot ay masyadong malaki
+Alamat DNS tidak sah.	Di-wastong DNS address.
+Server DNS tidak memberi alamat.	Walang ibinigay na address ang DNS server.
+Ini bukan skrip pengguna: blok ==UserScript== dan @name tidak ada.	Ito ay hindi isang user script: ang ==UserScript== block at @name ay nawawala.
+Skrip tidak bisa disimpan.	Hindi ma-save ang script.
+isi skrip bukan teks	hindi text ang script
+Tidak bisa menghubungi server pembaruan.	Hindi maabot ang update server.
+Berkas pembaruan terlalu besar.	Masyadong malaki ang update file.
+Folder aplikasi tidak bisa ditulis.	Hindi maaaring sulatan ang folder ng app.
+Aplikasi sedang dipakai program lain.	Ang app ay ginagamit ng isa pang programa.
+Berkas baru gagal dipasang; versi lama tetap dipakai.	Hindi ma-install ang bagong file; ang lumang bersyon ay nananatiling ginagamit.
+Pembaruan sedang dipasang oleh profil lain.	Ini-install ng isa pang profile ang update.
+Info pembaruan tidak terbaca.	Hindi mabasa ang impormasyon sa pag-update.
+Alamat pembaruan tidak sah.	Di-wastong address sa pag-update.
+Isi pembaruan tidak cocok, jadi tidak dipasang.	Hindi tumugma ang update sa checksum nito, kaya hindi ito na-install.
+Bahasa baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	Ginagamit ang bagong wika pagkatapos mag-restart Flow. Magbubukas muli ang parehong mga tab.
+Bahasa (Language)	Wika (Language)
+Untuk menu, pengaturan, dan pesan Flow. Isi situs tidak berubah.	Para sa mga menu, setting, at mensahe ng Flow. Ang mga nilalaman ng site ay hindi nagbabago.
+Gagal memuat	Nabigong mag-load
+Tombol	Mga button
+Latar	Background
+Isi	Nilalaman
+Jejak	Nagba-browse ng mga bakas
+Halaman diterjemahkan, termasuk halaman lain di situs ini. Alt+T untuk kembali ke aslinya.	Isinalin ang pahina, kasama ang iba pang mga pahina sa site na ito. Pindutin ang Alt+T upang bumalik sa orihinal.
+Halaman ini sudah berbahasa {0}.	Ang pahinang ito ay nasa {0} na.
+Terjemahkan halaman ke	Isalin ang mga pahina sa
+Dipakai saat menekan Alt+T di situs berbahasa asing.	Ginagamit kapag pinindot mo ang Alt+T sa isang site sa ibang wika.
+Gambar profil di samping menu. Ctrl+Shift+M tetap jalan.	Larawan sa profile sa tabi ng menu. Gumagana pa rin ang Ctrl+Shift+M.
+Tampilkan teks asli	Ipakita ang orihinal na teksto
+Tampilkan semua	Ipakita ang lahat
+Buka gambar di tab baru	Buksan ang larawan sa bagong tab
+Bahasa ini belum bisa diunduh. Periksa internet, lalu coba lagi.	Hindi ma-download ang wikang ito. Suriin ang iyong internet, pagkatapos ay subukang muli.
+Bahasa ini tidak dikenal.	Hindi kilalang wika.
+Folder bookmark	Folder ng bookmark
+Tambah bookmark	Magdagdag ng bookmark
+Impor	Mag-import
+Ekspor	I-export
+Judul	Pamagat
+Folder	Folder
+Tanpa folder	Walang folder
+Buka semua	Buksan lahat
+Ubah nama	Palitan ang pangalan
+Ubah nama folder	Palitan ang pangalan ng folder
+Kosongkan untuk membubarkan foldernya. Bookmark di dalamnya tetap ada.	Iwanan itong walang laman upang alisin ang folder. Ang mga bookmark sa loob ay itinatago.
+Seret bookmark untuk mengurutkan atau memindahkannya ke folder lain.	I-drag ang mga bookmark upang muling ayusin ang mga ito o ilipat ang mga ito sa isa pang folder.
+Belum ada bookmark. Tekan Ctrl+D pada halaman yang ingin disimpan, atau impor dari browser lama.	Wala pang bookmark. Pindutin ang Ctrl+D sa isang page na gusto mong panatilihin, o i-import ang mga ito mula sa iyong lumang browser.
+Alamatnya harus alamat web, misalnya https://contoh.com.	Ang address ay dapat na isang web address, gaya ng https://example.com.
+Alamat ini sudah ada di bookmark.	Ang address na ito ay naka-bookmark na.
+Bookmark disimpan.	Nai-save ang bookmark.
+Tidak ada bookmark di berkas itu. Pakai berkas HTML hasil ekspor bookmark dari browser lama.	Walang mga bookmark ang file na iyon. Gamitin ang HTML file na na-export ng iyong lumang browser.
+{0} bookmark diimpor, {1} dilewati karena sudah ada.	{0} na) bookmark ang na-import, {1} ang nilaktawan dahil mayroon ka na ng mga ito.
+Bookmark diekspor. Berkasnya bisa dibuka browser lain.	Na-export ang mga bookmark. Maaaring buksan ng ibang mga browser ang file.
+Berkasnya tidak bisa ditulis di sana.	Hindi ma-save doon ang file.
+Spasi	Kalawakan
+Kiri	Kaliwa
+Atas	Pataas
+Kanan	Tama
+Bawah	Pababa
+Tekan tombolnya	Pindutin ang mga key
+Pakai Ctrl atau Alt, supaya tidak bentrok dengan mengetik.	Gamitin ang Ctrl o Alt para hindi ito makasagabal sa pag-type.
+Ctrl+Alt dipakai untuk mengetik simbol. Pilih yang lain.	Ang Ctrl+Alt ay ginagamit upang mag-type ng mga simbolo. Pumili ng isa pa.
+Tombol itu dipakai untuk menyalin dan menempel. Pilih yang lain.	Ang mga key na iyon ay ginagamit upang kopyahin at i-paste. Pumili ng iba.
+{0} sudah dipakai untuk "{1}".	{0} ay ginagamit na para sa “{1}”.
+{0} sudah dipakai Flow.	{0} ay ginagamit na ng Flow.
+Kembalikan bawaan	Ibalik ang mga default
+Klik sebuah tombol, lalu tekan kombinasi barunya. Backspace mematikannya, Esc membatalkan.	Mag-click ng key, pagkatapos ay pindutin ang bagong kumbinasyon. Ino-off ito ng backspace, kinakansela ang Esc.
+belum ada pintasan	wala pang shortcut
+Pakai EasyList dan EasyPrivacy	Gamitin ang EasyList at EasyPrivacy
+Daftar iklan dan pelacak buatan komunitas, diperbarui sendiri tiap 4 hari dari easylist.to. Ukurannya sekitar 4 MB. Kalau dimatikan, daftar pendek bawaan Flow yang dipakai.	Mga listahan ng mga ad at tracker na ginawa ng komunidad, awtomatikong ina-update bawat 4 na araw mula sa easylist.to. Mga 4 MB. Kapag naka-off, gumagamit ang Flow ng sarili nitong maikling listahan.
+Tab samping saat tidak dipakai	Mga side tab kapag hindi ginagamit
+Muncul lagi saat kursor menyentuh tepi jendela di sisi tab.	Bumabalik sila kapag hinawakan ng pointer ang gilid ng bintana sa gilid ng tab.
+Mengecil jadi ikon	Paliitin sa mga icon
+Hilang sepenuhnya	Itago nang lubusan
+Selalu terbuka	Palaging bukas
+Bookmark, riwayat, dan setelan disimpan di folder khusus Flow di Google Drive-mu. Flow tidak bisa membuka berkas Drive yang lain, dan sandi tidak ikut.	Ang mga bookmark, kasaysayan, at mga setting ay iniimbak sa isang pribadong Flow folder sa iyong Google Drive. Hindi mabuksan ng Flow ang anumang iba pang Drive file, at hindi kasama ang mga password.
+{0}, terakhir {1}	{0}, huling na-sync {1}
+Menyinkronkan...	Sini-sync...
+Pilih akunmu di tab Google yang terbuka.	Piliin ang iyong account sa tab na Google na bumukas.
+Sinkronisasi menyala. Masuk dengan akun yang sama di komputer lain.	Naka-on ang pag-sync. Mag-sign in gamit ang parehong account sa iyong iba pang mga computer.
+Berhenti menyinkronkan?	Ihinto ang pag-sync?
+Bookmark, riwayat, dan setelan di komputer ini tetap ada. Salinannya di Google Drive juga tetap ada untuk komputer lain.	Ang mga bookmark, kasaysayan at mga setting sa computer na ito ay pinananatili. Ang kopya sa Google Drive ay mananatili din para sa iyong iba pang mga computer.
+Berhenti	Tumigil ka
+Hapus salinan di Google Drive?	Tanggalin ang kopya sa Google Drive?
+Salinan di Drive dihapus permanen dan sinkronisasi di komputer ini berhenti. Isi di komputer ini tetap ada.	Permanenteng dine-delete ang kopya ng Drive at hihinto ang pag-sync sa computer na ito. Lahat ng bagay sa computer na ito ay pinananatili.
+Hapus salinan	Tanggalin ang kopya
+Sinkronkan	I-sync ngayon
+Masuk dengan Google	Mag-sign in gamit ang Google
+Sinkronisasi	I-sync
+Salinan di Google Drive	Kopyahin sa Google Drive
+Hapus kalau tidak ingin memakai sinkronisasi lagi.	Tanggalin ito kung ayaw mo nang gumamit ng pag-sync.
+Akun	Account
+Google tidak bisa dihubungi. Periksa internet.	Hindi maabot ang Google. Suriin ang iyong koneksyon sa internet.
+Login Google sudah tidak berlaku. Masuk lagi.	Ang iyong pag-sign in sa Google ay hindi na wasto. Mag-sign in muli.
+Google menolak permintaan ini. Coba lagi nanti.	Tinanggihan ng Google ang kahilingang ito. Subukan ulit mamaya.
+Sinkronisasi belum tersedia di versi ini.	Hindi pa available ang pag-sync sa bersyong ito.
+Google tidak memberi kunci masuk. Coba lagi.	Hindi nagbalik ang Google ng sign-in key. Subukan muli.
+Login Google tidak diselesaikan.	Hindi nakumpleto ang pag-sign in sa Google.
+Login Google dibatalkan.	Kinansela ang pag-sign in sa Google.
+Flow sudah tersambung. Tab ini boleh ditutup.	Flow ay konektado. Maaari mong isara ang tab na ito.
+Salinan di Google Drive dibuat Flow yang lebih baru. Perbarui Flow dulu.	Ang kopya ng Google Drive ay ginawa ng isang mas bagong Flow. I-update muna Flow.
+Agen AI bisa memakai Flow.	Maaaring gamitin ng mga ahente ng AI ang Flow.
+Lewat MCP, Claude, Cursor, dan aplikasi AI lain bisa membuka situs, membaca, mengeklik, dan mengetik di tabnya sendiri. Sandi dan kartu tidak bisa diisinya.	Sa pamamagitan ng MCP, Claude, Cursor, at iba pang AI app ay maaaring magbukas ng mga site, magbasa, mag-click, at mag-type sa sarili nilang mga tab. Hindi nila maaaring punan ang mga password o card.
+Agen AI: diizinkan	Mga ahente ng AI: pinapayagan
+Agen AI: mati	Mga ahente ng AI: naka-off
+Salin perintah Claude Code	Kopyahin ang utos ng Claude Code
+Satu tombol, banyak alat.	Isang buton, maraming gamit.
+Jadikan Flow browser utama	Gawing default na browser ang Flow
+Terjemahkan halaman ini (Alt+T)	Isalin ang pahinang ito (Alt+T)
+Terjemahkan halaman ini	Isalin ang pahinang ito
+Tampilkan teks asli (Alt+T)	Ipakita ang orihinal na teksto (Alt+T)
+Di ujung kotak alamat. Alt+T tetap jalan.	Sa dulo ng address bar. Gumagana pa rin ang Alt+T.
+Sehari-hari	Araw-araw
+Perlindungan	Proteksyon
+Alat untuk situs ini	Mga tool para sa site na ito
+Alat untuk situs ini (Alt+A)	Mga tool para sa site na ito (Alt+A)
+Halaman ini	Ang pahinang ito
+Ganti akun	Lumipat ng account
+Tambah akun	Magdagdag ng account
+Kelola akun	Pamahalaan ang mga account
+Sedang dipakai	Kasalukuyang ginagamit
+Begini tampilnya nanti	Ganito ang magiging hitsura nito
+Semua unduhan	Lahat ng pag-download
+Berkas dan video yang kamu unduh muncul di sini.	Lalabas dito ang mga file at video na na-download mo.
+Video dan tautan	Video at mga link
+Atur situs dan fokus	Mga kontrol at focus ng site
+Paling jelas	Pinakamatalim na larawan
+Pas untuk laptop	Angkop sa mga screen ng laptop
+Hemat kuota	Nagse-save ng mobile data
+Suara	Audio
+Tanpa gambar	Nang walang video
+Tempel tautan videonya di bawah	Idikit ang link ng video sa ibaba
+Menyaring alamat pengiklan dan pelacak yang dikenal. {0} diblokir sejak Flow dibuka.	I-filter ang mga kilalang ad at tracker address. Na-block ang {0} mula noong binuksan Flow.
+Tekan Alt+A di halaman mana pun, atau klik tombol Alat. Tanpa extension.	Pindutin ang Alt+A sa anumang page, o i-click ang Tools button. Hindi kailangan ng extension.
+Unduhan lewat banyak jalur.	Mga pag-download sa maraming koneksyon.
+Berkas di atas 3 MB dibagi ke beberapa sambungan sekaligus, seperti IDM. Sudah ada di dalam Flow, tanpa aplikasi tambahan.	Ang mga file na higit sa 3 MB ay nahahati sa maraming koneksyon nang sabay-sabay, tulad ng IDM. Built in Flow, walang karagdagang app na kailangan.
+Jumlah jalur unduhan	Bilang ng mga koneksyon sa pag-download
+Mulai ulang	I-restart
+{0} dimulai ulang.	{0} ay na-restart.
+Matikan	Patayin
+{0} dimatikan. Nyalakan lagi dari tombol Alat, Extension.	Naka-off ang {0}. I-on itong muli mula sa button na Mga Tool, Mga Extension.
+Lepas dari toolbar	I-unpin mula sa toolbar
+Lepas tab yang tidak dilihat	Ilabas ang mga tab na hindi mo tinitingnan
+Sembunyikan tombol ini	Itago ang button na ito
+Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	Nakatago ang button. Ipakita itong muli sa Mga Setting, Mga Pindutan at address.
+Atur tombol toolbar	I-customize ang mga pindutan ng toolbar
+Buka ulang Flow	I-restart Flow
+Tutup jendela ini	Isara ang window na ito
+Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Ang pag-right-click sa pindutan ng toolbar ay nagbubukas na ngayon ng isang menu sa halip na itago ito kaagad.
+Klik kanan ikon extension untuk membuka, memulai ulang, mematikan, atau melepasnya.	I-right-click ang icon ng extension upang buksan ito, i-restart ito, i-off ito, o alisin ito sa toolbar.
+Mematikan extension tidak lagi menghapus datanya.	Ang pag-off ng extension ay hindi na magtatanggal ng data nito.
+Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	Mas magaan ang mga bagong tab: mas kaunting oras ng processor ang ginagamit nila habang walang ginagawa.

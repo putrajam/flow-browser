@@ -1,0 +1,2 @@
+# Id klien OAuth "Desktop app" dari Google Cloud, lalu rahasia kliennya, satu per baris (baris # diabaikan).
+# Selama kosong, sinkronisasi tidak tampil di Flow. Cara membuatnya: AGENTS.md, bagian Sinkronisasi.

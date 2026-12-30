@@ -1,0 +1,1280 @@
+Tab {0} terbuka: {1}	Tabblad {0} geopend: {1}
+Agen AI	AI-agent
+Izinkan agen AI	Sta AI-agenten toe
+Claude, Cursor, dan aplikasi AI lain di komputer ini bisa membuka dan memakai situs lewat Flow, termasuk situs tempat kamu sudah masuk.	Claude, Cursor en andere AI-apps op deze computer kunnen sites openen en gebruiken via Flow, inclusief sites waarbij je bent aangemeld.
+Sambungkan	Verbinden
+Salin, lalu jalankan sekali di terminal.	Kopieer het en voer het vervolgens één keer uit in een terminal.
+Salin perintah	Kopieer de opdracht
+Perintah disalin. Tempel di terminal.	Commando gekopieerd. Plak het in een terminal.
+Claude Desktop, Cursor, dan lainnya	Claude Desktop, Cursor en anderen
+Tempel ke berkas pengaturan MCP aplikasinya.	Plak het in het MCP-instellingenbestand van de app.
+Salin setelan	Kopieer instellingen
+Setelan MCP disalin.	MCP-instellingen gekopieerd.
+Batasnya	Beperkingen
+Tab sendiri	Zijn eigen tabbladen
+Agen hanya melihat tab di grup "Agen AI" yang ia buka. Tab lain milikmu tidak terlihat.	De agent ziet alleen de geopende tabbladen in de groep 'AI-agent'. Uw andere tabbladen blijven ervoor verborgen.
+Sandi dan kartu	Wachtwoorden en kaarten
+Kolom sandi dan kartu tidak bisa diisi agen. Situs yang kamu kunci atau blokir tetap tertutup.	De agent kan geen wachtwoord- of kaartvelden invullen. Sites die u hebt vergrendeld of geblokkeerd, blijven gesloten.
+Tetap awasi	Houd het in de gaten
+Situs bisa menyelipkan perintah palsu untuk agen. Matikan kalau sedang tidak dipakai.	Sites kunnen valse instructies voor de agent doorgeven. Schakel dit uit als u het niet gebruikt.
+Buka profil {0}{1}	Profiel openen {0}{1}
+Mesin pencari utama	Standaardzoekmachine
+Dipakai di kotak alamat dan beranda.	Gebruikt in de adresbalk en op de startpagina.
+Jadikan utama	Als standaard instellen
+Ubah	Bewerken
+Hapus	Verwijderen
+Mesin pencari sendiri	Uw eigen zoekmachines
+Situs apa saja yang punya pencarian. Kodenya bisa langsung dipakai, misalnya !toko sepatu.	Elke site met een zoekpagina. De code werkt meteen, bijvoorbeeld !shop schoenen.
+Tambah	Toevoegen
+Tokoku	Mijn winkel
+toko	winkel
+https://tokoku.id/cari?q=%s	https://myshop.com/search?q=%s
+Simpan	Opslaan
+Batal	Annuleren
+Nama	Naam
+Kode	Code
+Alamat pencarian, dengan %s di tempat kata kunci	Zoekadres, met %s waar de zoekwoorden naartoe gaan
+Kode hanya boleh huruf, angka, titik, atau garis, tanpa spasi.	Een code kan alleen letters, cijfers, punten of streepjes bevatten, zonder spaties.
+Kode !{0} sudah dipakai.	De code! {0} is al in gebruik.
+Cari sesuatu di situsnya, salin alamat hasilnya, lalu ganti kata kuncinya dengan %s.	Zoek naar iets op de site, kopieer het resultaatadres en vervang vervolgens de zoekwoorden door %s.
+Alamat harus diawali https:// dan nama situs yang benar.	Het adres moet beginnen met https:// en een geldige sitenaam.
+Di jendela Setelan Windows, pilih Flow Browser, lalu tekan "Atur default".	Kies in Windows-instellingen Flow Browser en druk vervolgens op “Standaard instellen”.
+Windows menolak pendaftarannya. Coba pasang ulang Flow.	Windows weigerde de registratie. Probeer Flow opnieuw te installeren.
+Browser utama Windows	Standaard Windows-browser
+Memeriksa.	Controleren.
+Tautan dari program lain sudah terbuka di Flow.	Links van andere programma's zijn al geopend in Flow.
+Tautan dari WhatsApp, email, dan program lain belum terbuka di Flow.	Links van WhatsApp, e-mail en andere programma's openen nog niet in Flow.
+Jadikan Flow browser utama?	Flow als standaardbrowser instellen?
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di sini.	Links van WhatsApp, e-mail en andere programma's worden hier geopend.
+Jangan tanya lagi	Vraag het mij niet nog een keer
+Nanti	Later
+Melihat alamat dan judul semua tab	Bekijk het adres en de titel van elk tabblad
+Membaca dan mengubah riwayat	Lees en wijzig uw geschiedenis
+Membaca dan mengubah bookmark	Lees en wijzig uw bladwijzers
+Mengatur unduhan	Beheer downloads
+Membaca dan mengubah cookie	Cookies lezen en wijzigen
+Membaca papan klip	Lees het klembord
+Mengisi papan klip	Schrijf naar het klembord
+Melihat lalu lintas jaringan	Zie netwerkverkeer
+Menahan atau mengubah lalu lintas jaringan	Netwerkverkeer blokkeren of wijzigen
+Memblokir alamat tertentu	Blokkeer bepaalde adressen
+Memblokir atau mengubah permintaan situs	Siteverzoeken blokkeren of wijzigen
+Menjalankan kode di halaman	Voer code uit op pagina's
+Menjalankan skrip buatan pengguna	Voer gebruikersscripts uit
+Mengetahui lokasimu	Ken uw locatie
+Mengirim notifikasi	Meldingen verzenden
+Berbicara dengan program di komputermu	Praat met programma's op uw computer
+Mengatur proxy internet	Beheer uw internetproxy
+Mengelola extension lain	Beheer andere extensies
+Mengubah setelan privasi	Wijzig privacy-instellingen
+Mengendalikan halaman lewat alat pengembang	Beheer pagina's via ontwikkelaarstools
+Melihat perpindahan halaman	Bekijk tussen welke pagina's u beweegt
+Merekam layar	Neem het scherm op
+Merekam isi tab	Tabbladinhoud opnemen
+Meminta login akun	Vraag om accountaanmelding
+Menambah menu klik kanan	Voeg rechtermuisknopmenu-items toe
+Membaca tab saat kamu mengkliknya	Lees een tabblad wanneer u erop klikt
+Menyimpan data	Gegevens opslaan op de computer
+Hanya di {0}	Alleen op de website {0}
+Membaca dan mengubah semua situs	Lees en wijzig alle sites
+dan {0} lainnya	en {0} anderen
+Membaca dan mengubah {0}{1}	Lezen en wijzigen {0}{1}
+Tidak membaca situs mana pun	Leest geen enkele site
+Aktifkan {0}?	{0} inschakelen?
+Extension ini bisa:	Deze extensie kan:
+Aktifkan	Inschakelen
+Jangan pasang	Niet installeren
+Terpasang, tetapi mesin WebView2 tidak menyediakan izin skrip untuk extension. Pasang skripnya lewat bagian Skrip pengguna.	Geïnstalleerd, maar de WebView2-engine biedt geen scriptrechten voor extensies. Installeer het script in plaats daarvan onder Gebruikersscripts.
+{0} terpasang. Pakai dari tombol Alat, Extension, atau sematkan di toolbar.	{0} is geïnstalleerd. Gebruik het via de knop Extra, Extensies, of zet het vast op de werkbalk.
+Pasang dari Chrome Web Store	Installeer vanuit de Chrome Web Store
+Tempel tautan halaman extension di Chrome Web Store.	Plak de link naar een extensiepagina in de Chrome Web Store.
+Pasang	Installeren
+Mengunduh extension.	De extensie downloaden.
+Situs untuk {0}	Websites voor {0}
+Tulis situs yang boleh dibaca, pisahkan dengan koma. Kosongkan untuk kembali ke izin aslinya.	Maak een lijst van de sites die het kan lezen, gescheiden door komma's. Laat leeg om terug te gaan naar de oorspronkelijke machtigingen.
+"{0}" bukan alamat situs, jadi tidak ada yang diubah.	'{0}' is geen siteadres, dus er is niets veranderd.
+Izin situs disimpan. Muat ulang tab untuk menerapkan.	Sitetoegang opgeslagen. Laad uw tabbladen opnieuw om het toe te passen.
+tidak ada situs	geen websites
+Berjalan di: {0}	Werkt op: {0}
+situs yang sedang dibuka, selain itu bertanya dulu	de site die u geopend heeft; het vraagt eerst om een ander
+Menghubungi: {0}	Maakt verbinding met: {0}
+Menyimpan data di komputer ini	Slaat gegevens op deze computer op
+Skrip bisa membaca dan mengubah halaman di situs itu, termasuk yang kamu ketik. Pasang hanya dari pembuat yang kamu percaya.	Scripts kunnen pagina's op die sites lezen en wijzigen, inclusief wat u typt. Installeer alleen scripts van auteurs die u vertrouwt.
+Perbarui	Update
+{0} skrip {1}?	{0} het script {1}?
+{0} terpasang. Muat ulang tab untuk menjalankannya.	{0} is geïnstalleerd. Laad uw tabbladen opnieuw om het uit te voeren.
+Skrip dipasang dari jendela biasa, karena jendela privat tidak menjalankannya.	Installeer scripts vanuit een normaal venster, omdat privévensters ze niet uitvoeren.
+Membaca skrip.	Het script lezen.
+Isi skrip	Scriptcode
+Skrip baru	Nieuw gebruikersscript
+Buka Web Store	Open de webwinkel
+Dari tautan	Van een koppeling
+Dari .crx	Van .crx
+Dari folder	Uit een map
+Extension Chrome jalan di Flow, kecuali yang butuh fitur milik Google Chrome seperti sinkronisasi akun. Extension dan skrip tidak jalan di jendela privat.	Chrome-extensies werken in Flow, behalve degene die de eigen functies van Google Chrome nodig hebben, zoals accountsynchronisatie. Extensies en scripts worden niet uitgevoerd in privévensters.
+Belum ada extension. Buka Web Store, salin tautan halaman extension-nya, lalu pilih Dari tautan.	Nog geen extensies. Open de Webwinkel, kopieer de link naar een extensiepagina en kies vervolgens Van een link.
+Opsi	Opties
+Hapus {0}?	{0} verwijderen?
+Berkas extension ini dihapus dari Flow.	De bestanden van deze extensie worden uit Flow verwijderd.
+Extension dihapus. Muat ulang tab.	Extensie verwijderd. Laad uw tabbladen opnieuw.
+Muat ulang tab untuk menerapkan.	Laad uw tabbladen opnieuw om het toe te passen.
+Aktifkan {0}	{0} inschakelen
+Sematkan di toolbar	Vastmaken aan de werkbalk
+Kalau tidak, tetap bisa dibuka dari tombol Alat, Extension.	Als dat niet het geval is, kunt u het nog steeds openen via de knop Extra, Extensies.
+Extension ini tidak punya jendela kecil, jadi jalan sendiri.	Deze extensie heeft geen pop-up en werkt dus op zichzelf.
+Izin situs	Toegang tot websites
+Semua situs	Alle websites
+Atur situs	Kies websites
+Izin lain	Andere machtigingen
+Skrip di extension ini tidak jalan	Scripts in deze extensie worden niet uitgevoerd
+Mesin WebView2 tidak memberi izin itu ke extension. Pasang skripnya di Skrip pengguna, di bawah.	De WebView2-engine geeft extensies die toestemming niet. Installeer het script onder Gebruikersscripts hieronder.
+Skrip pengguna	Gebruikersscripts
+Skrip .user.js dari Greasy Fork dan sejenisnya, format yang sama dengan Tampermonkey. Klik tombol pasang di situsnya, dan Flow menawarkan untuk memasangnya.	.user.js-scripts van Greasy Fork en soortgelijke sites, in hetzelfde formaat als Tampermonkey. Klik op installeren op de site en Flow zal aanbieden om het te installeren.
+Cari di Greasy Fork	Blader door Vettige vork
+Tulis skrip	Schrijf een script
+Cabut izin	Toegang intrekken
+Izin situs tambahan dicabut.	Extra sitetoegang ingetrokken.
+Hapus skrip {0}?	Het script {0} verwijderen?
+Skrip dan data yang disimpannya dihapus.	Het script en de daarin opgeslagen gegevens worden verwijderd.
+Ikon extension disembunyikan. Extension tetap jalan, dan ikonnya bisa dimunculkan lagi di Pengaturan.	Extensiepictogrammen verborgen. Extensies blijven actief en u kunt de pictogrammen opnieuw weergeven in Instellingen.
+{0} dilepas dari toolbar. Buka lagi dari tombol Alat, Extension.	{0} is losgemaakt. Open het via de knop Extra, Extensies.
+Muat ulang tab yang sedang dipakai supaya {0} jalan di sana.	Laad het tabblad dat u gebruikt opnieuw, zodat {0} daar werkt.
+Lepas {0} dari toolbar	Maak {0} los van de werkbalk
+Sematkan {0} di toolbar	Zet {0} vast op de werkbalk
+Panel samping {0}	Zijpaneel: {0}
+Kelola extension	Beheer extensies
+Sembunyikan ikon extension	Extensiepictogrammen verbergen
+Tautan video	Videolink
+Isi tautan videonya dulu.	Voer eerst de videolink in.
+Unduh alat yt-dlp?	De yt-dlp-tool downloaden?
+Flow memakai yt-dlp, program sumber terbuka, untuk mengambil video. Ukurannya sekitar 23 MB, diunduh sekali dari github.com/yt-dlp dan isinya dicek sebelum dipakai. Setelah itu diperbarui sendiri.	Flow gebruikt yt-dlp, een open source programma, om video's op te halen. Het is ongeveer 23 MB groot, één keer gedownload van github.com/yt-dlp en gecontroleerd voor gebruik. Daarna updatet het zichzelf.
+Unduh alatnya	Download het hulpmiddel
+Unduh video	Video downloaden
+Tunjuk video di halaman	Wijs een video op de pagina aan
+Pemakaian pertama mengunduh alat 23 MB.	Voor het eerste gebruik wordt een tool van 23 MB gedownload.
+Unduh hanya yang boleh kamu simpan. Sebagian situs, termasuk YouTube, melarangnya di aturan mereka.{0}	Download alleen wat u mag houden. Sommige sites, waaronder YouTube, verbieden dit in hun voorwaarden. {0}
+15 menit	15 minuten
+25 menit	25 minuten
+50 menit	50 minuten
+1,5 jam	1,5 uur
+3 jam	3 uur
+Kunci ini menahan orang yang memakai browsermu. Berkas profil di komputer tidak ikut dienkripsi; untuk sandi, pakai brankas.	Dit slot houdt mensen tegen die uw browser gebruiken. Profielbestanden op de computer zijn niet gecodeerd; gebruik de kluis voor wachtwoorden.
+{0} detik	{0} seconden
+{0} menit	{0} minuten
+Terlalu banyak percobaan. Coba lagi {0} lagi.	Te veel pogingen. Probeer het opnieuw over {0}.
+Kata sandinya salah.	Verkeerd wachtwoord.
+Profil terkunci	Profiel vergrendeld
+Minimalkan	Minimaliseer
+Tutup	Sluiten
+Kata sandi kunci	Wachtwoord voor het slot
+Buka	Openen
+Profil ini terkunci.	Dit profiel is vergrendeld.
+Mode tamu	Gastmodus
+Profil lain	Een ander gebruikersprofiel
+Profil {0} terkunci.	Profiel {0} is vergrendeld.
+Situs terkunci sudah dikunci lagi.	Vergrendelde sites zijn opnieuw vergrendeld.
+Nyalakan dulu kunci profil, atau tambahkan situs.	Schakel eerst de profielvergrendeling in of voeg een site toe.
+Buat dulu kata sandi kuncinya.	Maak eerst het vergrendelingswachtwoord aan.
+Beranda	Startpagina
+Ke halaman lain	Ga naar een andere pagina
+Hentikan fokus	Stop de focusmodus
+Buka blokirnya	Verwijder het blok
+Buka situs	Open de website
+Sesi fokus selesai.	Focussessie afgerond.
+Fokus {0} mnt	Focusmodus, {0} min
+Mode fokus sampai {0}	Focusmodus tot {0}
+Fokus ketat {0}?	Strenge focus voor {0}?
+Sesi ini tidak bisa dihentikan sebelum waktunya habis, juga dengan membuka ulang Flow.	Deze sessie kan niet worden gestopt voordat de tijd om is, ook niet door Flow opnieuw te starten.
+Mulai	Beginnen
+Fokus dimulai, sampai {0}.	Focus begon, tot {0}.
+Isi dulu situs yang mau ditahan.	Voer de sites in die u als eerste moet tegenhouden.
+Fokus ketat berjalan sampai {0}.	Er is strikte focus tot en met {0}.
+Hentikan fokus sekarang?	De focusmodus nu stoppen?
+Masih ada {0} menit lagi.	Er zijn nog {0} minuten over.
+Hentikan	Stop
+Lanjut fokus	Ga door met de focusmodus
+Ganti kata sandi kunci	Wijzig het vergrendelingswachtwoord
+Tulis kata sandi yang sekarang.	Voer het huidige wachtwoord in.
+Lanjut	Volgende
+Kata sandi baru	Nieuw wachtwoord
+Minimal 4 karakter.	Minimaal 4 tekens.
+Kata sandi baru minimal 4 karakter.	Het nieuwe wachtwoord heeft minimaal 4 tekens nodig.
+Ulangi kata sandi baru	Herhaal het nieuwe wachtwoord
+Ganti	Wijzigen
+Dua isian tidak sama, jadi tidak diganti.	De twee vermeldingen komen niet overeen, dus er is niets gewijzigd.
+Kata sandi kunci diganti.	Vergrendelingswachtwoord gewijzigd.
+Minimal 4 karakter	Minimaal 4 tekens
+Ketik ulang	Typ het wachtwoord opnieuw
+Ulangi	Herhaal het wachtwoord
+Dua isian tidak sama.	De twee vermeldingen komen niet overeen.
+Kunci gagal dibuat.	Het slot kan niet worden gemaakt.
+contoh.com	example.com
+Situs yang mau dikunci	Website om te vergrendelen
+Kunci situs	Vergrendel de website
+Tulis alamat situsnya, misalnya contoh.com.	Voer het siteadres in, bijvoorbeeld example.com.
+Lepas	Verwijderen
+Lepas kunci {0}?	Verwijder de vergrendeling op {0}?
+Situs ini bisa dibuka lagi tanpa kata sandi.	Deze site kan weer zonder wachtwoord worden geopend.
+Fokus sampai {0}	Focusmodus tot {0}
+Sesi ketat, jadi tidak bisa dihentikan.	Strikte sessie, dus niet te stoppen.
+{0} situs ditahan. {1}	{0} sites zijn achtergehouden. {1}
+Lama sesi	Sessie duur
+Situs yang ditahan	Sites om tegen te houden
+Satu alamat per baris. Subdomainnya ikut tertahan.	Eén adres per regel. Subdomeinen worden ook tegengehouden.
+Ketat	Streng
+Sesi tidak bisa dihentikan sebelum waktunya habis.	De sessie kan niet worden gestopt voordat de tijd om is.
+Mulai fokus	Start de focusmodus
+Tab yang sudah terbuka ikut ditutup layar, tapi isinya tidak hilang.	Reeds geopende tabbladen worden ook bedekt, maar er gaat niets verloren.
+Mode fokus	Focusmodus
+Kunci	Vergrendeling
+{0} Lupa kata sandinya berarti kamu tidak bisa membukanya dari Flow.	{0} Als je het wachtwoord vergeet, kun je het niet openen vanuit Flow.
+Buat kata sandi	Wachtwoord aanmaken
+Kunci profil ini	Vergrendel dit profiel
+Kata sandi diminta tiap kali profil ini dibuka.	Elke keer dat dit profiel wordt geopend, wordt om het wachtwoord gevraagd.
+Matikan kunci profil?	De profielvergrendeling uitschakelen?
+Siapa pun yang memakai komputer ini bisa membuka profil ini.	Iedereen die deze computer gebruikt, kan dit profiel openen.
+Kunci otomatis	Automatisch vergrendelen
+Saat komputer tidak disentuh. Tidak berlaku selama ada tab yang bersuara.	Wanneer de computer met rust wordt gelaten. Geldt niet terwijl een tabblad geluid afspeelt.
+Jangan	Nooit
+Setelah 1 menit	Na 1 minuut
+Setelah 5 menit	Na 5 minuten
+Setelah 15 menit	Na 15 minuten
+Setelah 30 menit	Na 30 minuten
+Longgarkan kunci otomatis?	Automatische vergrendeling losmaken?
+Kunci sekarang	Vergrendel nu
+Hapus kunci	Verwijder het slot
+Melepas kunci profil dan semua situs.	Verwijdert de vergrendeling van het profiel en alle sites.
+Hapus semua kunci?	Alle sloten verwijderen?
+Profil dan situsmu bisa dibuka lagi tanpa kata sandi.	Uw profiel en sites kunnen weer zonder wachtwoord worden geopend.
+Situs terkunci	Vergrendelde websites
+Kata sandi diminta sekali, lalu situsnya terbuka sampai Flow ditutup atau dikunci lagi. Berlaku di profil ini, bukan di mode tamu atau browser lain.	Er wordt één keer om het wachtwoord gevraagd, daarna blijft de site open totdat Flow sluit of weer wordt vergrendeld. Geldt voor dit profiel, niet voor de gastmodus of andere browsers.
+id-ID	nl-NL
+Ganti latar	Achtergrond wijzigen
+Latar tab baru	Nieuwe tabbladachtergrond
+Redupkan	Dim het beeld
+Isi di tengah	Inhoud gecentreerd
+Isi di kiri	Inhoud aan de linkerkant
+Aplikasi	Toepassingen
+Aplikasi Google dan Pufutara	Google- en Pufutara apps
+Ganti profil	Profiel wisselen
+Cari, ketik alamat, atau !yt lagu	Zoek, typ een adres of !yt -muziek
+Cari atau ketik alamat	Zoek of typ een adres
+Saran	Suggesties
+Riwayat, cookie, dan tab di jendela ini tidak disimpan setelah ditutup. Berkas yang kamu unduh dan bookmark yang kamu buat tetap ada. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	Geschiedenis, cookies en tabbladen in dit venster worden niet bewaard nadat u het sluit. Bestanden die u downloadt en bladwijzers die u maakt, blijven behouden. Uw internetprovider en de sites die u opent, kunnen uw bezoeken nog steeds zien.
+Sering dibuka	Vaak bezocht
+Catatan	Notities
+Tersimpan otomatis di komputer ini	Automatisch opgeslagen op deze computer
+Tambah situs	Website toevoegen
+Alamat	Webadres
+Dokumen	Documenten
+Slide	Dia's
+Kalender	Kalender
+Foto	Foto's
+Terjemahan	Vertalen
+Formulir	Formulieren
+Kelola akun Google	Beheer Google-account
+Lihat Ekosistem Pufutara	Bekijk het Pufutara ecosysteem
+Tanya {0}	Vraag het aan de assistent {0}
+Mode tamu. Semua dihapus saat ditutup.	Gastmodus. Bij afsluiten wordt alles verwijderd.
+Profil: {0}. Klik untuk ganti.	Profiel: {0}. Klik om te wisselen.
+Ubah situs	Website bewerken
+Ubah atau hapus {0}	Bewerk of verwijder {0}
+Selamat pagi.	Goedemorgen.
+Selamat siang.	Goedemiddag.
+Selamat sore.	Goedemiddag.
+Selamat malam.	Goedenavond.
+Cari di web	Zoek op internet
+Isi nama dan alamat yang benar, misalnya youtube.com.	Voer een geldige naam en adres in, bijvoorbeeld youtube.com.
+Nama itu sudah dipakai. Pilih nama lain.	Die naam is al in gebruik. Kies een andere.
+Jendela privat	Privévenster
+Tab Angin	Briestabblad
+Lewat, lalu hilang. Tab ini tidak menulis riwayat, dan menutup dirinya sendiri saat waktunya habis; sisa menitnya ada di tabnya. Cookie dan login di sini terpisah dari tab lain dan ikut hilang. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	Gaat voorbij, dan is het weg. Dit tabblad schrijft geen geschiedenis en sluit zichzelf als de tijd om is; de resterende minuten worden op het tabblad weergegeven. Cookies en aanmeldingen staan hier los van andere tabbladen en verdwijnen daarmee. Uw internetprovider en de sites die u opent, kunnen uw bezoeken nog steeds zien.
+Tab baru (Ctrl+T)	Nieuw tabblad (Ctrl+T)
+Tab baru	Nieuw tabblad
+Daftar tab	Tablijst
+Perbesar / Pulihkan	Maximaliseren / herstellen
+Kembali (Alt+Kiri)	Terug (Alt+Left)
+Kembali	Terug
+Maju (Alt+Kanan)	Vooruit (Alt+Right)
+Maju	Vooruit
+Muat ulang (Ctrl+R)	Herladen (Ctrl+R)
+Muat ulang	Vernieuwen
+Beranda (Alt+Home)	Thuis (Alt+Home)
+Informasi situs	Website-informatie
+Unduh video di halaman ini	Download de video op deze pagina
+Unduhan (Ctrl+J)	Downloads (Ctrl+J)
+Unduhan	Downloads
+Versi baru sudah siap	Er is een nieuwe versie klaar
+Pemakaian memori. Klik untuk melepas tab lain	Geheugengebruik. Klik om andere tabbladen te verwijderen
+Memori	Computergeheugen
+Profil (Ctrl+Shift+M)	Profiel (Ctrl+Shift+M)
+Profil	Profiel
+Menu Flow	Menu van Flow
+Buka ulang untuk memperbarui	Start opnieuw op om te updaten
+Jendela baru	Nieuw venster
+Riwayat	Geschiedenis
+Kata sandi	Wachtwoorden
+Kunci dan fokus	Vergrendeling en focus
+Perkecil zoom	Uitzoomen
+Perbesar zoom	Inzoomen
+Layar penuh	Volledig scherm
+Bar bookmark	Bladwijzerbalk
+Layar terbagi	Gesplitst scherm
+Mode baca	Leesmodus
+Tangkap layar	Schermafbeelding
+Video mengambang	Zwevende video
+Temukan di halaman	Zoek op pagina
+Cetak	Afdrukken
+Simpan halaman	Pagina opslaan
+Cari tab dan perintah	Zoektabbladen en -opdrachten
+Pengelola tab	Tabbladbeheer
+Pintasan keyboard	Sneltoetsen
+Alat pengembang	Ontwikkelaarstools
+Hapus data penjelajahan	Browsegegevens wissen
+Pengaturan	Instellingen
+Keluar	Afsluiten
+Alat	Hulpmiddelen
+Info situs	Website-informatie
+Buka folder	Map openen
+Kelola bookmark	Beheer bladwijzers
+Sebelumnya (Shift+Enter)	Vorige (Shift+Enter)
+Berikutnya (Enter)	Volgende (Enter)
+Tutup (Esc)	Sluiten (Esc)
+Geser batas layar terbagi	Sleep om de grootte van de splitsing te wijzigen
+Geser lebar panel samping	Sleep om het formaat van het zijpaneel te wijzigen
+Tutup panel samping	Zijpaneel sluiten
+Izinkan akses?	Toegang toestaan?
+Blokir	Blokkeren
+Sekali saja	Alleen deze keer
+Selalu izinkan	Altijd toestaan
+Konfirmasi	Bevestiging
+Blokir dialog halaman ini	Blokkeer dialogen vanaf deze pagina
+Lanjutkan	Doorgaan
+Cari tab, bookmark, atau perintah	Zoektabbladen, bladwijzers of opdrachten
+Polos	Effen kleur
+Laut	Oceaan
+Hutan	Woud
+Senja	Avondschemering
+Anggur	Druif
+Tinta	Inkt
+Langit	Lucht
+Bata	Baksteen
+Zaitun	Olijf
+Mawar	Roos
+Madu	Honing
+Batu	Steen
+Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	Het geheugen was {0}, nu {1}. Tabbladen die geluid afspelen of worden ingevuld, werden met rust gelaten.
+Hemat	Zuinig
+Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	Tabbladen slapen na 5 minuten, het geheugen is beperkt tot 1 GB.
+Seimbang	Gebalanceerd
+Tab ditinggal 30 menit tidur, memori tidak dibatasi.	Tabs slapen na 30 minuten, het geheugen is niet beperkt.
+Kencang	Volle kracht
+Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	Tabbladen slapen nooit, pagina's worden getekend door de grafische kaart. Voor sterke computers en games.
+Cara menggambar halaman berubah setelah Flow dibuka ulang.	De manier waarop pagina's worden getekend verandert nadat Flow opnieuw is opgestart.
+WebGL mati, jadi game 3D tidak jalan. Coba perbarui driver kartu grafismu.	WebGL is uitgeschakeld, dus 3D-games kunnen niet worden uitgevoerd. Probeer uw grafische stuurprogramma bij te werken.
+Digambar prosesor ({0}), jadi game 3D akan berat. Coba perbarui driver kartu grafismu.	Getrokken door de processor ({0}), dus 3D-games zullen traag zijn. Probeer uw grafische stuurprogramma bij te werken.
+, WebGPU menyala	, WebGPU is ingeschakeld
+{0}. WebGL 2 menyala{1}. Siap untuk game 3D.	{0}. WebGL 2 staat op {1}. Klaar voor 3D-games.
+Tab Angin: hilang sendiri dalam {0} menit, tanpa riwayat	Briestabblad: verdwijnt over {0} minuten, laat geen geschiedenis achter
+Tab Angin sudah berlalu. Riwayat dan cookie-nya ikut hilang.	Briestabblad is voorbij. De geschiedenis en cookies zijn ook verdwenen.
+Gambar latar dipasang.	Achtergrondafbeelding ingesteld.
+baru	nieuw
+Versi {0} sudah terpasang. Dipakai saat Flow dibuka lagi.	Versie {0} is geïnstalleerd. Het zal worden gebruikt de volgende keer dat Flow wordt geopend.
+Versi {0} sudah terpasang. Buka ulang untuk memakainya.	Versie {0} is geïnstalleerd. Start opnieuw op om het te gebruiken.
+Versi {0} sudah yang terbaru.	Versie {0} is de nieuwste.
+Memeriksa pembaruan.	Controleren op updates.
+Versi {0}.	Versie {0}.
+Flow diperbarui ke {0}	Flow is bijgewerkt naar {0}
+{0}\n\nLogin, bookmark, dan sandimu tidak berubah.	{0}\n \n Je aanmeldingen, bladwijzers en wachtwoorden blijven ongewijzigd.
+Lihat panduan	Laat de gids zien
+Pasang versi {0} sekarang?	Nu versie {0} installeren?
+Flow ditutup sebentar lalu terbuka lagi dengan tab yang sama. Login tetap ada. Kalau ada formulir yang belum dikirim, kirim dulu.	Flow wordt kort gesloten en vervolgens opnieuw geopend met dezelfde tabbladen. U blijft aangemeld. Als u een niet-verzonden formulier heeft, verzend dit dan eerst.
+Buka ulang	Opnieuw starten
+resep nasi goreng	recept voor gebakken rijst
+Jelaskan inflasi pakai contoh warung	Leg de inflatie uit aan de hand van een eetkraam
+Kemarin gorengan 1.000, sekarang 1.500. Uangnya sama, dapatnya lebih sedikit.	Gisteren kostte een tussendoortje 1.000, vandaag 1.500. Hetzelfde geld, minder snacks.
+{1}Tab Angin	{1}Briestabblad
+Selamat datang di Flow.	Welkom bij Flow.
+Beberapa langkah pendek, satu hal di tiap langkah. Semuanya bisa diubah lagi di Pengaturan.	Een paar korte stappen, één ding tegelijk. Je kunt dit later allemaal wijzigen in Instellingen.
+Terang atau gelap?	Licht thema of donker thema?
+Jendela ini langsung ikut berubah.	Dit venster verandert meteen.
+Pilih warnanya.	Kies de kleur.
+Warna tombol dan jendela. Warna lain bisa dibuat sendiri nanti.	De kleur van knoppen en vensters. Je kunt er later zelf een maken.
+Tab di mana?	Waar moeten tabbladen naartoe?
+Di samping lebih lega kalau tabmu banyak.	De zijkant heeft meer ruimte als je veel tabbladen aanhoudt.
+Bar bookmark: {0}	Bladwijzerbalk: {0}
+tampil	zichtbaar
+sembunyi	verborgen
+Seberapa kencang kipasnya?	Hoe snel moet de ventilator draaien?
+Hemat untuk RAM kecil, Kencang untuk game dan komputer kuat.	Bespaar voor weinig RAM, volledige snelheid voor games en sterke computers.
+Mencari lewat apa?	Welke zoekmachine?
+Mesin pencari	Zoekmachine
+Bertanya ke AI mana?	Welke AI vraag je?
+Jadi tombol di beranda. Akunnya tetap akunmu sendiri di situs itu.	Het wordt een knop op de startpagina. Op die site gebruikt u uw eigen account.
+Tombol Tanya AI membuka	De Ask AI-knop wordt geopend
+Ketik !yt, langsung ke YouTube.	Typ !yt en ga rechtstreeks naar YouTube.
+Tanda seru dan kode situs, namanya bang. Coba di sini.	Een uitroepteken en een sitecode: dat is een knal. Probeer het hier.
+!yt lagu tidur	!yt sleep music
+Coba bang	Probeer een bang
+Mencari "{0}" di {1}.	Zoeken naar “{0}” op {1}.
+Membuka pengunduh video untuk tautan itu.	Opent de video-downloader voor die link.
+Membuka {0}.	Opent {0}.
+!ig kucing	!ig cats
+!shopee sepatu	!shopee shoes
+!ai jelaskan inflasi	!ai explain inflation
+AI pilihanmu	De AI die je hebt gekozen
+Unduh video dari halamannya.	Download video's van de pagina.
+Di YouTube, Instagram, TikTok, dan situs video lain, tombol unduh muncul di kotak alamat. Pemakaian pertama mengunduh alatnya, 23 MB.	Op YouTube, Instagram, TikTok en andere videosites verschijnt een downloadknop in de adresbalk. Bij eerste gebruik wordt de tool gedownload, 23 MB.
+Tab Angin: lewat, lalu hilang.	Briestabblad: voorbij, dan weg.
+Ctrl+Shift+K membuka tab privat yang menutup dirinya sendiri setelah 10 menit. Riwayat dan cookie-nya tidak tersisa.	Ctrl+Shift+K opent een privétabblad dat zichzelf na 10 minuten sluit. Er blijven geen geschiedenis of cookies achter.
+Extension Chrome bisa dipasang.	Chrome-extensies werken hier.
+Salin alamatnya dari Chrome Web Store, lalu buka menu, Extension, Dari tautan. Baca izin yang diminta sebelum mengaktifkan.	Kopieer het adres uit de Chrome Web Store en open vervolgens het menu Extensie, Via een link. Lees de machtigingen voordat u deze inschakelt.
+Jadikan browser utama?	Er uw standaardbrowser van maken?
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di Flow. Windows membuka halamannya, kamu yang memilih di sana.	Links van WhatsApp, e-mail en andere programma's worden geopend in Flow. Windows opent de pagina en daar maakt u de keuze.
+Buka Setelan Windows	Open Windows-instellingen
+Profil dan situs bisa dikunci.	Profielen en sites kunnen worden vergrendeld.
+Kata sandi diminta sebelum profil atau situs pilihanmu terbuka. Kalau mau memakainya, atur nanti di Pengaturan, Kunci dan fokus.	Er wordt om een wachtwoord gevraagd voordat het profiel of de sites die u kiest worden geopend. Stel het later in via Instellingen, Vergrendelen en scherpstellen.
+Langkah {0} dari {1}	Stap {0} van {1}
+Mulai menjelajah	Begin met surfen op internet
+Sambutan	Welkom
+Lewati	Overslaan
+Permainan Orbit Dodge	Baan ontwijken spel
+Main Orbit Dodge	Speel Baan ontwijken
+Terbaik {0}	Beste score {0}
+Main lagi	Speel het spel opnieuw
+Setelan situs	Website-instellingen
+Tentang	Over
+Halaman tidak ada	Pagina niet gevonden
+Hari ini	Vandaag
+Kemarin	Gisteren
+Cari di riwayat...	Zoekgeschiedenis...
+Hapus semua	Verwijder alles
+Hapus semua riwayat?	Alle geschiedenis verwijderen?
+Seluruh riwayat penjelajahan akan dihapus permanen.	Uw volledige browsegeschiedenis wordt permanent verwijderd.
+Riwayat dibersihkan.	Geschiedenis gewist.
+Belum ada riwayat yang cocok.	Nog geen overeenkomende geschiedenis.
+Belum ada berkas yang diunduh.	Nog geen bestanden gedownload.
+Jeda	Pauzeren
+Tampilkan	Tonen
+Berkas tanpa nama	Naamloze bestand
+{0} detik lagi	{0} seconden resterend
+{0} menit lagi	{0} minuten resterend
+{0} jam {1} menit lagi	{0} uur {1} minuten resterend
+Selesai	Klaar
+Selesai • {0}	Klaar • {0}
+Dibatalkan	Downloaden geannuleerd
+Terganggu	Downloaden onderbroken
+lewat {0} jalur	meer dan {0} verbindingen
+, {0}/dtk{1}	, {0}/s{1}
+{0} dari {1}{2}{3}	{0} van {1}{2}{3}
+{0} diunduh	{0} gedownload
+Belum ada unduhan	Nog geen downloads
+Ya	Ja
+Oke	OK
+Tidak	Nee
+Izinkan skrip menghubungi situs ini?	Laat het script contact opnemen met deze site?
+Sebuah skrip pengguna ingin mengambil atau mengirim data ke situs yang tidak ada di daftarnya.	Een gebruikersscript wil gegevens ophalen of verzenden naar een site die niet op de lijst staat.
+Izinkan akses kamera?	Cameratoegang toestaan?
+Situs ini ingin menggunakan kamera kamu untuk mengambil gambar atau video.	Deze site wil je camera gebruiken om foto's of video's te maken.
+Izinkan akses mikrofon?	Microfoontoegang toestaan?
+Situs ini ingin menggunakan mikrofon kamu untuk merekam suara.	Deze site wil je microfoon gebruiken om geluid op te nemen.
+Izinkan kamera & mikrofon?	Camera en microfoon toestaan?
+Situs ini ingin menggunakan kamera dan mikrofon kamu.	Deze site wil je camera en microfoon gebruiken.
+Izinkan lokasi kamu?	Uw locatie toestaan?
+Situs ini ingin mengetahui lokasi kamu saat ini.	Deze site wil uw huidige locatie weten.
+Izinkan notifikasi?	Meldingen toestaan?
+Situs ini ingin mengirim notifikasi ke perangkat kamu.	Deze site wil meldingen naar uw apparaat sturen.
+Izinkan membaca papan klip?	Lezen van het klembord toestaan?
+Situs ini ingin membaca isi papan klip kamu.	Deze site wil uw klembord lezen.
+Izinkan perangkat MIDI?	MIDI-apparaten toestaan?
+Situs ini ingin mengakses perangkat MIDI.	Deze site wil toegang tot MIDI-apparaten.
+Izinkan mode layar penuh?	Volledig scherm toestaan?
+Situs ini ingin ditampilkan dalam mode layar penuh.	Deze site wil op volledig scherm worden weergegeven.
+Izinkan kunci penunjuk?	Aanwijzervergrendeling toestaan?
+Situs ini ingin mengunci penunjuk tetikus kamu.	Deze site wil uw muisaanwijzer vergrendelen.
+Izinkan berbagi layar?	Scherm delen toestaan?
+Situs ini ingin menampilkan atau merekam layar kamu.	Deze site wil uw scherm weergeven of opnemen.
+Izinkan membuka aplikasi?	Openen van een app toestaan?
+Situs ini ingin membuka aplikasi eksternal.	Deze site wil een externe app openen.
+Situs ini meminta izin "{0}".	Deze site vraagt om de toestemming '{0}'.
+Skrip {0} ke {1}	Script {0} tot {1}
+Permintaan dari: {0}	Verzoek van: {0}
+Permintaan dari situs ini	Aanvraag via deze site
+Ubah bookmark	Bladwijzer bewerken
+Bookmark dihapus.	Bladwijzer verwijderd.
+Riwayat dihapus.	Geschiedenisinvoer verwijderd.
+Buat kata sandi utama. Semua sandi dikunci dengannya dan tak bisa dibuka tanpa itu, bahkan oleh program lain di komputer ini. Lupa kata sandi utama = semua sandi hilang dan tidak bisa dipulihkan.	Maak een hoofdwachtwoord. Alle wachtwoorden zijn ermee vergrendeld en kunnen zonder deze niet worden geopend, ook niet door andere programma's op deze computer. Vergeet het hoofdwachtwoord = alle wachtwoorden zijn verloren en kunnen niet worden hersteld.
+Minimal 8 karakter	Minimaal 8 tekens
+Buat kata sandi utama	Hoofdwachtwoord maken
+Kata sandi utama minimal 8 karakter.	Het hoofdwachtwoord heeft minimaal 8 tekens nodig.
+Brankas sandi dibuat.	Wachtwoordkluis gemaakt.
+Gagal membuat brankas.	Kan de kluis niet maken.
+Kata sandi utama	Hoofdwachtwoord
+Masukkan kata sandi utama untuk membuka brankas.	Voer het hoofdwachtwoord in om de kluis te openen.
+Brankas terbuka.	Kluis ontgrendeld.
+Kata sandi utama salah.	Verkeerd hoofdwachtwoord.
+Ubah sandi	Wachtwoord bewerken
+Tambah sandi	Wachtwoord toevoegen
+Nama pengguna atau email	Gebruikersnaam of e-mailadres
+Sandi	Wachtwoord
+Lihat	Tonen
+Sembunyikan	Verbergen
+Sandi tidak boleh kosong.	Het wachtwoord mag niet leeg zijn.
+Sandi disimpan.	Wachtwoord opgeslagen.
+Alamat situs	Site-adres
+Nama pengguna	Gebruikersnaam
+Berkas itu bukan ekspor sandi yang dikenal. Kolomnya harus memuat url, username, dan password.	Dat bestand is geen bekende wachtwoordexport. De kolommen moeten de URL, gebruikersnaam en wachtwoord bevatten.
+{0} sandi diimpor	{0} wachtwoorden geïmporteerd
+{0} dilewati karena sudah ada. Hapus berkas CSV-nya sekarang: isinya sandi yang bisa dibaca siapa saja.	{0} overgeslagen omdat ze al bestaan. Verwijder het CSV-bestand nu: het bevat wachtwoorden die iedereen kan lezen.
+Mengerti	Begrepen
+Impor CSV	CSV importeren
+Sandi tersimpan terenkripsi. Saat kamu login di sebuah situs, Flow menawarkan menyimpannya, lalu mengisinya otomatis saat kamu kembali.	Wachtwoorden worden versleuteld opgeslagen. Wanneer u zich aanmeldt bij een site, biedt Flow aan om het wachtwoord op te slaan, en vult het vervolgens in wanneer u terugkeert.
+Belum ada sandi tersimpan.	Nog geen opgeslagen wachtwoorden.
+Salin	Kopiëren
+Sandi disalin. Tempel segera; papan klip bisa dibaca aplikasi lain.	Wachtwoord gekopieerd. Plak het snel; andere apps kunnen het klembord lezen.
+Hapus sandi {0}?	Het wachtwoord voor {0} verwijderen?
+Sandi ini dihapus permanen dari brankas.	Dit wachtwoord wordt definitief uit de kluis verwijderd.
+Ganti kata sandi utama	Wijzig het hoofdwachtwoord
+Masukkan kata sandi utama sekarang.	Voer het huidige hoofdwachtwoord in.
+Kata sandi utama baru	Nieuw hoofdwachtwoord
+Minimal 8 karakter. Catat baik-baik; lupa = semua sandi hilang.	Minimaal 8 tekens. Schrijf het op; vergeet het = alle wachtwoorden zijn verloren.
+Gagal: kata sandi baru minimal 8 karakter.	Mislukt: het nieuwe wachtwoord heeft minimaal 8 tekens nodig.
+Kata sandi utama diganti.	Hoofdwachtwoord gewijzigd.
+Gagal: kata sandi utama sekarang salah.	Mislukt: het huidige hoofdwachtwoord is verkeerd.
+Perbarui sandi {0}?	Het wachtwoord voor {0} bijwerken?
+Simpan sandi {0}?	Het wachtwoord voor {0} opslaan?
+Sandi disimpan di brankas.	Wachtwoord opgeslagen in de kluis.
+foto yang hilang	een ontbrekende foto
+papan jalannya kosong	de wegwijzer is blanco
+pintunya ditutup	de deur is gesloten
+nunggunya kelamaan	veel te lang gewacht
+gemboknya nggak cocok	het hangslot past niet
+servernya lagi pusing	de server voelt zich duizelig
+nggak boleh lewat	geen toegang
+digembok pemiliknya	met een hangslot afgesloten door de eigenaar
+sebentar lagi kok	bijna daar
+Aduh	Au
+yah, sobek	oh nee, gescheurd
+kabelnya lepas	de kabel kwam los
+Pilih profil	Kies een profiel
+Buka sebagai siapa?	Wie gebruikt de browser?
+Nama, misalnya Sekolah	Naam, bijvoorbeeld School
+Nama profil	Profielnaam
+Buat dan buka	Creëer en open
+Tambah profil	Profiel toevoegen
+Semua jejaknya dihapus saat ditutup	Elk spoor wordt bij het sluiten verwijderd
+Tanyakan setiap kali dibuka	Vraag het elke keer als het wordt geopend
+Sedang terbuka	Al geopend
+Terkunci	Vergrendeld
+Tekan Enter untuk membuka	Druk op Enter om te openen
+Tamu	Gast
+Privat	Privé
+Profil: {0} (Ctrl+Shift+M)	Profiel: {0} (Ctrl+Shift+M)
+Semua dihapus saat ditutup	Bij afsluiten wordt alles verwijderd
+Tutup mode tamu	Verlaat de gastmodus
+Kelola profil	Beheer profielen
+Ubah profil	Profiel bewerken
+Warna	Kleur
+Gambar	Afbeelding
+Profil baru	Nieuw profiel
+Isi dulu nama profilnya.	Voer eerst de profielnaam in.
+Profil gagal disimpan.	Het profiel kon niet worden opgeslagen.
+Hapus profil {0}?	Profiel {0} verwijderen?
+Login, bookmark, riwayat, dan pengaturan profil ini dihapus permanen. Berkas di folder unduhan tetap ada.	De aanmeldingen, bladwijzers, geschiedenis en instellingen van dit profiel worden definitief verwijderd. Bestanden in de downloadmap blijven staan.
+Profil {0} dihapus.	Profiel {0} verwijderd.
+{0} terkunci. Buka profil itu dan hapus kuncinya dulu.	{0} is vergrendeld. Open dat profiel en verwijder eerst het slot.
+Tutup dulu semua jendela {0}, lalu hapus lagi.	Sluit eerst alle vensters van {0} en verwijder deze vervolgens opnieuw.
+Profil ini tidak bisa dihapus.	Dit profiel kan niet worden verwijderd.
+Pakai profil berbeda untuk sekolah, pribadi, atau orang lain di komputer ini. Klik namanya untuk membuka. Profil bisa dikunci dengan kata sandi lewat menu, Kunci dan fokus.	Gebruik verschillende profielen voor school, persoonlijk gebruik of andere mensen op deze computer. Klik op een naam om deze te openen. Profielen kunnen worden vergrendeld met een wachtwoord via het menu Vergrendelen en focus.
+Tanyakan profil saat dibuka	Vraag bij de start om een profiel
+Pemilih profil muncul kalau ada lebih dari satu profil.	De profielkiezer verschijnt als er meer dan één profiel is.
+Sedang dipakai di jendela ini	In gebruik in dit venster
+Ubah nama dan warna	Verander naam en kleur
+Tidak ada internet	Geen internetverbinding
+Periksa Wi-Fi atau kabel jaringan. Halaman dimuat ulang sendiri begitu koneksi kembali.	Controleer uw wifi- of netwerkkabel. De pagina wordt vanzelf opnieuw geladen zodra u weer online bent.
+Alamat ini tidak ditemukan	Dit adres is niet gevonden
+Tidak ada situs di {0}. Periksa ejaannya, atau cari namanya.	Er is geen site op {0}. Controleer de spelling of zoek naar de naam.
+Situs menolak tersambung	De site weigerde verbinding te maken
+{0} ada, tapi tidak menerima sambungan. Coba lagi beberapa saat lagi.	{0} bestaat, maar accepteert geen verbindingen. Probeer het over een tijdje opnieuw.
+Situs terlalu lama menjawab	Het duurde te lang voordat de site antwoordde
+{0} tidak merespons. Situsnya mungkin sedang ramai, atau koneksimu lambat.	{0} reageert niet. Het kan zijn dat de site bezet is, of dat uw verbinding traag is.
+Koneksi ke situs ini tidak aman	De verbinding met deze site is niet beveiligd
+Sertifikat {0} tidak bisa diverifikasi. Sandi atau data yang kamu kirim bisa dibaca orang lain.	Het certificaat van {0} kan niet worden geverifieerd. Andere mensen kunnen de wachtwoorden of gegevens die u verzendt, lezen.
+Halaman ini diblokir	Deze pagina is geblokkeerd
+Pemblokir iklan menahan {0}. Matikan di Pengaturan kalau kamu memang ingin membukanya.	De advertentieblokkering is gestopt {0}. Schakel het uit in Instellingen als je het echt wilt openen.
+Halaman ini tidak ada	Deze pagina bestaat niet
+Mungkin alamatnya salah ketik, atau {0} sudah memindahkan halamannya.	Het adres is mogelijk verkeerd getypt of {0} heeft de pagina verplaatst.
+Situs sedang bermasalah	Er zijn problemen met de site
+Server {0} gagal memproses permintaan. Masalahnya bukan di komputermu.	De server van {0} kan het verzoek niet verwerken. Het probleem ligt niet aan uw computer.
+Kamu tidak punya akses	Je hebt geen toegang
+{0} tidak mengizinkan halaman ini dibuka. Mungkin kamu perlu masuk dulu.	{0} staat niet toe dat deze pagina wordt geopend. Mogelijk moet u zich eerst aanmelden.
+Halaman ini berhenti	Deze pagina is gestopt
+Prosesnya kehabisan memori atau mengalami gangguan. Tab lain tidak terpengaruh.	Het proces had onvoldoende geheugen of crashte. Andere tabbladen worden niet beïnvloed.
+Situs ini terkunci	Deze site is vergrendeld
+Masukkan kata sandi kunci untuk membuka {0}.	Voer het vergrendelingswachtwoord in om {0} te openen.
+Nanti dulu, kamu sedang fokus	Niet nu, je concentreert je
+{0} ditahan sampai {1}.	{0} wordt vastgehouden tot {1}.
+Kamu memblokir situs ini	Je hebt deze site geblokkeerd
+{0} tidak dibuka karena ada di daftar blokirmu.	{0} is niet geopend omdat het op uw blokkeerlijst staat.
+Halaman tidak bisa dibuka	De pagina kan niet worden geopend
+Sambungan ke {0} terputus sebelum halaman selesai dimuat.	De verbinding met {0} is verbroken voordat de pagina volledig was geladen.
+spasi atau klik untuk balik arah	spatie of klik om van richting te veranderen
+situs ini	deze website
+Kembali ke aman	Keer terug naar de veiligheid
+Tetap lanjutkan	Ga toch door
+Sertifikat tidak bisa diizinkan. Muat ulang halamannya dulu.	Het certificaat kon niet worden toegestaan. Laad eerst de pagina opnieuw.
+Coba lagi	Probeer het opnieuw
+Cari namanya	Zoek naar de naam
+Cari versi arsip	Zoek naar een gearchiveerd exemplaar
+Buka pengaturan	Instellingen openen
+Ke beranda	Ga naar de startpagina
+Tab dan jendela	Tabbladen en vensters
+Tab Angin, privat dan hilang sendiri	Briestabblad, privé en vanzelf verdwenen
+Tutup tab	Tabblad sluiten
+Buka lagi tab yang ditutup	Open het gesloten tabblad opnieuw
+Tutup tab kembar	Sluit dubbele tabbladen
+Grupkan tab per situs	Groepeer tabbladen op site
+Tab berikutnya	Volgende tabblad
+Tab sebelumnya	Vorig tabblad
+Lepas tab ke jendela baru	Verplaats het tabblad naar een nieuw venster
+Kembalikan tab ke jendela utama	Ga met het tabblad terug naar het hoofdvenster
+Lepas tab lain dari memori	Verwijder andere tabbladen uit het geheugen
+Navigasi	Navigatie
+Ke address bar	Ga naar de adresbalk
+Tunjuk video yang mau diunduh	Wijs een video aan die u wilt downloaden
+Buat kode QR	Maak een QR-code
+Salin tautan bersih	Kopieer schone link
+Alt+Kiri	Alt+Left
+Alt+Kanan	Alt+Right
+Muat ulang tanpa cache	Herladen zonder cache
+Halaman	Pagina
+Terjemahkan halaman, atau kembalikan aslinya	Vertaal de pagina of herstel het origineel
+Tangkap layar halaman	Maak een screenshot van de pagina
+Simpan atau hapus bookmark	Bladwijzer toevoegen of verwijderen
+Lihat kode sumber	Bekijk de paginabroncode
+Perbesar	Inzoomen
+Perkecil	Uitzoomen
+Ukuran normal	Normale maat
+Ganti tema terang atau gelap	Wissel tussen licht en donker
+Tentang Flow	Over Flow
+Tab ini	Dit tabblad
+Tidak ada yang cocok. Coba kata lain.	Geen overeenkomsten. Probeer een ander woord.
+Buka artikel dulu, lalu nyalakan mode baca.	Open eerst een artikel en schakel vervolgens de leesmodus in.
+Halaman ini tidak punya artikel yang cukup panjang untuk mode baca.	Deze pagina bevat geen artikel dat lang genoeg is voor de leesmodus.
+Kecilkan teks	Kleinere tekst
+Besarkan teks	Grotere tekst
+Dari {0}, sekitar {1} menit baca	Vanaf {0} ongeveer {1} minuten om te lezen
+Disimpan ke folder unduhan: {0}	Opgeslagen in de downloadmap: {0}
+Tangkapan layar gagal disimpan. Periksa folder unduhan.	De schermafbeelding kon niet worden opgeslagen. Controleer de downloadmap.
+Tidak ada video di halaman ini.	Er staat geen video op deze pagina.
+Video ini tidak bisa dibuat mengambang.	Deze video kan niet zweven.
+Flow memakai {0} memori untuk semua jendela. Tutup tab yang berat untuk meringankan komputer.	Flow gebruikt {0} geheugen voor alle vensters. Sluit zware lipjes om de last lichter te maken.
+Tidak aktif	Inactief
+Namanya dari udara yang mengalir, logonya kipas dengan empat bilah. Kipas yang baik terasa anginnya, bukan bunyinya; browser ini maunya begitu juga. Dulu namanya Pufutara Browser.	De naam komt van stromende lucht, het logo is een ventilator met vier bladen. Met een goede ventilator voel je de bries, niet het geluid; deze browser wil hetzelfde zijn. Vroeger heette het Pufutara Browser.
+Versi {0}. Dibuat oleh Putra Azzam Elfathin, ditulis dengan Rust dan berjalan di atas mesin Chromium milik Windows (WebView2). Lisensi MIT.	Versie {0}. Gemaakt door Putra Azzam Elfathin, geschreven in Rust en draait op de Chromium-engine die bij Windows wordt geleverd (WebView2). MIT-licentie.
+Lihat pintasan	Sneltoetsen weergeven
+Periksa pembaruan	Controleer op updates
+Putar kipas	Ventilator laten draaien
+Halaman Flow ini tidak ada	Deze Flow-pagina bestaat niet
+Yang tersedia: pengaturan, riwayat, bookmark, unduhan, extension, pintasan, tugas, profil, sambutan, game, dan tentang. Tulis setelah flow://	Beschikbaar: instellingen, geschiedenis, bladwijzers, downloads, extensies, snelkoppelingen, taken, profielen, welkom, game en over. Typ ze na flow://
+Tanpa judul	Zonder titel
+Tidak ada tab yang bisa dibuka kembali.	Er is geen tabblad om opnieuw te openen.
+Bunyikan tab	Geluid aanzetten
+Bisukan tab	Tabblad dempen
+Tab dibisukan.	Tabblad gedempt.
+Suara tab diaktifkan.	Het geluid van het tabblad staat aan.
+Belum ada bookmark. Tekan Ctrl+D untuk menambahkan halaman ini.	Nog geen bladwijzers. Druk op Ctrl+D om deze pagina toe te voegen.
+Hapus bookmark (Ctrl+D)	Bladwijzer verwijderen (Ctrl+D)
+Bookmark halaman ini (Ctrl+D)	Maak een bladwijzer van deze pagina (Ctrl+D)
+Halaman ini tidak bisa di-bookmark.	Er kan geen bladwijzer worden gemaakt voor deze pagina.
+Bookmark ditambahkan.	Bladwijzer toegevoegd.
+Kembalikan {0} tab sebelumnya?	{0} vorige tabbladen herstellen?
+, dan {0} lainnya	, en {0} anderen
+Kembalikan	Herstellen
+Ini hanya untuk halaman web.	Dit werkt alleen op webpagina's.
+Halaman ini tidak punya pencarian.	Deze pagina heeft geen zoekopdracht.
+Gagal membuka dialog cetak.	Kon het afdrukdialoogvenster niet openen.
+Halaman disimpan.	Pagina opgeslagen.
+Situs ini	Deze website
+{0} mau membuka jendela baru	{0} wil een nieuw venster openen
+Ditahan karena muncul tanpa kamu klik.	Teruggehouden omdat het zonder klik verscheen.
+Abaikan	Negeren
+Bawaan	Standaard
+Isian itu belum benar, jadi tidak disimpan.	Deze invoer is niet geldig en is daarom niet opgeslagen.
+Terang, gelap, atau mengikuti Windows.	Licht, donker of hetzelfde als Windows.
+Ikuti Windows	Zoals Windows
+Terang	Licht
+Gelap	Donker
+Hapus data penjelajahan?	Browsegegevens wissen?
+Riwayat, cache, cookie, dan data situs akan dihapus. Tindakan ini tidak bisa dibatalkan.	Geschiedenis, cache, cookies en sitegegevens worden verwijderd. Dit kan niet ongedaan worden gemaakt.
+Data penjelajahan dihapus.	Browsegegevens gewist.
+Kembalikan tampilan bawaan?	De standaardlook herstellen?
+Warna, bentuk, dan tata letak kembali seperti awal. Data dan akunmu tidak berubah.	Kleuren, vormen en lay-out gaan terug naar hoe ze begonnen. Uw gegevens en accounts blijven ongewijzigd.
+DNS Windows	Windows-DNS
+Cloudflare Keluarga	Cloudflare-familie
+AdGuard (tahan iklan)	AdGuard (blokkeert advertenties)
+AdGuard Keluarga	AdGuard-familie
+Buka ulang Flow?	Flow opnieuw starten?
+DNS baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	De nieuwe DNS wordt gebruikt nadat Flow opnieuw is opgestart. Dezelfde tabbladen worden opnieuw geopend.
+Memeriksa server DNS...	De DNS-server controleren...
+Server itu tidak menjawab, jadi tidak dipakai. {0}	Die server antwoordde niet, dus deze wordt niet gebruikt. {0}
+Server DNS menjawab dalam {0} ms.	De DNS-server heeft binnen {0} ms geantwoord.
+Alamat sendiri	Aangepast adres
+Alamat server DNS	DNS-serveradres
+Alamat DNS lewat HTTPS dari penyediamu, misalnya NextDNS.	Het DNS via HTTPS-adres van uw provider, bijvoorbeeld NextDNS.
+Periksa dan pakai	Controleer en gebruik
+DNS terenkripsi	Gecodeerde DNS
+Nama situs yang kamu buka tidak terbaca oleh penyedia internet, tapi terlihat oleh penyedia DNS pilihanmu.	Uw internetprovider kan de namen van de sites die u opent niet lezen, maar de DNS-provider die u kiest wel.
+Letak tab	Tabpositie
+Di atas	Aan de bovenkant
+Di samping kiri	Aan de linkerkant
+Mode performa	Prestatiemodus
+Versi	Versie
+Periksa	Controleren
+Dipakai sekarang	Nu in gebruik
+Menghitung...	Berekenen...
+Ringankan	Maak geheugen vrij
+{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	{0} voor alle vensters en tabbladen. Met Lighten worden andere tabbladen verwijderd zonder ze te sluiten.
+Belum bisa dihitung.	Kan nog niet worden gemeten.
+Grafis dan game 3D	Grafische en 3D-spellen
+Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	Bekijk welke grafische kaart wordt gebruikt en of 3D-games kunnen worden uitgevoerd.
+Utama	Algemeen
+Yang paling sering dicari: browser utama, saat dibuka, dan pembaruan.	Waar mensen het meest naar zoeken: standaardbrowser, opstarten en updates.
+Tab terakhir	Tabbladen van de vorige keer
+Yang dilakukan dengan tab sebelumnya saat Flow dibuka.	Wat te doen met de vorige tabbladen als Flow wordt geopend.
+Tanya dulu	Eerst vragen
+Langsung buka	Open de tabbladen
+Jangan buka	Open de tabbladen niet
+Ukuran halaman	Paginagrootte
+Zoom untuk situs yang belum kamu ubah sendiri.	Zoom voor sites die u niet zelf heeft gewijzigd.
+Perbarui otomatis	Automatisch bijwerken
+Versi baru dipasang diam-diam dan dipakai saat Flow dibuka lagi.	Nieuwe versies worden stil geïnstalleerd en worden gebruikt de volgende keer dat Flow wordt geopend.
+Ulangi langkah awal dan pengenalan fiturnya.	Herhaal de eerste stappen en de feature tour.
+Putar	Afspelen
+Versi {0}, pembuat, dan mesin web.	Versie {0}, maker en webengine.
+Tampilan	Uiterlijk
+Terang atau gelap, warna, huruf, dan bentuk.	Licht of donker, kleuren, lettertypen en vormen.
+Warna tombol	Knop kleur
+Untuk tombol utama, saklar, dan penanda.	Voor hoofdknoppen, schakelaars en markeringen.
+Warna jendela	Kleur van het venster
+Mewarnai bar judul, tab, dan toolbar.	Kleurt de titelbalk, tabbladen en werkbalk.
+Gelapkan semua situs	Donkere modus voor alle websites
+Situs tanpa mode gelap ikut digelapkan. Beberapa gambar bisa tampak aneh.	Sites zonder donkere modus worden ook verduisterd. Sommige foto's kunnen er vreemd uitzien.
+Sudut	Hoeken
+Bentuk sudut tombol, kartu, dan menu.	Hoekvorm van knoppen, kaarten en menu's.
+Bulat	Rond
+Sedang	Middel
+Kotak	Vierkant
+Kerapatan	Interfacedichtheid
+Rapat memberi ruang lebih untuk halaman.	Compact laat meer ruimte over voor de pagina.
+Lega	Ruim
+Rapat	Compact
+Huruf	Lettertype
+Huruf untuk Flow, bukan untuk situs.	Het lettertype voor Flow, niet voor sites.
+Tulisan tangan	Handschrift
+Ukuran tampilan	Interfacegrootte
+Memperbesar tab, tombol, dan menu.	Maakt tabbladen, knoppen en menu's groter.
+Tampilan bawaan	Standaard uiterlijk
+Mengembalikan semua warna, bentuk, dan tata letak.	Herstelt alle kleuren, vormen en lay-out.
+Letak dan bentuk tab, serta Tab Angin.	Tabpositie en -vorm, en Briestabblad.
+Bentuk tab	Tabvorm
+Hanya untuk tab di atas.	Alleen voor tabbladen bovenaan.
+Menyatu dengan toolbar	Gekoppeld aan de werkbalk
+Pil terpisah	Aparte ronde vorm
+Garis bawah	Onderstreept
+Tombol tutup tab	Knop waarmee een tabblad wordt gesloten
+Tanda silang di tiap tab.	Het kruis op elk tabblad.
+Selalu tampil	Altijd zichtbaar
+Saat disentuh kursor	Wanneer de muisaanwijzer erboven staat
+Tab baru dibuka	Waar nieuwe tabbladen worden geopend
+Tautan selalu dibuka di sebelah halaman asalnya.	Links openen altijd naast de pagina waar ze vandaan komen.
+Di paling ujung	Helemaal aan het einde
+Di sebelah tab ini	Naast dit tabblad
+Lebar tab di atas	Breedte van lipjes bovenaan
+Tab mengecil sendiri kalau banyak.	Tabbladen krimpen vanzelf als er veel zijn.
+Lebar tab di samping	Breedte van zijlipjes
+Dipakai kalau tab di samping kiri.	Wordt gebruikt wanneer de tabbladen zich aan de linkerkant bevinden.
+Lewat, lalu hilang	Gaat voorbij en is dan weg
+Tab privat di jendela biasa. Menutup dirinya sendiri, tanpa riwayat dan cookie. Ctrl+Shift+K.	Een privétabblad in een normaal venster. Sluit zichzelf, zonder geschiedenis of cookies. Ctrl+Shift+K.
+Buka Tab Angin	Briestabblad openen
+Hilang setelah	Verdwijnt na deze tijd
+Berlaku untuk Tab Angin berikutnya.	Geldt voor het volgende Briestabblad.
+5 menit	5 minuten
+10 menit	10 minuten
+30 menit	30 minuten
+1 jam	1 uur
+Tombol dan alamat	Knoppen en adres
+Pilih tombol yang tampil di atas. Yang disembunyikan tetap bisa dipakai dari menu.	Kies welke knoppen bovenaan worden weergegeven. Verborgen werken nog steeds vanuit het menu.
+Kembali ke halaman awal. Alt+Home tetap jalan.	Gaat naar de startpagina. Alt+Home werkt nog steeds.
+Alt+Kanan tetap jalan.	Alt+Right werkt nog steeds.
+Ctrl+R tetap jalan.	Ctrl+R werkt nog steeds.
+Bintang di kotak alamat. Ctrl+D tetap jalan.	De ster in de adresbalk. Ctrl+D werkt nog steeds.
+Blokir situs, kunci, kode QR, layar terbagi, dan lainnya.	Blokkeer sites, sloten, QR-codes, gesplitst scherm en meer.
+Muncul di situs video yang dikenal.	Verschijnt op bekende videosites.
+Daftar berkas yang diunduh. Ctrl+J tetap jalan.	De lijst met gedownloade bestanden. Ctrl+J werkt nog steeds.
+Hanya yang kamu sematkan di halaman Extension.	Alleen degene die u vastzet op de pagina Extensies.
+Jumlah tab di pojok kanan atas, untuk mencari dan mengelompokkan.	De tabbladen tellen in de rechterbovenhoek, voor zoeken en groeperen.
+Pemakaian memori saat ini. Klik untuk melepas tab lain.	Huidig geheugengebruik. Klik om andere tabbladen te verwijderen.
+Tampil di samping gambar profil.	Wordt weergegeven naast de profielfoto.
+Kotak alamat	Adresbalk
+Isi kotak alamat	Inhoud adresbalk
+Alamat lengkap muncul lagi saat kotaknya diklik.	Het volledige adres komt terug als u op de balk klikt.
+Nama situs jelas, sisanya abu-abu	Sitenaam duidelijk, de rest grijs
+Bersih, hanya nama situs	Schoon, alleen sitenaam
+Alamat lengkap	Volledig webadres
+Letak tulisan	Tekstpositie
+Saat kotaknya tidak sedang diketik.	Terwijl u het niet typt.
+Rata kiri	Links uitlijnen
+Di tengah	In het centrum
+Deretan bookmark di bawah kotak alamat. Ctrl+Shift+B.	De rij bladwijzers onder de adresbalk. Ctrl+Shift+B.
+Ikon saja	Alleen pictogrammen
+Nama disembunyikan supaya muat lebih banyak.	Verbergt de namen zodat er meer passen.
+Latar dan isi halaman yang muncul saat membuka tab baru.	Achtergrond en inhoud van de pagina weergegeven in een nieuw tabblad.
+Redupkan latar	Dim de achtergrond
+Supaya tulisan tetap terbaca.	Houdt de tekst leesbaar.
+Tata letak	Indeling
+Letak jam, pencarian, dan pintasan.	Waar de klok, zoekfunctie en snelkoppelingen naartoe gaan.
+Menu titik tiga	Menu met drie stippen
+Aplikasi yang tampil duluan di pojok kanan atas.	De apps worden als eerste weergegeven in de rechterbovenhoek.
+Aplikasi Google	Google-apps
+Ekosistem Pufutara	Pufutara ecosysteem
+Jam	Klok
+Jam besar di atas kotak pencarian.	De grote klok boven het zoekvak.
+Format 24 jam	24-uurs formaat
+Matikan untuk 1 sampai 12.	Schakel uit voor 1 tot 12.
+Sapaan	Begroetingstekst
+Selamat pagi, siang, sore, atau malam.	Goedemorgen, middag of avond.
+Sapaan sendiri	Je eigen groet
+Kosongkan untuk sapaan sesuai jam.	Laat dit leeg voor een begroeting die de tijd volgt.
+Semangat hari ini.	Heb een geweldige dag.
+Pintasan situs	Snelkoppelingen naar websites
+Deretan ikon situs favorit.	De rij met favoriete sitepictogrammen.
+Diambil dari riwayat di komputer ini.	Genomen uit de geschiedenis op deze computer.
+Kotak catatan yang tersimpan sendiri.	Een notitiedoosje dat zichzelf redt.
+Bentuk pencarian	Vorm van het zoekvak
+Sudut kotak pencarian.	Hoeken van het zoekvak.
+Ukuran pintasan	Grootte van de snelkoppeling
+Besar ikon situs.	Grootte van de sitepictogrammen.
+Kecil	Klein
+Besar	Groot
+Pakai situs lain	Gebruik een andere website
+Isi alamat kalau tab baru mau langsung membuka situs tertentu.	Voer een adres in als nieuwe tabbladen een bepaalde site moeten openen.
+Pencarian dan saran	Zoeken en suggesties
+Mesin pencari, saran saat mengetik, dan AI.	Zoekmachine, suggesties terwijl u typt en AI.
+Dari mesin pencari	Vanuit de zoekmachine
+Yang kamu ketik dikirim ke mesin pencari pilihanmu. Jendela privat tidak pernah mengirimnya.	Wat u typt, wordt naar de door u gekozen zoekmachine verzonden. Privévensters verzenden het nooit.
+Sumber saran	Suggestiebron
+Mesin pencari buatan sendiri tidak punya saran, jadi pilih sumbernya di sini.	Je eigen zoekmachines hebben geen suggesties, dus kies hier de bron.
+Ikuti mesin pencari	Hetzelfde als de zoekmachine
+Dari riwayat	Uit browsegeschiedenis
+Satu baris bisa dihapus langsung dari daftar saran, atau dengan Shift+Delete.	U kunt een regel rechtstreeks in de suggestielijst verwijderen, of met Shift+Delete.
+Dari bookmark	Van bladwijzers
+Bookmark yang cocok muncul paling atas.	Overeenkomende bladwijzers verschijnen bovenaan.
+Pindah ke tab	Ga naar dit tabblad
+Tab yang sudah terbuka muncul di saran, jadi tidak dibuka dua kali.	Reeds geopende tabbladen verschijnen in suggesties, zodat ze niet twee keer worden geopend.
+Lengkapi alamat	Volledige adressen
+Ketik "you", Enter, langsung ke YouTube kalau kamu sering membukanya.	Typ 'jij', Enter en ga rechtstreeks naar YouTube als je het vaak opent.
+AI dan jalan pintas	AI en snelkoppelingen
+Tombol Tanya AI	Knop “Vraag AI”
+Dipakai di tab baru dan saat mengetik !ai.	Wordt gebruikt in nieuwe tabbladen en wanneer u !ai typt.
+Alamat AI	AI-webadres
+Tulis %s di tempat pertanyaan kalau situsnya mendukung.	Zet %s waar de vraag komt als de site dit ondersteunt.
+Jalan pintas tanda seru	Sneltoetsen voor uitroeptekens
+!yt untuk YouTube, !ig, !w, dan ribuan lain. Kode yang tidak dikenal diteruskan ke Brave Search.	!yt for YouTube, !ig, !w, and thousands more. Unknown codes are passed on to Brave Search.
+Performa	Prestaties
+Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	Hoe snel de ventilator draait: geheugen besparen, gebalanceerd of op vol vermogen.
+Kecepatan kipas	Ventilatorsnelheid
+Keadaan sekarang	Huidige status
+Tab paling berat	Tabbladen die het meeste geheugen gebruiken
+Memori tiap tab, dari yang terbesar.	Geheugen per tabblad, grootste eerst.
+Atur sendiri	Handmatige instellingen
+Tidurkan tab	Zet tabbladen in slaap
+Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	Tabbladen die je een tijdje niet hebt geopend, gebruiken de processor niet meer. Tabbladen die geluid afspelen, blijven wakker.
+Setelah 1 jam	Na 1 uur
+Batas memori	Geheugenlimiet
+Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	Bij overschrijding worden de tabbladen waar je het langst niet naar gekeken hebt, uitgeladen en bij het openen weer geladen. Vastgezette tabbladen, tabbladen die geluid afspelen of tabbladen die worden ingevuld, zijn veilig.
+Tanpa batas	Geen limiet
+1,5 GB	1,5 GB
+Hemat memori kartu grafis	Grafisch geheugen besparen
+Matikan kalau gulir terasa berat di layar 4K. Game 3D tetap memakai kartu grafis. Berlaku setelah dibuka ulang.	Schakel uit als scrollen zwaar aanvoelt op een 4K-scherm. 3D-games gebruiken nog steeds de grafische kaart. Geldt na een herstart.
+Tahan putar otomatis	Stop automatisch afspelen
+Video dan suara menunggu sampai halamannya kamu klik. Berlaku setelah dibuka ulang.	Video en geluid wachten totdat u op de pagina klikt. Geldt na een herstart.
+Situs yang tidak pernah tidur	Sites die nooit slapen
+Satu alamat per baris. Untuk musik, chat, atau halaman yang harus tetap jalan.	Eén adres per regel. Voor muziek, chat of pagina's die actief moeten blijven.
+Privasi	Privacy
+Iklan, pelacak, DNS, dan jejak penjelajahan.	Advertenties, trackers, DNS en browsesporen.
+Iklan dan pelacak	Advertenties en trackers
+Blokir iklan dan pelacak	Blokkeer advertenties en trackers
+Situs yang boleh beriklan	Sites mogen advertenties weergeven
+Satu alamat per baris.	Eén adres per regel.
+Alamat iklan tambahan	Extra advertentieadressen
+Ikut disaring di semua situs. Satu alamat per baris.	Ook op alle sites gefilterd. Eén adres per regel.
+Situs dan jaringan	Sites en netwerk
+Situs yang diblokir	Geblokkeerde websites
+Tidak bisa dibuka sama sekali. Satu alamat per baris, subdomainnya ikut.	Kan helemaal niet worden geopend. Eén adres per regel, inclusief subdomeinen.
+Wajib lewat DNS ini	Altijd deze DNS vereisen
+Kalau server DNS-nya mati, situs tidak bisa dibuka. Kalau dimatikan, DNS Windows dipakai sebagai cadangan.	Als de DNS-server niet beschikbaar is, kunnen sites niet worden geopend. Wanneer uitgeschakeld, wordt Windows DNS gebruikt als reserve.
+Riwayat, cache, cookie, dan data situs.	Geschiedenis, cache, cookies en sitegegevens.
+Hapus data	Browsegegevens verwijderen
+Kata sandi untuk profil dan situs, dan mode fokus untuk belajar.	Wachtwoorden voor profielen en sites, en een focusmodus voor studeren.
+Kunci dan mode fokus	Vergrendelingen en focusmodus
+Kunci dengan kata sandi, atau tahan situs pengganggu selama belajar.	Vergrendel met een wachtwoord of houd afleidende sites achter terwijl je studeert.
+Kata sandi tersimpan	Opgeslagen wachtwoorden
+Lihat, impor, dan ubah sandi yang disimpan Flow.	Bekijk, importeer en bewerk de wachtwoorden die Flow heeft opgeslagen.
+Biarkan aplikasi AI menjelajah lewat Flow, bukan Chrome. Mati sampai kamu menyalakannya.	Laat AI-apps door Flow bladeren in plaats van Chrome. Uit totdat u hem inschakelt.
+Tempat simpan dan kecepatan unduhan.	Waar downloads naartoe gaan en hoe snel ze zijn.
+Folder unduhan	Map Downloads
+Folder Downloads milik Windows.	De map Windows Downloads.
+Tanya lokasi	Vraag waar u kunt besparen
+Pilih tempat simpan setiap kali mengunduh.	Kies voor elke download een plaats.
+Unduhan cepat	Snelle downloads
+Berkas di atas 3 MB diambil lewat beberapa jalur sekaligus. Kalau servernya tidak mendukung, dipakai cara biasa.	Bestanden groter dan 3 MB worden via meerdere verbindingen tegelijk opgehaald. Als de server dit niet ondersteunt, wordt de normale manier gebruikt.
+Mati	Uit
+4 jalur	4 aansluitingen
+8 jalur	8 aansluitingen
+16 jalur	16 aansluitingen
+Bagian pengaturan	Instellingensecties
+Cari pengaturan	Instellingen zoeken
+Tidak ada pengaturan yang cocok. Coba kata lain, misalnya "tab" atau "iklan".	Geen overeenkomende instellingen. Probeer een ander woord, bijvoorbeeld 'tabblad' of 'advertenties'.
+Pembaruan	Updates
+Lainnya	Meer
+Bentuk	Vorm
+Letak	Positie
+Tab gagal dibuka: {0}	Het tabblad kan niet worden geopend: {0}
+Tab baru di sebelahnya	Nieuw tabblad ernaast
+Duplikat	Dupliceer dit tabblad
+Lepas sematan	Losmaken
+Sematkan tab	Tabblad vastzetten
+Masukkan ke grup baru	Toevoegen aan een nieuwe groep
+grup tanpa nama	naamloze groep
+Masukkan ke {0}	Toevoegen aan de groep {0}
+Keluarkan dari grup	Verwijderen uit groep
+Tukar sisi	Verwissel de twee kanten
+Akhiri layar terbagi	Beëindig het gesplitste scherm
+Layar terbagi dengan tab baru	Gesplitst scherm met een nieuw tabblad
+Layar terbagi dengan tab ini	Gesplitst scherm met dit tabblad
+Lepas ke jendela baru	Verplaats naar een nieuw venster
+Kembalikan ke jendela utama	Keer terug naar het hoofdvenster
+Tutup tab lain	Sluit andere tabbladen
+Tutup tab di sebelah kanan	Sluit tabbladen aan de rechterkant
+Buka di tab baru	Openen in nieuw tabblad
+Buka di latar belakang	Openen op de achtergrond
+{0}. Klik untuk membuka.	{0}. Klik om te openen.
+Tab Angin tidak bisa dipindah ke jendela lain.	Een Briestabblad kan niet naar een ander venster worden verplaatst.
+Jendela ini hanya punya satu tab.	Dit venster heeft slechts één tabblad.
+Google Gambar	Google Afbeeldingen
+Google Berita	Google Nieuws
+Google Terjemahan	Google Vertalen
+Wikipedia Indonesia	Indonesische Wikipedia
+Wikipedia Inggris	Engelse Wikipedia
+https://translate.google.com/?sl=auto&tl=id&text=%s	https://translate.google.com/?sl=auto&tl=nl&text=%s
+Taruh di kotak untuk diubah	Zet het in de balk om te bewerken
+Hapus dari riwayat	Verwijderen uit de geschiedenis
+Grup	Groep
+{0}: {1} tab. Klik untuk {2}, klik kanan untuk mengubah.	{0}: {1} tabbladen. Klik op {2}, klik met de rechtermuisknop om te bewerken.
+membuka	uitbreiden
+melipat	vouw
+Nama grup	Groepsnaam
+Warna {0}	Kleur {0}
+Grup tab	Groep tabbladen
+Tab baru di grup ini	Nieuw tabblad in deze groep
+Bubarkan grup	Verwijder tabbladen uit de groep
+Tutup grup	Sluit deze groep
+{0} tab kembar ditutup. Ctrl+Shift+T untuk membukanya lagi.	{0} dubbele tabbladen gesloten. Ctrl+Shift+T om ze opnieuw te openen.
+Tidak ada tab kembar.	Geen dubbele tabbladen.
+{0} grup dibuat.	{0} groepen gemaakt.
+Belum ada dua tab dari situs yang sama di luar grup.	Er zijn nog geen twee tabbladen van dezelfde site buiten een groep.
+Cari tab	Tabbladen zoeken
+Tidak ada tab yang cocok.	Geen overeenkomende tabbladen.
+Baru ditutup	Recent gesloten tabbladen
+{0} tab terbuka	{0} tabbladen geopend
+Grupkan per situs	Groepeer tabbladen op website
+Tutup yang kembar	Sluit dubbele tabbladen
+Lepas dari memori	Ontladen uit het geheugen
+Bisukan atau bunyikan	Zet het geluid aan of uit
+Tegel	Vloertegels
+Kertas	Papier
+Kipas	Ventilator
+Bukit	Heuvels
+Kota	Skyline van de stad
+Fajar	Zonsopgang
+Laguna	Lagune
+Malam	Nacht
+Gambar sendiri	Je eigen foto
+Halaman Flow	Pagina van de browser Flow
+Ini bagian dari browsernya, bukan situs web. Isinya ada di komputermu.	Dit is onderdeel van de browser, niet van een website. De inhoud ervan staat op uw computer.
+Koneksi aman	Veilige verbinding
+Yang kamu kirim ke situs ini, seperti kata sandi, dienkripsi di perjalanan. Ini tidak menjamin pemilik situsnya jujur.	Wat u naar deze site verzendt, zoals wachtwoorden, wordt onderweg gecodeerd. Dat garandeert niet dat de site-eigenaar eerlijk is.
+Komputer ini	Deze computer
+Server di komputer ini	Server op deze computer
+Halaman ini datang dari komputermu sendiri dan tidak lewat internet. Isi kata sandi hanya kalau kamu tahu program yang menjalankannya.	Deze pagina komt van uw eigen computer, niet van internet. Voer alleen wachtwoorden in als u het programma erachter kent.
+Jaringan lokal	Lokaal netwerk
+Jaringan lokal, jangan isi sandi penting	Lokaal netwerk, voer geen belangrijke wachtwoorden in
+Koneksi jaringan lokal, tidak dienkripsi	Lokale netwerkverbinding, niet gecodeerd
+Orang lain di Wi-Fi yang sama bisa membaca yang kamu ketik. Jangan isi kata sandi yang kamu pakai di tempat lain.	Andere mensen op hetzelfde wifi-netwerk kunnen lezen wat u typt. Voer geen wachtwoorden in die u elders gebruikt.
+Tidak aman	Verbinding niet beveiligd
+Tidak aman, jangan isi sandi	Niet veilig, voer geen wachtwoorden in
+Koneksi tidak aman	Verbinding niet beveiligd
+Situs ini tidak mengenkripsi data. Kata sandi atau nomor kartu yang kamu kirim bisa dibaca orang lain.	Deze site codeert geen gegevens. Andere mensen kunnen wachtwoorden of kaartnummers lezen die u verzendt.
+Sertifikat tidak dikenal	Onbekend certificaat
+Kamu memilih tetap membuka situs ini walau sertifikatnya tidak bisa diverifikasi. Bisa jadi yang menjawab bukan situs aslinya.	U heeft ervoor gekozen deze site te openen, ook al kon het certificaat niet worden geverifieerd. Mogelijk praat u niet met de echte site.
+Diizinkan	Toegestaan
+Ditolak	Geweigerd
+{0}: {1}. Klik untuk mengganti.	{0}: {1}. Klik om te wijzigen.
+Hapus cookie dan data yang disimpan situs ini	Verwijder de cookies en gegevens die deze site heeft opgeslagen
+Semua setelan situs ini	Alle instellingen voor deze site
+Blokir iklan di sini	Blokkeer hier advertenties
+Cookie	Cookies
+{0} cookie tersimpan	{0} cookies opgeslagen
+Tidak ada cookie	Geen cookies
+Hapus data {0}?	Wis de gegevens van {0}?
+Kamu akan keluar dari akun di situs ini, dan data yang disimpannya di komputer ini hilang.	U wordt afgemeld bij deze site en de gegevens die op deze computer zijn opgeslagen, zijn verdwenen.
+Data situs dihapus.	Sitegegevens gewist.
+Kamera	Camera
+Mikrofon	Microfoon
+Lokasi	Toegang tot locatie
+Notifikasi	Meldingen
+Papan klip	Klembord
+Banyak unduhan	Meerdere downloads
+Ubah berkas	Bestanden bewerken
+Atur jendela	Beheer app-vensters
+Daftar huruf	Lijst met lettertypen
+Alat MIDI	MIDI-apparaten
+Sensor gerak	Bewegingssensoren
+Mode tamu tidak punya kunci situs.	De gastmodus heeft geen sitevergrendelingen.
+Buat dulu kata sandi kuncinya, lalu kunci situs ini.	Maak eerst het vergrendelingswachtwoord aan en vergrendel vervolgens deze site.
+{0} terkunci. Buka dengan kata sandi kunci.	{0} is vergrendeld. Open het met het vergrendelingswachtwoord.
+Situs yang diatur	Sites met instellingen
+Diblokir	Geblokkeerd
+{0} izin diatur	{0} rechten ingesteld
+Belum diatur	Niet geconfigureerd
+Blokir situs ini	Blokkeer deze website
+Tidak bisa dibuka sampai blokirnya dilepas.	Kan pas worden geopend nadat u de blokkering hebt opgeheven.
+Kunci dengan kata sandi	Vergrendel met een wachtwoord
+Lepas lewat halaman Kunci dan fokus.	Verwijder het op de pagina Vergrendelen en focus.
+Kata sandi kunci diminta sebelum situs terbuka.	Het vergrendelingswachtwoord wordt gevraagd voordat de site wordt geopend.
+Atur	Configureer
+Jangan pernah tidurkan	Nooit in slaap brengen
+Tabnya tetap jalan di latar, untuk musik, chat, atau halaman yang lama.	De tabbladen blijven op de achtergrond actief, voor muziek, chat of langzame pagina's.
+Boleh beriklan	Advertenties op deze website toestaan
+Pemblokir iklan dimatikan khusus di situs ini.	De advertentieblokkering is alleen op deze site uitgeschakeld.
+Klik sebuah izin untuk menggantinya: tanya dulu, diizinkan, atau ditolak.	Klik op een toestemming om deze te wijzigen: eerst vragen, toegestaan of geweigerd.
+Tautan disalin tanpa penanda pelacak.	Link gekopieerd zonder trackingtags.
+{0} diblokir.	{0} is geblokkeerd.
+{0} bisa dibuka lagi.	{0} kan opnieuw worden geopend.
+Buka blokir situs	Deblokkeer de website
+Kunci situs ini	Vergrendel deze website met een wachtwoord
+Terjemahkan	Vertalen
+Sembunyikan tombol Alat	Verberg de knop Extra
+Tombol Alat disembunyikan. Alatnya tetap ada di menu titik tiga, dan tombolnya bisa dimunculkan lagi di Pengaturan.	Knop Extra verborgen. De tools bevinden zich nog steeds in het menu met drie stippen en je kunt de knop opnieuw weergeven in Instellingen.
+Tautan atau tulisan	Link of tekst
+Isi kode QR	Inhoud QR-code
+Kode QR	QR-code
+Salin gambar	Kopieer afbeelding
+Gambar kode QR disalin.	Afbeelding van QR-code gekopieerd.
+Gambar tidak bisa disalin.	De afbeelding kon niet worden gekopieerd.
+Buka dulu halaman yang mau diterjemahkan.	Open eerst de pagina die u wilt vertalen.
+Teks asli dikembalikan.	Originele tekst hersteld.
+Menerjemahkan. Teks halaman ini dikirim ke Google Translate.	Vertalen. De tekst van deze pagina wordt verzonden naar Google Translate.
+Penerjemah tidak menjawab. Coba lagi nanti.	De vertaler antwoordde niet. Probeer het later opnieuw.
+Halaman ini tidak bisa diterjemahkan.	Deze pagina kan niet worden vertaald.
+Buka dulu halaman yang ada videonya.	Open eerst een pagina met een video.
+Klik video yang mau diunduh. Esc untuk batal.	Klik op de video die u wilt downloaden. Esc om te annuleren.
+Buka link di tab baru	Link openen in nieuw tabblad
+Cari	Zoeken
+Terjemahkan halaman	Vertaal pagina
+Lihat sumber halaman	Bekijk de paginabroncode
+Tinggalkan halaman ini?	Deze pagina verlaten?
+Perubahan yang belum disimpan bisa hilang.	Niet-opgeslagen wijzigingen kunnen verloren gaan.
+Pilih gambar latar beranda	Kies een achtergrondafbeelding voor je huis
+Pilih folder extension (berisi manifest.json)	Kies de extensiemap (met manifest.json)
+Pilih berkas extension	Kies het extensiebestand
+Flow tidak bisa dibuka. Pastikan Microsoft Edge WebView2 Runtime terpasang.	Flow kon niet starten. Zorg ervoor dat Microsoft Edge WebView2 Runtime is geïnstalleerd.
+Sambungan terputus.	Verbinding verbroken.
+Server menjawab {0}.	De server antwoordde {0}.
+server menjawab {0}	de server antwoordde {0}
+Berkas di server berubah.	Het bestand op de server is gewijzigd.
+Berkas ini ditolak oleh pemindai Windows.	De Windows-scanner heeft dit bestand afgewezen.
+Daftar isi alat tidak terbaca.	De bestandenlijst van het hulpprogramma kan niet worden gelezen.
+Isi alat pengunduh tidak cocok, jadi tidak dipasang.	De downloadtool kwam niet overeen met de controlesom en is dus niet geïnstalleerd.
+Alat pengunduh tidak bisa disimpan.	De downloadtool kon niet worden opgeslagen.
+Situsnya meminta login, jadi video ini tidak bisa diambil.	De site vraagt om een login, dus deze video kan niet worden opgehaald.
+Tidak ada video yang bisa diunduh di halaman itu.	Er is geen video om te downloaden op die pagina.
+Halaman itu tidak bisa dibuka. Periksa tautan dan internetmu.	Die pagina kon niet worden geopend. Controleer de link en uw internet.
+Video ini dilindungi DRM dan tidak bisa diunduh.	Deze video is beveiligd met DRM en kan niet worden gedownload.
+Unduhan gagal.	Downloaden mislukt.
+Alat pengunduh tidak bisa dijalankan.	De downloadtool kan niet worden gestart.
+Menyiapkan alat pengunduh	De downloadtool voorbereiden
+Folder unduhan tidak bisa ditulis.	Er kan niet naar de downloadmap worden geschreven.
+Menggabungkan gambar dan suara	Beeld en geluid samenvoegen
+Gambar dan suara gagal digabung ({0}).	Beeld en geluid konden niet worden samengevoegd ({0}).
+Berkas tidak bisa dipindah ke folder unduhan.	Het bestand kon niet naar de downloadmap worden verplaatst.
+Mencari video	Op zoek naar het filmpje
+berkas .crx rusak	het .crx-bestand is beschadigd
+isinya terlalu besar	de inhoud is te groot
+tidak ada manifest.json yang sah	er is geen geldig manifest.json
+Extension tidak bisa dipasang: {0}.	De extensie kan niet worden geïnstalleerd: {0}.
+Folder itu bukan extension: manifest.json tidak ada.	Die map is geen extensie: manifest.json ontbreekt.
+Tautan itu bukan alamat web.	Die link is geen webadres.
+Alamat harus diawali https://.	Het adres moet beginnen met https://.
+Berkas itu bukan skrip pengguna.	Dat bestand is geen gebruikersscript.
+Unduhan dari Web Store gagal: {0}	Downloaden uit de Web Store mislukt: {0}
+Mesin web menolak extension ini ({0}).	De webengine heeft deze extensie ({0}) afgewezen.
+Tautan itu bukan halaman extension Chrome Web Store.	Die link is geen Chrome Web Store-extensiepagina.
+alamat tidak sah	ongeldig adres
+tidak diizinkan: {0}	niet toegestaan: {0}
+pengalihan tidak sah	ongeldige omleiding
+pengalihan ke http ditolak	omleiding naar http geweigerd
+pengalihan ke situs lain ditolak	doorverwijzing naar een andere site geweigerd
+terlalu banyak pengalihan	te veel omleidingen
+jawaban terlalu besar	het antwoord is te groot
+Alamat DNS tidak sah.	Ongeldig DNS-adres.
+Server DNS tidak memberi alamat.	De DNS-server gaf geen adres.
+Ini bukan skrip pengguna: blok ==UserScript== dan @name tidak ada.	Dit is geen gebruikersscript: het ==UserScript== blok en @name ontbreken.
+Skrip tidak bisa disimpan.	Het script kon niet worden opgeslagen.
+isi skrip bukan teks	het script is geen tekst
+Tidak bisa menghubungi server pembaruan.	Kan de updateserver niet bereiken.
+Berkas pembaruan terlalu besar.	Het updatebestand is te groot.
+Folder aplikasi tidak bisa ditulis.	Er kan niet naar de app-map worden geschreven.
+Aplikasi sedang dipakai program lain.	De app wordt gebruikt door een ander programma.
+Berkas baru gagal dipasang; versi lama tetap dipakai.	Het nieuwe bestand kon niet worden geïnstalleerd; de oude versie blijft in gebruik.
+Pembaruan sedang dipasang oleh profil lain.	Een ander profiel installeert de update.
+Info pembaruan tidak terbaca.	De update-informatie kon niet worden gelezen.
+Alamat pembaruan tidak sah.	Ongeldig updateadres.
+Isi pembaruan tidak cocok, jadi tidak dipasang.	De update kwam niet overeen met de controlesom en is dus niet geïnstalleerd.
+Bahasa baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	De nieuwe taal wordt gebruikt nadat Flow opnieuw is opgestart. Dezelfde tabbladen worden opnieuw geopend.
+Bahasa (Language)	Taal (Language)
+Untuk menu, pengaturan, dan pesan Flow. Isi situs tidak berubah.	Voor de menu's, instellingen en berichten van Flow. De inhoud van de site verandert niet.
+Gagal memuat	Kan niet laden
+Tombol	Knoppen
+Latar	Achtergrond
+Isi	Inhoud
+Jejak	Bladersporen
+Halaman diterjemahkan, termasuk halaman lain di situs ini. Alt+T untuk kembali ke aslinya.	Pagina vertaald, inclusief andere pagina's op deze site. Druk op Alt+T om terug te gaan naar het origineel.
+Halaman ini sudah berbahasa {0}.	Deze pagina bevindt zich al in {0}.
+Terjemahkan halaman ke	Vertaal pagina's naar
+Dipakai saat menekan Alt+T di situs berbahasa asing.	Wordt gebruikt wanneer u op Alt+T drukt op een site in een andere taal.
+Gambar profil di samping menu. Ctrl+Shift+M tetap jalan.	Profielfoto naast het menu. Ctrl+Shift+M werkt nog steeds.
+Tampilkan teks asli	Toon originele tekst
+Tampilkan semua	Toon alles
+Buka gambar di tab baru	Open afbeelding in nieuw tabblad
+Bahasa ini belum bisa diunduh. Periksa internet, lalu coba lagi.	Deze taal kan niet worden gedownload. Controleer uw internet en probeer het opnieuw.
+Bahasa ini tidak dikenal.	Onbekende taal.
+Folder bookmark	Bladwijzer map
+Tambah bookmark	Bladwijzer toevoegen
+Impor	Importeren
+Ekspor	Exporteren
+Judul	Titel
+Folder	Map
+Tanpa folder	Geen map
+Buka semua	Alles openen
+Ubah nama	Hernoemen
+Ubah nama folder	Hernoem map
+Kosongkan untuk membubarkan foldernya. Bookmark di dalamnya tetap ada.	Laat het leeg om de map te verwijderen. De bladwijzers binnenin worden bewaard.
+Seret bookmark untuk mengurutkan atau memindahkannya ke folder lain.	Versleep bladwijzers om ze opnieuw te ordenen of naar een andere map te verplaatsen.
+Belum ada bookmark. Tekan Ctrl+D pada halaman yang ingin disimpan, atau impor dari browser lama.	Nog geen bladwijzers. Druk op Ctrl+D op een pagina die u wilt behouden, of importeer ze vanuit uw oude browser.
+Alamatnya harus alamat web, misalnya https://contoh.com.	Het adres moet een webadres zijn, zoals https://example.com.
+Alamat ini sudah ada di bookmark.	Dit adres is al opgeslagen in de bladwijzer.
+Bookmark disimpan.	Bladwijzer opgeslagen.
+Tidak ada bookmark di berkas itu. Pakai berkas HTML hasil ekspor bookmark dari browser lama.	Dat bestand heeft geen bladwijzers. Gebruik het HTML-bestand dat door uw oude browser is geëxporteerd.
+{0} bookmark diimpor, {1} dilewati karena sudah ada.	{0} bladwijzers geïmporteerd, {1} overgeslagen omdat je ze al hebt.
+Bookmark diekspor. Berkasnya bisa dibuka browser lain.	Bladwijzers geëxporteerd. Andere browsers kunnen het bestand openen.
+Berkasnya tidak bisa ditulis di sana.	Het bestand kon daar niet worden opgeslagen.
+Spasi	Ruimte
+Kiri	Links
+Atas	Omhoog
+Kanan	Rechts
+Bawah	Omlaag
+Tekan tombolnya	Druk op de toetsen
+Pakai Ctrl atau Alt, supaya tidak bentrok dengan mengetik.	Gebruik Ctrl of Alt zodat dit het typen niet in de weg zit.
+Ctrl+Alt dipakai untuk mengetik simbol. Pilih yang lain.	Ctrl+Alt wordt gebruikt om symbolen te typen. Kies een andere.
+Tombol itu dipakai untuk menyalin dan menempel. Pilih yang lain.	Deze sleutels worden gebruikt om te kopiëren en plakken. Kies anderen.
+{0} sudah dipakai untuk "{1}".	{0} wordt al gebruikt voor “{1}”.
+{0} sudah dipakai Flow.	{0} wordt al gebruikt door Flow.
+Kembalikan bawaan	Standaardwaarden herstellen
+Klik sebuah tombol, lalu tekan kombinasi barunya. Backspace mematikannya, Esc membatalkan.	Klik op een toets en druk vervolgens op de nieuwe combinatie. Backspace schakelt het uit, Esc annuleert.
+belum ada pintasan	nog geen snelkoppeling
+Pakai EasyList dan EasyPrivacy	Gebruik EasyList en EasyPrivacy
+Daftar iklan dan pelacak buatan komunitas, diperbarui sendiri tiap 4 hari dari easylist.to. Ukurannya sekitar 4 MB. Kalau dimatikan, daftar pendek bawaan Flow yang dipakai.	Door de gemeenschap gemaakte lijsten met advertenties en trackers, die elke 4 dagen automatisch worden bijgewerkt vanaf easylist.to. Ongeveer 4MB. Wanneer uitgeschakeld, gebruikt Flow zijn eigen shortlist.
+Tab samping saat tidak dipakai	Zijlipjes wanneer niet in gebruik
+Muncul lagi saat kursor menyentuh tepi jendela di sisi tab.	Ze komen terug wanneer de aanwijzer de vensterrand aan de tabzijde raakt.
+Mengecil jadi ikon	Verkleinen tot iconen
+Hilang sepenuhnya	Volledig verbergen
+Selalu terbuka	Altijd geopend
+Bookmark, riwayat, dan setelan disimpan di folder khusus Flow di Google Drive-mu. Flow tidak bisa membuka berkas Drive yang lain, dan sandi tidak ikut.	Bladwijzers, geschiedenis en instellingen worden opgeslagen in een privé Flow-map in uw Google Drive. Flow kan geen enkel ander Drive-bestand openen en wachtwoorden zijn niet inbegrepen.
+{0}, terakhir {1}	{0}, laatst gesynchroniseerd {1}
+Menyinkronkan...	Synchroniseren...
+Pilih akunmu di tab Google yang terbuka.	Kies uw account op het geopende Google-tabblad.
+Sinkronisasi menyala. Masuk dengan akun yang sama di komputer lain.	Synchronisatie staat aan. Meld u aan met hetzelfde account op uw andere computers.
+Berhenti menyinkronkan?	Synchroniseren stoppen?
+Bookmark, riwayat, dan setelan di komputer ini tetap ada. Salinannya di Google Drive juga tetap ada untuk komputer lain.	Bladwijzers, geschiedenis en instellingen op deze computer worden bewaard. De kopie in Google Drive blijft ook voor uw andere computers staan.
+Berhenti	Stop
+Hapus salinan di Google Drive?	De kopie verwijderen in Google Drive?
+Salinan di Drive dihapus permanen dan sinkronisasi di komputer ini berhenti. Isi di komputer ini tetap ada.	De Drive-kopie wordt definitief verwijderd en het synchroniseren stopt op deze computer. Alles op deze computer wordt bewaard.
+Hapus salinan	Kopie verwijderen
+Sinkronkan	Synchroniseer nu
+Masuk dengan Google	Log in met Google
+Sinkronisasi	Synchroniseren
+Salinan di Google Drive	Kopieer in Google Drive
+Hapus kalau tidak ingin memakai sinkronisasi lagi.	Verwijder het als u de synchronisatie niet langer wilt gebruiken.
+Akun	Rekening
+Google tidak bisa dihubungi. Periksa internet.	Google was niet bereikbaar. Controleer uw internetverbinding.
+Login Google sudah tidak berlaku. Masuk lagi.	Uw Google-aanmelding is niet meer geldig. Meld u opnieuw aan.
+Google menolak permintaan ini. Coba lagi nanti.	Google heeft dit verzoek afgewezen. Probeer het later opnieuw.
+Sinkronisasi belum tersedia di versi ini.	Synchronisatie is nog niet beschikbaar in deze versie.
+Google tidak memberi kunci masuk. Coba lagi.	Google heeft geen inlogsleutel geretourneerd. Probeer het opnieuw.
+Login Google tidak diselesaikan.	Het inloggen bij Google is niet voltooid.
+Login Google dibatalkan.	Inloggen bij Google is geannuleerd.
+Flow sudah tersambung. Tab ini boleh ditutup.	Flow is verbonden. U kunt dit tabblad sluiten.
+Salinan di Google Drive dibuat Flow yang lebih baru. Perbarui Flow dulu.	De Google Drive-kopie is gemaakt door een nieuwere Flow. Update eerst Flow.
+Agen AI bisa memakai Flow.	AI-agenten kunnen Flow gebruiken.
+Lewat MCP, Claude, Cursor, dan aplikasi AI lain bisa membuka situs, membaca, mengeklik, dan mengetik di tabnya sendiri. Sandi dan kartu tidak bisa diisinya.	Via MCP kunnen Claude, Cursor en andere AI-apps sites openen, hun eigen tabbladen lezen, klikken en typen. Ze kunnen geen wachtwoorden of kaarten invullen.
+Agen AI: diizinkan	AI-agenten: toegestaan
+Agen AI: mati	AI-agenten: uit
+Salin perintah Claude Code	Kopieer het Claude Code-commando
+Satu tombol, banyak alat.	Eén knop, veel tools.
+Jadikan Flow browser utama	Maak Flow uw standaardbrowser
+Terjemahkan halaman ini (Alt+T)	Vertaal deze pagina (Alt+T)
+Terjemahkan halaman ini	Vertaal deze pagina
+Tampilkan teks asli (Alt+T)	Toon originele tekst (Alt+T)
+Di ujung kotak alamat. Alt+T tetap jalan.	Aan het einde van de adresbalk. Alt+T werkt nog steeds.
+Sehari-hari	Elke dag
+Perlindungan	Bescherming
+Alat untuk situs ini	Hulpmiddelen voor deze site
+Alat untuk situs ini (Alt+A)	Tools voor deze site (Alt+A)
+Halaman ini	Deze pagina
+Ganti akun	Van account wisselen
+Tambah akun	Account toevoegen
+Kelola akun	Beheer accounts
+Sedang dipakai	Momenteel in gebruik
+Begini tampilnya nanti	Dit is hoe het eruit zal zien
+Semua unduhan	Alle downloads
+Berkas dan video yang kamu unduh muncul di sini.	Bestanden en video's die u downloadt, worden hier weergegeven.
+Video dan tautan	Video en links
+Atur situs dan fokus	Sitecontroles en focus
+Paling jelas	Scherpste foto
+Pas untuk laptop	Geschikt voor laptopschermen
+Hemat kuota	Bespaart mobiele data
+Suara	Audio
+Tanpa gambar	Zonder filmpje
+Tempel tautan videonya di bawah	Plak de videolink hieronder
+Menyaring alamat pengiklan dan pelacak yang dikenal. {0} diblokir sejak Flow dibuka.	Filtert bekende advertentie- en trackeradressen. {0} geblokkeerd sinds Flow werd geopend.
+Tekan Alt+A di halaman mana pun, atau klik tombol Alat. Tanpa extension.	Druk op een willekeurige pagina op Alt+A of klik op de knop Extra. Geen verlenging nodig.
+Unduhan lewat banyak jalur.	Downloads via verschillende verbindingen.
+Berkas di atas 3 MB dibagi ke beberapa sambungan sekaligus, seperti IDM. Sudah ada di dalam Flow, tanpa aplikasi tambahan.	Bestanden groter dan 3 MB worden, net als IDM, over meerdere verbindingen tegelijk verdeeld. Ingebouwd in Flow, geen extra app nodig.
+Jumlah jalur unduhan	Aantal downloadverbindingen
+Mulai ulang	Opnieuw opstarten
+{0} dimulai ulang.	{0} is opnieuw gestart.
+Matikan	Schakel uit
+{0} dimatikan. Nyalakan lagi dari tombol Alat, Extension.	{0} is uitgeschakeld. Schakel het opnieuw in via de knop Extra, Extensies.
+Lepas dari toolbar	Losmaken van de werkbalk
+Lepas tab yang tidak dilihat	Geef tabbladen vrij die u niet bekijkt
+Sembunyikan tombol ini	Verberg deze knop
+Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	Knop verborgen. Toon het opnieuw in Instellingen, Knoppen en adres.
+Atur tombol toolbar	Werkbalkknoppen aanpassen
+Buka ulang Flow	Start Flow opnieuw
+Tutup jendela ini	Sluit dit venster
+Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Als u met de rechtermuisknop op een werkbalkknop klikt, wordt er nu een menu geopend in plaats van dat u dit meteen verbergt.
+Klik kanan ikon extension untuk membuka, memulai ulang, mematikan, atau melepasnya.	Klik met de rechtermuisknop op een extensiepictogram om deze te openen, opnieuw te starten, uit te schakelen of van de werkbalk te verwijderen.
+Mematikan extension tidak lagi menghapus datanya.	Als u een extensie uitschakelt, worden de gegevens ervan niet langer verwijderd.
+Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	Nieuwe tabbladen zijn lichter: ze gebruiken veel minder processortijd als ze niet worden gebruikt.

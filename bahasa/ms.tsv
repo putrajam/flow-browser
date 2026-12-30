@@ -1,0 +1,1280 @@
+Tab {0} terbuka: {1}	Tab {0} dibuka: {1}
+Agen AI	Ejen AI
+Izinkan agen AI	Benarkan ejen AI
+Claude, Cursor, dan aplikasi AI lain di komputer ini bisa membuka dan memakai situs lewat Flow, termasuk situs tempat kamu sudah masuk.	Claude, Cursor dan aplikasi AI lain pada komputer ini boleh membuka dan menggunakan tapak melalui Flow, termasuk tapak yang anda sudah log masuk.
+Sambungkan	Sambung
+Salin, lalu jalankan sekali di terminal.	Salinnya, kemudian jalankannya sekali dalam terminal.
+Salin perintah	Salin arahan
+Perintah disalin. Tempel di terminal.	Perintah disalin. Tampalkannya dalam terminal.
+Claude Desktop, Cursor, dan lainnya	Claude Desktop, Cursor dan banyak lagi
+Tempel ke berkas pengaturan MCP aplikasinya.	Tampalkannya ke dalam fail tetapan MCP aplikasi.
+Salin setelan	Salin tetapan
+Setelan MCP disalin.	Tetapan MCP disalin.
+Batasnya	Had
+Tab sendiri	Tab sendiri
+Agen hanya melihat tab di grup "Agen AI" yang ia buka. Tab lain milikmu tidak terlihat.	Ejen hanya melihat tab dalam kumpulan “Agen AI” yang dibukanya. Tab anda yang lain tidak kelihatan.
+Sandi dan kartu	Kata laluan dan kad
+Kolom sandi dan kartu tidak bisa diisi agen. Situs yang kamu kunci atau blokir tetap tertutup.	Ejen tidak boleh mengisi kata laluan dan medan kad. Tapak yang anda kunci atau sekat kekal ditutup.
+Tetap awasi	Teruskan menonton
+Situs bisa menyelipkan perintah palsu untuk agen. Matikan kalau sedang tidak dipakai.	Tapak boleh memasukkan pesanan palsu untuk ejen. Matikannya apabila tidak digunakan.
+Buka profil {0}{1}	Pergi ke profil {0}{1}
+Mesin pencari utama	Enjin carian utama
+Dipakai di kotak alamat dan beranda.	Digunakan dalam kotak alamat dan halaman utama.
+Jadikan utama	Tetapkan sebagai lalai
+Ubah	Edit
+Hapus	Padam
+Mesin pencari sendiri	Enjin carian sendiri
+Situs apa saja yang punya pencarian. Kodenya bisa langsung dipakai, misalnya !toko sepatu.	Mana-mana tapak yang mempunyai carian. Kod tersebut boleh digunakan terus, contohnya !toko.
+Tambah	Tambah
+Tokoku	Kedai saya
+toko	kedai
+https://tokoku.id/cari?q=%s	https://myshop.com/search?q=%s
+Simpan	Simpan
+Batal	Batal
+Nama	Nama
+Kode	Kod
+Alamat pencarian, dengan %s di tempat kata kunci	Alamat carian, dengan %s menggantikan kata kunci
+Kode hanya boleh huruf, angka, titik, atau garis, tanpa spasi.	Kod hanya boleh berupa huruf, nombor, titik atau garis, tanpa ruang.
+Kode !{0} sudah dipakai.	Kod! {0} sudah digunakan.
+Cari sesuatu di situsnya, salin alamat hasilnya, lalu ganti kata kuncinya dengan %s.	Cari sesuatu di tapak, salin alamat yang terhasil, kemudian gantikan kata kunci dengan %s.
+Alamat harus diawali https:// dan nama situs yang benar.	Alamat mesti bermula dengan https:// dan nama tapak yang sah.
+Di jendela Setelan Windows, pilih Flow Browser, lalu tekan "Atur default".	Dalam tetingkap Tetapan Windows, pilih Penyemak Imbas Flow, kemudian tekan “Tetapkan lalai”.
+Windows menolak pendaftarannya. Coba pasang ulang Flow.	Windows menafikan pendaftaran. Cuba pasang semula Flow.
+Browser utama Windows	Pelayar utama Windows
+Memeriksa.	Menyemak.
+Tautan dari program lain sudah terbuka di Flow.	Pautan daripada program lain sudah dibuka dalam Flow.
+Tautan dari WhatsApp, email, dan program lain belum terbuka di Flow.	Pautan daripada WhatsApp, e-mel dan program lain belum dibuka dalam Flow.
+Jadikan Flow browser utama?	Jadikan Flow pelayar utama anda?
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di sini.	Pautan dari WhatsApp, e-mel dan program lain dibuka terus di sini.
+Jangan tanya lagi	Jangan tanya saya lagi
+Nanti	Nanti
+Melihat alamat dan judul semua tab	Lihat alamat dan tajuk semua tab
+Membaca dan mengubah riwayat	Baca dan ubah sejarah
+Membaca dan mengubah bookmark	Baca dan tukar penanda halaman
+Mengatur unduhan	Susun muat turun
+Membaca dan mengubah cookie	Membaca dan menukar kuki
+Membaca papan klip	Papan keratan membaca
+Mengisi papan klip	Mengisi papan keratan
+Melihat lalu lintas jaringan	Lihat trafik rangkaian
+Menahan atau mengubah lalu lintas jaringan	Sekat atau ubah suai trafik rangkaian
+Memblokir alamat tertentu	Menyekat alamat tertentu
+Memblokir atau mengubah permintaan situs	Sekat atau ubah suai permintaan tapak
+Menjalankan kode di halaman	Jalankan kod pada halaman
+Menjalankan skrip buatan pengguna	Melaksanakan skrip yang ditentukan pengguna
+Mengetahui lokasimu	Ketahui lokasi anda
+Mengirim notifikasi	Hantar pemberitahuan
+Berbicara dengan program di komputermu	Bercakap dengan program pada komputer anda
+Mengatur proxy internet	Sediakan proksi internet
+Mengelola extension lain	Urus sambungan lain
+Mengubah setelan privasi	Tukar tetapan privasi
+Mengendalikan halaman lewat alat pengembang	Mengawal halaman melalui alat pembangun
+Melihat perpindahan halaman	Lihat pergerakan halaman
+Merekam layar	Skrin rekod
+Merekam isi tab	Merakam kandungan tab
+Meminta login akun	Meminta log masuk akaun
+Menambah menu klik kanan	Menambahkan menu klik kanan
+Membaca tab saat kamu mengkliknya	Membaca tab apabila anda mengklik padanya
+Menyimpan data	Simpan data pada komputer
+Hanya di {0}	Hanya di tapak web {0}
+Membaca dan mengubah semua situs	Baca dan ubah suai semua tapak
+dan {0} lainnya	dan {0} yang lain
+Membaca dan mengubah {0}{1}	Membaca dan menukar {0}{1}
+Tidak membaca situs mana pun	Jangan baca mana-mana tapak
+Aktifkan {0}?	Hidupkan {0}?
+Extension ini bisa:	Sambungan ini boleh:
+Aktifkan	Hidupkan
+Jangan pasang	Jangan pasang
+Terpasang, tetapi mesin WebView2 tidak menyediakan izin skrip untuk extension. Pasang skripnya lewat bagian Skrip pengguna.	Dipasang, tetapi enjin WebView2 tidak memberikan kebenaran skrip untuk sambungan. Pasang skrip melalui bahagian Skrip pengguna.
+{0} terpasang. Pakai dari tombol Alat, Extension, atau sematkan di toolbar.	{0} dipasang. Gunakannya daripada butang Alat, Sambungan atau benamkannya dalam bar alat.
+Pasang dari Chrome Web Store	Pasang daripada Kedai Web Chrome
+Tempel tautan halaman extension di Chrome Web Store.	Tampalkan pautan halaman sambungan dalam Kedai Web Chrome.
+Pasang	Pasang
+Mengunduh extension.	Memuat turun sambungan.
+Situs untuk {0}	Tapak web untuk {0}
+Tulis situs yang boleh dibaca, pisahkan dengan koma. Kosongkan untuk kembali ke izin aslinya.	Tulis tapak yang boleh dibaca, pisahkan dengan koma. Kosongkannya untuk kembali ke kebenaran asal.
+"{0}" bukan alamat situs, jadi tidak ada yang diubah.	“{0}” bukan alamat tapak, jadi tiada apa-apa yang telah diubah.
+Izin situs disimpan. Muat ulang tab untuk menerapkan.	Kebenaran tapak disimpan. Muat semula tab untuk memohon.
+tidak ada situs	tiada laman web
+Berjalan di: {0}	Berjalan dalam: {0}
+situs yang sedang dibuka, selain itu bertanya dulu	laman web yang sedang dibuka, selain itu, tanya dahulu
+Menghubungi: {0}	Kenalan: {0}
+Menyimpan data di komputer ini	Simpan data pada komputer ini
+Skrip bisa membaca dan mengubah halaman di situs itu, termasuk yang kamu ketik. Pasang hanya dari pembuat yang kamu percaya.	Skrip boleh membaca dan menukar halaman di tapak, termasuk perkara yang anda taip. Hanya pasang daripada pengilang yang anda percayai.
+Perbarui	Kemas kini
+{0} skrip {1}?	{0} skrip {1}?
+{0} terpasang. Muat ulang tab untuk menjalankannya.	{0} dipasang. Muat semula tab untuk menjalankannya.
+Skrip dipasang dari jendela biasa, karena jendela privat tidak menjalankannya.	Skrip dipasang dari tetingkap biasa, kerana tetingkap peribadi tidak menjalankannya.
+Membaca skrip.	Membaca skrip.
+Isi skrip	Kod skrip
+Skrip baru	Skrip pengguna baharu
+Buka Web Store	Buka Kedai Web
+Dari tautan	Dari pautan
+Dari .crx	Daripada .crx
+Dari folder	Daripada folder
+Extension Chrome jalan di Flow, kecuali yang butuh fitur milik Google Chrome seperti sinkronisasi akun. Extension dan skrip tidak jalan di jendela privat.	Sambungan Chrome dijalankan dalam Flow, kecuali sambungan yang memerlukan ciri Google Chrome seperti penyegerakan akaun. Sambungan dan skrip tidak dijalankan dalam tetingkap peribadi.
+Belum ada extension. Buka Web Store, salin tautan halaman extension-nya, lalu pilih Dari tautan.	Tiada sambungan lagi. Buka Kedai Web, salin pautan halaman sambungan, kemudian pilih Dari pautan.
+Opsi	Pilihan
+Hapus {0}?	Padam {0}?
+Berkas extension ini dihapus dari Flow.	Fail sambungan ini dialih keluar daripada Flow.
+Extension dihapus. Muat ulang tab.	Sambungan dialih keluar. Muat semula tab.
+Muat ulang tab untuk menerapkan.	Muat semula tab untuk memohon.
+Aktifkan {0}	Hidupkan {0}
+Sematkan di toolbar	Sematkannya dalam bar alat
+Kalau tidak, tetap bisa dibuka dari tombol Alat, Extension.	Jika tidak, ia masih boleh dibuka daripada butang Alat, Sambungan.
+Extension ini tidak punya jendela kecil, jadi jalan sendiri.	Sambungan ini tidak mempunyai tetingkap kecil, jadi pergi sahaja.
+Izin situs	Akses laman web
+Semua situs	Semua laman web
+Atur situs	Pilih tapak web
+Izin lain	Keizinan lain
+Skrip di extension ini tidak jalan	Skrip dalam sambungan ini tidak berfungsi
+Mesin WebView2 tidak memberi izin itu ke extension. Pasang skripnya di Skrip pengguna, di bawah.	Enjin WebView2 tidak memberikan kebenaran itu kepada sambungan. Pasang skrip dalam skrip Pengguna, di bawah.
+Skrip pengguna	Skrip pengguna
+Skrip .user.js dari Greasy Fork dan sejenisnya, format yang sama dengan Tampermonkey. Klik tombol pasang di situsnya, dan Flow menawarkan untuk memasangnya.	Skrip .user.js daripada Greasy Fork dan format yang serupa, sama seperti Tampermonkey. Klik butang pasang di tapak, dan Flow menawarkan untuk memasangnya.
+Cari di Greasy Fork	Cari di Greasy Fork
+Tulis skrip	Tulis skrip
+Cabut izin	Batalkan kebenaran
+Izin situs tambahan dicabut.	Kebenaran tapak tambahan dibatalkan.
+Hapus skrip {0}?	Padamkan skrip {0}?
+Skrip dan data yang disimpannya dihapus.	Skrip dan data yang disimpannya dipadamkan.
+Ikon extension disembunyikan. Extension tetap jalan, dan ikonnya bisa dimunculkan lagi di Pengaturan.	Ikon sambungan disembunyikan. Sambungan masih berfungsi dan ikon boleh muncul semula dalam Tetapan.
+{0} dilepas dari toolbar. Buka lagi dari tombol Alat, Extension.	{0} dialih keluar daripada bar alat. Bukanya semula dari butang Alat, Sambungan.
+Muat ulang tab yang sedang dipakai supaya {0} jalan di sana.	Muat semula tab semasa supaya {0} berjalan di sana.
+Lepas {0} dari toolbar	Lepaskan {0} daripada bar alat
+Sematkan {0} di toolbar	Semat {0} dalam bar alat
+Panel samping {0}	Panel sisi: {0}
+Kelola extension	Urus sambungan
+Sembunyikan ikon extension	Sembunyikan ikon sambungan
+Tautan video	Pautan video
+Isi tautan videonya dulu.	Isikan pautan video dahulu.
+Unduh alat yt-dlp?	Muat turun alat yt-dlp?
+Flow memakai yt-dlp, program sumber terbuka, untuk mengambil video. Ukurannya sekitar 23 MB, diunduh sekali dari github.com/yt-dlp dan isinya dicek sebelum dipakai. Setelah itu diperbarui sendiri.	Flow menggunakan yt-dlp, program sumber terbuka, untuk menangkap video. Saiznya sekitar 23 MB, dimuat turun sekali daripada github.com/yt-dlp dan kandungannya diperiksa sebelum digunakan. Selepas itu ia mengemas kini sendiri.
+Unduh alatnya	Muat turun alat
+Unduh video	Muat turun video
+Tunjuk video di halaman	Tuding pada video pada halaman
+Pemakaian pertama mengunduh alat 23 MB.	Penggunaan pertama memuat turun alat 23 MB.
+Unduh hanya yang boleh kamu simpan. Sebagian situs, termasuk YouTube, melarangnya di aturan mereka.{0}	Muat turun hanya perkara yang anda dibenarkan simpan. Sesetengah tapak, termasuk YouTube, melarangnya dalam peraturan mereka. {0}
+15 menit	15 minit
+25 menit	25 minit
+50 menit	50 minit
+1,5 jam	1.5 jam
+3 jam	3 jam
+Kunci ini menahan orang yang memakai browsermu. Berkas profil di komputer tidak ikut dienkripsi; untuk sandi, pakai brankas.	Kunci ini menghalang orang daripada menggunakan penyemak imbas anda. Fail profil pada komputer tidak disulitkan; untuk kata laluan, gunakan peti besi.
+{0} detik	{0} saat
+{0} menit	{0} minit
+Terlalu banyak percobaan. Coba lagi {0} lagi.	Terlalu banyak mencuba. Cuba lagi {0} lagi.
+Kata sandinya salah.	Kata laluan salah.
+Profil terkunci	Profil dikunci
+Minimalkan	Minimumkan
+Tutup	Tutup
+Kata sandi kunci	Kata laluan untuk kunci
+Buka	Buka
+Profil ini terkunci.	Profil ini dikunci.
+Mode tamu	Mod tetamu
+Profil lain	Profil pengguna lain
+Profil {0} terkunci.	Profil {0} dikunci.
+Situs terkunci sudah dikunci lagi.	Tapak yang dikunci telah dikunci semula.
+Nyalakan dulu kunci profil, atau tambahkan situs.	Hidupkan kunci profil dahulu atau tambah tapak.
+Buat dulu kata sandi kuncinya.	Mula-mula buat kata laluan utama.
+Beranda	Laman utama
+Ke halaman lain	Pergi ke halaman lain
+Hentikan fokus	Hentikan mod fokus
+Buka blokirnya	Keluarkan blok
+Buka situs	Buka laman web
+Sesi fokus selesai.	Sesi fokus selesai.
+Fokus {0} mnt	Mod fokus, {0} min
+Mode fokus sampai {0}	Mod fokus sehingga {0}
+Fokus ketat {0}?	Fokus ketat {0}?
+Sesi ini tidak bisa dihentikan sebelum waktunya habis, juga dengan membuka ulang Flow.	Sesi tidak boleh dihentikan sebelum masanya tamat, mahupun dengan membuka semula Flow.
+Mulai	Mula
+Fokus dimulai, sampai {0}.	Fokus bermula, sehingga {0}.
+Isi dulu situs yang mau ditahan.	Mula-mula isi tapak yang anda ingin pegang.
+Fokus ketat berjalan sampai {0}.	Fokus ketat berjalan sehingga {0}.
+Hentikan fokus sekarang?	Hentikan mod fokus sekarang?
+Masih ada {0} menit lagi.	Masih ada {0} minit lagi.
+Hentikan	Hentikan
+Lanjut fokus	Teruskan mod fokus
+Ganti kata sandi kunci	Tukar kata laluan kunci
+Tulis kata sandi yang sekarang.	Tulis kata laluan semasa.
+Lanjut	Seterusnya
+Kata sandi baru	Kata laluan baharu
+Minimal 4 karakter.	Minimum 4 aksara.
+Kata sandi baru minimal 4 karakter.	Kata laluan baharu mestilah sekurang-kurangnya 4 aksara panjang.
+Ulangi kata sandi baru	Ulang kata laluan baru
+Ganti	Tukar
+Dua isian tidak sama, jadi tidak diganti.	Kedua-dua tampalan tidak sama, jadi ia tidak diganti.
+Kata sandi kunci diganti.	Kata laluan kunci ditukar.
+Minimal 4 karakter	Minimum 4 aksara
+Ketik ulang	Taip kata laluan sekali lagi
+Ulangi	Ulang kata laluan
+Dua isian tidak sama.	Dua isian tidak sama.
+Kunci gagal dibuat.	Kunci gagal dibuat.
+contoh.com	example.com
+Situs yang mau dikunci	Laman web untuk dikunci
+Kunci situs	Kunci laman web
+Tulis alamat situsnya, misalnya contoh.com.	Tulis alamat tapak, contohnya example.com.
+Lepas	Buang
+Lepas kunci {0}?	Kunci keluaran {0}?
+Situs ini bisa dibuka lagi tanpa kata sandi.	Laman web ini boleh dibuka semula tanpa kata laluan.
+Fokus sampai {0}	Mod fokus sehingga {0}
+Sesi ketat, jadi tidak bisa dihentikan.	Sesi ketat, jadi ia tidak boleh dihentikan.
+{0} situs ditahan. {1}	tapak {0} ditahan. {1}
+Lama sesi	Tempoh sesi
+Situs yang ditahan	Tapak ditahan
+Satu alamat per baris. Subdomainnya ikut tertahan.	Satu alamat setiap baris. Subdomain juga disekat.
+Ketat	Tegas
+Sesi tidak bisa dihentikan sebelum waktunya habis.	Sesi tidak boleh dihentikan sebelum masa tamat.
+Mulai fokus	Mulakan mod fokus
+Tab yang sudah terbuka ikut ditutup layar, tapi isinya tidak hilang.	Tab yang sudah dibuka juga ditutup oleh skrin, tetapi kandungannya tidak hilang.
+Mode fokus	Mod fokus
+Kunci	Kunci
+{0} Lupa kata sandinya berarti kamu tidak bisa membukanya dari Flow.	{0} Melupakan kata laluan bermakna anda tidak boleh membukanya daripada Flow.
+Buat kata sandi	Buat kata laluan
+Kunci profil ini	Kunci profil ini
+Kata sandi diminta tiap kali profil ini dibuka.	Kata laluan diminta setiap kali profil ini dibuka.
+Matikan kunci profil?	Matikan kunci profil?
+Siapa pun yang memakai komputer ini bisa membuka profil ini.	Sesiapa sahaja yang menggunakan komputer ini boleh membuka profil ini.
+Kunci otomatis	Kunci automatik
+Saat komputer tidak disentuh. Tidak berlaku selama ada tab yang bersuara.	Apabila komputer tidak disentuh. Tidak berlaku selagi ada tab bunyi.
+Jangan	Jangan sesekali
+Setelah 1 menit	Selepas 1 minit
+Setelah 5 menit	Selepas 5 minit
+Setelah 15 menit	Selepas 15 minit
+Setelah 30 menit	Selepas 30 minit
+Longgarkan kunci otomatis?	Longgarkan kunci automatik?
+Kunci sekarang	Kunci sekarang
+Hapus kunci	Keluarkan kunci
+Melepas kunci profil dan semua situs.	Buka kunci profil dan semua tapak.
+Hapus semua kunci?	Padamkan semua kunci?
+Profil dan situsmu bisa dibuka lagi tanpa kata sandi.	Profil dan tapak anda boleh dibuka semula tanpa kata laluan.
+Situs terkunci	Laman web berkunci
+Kata sandi diminta sekali, lalu situsnya terbuka sampai Flow ditutup atau dikunci lagi. Berlaku di profil ini, bukan di mode tamu atau browser lain.	Kata laluan diminta sekali, kemudian tapak dibuka sehingga Flow ditutup atau dikunci semula. Sah dalam profil ini, bukan dalam mod tetamu atau pelayar lain.
+id-ID	ms-MY
+Ganti latar	Tukar latar belakang
+Latar tab baru	Latar belakang tab baharu
+Redupkan	Malapkan gambar
+Isi di tengah	Berpusatkan kandungan
+Isi di kiri	Kandungan di sebelah kiri
+Aplikasi	Aplikasi
+Aplikasi Google dan Pufutara	Google Apps dan Pufutara
+Ganti profil	Tukar profil
+Cari, ketik alamat, atau !yt lagu	Cari, taip alamat atau !yt lagu
+Cari atau ketik alamat	Cari atau taip alamat
+Saran	Cadangan
+Riwayat, cookie, dan tab di jendela ini tidak disimpan setelah ditutup. Berkas yang kamu unduh dan bookmark yang kamu buat tetap ada. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	Sejarah, kuki dan tab dalam tetingkap ini tidak disimpan selepas ditutup. Fail yang anda muat turun dan penanda halaman yang anda buat kekal. Pembekal internet anda dan tapak yang anda buka masih boleh melihat lawatan anda.
+Sering dibuka	Kerap dikunjungi
+Catatan	Nota
+Tersimpan otomatis di komputer ini	Disimpan secara automatik pada komputer ini
+Tambah situs	Tambah tapak web
+Alamat	Alamat web
+Dokumen	Dokumen
+Slide	Slaid
+Kalender	Kalendar
+Foto	Foto
+Terjemahan	Terjemahan
+Formulir	Borang
+Kelola akun Google	Urus akaun Google
+Lihat Ekosistem Pufutara	Lihat Ekosistem Pufutara
+Tanya {0}	Tanya pembantu {0}
+Mode tamu. Semua dihapus saat ditutup.	Mod tetamu. Semua dipadamkan apabila ditutup.
+Profil: {0}. Klik untuk ganti.	Profil: {0}. Klik untuk menggantikan.
+Ubah situs	Edit tapak web
+Ubah atau hapus {0}	Tukar atau padam {0}
+Selamat pagi.	Selamat pagi.
+Selamat siang.	Selamat tengah hari.
+Selamat sore.	Selamat petang.
+Selamat malam.	Selamat malam.
+Cari di web	Cari di web
+Isi nama dan alamat yang benar, misalnya youtube.com.	Isikan nama dan alamat yang betul, contohnya youtube.com.
+Nama itu sudah dipakai. Pilih nama lain.	Nama itu sudah digunakan. Pilih nama lain.
+Jendela privat	Tetingkap peribadi
+Tab Angin	Tab Angin
+Lewat, lalu hilang. Tab ini tidak menulis riwayat, dan menutup dirinya sendiri saat waktunya habis; sisa menitnya ada di tabnya. Cookie dan login di sini terpisah dari tab lain dan ikut hilang. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	Pergi, kemudian pergi. Tab ini tidak menulis sejarah, dan menutup sendiri apabila masanya tamat; minit yang tinggal ada pada tabnya. Kuki dan log masuk di sini adalah berasingan daripada tab lain dan hilang bersamanya. Pembekal internet anda dan tapak yang anda buka masih boleh melihat lawatan anda.
+Tab baru (Ctrl+T)	Tab baharu (Ctrl+T)
+Tab baru	Tab baharu
+Daftar tab	Senarai tab
+Perbesar / Pulihkan	Zum / Pulihkan
+Kembali (Alt+Kiri)	Belakang (Alt+Kiri)
+Kembali	Kembali
+Maju (Alt+Kanan)	Hadapan (Alt+Kanan)
+Maju	Maju
+Muat ulang (Ctrl+R)	Muat semula (Ctrl+R)
+Muat ulang	Muat semula
+Beranda (Alt+Home)	Laman Utama (Alt+Home)
+Informasi situs	Maklumat laman web
+Unduh video di halaman ini	Muat turun video di halaman ini
+Unduhan (Ctrl+J)	Muat Turun (Ctrl+J)
+Unduhan	Muat turun
+Versi baru sudah siap	Versi baharu sudah sedia
+Pemakaian memori. Klik untuk melepas tab lain	Penggunaan memori. Klik untuk melepaskan tab lain
+Memori	Memori komputer
+Profil (Ctrl+Shift+M)	Profil (Ctrl+Shift+M)
+Profil	Profil
+Menu Flow	Menu Flow
+Buka ulang untuk memperbarui	Buka semula untuk mengemas kini
+Jendela baru	Tetingkap baharu
+Riwayat	Sejarah
+Kata sandi	Kata laluan
+Kunci dan fokus	Kunci dan fokus
+Perkecil zoom	Zum keluar
+Perbesar zoom	Zum masuk
+Layar penuh	Skrin penuh
+Bar bookmark	Bar penanda halaman
+Layar terbagi	Skrin pisah
+Mode baca	Mod baca
+Tangkap layar	Tangkap skrin
+Video mengambang	Video terapung
+Temukan di halaman	Cari dalam halaman
+Cetak	Cetak
+Simpan halaman	Simpan halaman
+Cari tab dan perintah	Cari tab dan arahan
+Pengelola tab	Pengurus tab
+Pintasan keyboard	Pintasan papan kekunci
+Alat pengembang	Alat pembangun
+Hapus data penjelajahan	Kosongkan data penyemakan imbas
+Pengaturan	Tetapan
+Keluar	Keluar
+Alat	Alat
+Info situs	Maklumat laman web
+Buka folder	Buka folder
+Kelola bookmark	Urus penanda halaman
+Sebelumnya (Shift+Enter)	Sebelumnya (Shift+Enter)
+Berikutnya (Enter)	Seterusnya (Masukkan)
+Tutup (Esc)	Tutup (Esc)
+Geser batas layar terbagi	Luncurkan sempadan skrin belah
+Geser lebar panel samping	Luncurkan lebar panel sisi
+Tutup panel samping	Tutup panel sisi
+Izinkan akses?	Benarkan akses?
+Blokir	Sekat
+Sekali saja	Sekali sahaja
+Selalu izinkan	Sentiasa benarkan
+Konfirmasi	Pengesahan
+Blokir dialog halaman ini	Sekat dialog halaman ini
+Lanjutkan	Teruskan
+Cari tab, bookmark, atau perintah	Cari tab, penanda halaman atau arahan
+Polos	Warna pepejal
+Laut	Laut
+Hutan	Hutan
+Senja	Senja petang
+Anggur	Wain
+Tinta	Dakwat
+Langit	Langit
+Bata	Bata
+Zaitun	Zaitun
+Mawar	Mawar
+Madu	Sayang
+Batu	Rock
+Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	Memori sebelumnya {0}, kini {1}. Tab yang dinyahredamkan atau sedang diisi ditinggalkan.
+Hemat	Jimat
+Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	Biarkan tab selama 5 minit dan tidur, memori terhad kepada 1 GB.
+Seimbang	Seimbang
+Tab ditinggal 30 menit tidur, memori tidak dibatasi.	Tab dibiarkan selama 30 minit tidur, ingatan tidak terhad.
+Kencang	Laju
+Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	Tab tidak pernah tidur, halaman dilukis pada kad grafik. Untuk komputer dan permainan yang berkuasa.
+Cara menggambar halaman berubah setelah Flow dibuka ulang.	Cara halaman dilukis berubah selepas membuka semula Flow.
+WebGL mati, jadi game 3D tidak jalan. Coba perbarui driver kartu grafismu.	WebGL sudah mati, jadi permainan 3D tidak akan berfungsi. Cuba kemas kini pemacu kad grafik anda.
+Digambar prosesor ({0}), jadi game 3D akan berat. Coba perbarui driver kartu grafismu.	Pemproses yang dilukis ({0}), jadi permainan 3D akan menjadi berat. Cuba kemas kini pemacu kad grafik anda.
+, WebGPU menyala	, WebGPU dihidupkan
+{0}. WebGL 2 menyala{1}. Siap untuk game 3D.	{0}. WebGL 2 menghidupkan {1}. Bersedia untuk permainan 3D.
+Tab Angin: hilang sendiri dalam {0} menit, tanpa riwayat	Tab Angin: hilang dengan sendirinya dalam masa {0} minit, tiada sejarah
+Tab Angin sudah berlalu. Riwayat dan cookie-nya ikut hilang.	Tab Angin sudah tamat. Sejarah dan kuki juga hilang.
+Gambar latar dipasang.	Imej latar belakang dipasang.
+baru	baru
+Versi {0} sudah terpasang. Dipakai saat Flow dibuka lagi.	Versi {0} dipasang. Digunakan apabila Flow dibuka semula.
+Versi {0} sudah terpasang. Buka ulang untuk memakainya.	Versi {0} dipasang. Buka semula untuk digunakan.
+Versi {0} sudah yang terbaru.	Versi {0} ialah yang terkini.
+Memeriksa pembaruan.	Menyemak kemas kini.
+Versi {0}.	Versi {0}.
+Flow diperbarui ke {0}	Flow dikemas kini kepada {0}
+{0}\n\nLogin, bookmark, dan sandimu tidak berubah.	{0}\n \n Log masuk, penanda halaman dan kata laluan anda tidak berubah.
+Lihat panduan	Tunjukkan panduan
+Pasang versi {0} sekarang?	Pasang versi {0} sekarang?
+Flow ditutup sebentar lalu terbuka lagi dengan tab yang sama. Login tetap ada. Kalau ada formulir yang belum dikirim, kirim dulu.	Flow ditutup seketika kemudian dibuka semula dengan tab yang sama. Log masuk berterusan. Jika ada borang yang belum dihantar, hantar dahulu.
+Buka ulang	Mulakan semula
+resep nasi goreng	resepi nasi goreng
+Jelaskan inflasi pakai contoh warung	Terangkan inflasi menggunakan contoh gerai
+Kemarin gorengan 1.000, sekarang 1.500. Uangnya sama, dapatnya lebih sedikit.	Semalam 1,000 kentang goreng, sekarang 1,500. Wangnya sama, anda mendapat lebih sedikit.
+{1}Tab Angin	{1}Tab Angin
+Selamat datang di Flow.	Selamat datang ke Flow.
+Beberapa langkah pendek, satu hal di tiap langkah. Semuanya bisa diubah lagi di Pengaturan.	Beberapa langkah pendek, satu perkara pada setiap langkah. Semuanya boleh diubah semula dalam Tetapan.
+Terang atau gelap?	Tema terang atau tema gelap?
+Jendela ini langsung ikut berubah.	Tetingkap ini serta-merta berubah.
+Pilih warnanya.	Pilih warna.
+Warna tombol dan jendela. Warna lain bisa dibuat sendiri nanti.	Warna butang dan tingkap. Warna lain boleh buat sendiri nanti.
+Tab di mana?	Tab di mana?
+Di samping lebih lega kalau tabmu banyak.	Selain itu, ia lebih mudah jika anda mempunyai banyak tab.
+Bar bookmark: {0}	Bar penanda halaman: {0}
+tampil	nampak
+sembunyi	tersembunyi
+Seberapa kencang kipasnya?	Berapa kuat bunyi kipas?
+Hemat untuk RAM kecil, Kencang untuk game dan komputer kuat.	Jimat untuk RAM kecil, Cepat untuk permainan dan komputer berkuasa.
+Mencari lewat apa?	Nak cari apa?
+Mesin pencari	Enjin carian
+Bertanya ke AI mana?	Tanya AI yang mana?
+Jadi tombol di beranda. Akunnya tetap akunmu sendiri di situs itu.	Jadi butang pada halaman utama. Akaun itu masih akaun anda sendiri di tapak tersebut.
+Tombol Tanya AI membuka	Butang Tanya AI terbuka
+Ketik !yt, langsung ke YouTube.	Taip !yt, pergi terus ke YouTube.
+Tanda seru dan kode situs, namanya bang. Coba di sini.	Tanda seru dan kod tapak, namanya bro. Cubalah di sini.
+!yt lagu tidur	!yt sleep music
+Coba bang	Cuba bang
+Mencari "{0}" di {1}.	Cari “{0}” dalam {1}.
+Membuka pengunduh video untuk tautan itu.	Membuka pemuat turun video untuk pautan itu.
+Membuka {0}.	Membuka {0}.
+!ig kucing	!ig cats
+!shopee sepatu	!shopee shoes
+!ai jelaskan inflasi	!ai explain inflation
+AI pilihanmu	AI yang anda pilih
+Unduh video dari halamannya.	Muat turun video dari halaman.
+Di YouTube, Instagram, TikTok, dan situs video lain, tombol unduh muncul di kotak alamat. Pemakaian pertama mengunduh alatnya, 23 MB.	Di YouTube, Instagram, TikTok dan tapak video lain, butang muat turun muncul dalam kotak alamat. Penggunaan pertama muat turun alat, 23 MB.
+Tab Angin: lewat, lalu hilang.	Tab Angin: lalu, kemudian pergi.
+Ctrl+Shift+K membuka tab privat yang menutup dirinya sendiri setelah 10 menit. Riwayat dan cookie-nya tidak tersisa.	Ctrl+Shift+K membuka tab peribadi yang menutup sendiri selepas 10 minit. Sejarah dan kukinya tidak ditinggalkan.
+Extension Chrome bisa dipasang.	Sambungan Chrome boleh dipasang.
+Salin alamatnya dari Chrome Web Store, lalu buka menu, Extension, Dari tautan. Baca izin yang diminta sebelum mengaktifkan.	Salin alamat daripada Kedai Web Chrome, kemudian pergi ke menu, Sambungan, Dari pautan. Baca kebenaran yang diminta sebelum mendayakan.
+Jadikan browser utama?	Jadikan ia pelayar utama?
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di Flow. Windows membuka halamannya, kamu yang memilih di sana.	Pautan daripada WhatsApp, e-mel dan program lain dibuka serta-merta dalam Flow. Windows membuka halaman, anda pilih di sana.
+Buka Setelan Windows	Buka Tetapan Windows
+Profil dan situs bisa dikunci.	Profil dan tapak boleh dikunci.
+Kata sandi diminta sebelum profil atau situs pilihanmu terbuka. Kalau mau memakainya, atur nanti di Pengaturan, Kunci dan fokus.	Kata laluan diminta sebelum profil atau tapak pilihan anda dibuka. Jika anda mahu menggunakannya, tetapkannya kemudian dalam Tetapan, Kunci dan fokus.
+Langkah {0} dari {1}	Langkah {0} daripada {1}
+Mulai menjelajah	Mula melayari web
+Sambutan	Selamat datang
+Lewati	Langkau
+Permainan Orbit Dodge	Permainan Orbit Dodge
+Main Orbit Dodge	Main Orbit Dodge
+Terbaik {0}	Markah terbaik {0}
+Main lagi	Main permainan semula
+Setelan situs	Tetapan tapak web
+Tentang	Perihal
+Halaman tidak ada	Halaman tidak wujud
+Hari ini	Hari ini
+Kemarin	Semalam
+Cari di riwayat...	Sejarah carian...
+Hapus semua	Padam semua
+Hapus semua riwayat?	Padamkan semua sejarah?
+Seluruh riwayat penjelajahan akan dihapus permanen.	Semua sejarah penyemakan imbas akan dipadamkan secara kekal.
+Riwayat dibersihkan.	Sejarah dibersihkan.
+Belum ada riwayat yang cocok.	Belum ada sejarah yang sepadan.
+Belum ada berkas yang diunduh.	Tiada fail telah dimuat turun lagi.
+Jeda	Jeda
+Tampilkan	Tunjuk
+Berkas tanpa nama	Fail tidak bernama
+{0} detik lagi	{0} saat lagi
+{0} menit lagi	{0} minit lagi
+{0} jam {1} menit lagi	{0} jam {1} minit lagi
+Selesai	Selesai
+Selesai • {0}	Selesai • {0}
+Dibatalkan	Muat turun dibatalkan
+Terganggu	Muat turun terganggu
+lewat {0} jalur	melalui {0} laluan
+, {0}/dtk{1}	, {0}/s{1}
+{0} dari {1}{2}{3}	{0} daripada {1}{2}{3}
+{0} diunduh	{0} dimuat turun
+Belum ada unduhan	Tiada muat turun lagi
+Ya	Ya
+Oke	OK
+Tidak	Tidak
+Izinkan skrip menghubungi situs ini?	Benarkan skrip menghubungi tapak ini?
+Sebuah skrip pengguna ingin mengambil atau mengirim data ke situs yang tidak ada di daftarnya.	Skrip pengguna mahu mendapatkan semula atau menghantar data ke tapak yang tiada dalam senarainya.
+Izinkan akses kamera?	Benarkan akses kamera?
+Situs ini ingin menggunakan kamera kamu untuk mengambil gambar atau video.	Tapak ini mahu menggunakan kamera anda untuk mengambil gambar atau video.
+Izinkan akses mikrofon?	Benarkan akses mikrofon?
+Situs ini ingin menggunakan mikrofon kamu untuk merekam suara.	Tapak ini mahu menggunakan mikrofon anda untuk merakam bunyi.
+Izinkan kamera & mikrofon?	Benarkan kamera & mikrofon?
+Situs ini ingin menggunakan kamera dan mikrofon kamu.	Tapak ini mahu menggunakan kamera dan mikrofon anda.
+Izinkan lokasi kamu?	Benarkan lokasi anda?
+Situs ini ingin mengetahui lokasi kamu saat ini.	Tapak ini ingin mengetahui lokasi semasa anda.
+Izinkan notifikasi?	Benarkan pemberitahuan?
+Situs ini ingin mengirim notifikasi ke perangkat kamu.	Tapak ini mahu menghantar pemberitahuan ke peranti anda.
+Izinkan membaca papan klip?	Benarkan bacaan papan keratan?
+Situs ini ingin membaca isi papan klip kamu.	Tapak ini mahu membaca kandungan papan keratan anda.
+Izinkan perangkat MIDI?	Benarkan peranti MIDI?
+Situs ini ingin mengakses perangkat MIDI.	Tapak ini mahu mengakses peranti MIDI.
+Izinkan mode layar penuh?	Benarkan mod skrin penuh?
+Situs ini ingin ditampilkan dalam mode layar penuh.	Tapak ini mahu dipaparkan dalam mod skrin penuh.
+Izinkan kunci penunjuk?	Benarkan kunci penunjuk?
+Situs ini ingin mengunci penunjuk tetikus kamu.	Tapak ini mahu mengunci penunjuk tetikus anda.
+Izinkan berbagi layar?	Benarkan perkongsian skrin?
+Situs ini ingin menampilkan atau merekam layar kamu.	Tapak ini mahu memaparkan atau merakam skrin anda.
+Izinkan membuka aplikasi?	Benarkan membuka apl?
+Situs ini ingin membuka aplikasi eksternal.	Tapak ini ingin membuka aplikasi luaran.
+Situs ini meminta izin "{0}".	Tapak ini meminta kebenaran “{0}”.
+Skrip {0} ke {1}	Skrip {0} hingga {1}
+Permintaan dari: {0}	Permintaan daripada: {0}
+Permintaan dari situs ini	Permintaan dari laman web ini
+Ubah bookmark	Tukar penanda halaman
+Bookmark dihapus.	Penanda halaman dipadamkan.
+Riwayat dihapus.	Sejarah dipadamkan.
+Buat kata sandi utama. Semua sandi dikunci dengannya dan tak bisa dibuka tanpa itu, bahkan oleh program lain di komputer ini. Lupa kata sandi utama = semua sandi hilang dan tidak bisa dipulihkan.	Buat kata laluan induk. Semua kata laluan dikunci dengannya dan tidak boleh dibuka tanpanya, walaupun oleh program lain pada komputer. Terlupa kata laluan induk = semua kata laluan hilang dan tidak boleh dipulihkan.
+Minimal 8 karakter	Minimum 8 aksara
+Buat kata sandi utama	Buat kata laluan induk
+Kata sandi utama minimal 8 karakter.	Kata laluan utama mestilah sekurang-kurangnya 8 aksara.
+Brankas sandi dibuat.	Bilik kebal kata laluan dibuat.
+Gagal membuat brankas.	Gagal mencipta peti besi.
+Kata sandi utama	Kata laluan induk
+Masukkan kata sandi utama untuk membuka brankas.	Masukkan kata laluan induk untuk membuka peti besi.
+Brankas terbuka.	Peti besi dibuka.
+Kata sandi utama salah.	Kata laluan induk yang salah.
+Ubah sandi	Tukar kata laluan
+Tambah sandi	Tambah kata laluan
+Nama pengguna atau email	Nama pengguna atau e-mel
+Sandi	Kata laluan
+Lihat	Tunjuk
+Sembunyikan	Sembunyi
+Sandi tidak boleh kosong.	Kata laluan tidak boleh kosong.
+Sandi disimpan.	Kata laluan disimpan.
+Alamat situs	Alamat tapak
+Nama pengguna	Nama pengguna
+Berkas itu bukan ekspor sandi yang dikenal. Kolomnya harus memuat url, username, dan password.	Fail itu bukan eksport kata laluan yang diketahui. Lajur mesti mengandungi URL, nama pengguna dan kata laluan.
+{0} sandi diimpor	{0} kata laluan yang diimport
+{0} dilewati karena sudah ada. Hapus berkas CSV-nya sekarang: isinya sandi yang bisa dibaca siapa saja.	{0} dilangkau kerana ia sudah wujud. Padamkan fail CSV sekarang: ia mengandungi kata laluan yang boleh dibaca oleh sesiapa sahaja.
+Mengerti	Faham
+Impor CSV	Import CSV
+Sandi tersimpan terenkripsi. Saat kamu login di sebuah situs, Flow menawarkan menyimpannya, lalu mengisinya otomatis saat kamu kembali.	Kata laluan disimpan disulitkan. Apabila anda log masuk ke tapak, Flow menawarkan untuk menyimpannya, kemudian isikan secara automatik apabila anda kembali.
+Belum ada sandi tersimpan.	Tiada kata laluan disimpan lagi.
+Salin	Salin
+Sandi disalin. Tempel segera; papan klip bisa dibaca aplikasi lain.	Kata laluan disalin. Tampal segera; papan keratan boleh dibaca oleh aplikasi lain.
+Hapus sandi {0}?	Padam kata laluan {0}?
+Sandi ini dihapus permanen dari brankas.	Kata laluan ini dipadamkan secara kekal daripada bilik kebal.
+Ganti kata sandi utama	Tukar kata laluan induk
+Masukkan kata sandi utama sekarang.	Masukkan kata laluan induk sekarang.
+Kata sandi utama baru	Kata laluan induk baharu
+Minimal 8 karakter. Catat baik-baik; lupa = semua sandi hilang.	Minimum 8 aksara. Ambil nota yang baik; terlupa = semua kata laluan hilang.
+Gagal: kata sandi baru minimal 8 karakter.	Gagal: kata laluan baharu mestilah sekurang-kurangnya 8 aksara.
+Kata sandi utama diganti.	Kata laluan induk ditukar.
+Gagal: kata sandi utama sekarang salah.	Gagal: kata laluan induk kini tidak betul.
+Perbarui sandi {0}?	Kemas kini kata laluan {0}?
+Simpan sandi {0}?	Simpan kata laluan {0}?
+Sandi disimpan di brankas.	Kata laluan disimpan dalam peti besi.
+foto yang hilang	gambar yang hilang
+papan jalannya kosong	laluan laluan itu kosong
+pintunya ditutup	pintu ditutup
+nunggunya kelamaan	menunggu terlalu lama
+gemboknya nggak cocok	gembok tidak sepadan
+servernya lagi pusing	pelayan menghadapi masalah
+nggak boleh lewat	tiada kemasukan
+digembok pemiliknya	dikunci oleh pemiliknya
+sebentar lagi kok	tidak lama lagi
+Aduh	Aduh
+yah, sobek	ya, robek
+kabelnya lepas	kabel longgar
+Pilih profil	Pilih profil
+Buka sebagai siapa?	Siapa yang menggunakan penyemak imbas?
+Nama, misalnya Sekolah	Nama, contohnya Sekolah
+Nama profil	Nama profil
+Buat dan buka	Buat dan buka
+Tambah profil	Tambah profil
+Semua jejaknya dihapus saat ditutup	Semua kesannya dipadamkan apabila ditutup
+Tanyakan setiap kali dibuka	Tanya setiap kali ia dibuka
+Sedang terbuka	Sudah buka
+Terkunci	Dikunci
+Tekan Enter untuk membuka	Tekan Enter untuk membuka
+Tamu	Tetamu
+Privat	Peribadi
+Profil: {0} (Ctrl+Shift+M)	Profil: {0} (Ctrl+Shift+M)
+Semua dihapus saat ditutup	Semua dipadamkan apabila ditutup
+Tutup mode tamu	Tinggalkan mod tetamu
+Kelola profil	Urus profil
+Ubah profil	Tukar profil
+Warna	Warna
+Gambar	Gambar
+Profil baru	Profil baharu
+Isi dulu nama profilnya.	Mula-mula isi nama profil.
+Profil gagal disimpan.	Profil gagal disimpan.
+Hapus profil {0}?	Padamkan profil {0}?
+Login, bookmark, riwayat, dan pengaturan profil ini dihapus permanen. Berkas di folder unduhan tetap ada.	Log masuk, penanda halaman, sejarah dan tetapan profil ini dipadamkan secara kekal. Fail dalam folder muat turun kekal.
+Profil {0} dihapus.	Profil {0} dipadamkan.
+{0} terkunci. Buka profil itu dan hapus kuncinya dulu.	{0} dikunci. Pergi ke profil itu dan keluarkan kunci dahulu.
+Tutup dulu semua jendela {0}, lalu hapus lagi.	Mula-mula tutup semua {0} tetingkap, kemudian padamkannya sekali lagi.
+Profil ini tidak bisa dihapus.	Profil ini tidak boleh dipadamkan.
+Pakai profil berbeda untuk sekolah, pribadi, atau orang lain di komputer ini. Klik namanya untuk membuka. Profil bisa dikunci dengan kata sandi lewat menu, Kunci dan fokus.	Gunakan profil yang berbeza untuk sekolah, peribadi atau orang lain pada komputer ini. Klik nama untuk membuka. Profil boleh dikunci dengan kata laluan melalui menu, Kunci dan fokus.
+Tanyakan profil saat dibuka	Tanya profil apabila ia dibuka
+Pemilih profil muncul kalau ada lebih dari satu profil.	Pemilih profil muncul jika terdapat lebih daripada satu profil.
+Sedang dipakai di jendela ini	Sedang digunakan dalam tetingkap ini
+Ubah nama dan warna	Tukar nama dan warna
+Tidak ada internet	Tiada sambungan internet
+Periksa Wi-Fi atau kabel jaringan. Halaman dimuat ulang sendiri begitu koneksi kembali.	Semak Wi-Fi atau kabel rangkaian. Halaman memuatkan semula dirinya setelah sambungan kembali.
+Alamat ini tidak ditemukan	Alamat ini tidak ditemui
+Tidak ada situs di {0}. Periksa ejaannya, atau cari namanya.	Tiada tapak di {0}. Semak ejaan, atau cari nama.
+Situs menolak tersambung	Tapak enggan menyambung
+{0} ada, tapi tidak menerima sambungan. Coba lagi beberapa saat lagi.	{0} hadir, tetapi tidak menerima sambungan. Cuba lagi dalam beberapa saat.
+Situs terlalu lama menjawab	Tapak mengambil masa terlalu lama untuk menjawab
+{0} tidak merespons. Situsnya mungkin sedang ramai, atau koneksimu lambat.	{0} tidak bertindak balas. Tapak mungkin sibuk, atau sambungan anda perlahan.
+Koneksi ke situs ini tidak aman	Sambungan ke tapak ini tidak selamat
+Sertifikat {0} tidak bisa diverifikasi. Sandi atau data yang kamu kirim bisa dibaca orang lain.	Sijil {0} tidak boleh disahkan. Kata laluan atau data yang anda hantar boleh dibaca oleh orang lain.
+Halaman ini diblokir	Halaman ini disekat
+Pemblokir iklan menahan {0}. Matikan di Pengaturan kalau kamu memang ingin membukanya.	Penyekat iklan memegang {0}. Matikannya dalam Tetapan jika anda benar-benar mahu membukanya.
+Halaman ini tidak ada	Halaman ini tidak wujud
+Mungkin alamatnya salah ketik, atau {0} sudah memindahkan halamannya.	Mungkin alamatnya salah taip atau {0} telah mengalihkan halaman.
+Situs sedang bermasalah	Tapak mengalami masalah
+Server {0} gagal memproses permintaan. Masalahnya bukan di komputermu.	Pelayan {0} gagal memproses permintaan. Masalahnya bukan komputer anda.
+Kamu tidak punya akses	Anda tidak mempunyai akses
+{0} tidak mengizinkan halaman ini dibuka. Mungkin kamu perlu masuk dulu.	{0} tidak membenarkan halaman ini dibuka. Mungkin anda perlu log masuk dahulu.
+Halaman ini berhenti	Halaman ini berhenti
+Prosesnya kehabisan memori atau mengalami gangguan. Tab lain tidak terpengaruh.	Proses kehabisan ingatan atau ranap. Tab lain tidak terjejas.
+Situs ini terkunci	Tapak ini dikunci
+Masukkan kata sandi kunci untuk membuka {0}.	Masukkan kata laluan kunci untuk membuka kunci {0}.
+Nanti dulu, kamu sedang fokus	Nanti awak fokus
+{0} ditahan sampai {1}.	{0} ditahan sehingga {1}.
+Kamu memblokir situs ini	Anda telah menyekat tapak ini
+{0} tidak dibuka karena ada di daftar blokirmu.	{0} tidak dibuka kerana ia berada dalam senarai blok anda.
+Halaman tidak bisa dibuka	Halaman tidak boleh dibuka
+Sambungan ke {0} terputus sebelum halaman selesai dimuat.	Sambungan ke {0} telah terputus sebelum halaman selesai dimuatkan.
+spasi atau klik untuk balik arah	bar ruang atau klik untuk membalikkan arah
+situs ini	laman web ini
+Kembali ke aman	Kembali ke tempat selamat
+Tetap lanjutkan	Teruskan juga
+Sertifikat tidak bisa diizinkan. Muat ulang halamannya dulu.	Sijil tidak boleh dibenarkan. Muat semula halaman dahulu.
+Coba lagi	Cuba lagi
+Cari namanya	Cari nama
+Cari versi arsip	Cari versi arkib
+Buka pengaturan	Pergi ke tetapan
+Ke beranda	Pergi ke halaman utama
+Tab dan jendela	Tab dan tingkap
+Tab Angin, privat dan hilang sendiri	Tab Angin, peribadi dan hilang dengan sendirinya
+Tutup tab	Tutup tab
+Buka lagi tab yang ditutup	Buka semula tab tertutup
+Tutup tab kembar	Tutup tab berkembar
+Grupkan tab per situs	Kumpulan tab setiap tapak
+Tab berikutnya	Tab seterusnya
+Tab sebelumnya	Tab sebelumnya
+Lepas tab ke jendela baru	Lepaskan tab ke tetingkap baharu
+Kembalikan tab ke jendela utama	Kembalikan tab ke tetingkap utama
+Lepas tab lain dari memori	Alih keluar tab lain daripada ingatan
+Navigasi	Navigasi
+Ke address bar	Pergi ke bar alamat
+Tunjuk video yang mau diunduh	Tuding pada video yang ingin anda muat turun
+Buat kode QR	Buat kod QR
+Salin tautan bersih	Salin pautan bersih
+Alt+Kiri	Alt+Left
+Alt+Kanan	Alt+Right
+Muat ulang tanpa cache	Muat semula tanpa cache
+Halaman	Halaman
+Terjemahkan halaman, atau kembalikan aslinya	Terjemah halaman, atau pulihkan yang asal
+Tangkap layar halaman	Tangkap skrin halaman
+Simpan atau hapus bookmark	Simpan atau padamkan penanda halaman
+Lihat kode sumber	Lihat kod sumber halaman
+Perbesar	Zum masuk
+Perkecil	Zum keluar
+Ukuran normal	Saiz biasa
+Ganti tema terang atau gelap	Tukar kepada tema terang atau gelap
+Tentang Flow	Perihal Flow
+Tab ini	Tab ini
+Tidak ada yang cocok. Coba kata lain.	Tiada yang sepadan. Cuba perkataan lain.
+Buka artikel dulu, lalu nyalakan mode baca.	Buka artikel dahulu, kemudian hidupkan mod membaca.
+Halaman ini tidak punya artikel yang cukup panjang untuk mode baca.	Halaman ini tidak mempunyai artikel yang cukup panjang untuk mod membaca.
+Kecilkan teks	Kecilkan teks
+Besarkan teks	Besarkan teks
+Dari {0}, sekitar {1} menit baca	Dari {0}, kira-kira {1} minit dibaca
+Disimpan ke folder unduhan: {0}	Disimpan untuk memuat turun folder: {0}
+Tangkapan layar gagal disimpan. Periksa folder unduhan.	Tangkapan skrin gagal disimpan. Semak folder muat turun.
+Tidak ada video di halaman ini.	Tiada video di halaman ini.
+Video ini tidak bisa dibuat mengambang.	Video ini tidak boleh dibuat terapung.
+Flow memakai {0} memori untuk semua jendela. Tutup tab yang berat untuk meringankan komputer.	Flow menggunakan memori {0} untuk semua tetingkap. Tutup tab berat untuk meringankan komputer.
+Tidak aktif	Tidak aktif
+Namanya dari udara yang mengalir, logonya kipas dengan empat bilah. Kipas yang baik terasa anginnya, bukan bunyinya; browser ini maunya begitu juga. Dulu namanya Pufutara Browser.	Nama berasal dari udara yang mengalir, logonya adalah kipas dengan empat bilah. Kipas yang baik merasakan angin, bukan bunyi; Pelayar ini juga mahukannya. Sebelum ini ia dipanggil Pelayar Pufutara.
+Versi {0}. Dibuat oleh Putra Azzam Elfathin, ditulis dengan Rust dan berjalan di atas mesin Chromium milik Windows (WebView2). Lisensi MIT.	Versi {0}. Dicipta oleh Putra Azzam Elfathin, ditulis dalam Rust dan berjalan pada enjin Chromium Windows (WebView2). Lesen MIT.
+Lihat pintasan	Tunjukkan pintasan papan kekunci
+Periksa pembaruan	Semak kemas kini
+Putar kipas	Putar kipas
+Halaman Flow ini tidak ada	Halaman Flow ini tidak wujud
+Yang tersedia: pengaturan, riwayat, bookmark, unduhan, extension, pintasan, tugas, profil, sambutan, game, dan tentang. Tulis setelah flow://	Tersedia: tetapan, sejarah, penanda halaman, muat turun, sambungan, pintasan, tugas, profil, selamat datang, permainan dan tentang. Tulis selepas flow://
+Tanpa judul	Tanpa tajuk
+Tidak ada tab yang bisa dibuka kembali.	Tiada tab boleh dibuka semula.
+Bunyikan tab	Nyahsenyap tab
+Bisukan tab	Senyapkan tab
+Tab dibisukan.	Tab diredamkan.
+Suara tab diaktifkan.	Bunyi tab dihidupkan.
+Belum ada bookmark. Tekan Ctrl+D untuk menambahkan halaman ini.	Tiada penanda halaman lagi. Tekan Ctrl+D untuk menambah halaman ini.
+Hapus bookmark (Ctrl+D)	Padamkan penanda halaman (Ctrl+D)
+Bookmark halaman ini (Ctrl+D)	Tandai halaman ini (Ctrl+D)
+Halaman ini tidak bisa di-bookmark.	Halaman ini tidak boleh ditandakan.
+Bookmark ditambahkan.	Penanda halaman ditambah.
+Kembalikan {0} tab sebelumnya?	Pulihkan {0} tab sebelumnya?
+, dan {0} lainnya	, dan {0} yang lain
+Kembalikan	Pulihkan
+Ini hanya untuk halaman web.	Ini hanya untuk halaman web.
+Halaman ini tidak punya pencarian.	Halaman ini tiada carian.
+Gagal membuka dialog cetak.	Gagal membuka dialog cetakan.
+Halaman disimpan.	Halaman disimpan.
+Situs ini	Laman web ini
+{0} mau membuka jendela baru	{0} mahu membuka tetingkap baharu
+Ditahan karena muncul tanpa kamu klik.	Ditahan kerana ia muncul tanpa anda klik.
+Abaikan	Abaikan
+Bawaan	Lalai
+Isian itu belum benar, jadi tidak disimpan.	Entri tidak betul, jadi ia tidak disimpan.
+Terang, gelap, atau mengikuti Windows.	Terang, gelap atau mengikut Windows.
+Ikuti Windows	Ikut Windows
+Terang	Cerah
+Gelap	Gelap
+Hapus data penjelajahan?	Kosongkan data penyemakan imbas?
+Riwayat, cache, cookie, dan data situs akan dihapus. Tindakan ini tidak bisa dibatalkan.	Sejarah, cache, kuki dan data tapak akan dipadamkan. Tindakan ini tidak boleh dibuat asal.
+Data penjelajahan dihapus.	Data penyemakan imbas dipadamkan.
+Kembalikan tampilan bawaan?	Pulihkan paparan lalai?
+Warna, bentuk, dan tata letak kembali seperti awal. Data dan akunmu tidak berubah.	Warna, bentuk dan reka letak kembali kepada keadaan asalnya. Data dan akaun anda tidak berubah.
+DNS Windows	DNS Windows
+Cloudflare Keluarga	Keluarga Cloudflare
+AdGuard (tahan iklan)	AdGuard (tahan iklan)
+AdGuard Keluarga	Keluarga AdGuard
+Buka ulang Flow?	Mulakan semula Flow?
+DNS baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	DNS baharu digunakan selepas Flow dibuka semula. Tab yang sama akan dibuka semula.
+Memeriksa server DNS...	Menyemak pelayan DNS...
+Server itu tidak menjawab, jadi tidak dipakai. {0}	Pelayan tidak menjawab, jadi ia tidak digunakan. {0}
+Server DNS menjawab dalam {0} ms.	Pelayan DNS membalas dalam {0} ms.
+Alamat sendiri	Alamat tersuai
+Alamat server DNS	Alamat pelayan DNS
+Alamat DNS lewat HTTPS dari penyediamu, misalnya NextDNS.	Alamat DNS melalui HTTPS daripada pembekal anda, contohnya NextDNS.
+Periksa dan pakai	Semak dan gunakan
+DNS terenkripsi	DNS yang disulitkan
+Nama situs yang kamu buka tidak terbaca oleh penyedia internet, tapi terlihat oleh penyedia DNS pilihanmu.	Nama tapak yang anda buka tidak dibaca oleh pembekal internet anda, tetapi boleh dilihat oleh pembekal DNS pilihan anda.
+Letak tab	Letakkan tab
+Di atas	Di bahagian atas
+Di samping kiri	Di sebelah kiri
+Mode performa	Mod prestasi
+Versi	Versi
+Periksa	Semak
+Dipakai sekarang	Menggunakannya sekarang
+Menghitung...	Mengira...
+Ringankan	Kosongkan memori
+{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	{0} untuk semua tetingkap dan tab. Lepaskan tab lain secara perlahan tanpa menutupnya.
+Belum bisa dihitung.	Belum boleh mengiranya.
+Grafis dan game 3D	Grafik dan permainan 3D
+Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	Lihat kad grafik yang digunakan dan sama ada permainan 3D boleh dijalankan.
+Utama	Umum
+Yang paling sering dicari: browser utama, saat dibuka, dan pembaruan.	Paling kerap dicari: penyemak imbas utama, apabila dibuka dan kemas kini.
+Tab terakhir	Tab dari kali terakhir
+Yang dilakukan dengan tab sebelumnya saat Flow dibuka.	Yang dilakukan dengan tab sebelumnya apabila Flow dibuka.
+Tanya dulu	Tanya dahulu
+Langsung buka	Buka tab
+Jangan buka	Jangan buka tab
+Ukuran halaman	Saiz halaman
+Zoom untuk situs yang belum kamu ubah sendiri.	Zum untuk tapak yang anda belum ubah suai sendiri.
+Perbarui otomatis	Kemas kini automatik
+Versi baru dipasang diam-diam dan dipakai saat Flow dibuka lagi.	Versi baharu dipasang secara senyap dan digunakan pada kali seterusnya Flow dibuka.
+Ulangi langkah awal dan pengenalan fiturnya.	Ulangi langkah awal dan perkenalkan ciri.
+Putar	Main
+Versi {0}, pembuat, dan mesin web.	Versi {0}, pengarang dan enjin web.
+Tampilan	Penampilan
+Terang atau gelap, warna, huruf, dan bentuk.	Terang atau gelap, warna, huruf dan bentuk.
+Warna tombol	Warna butang
+Untuk tombol utama, saklar, dan penanda.	Untuk butang utama, suis dan penanda.
+Warna jendela	Warna tingkap
+Mewarnai bar judul, tab, dan toolbar.	Warnakan bar tajuk, tab dan bar alat.
+Gelapkan semua situs	Mod gelap untuk semua tapak web
+Situs tanpa mode gelap ikut digelapkan. Beberapa gambar bisa tampak aneh.	Tapak tanpa mod gelap juga menjadi gelap. Sesetengah imej boleh kelihatan pelik.
+Sudut	Bucu
+Bentuk sudut tombol, kartu, dan menu.	Bentuk sudut butang, kad dan menu.
+Bulat	Bulat
+Sedang	Sederhana
+Kotak	Segi empat
+Kerapatan	Ketumpatan antara muka
+Rapat memberi ruang lebih untuk halaman.	Mesyuarat menyediakan lebih banyak ruang untuk halaman.
+Lega	Lapang
+Rapat	Padat
+Huruf	Fon
+Huruf untuk Flow, bukan untuk situs.	Surat adalah untuk Flow, bukan untuk tapak.
+Tulisan tangan	Tulisan tangan
+Ukuran tampilan	Saiz paparan
+Memperbesar tab, tombol, dan menu.	Zum masuk pada tab, butang dan menu.
+Tampilan bawaan	Penampilan lalai
+Mengembalikan semua warna, bentuk, dan tata letak.	Memulihkan semua warna, bentuk dan reka letak.
+Letak dan bentuk tab, serta Tab Angin.	Lokasi dan bentuk tab, serta Tab Angin.
+Bentuk tab	Borang tab
+Hanya untuk tab di atas.	Hanya untuk tab di atas.
+Menyatu dengan toolbar	Disepadukan dengan bar alat
+Pil terpisah	Bentuk bulat yang berasingan
+Garis bawah	Bergaris bawah
+Tombol tutup tab	Butang yang menutup tab
+Tanda silang di tiap tab.	Tanda silang pada setiap tab.
+Selalu tampil	Sentiasa kelihatan
+Saat disentuh kursor	Apabila penunjuk tetikus berada di atasnya
+Tab baru dibuka	Di mana tab baharu dibuka
+Tautan selalu dibuka di sebelah halaman asalnya.	Pautan sentiasa dibuka di sebelah halaman asalnya.
+Di paling ujung	Di hujung sekali
+Di sebelah tab ini	Di sebelah tab ini
+Lebar tab di atas	Lebar tab di atas
+Tab mengecil sendiri kalau banyak.	Tab mengecut dengan sendirinya jika terdapat banyak daripadanya.
+Lebar tab di samping	Lebar tab di sisi
+Dipakai kalau tab di samping kiri.	Digunakan jika tab berada di sebelah kiri.
+Lewat, lalu hilang	Pergi, kemudian pergi
+Tab privat di jendela biasa. Menutup dirinya sendiri, tanpa riwayat dan cookie. Ctrl+Shift+K.	Tab peribadi dalam tetingkap biasa. Menutup sendiri, tanpa sejarah dan kuki. Ctrl+Shift+K.
+Buka Tab Angin	Buka Tab Angin
+Hilang setelah	Hilang selepas masa ini
+Berlaku untuk Tab Angin berikutnya.	Sah untuk Tab Angin seterusnya.
+5 menit	5 minit
+10 menit	10 minit
+30 menit	30 minit
+1 jam	1 jam
+Tombol dan alamat	Butang dan alamat
+Pilih tombol yang tampil di atas. Yang disembunyikan tetap bisa dipakai dari menu.	Pilih butang yang muncul di atas. Apa yang tersembunyi masih boleh digunakan dari menu.
+Kembali ke halaman awal. Alt+Home tetap jalan.	Kembali ke halaman utama. Alt+Home masih berfungsi.
+Alt+Kanan tetap jalan.	Alt+Kanan terus berjalan.
+Ctrl+R tetap jalan.	Ctrl+R terus berjalan.
+Bintang di kotak alamat. Ctrl+D tetap jalan.	Bintang dalam kotak alamat. Ctrl+D terus berjalan.
+Blokir situs, kunci, kode QR, layar terbagi, dan lainnya.	Sekat tapak, kunci, kod QR, skrin pisah dan banyak lagi.
+Muncul di situs video yang dikenal.	Muncul di tapak video yang diketahui.
+Daftar berkas yang diunduh. Ctrl+J tetap jalan.	Senarai fail yang dimuat turun. Ctrl+J terus berjalan.
+Hanya yang kamu sematkan di halaman Extension.	Hanya perkara yang anda sematkan pada halaman Sambungan.
+Jumlah tab di pojok kanan atas, untuk mencari dan mengelompokkan.	Bilangan tab di penjuru kanan sebelah atas, untuk mencari dan mengumpulkan.
+Pemakaian memori saat ini. Klik untuk melepas tab lain.	Penggunaan memori semasa. Klik untuk melepaskan tab lain.
+Tampil di samping gambar profil.	Muncul di sebelah gambar profil anda.
+Kotak alamat	Kotak alamat
+Isi kotak alamat	Isikan kotak alamat
+Alamat lengkap muncul lagi saat kotaknya diklik.	Alamat lengkap muncul semula apabila kotak diklik.
+Nama situs jelas, sisanya abu-abu	Nama tapak jelas, selebihnya kelabu
+Bersih, hanya nama situs	Bersih, hanya nama tapak
+Alamat lengkap	Alamat web penuh
+Letak tulisan	Letakkan tulisan
+Saat kotaknya tidak sedang diketik.	Apabila kotak tidak ditaip.
+Rata kiri	Jajar ke kiri
+Di tengah	Di tengah
+Deretan bookmark di bawah kotak alamat. Ctrl+Shift+B.	Satu baris penanda halaman di bawah kotak alamat. Ctrl+Shift+B.
+Ikon saja	Hanya ikon
+Nama disembunyikan supaya muat lebih banyak.	Nama disembunyikan agar lebih muat.
+Latar dan isi halaman yang muncul saat membuka tab baru.	Latar belakang dan kandungan halaman yang muncul apabila membuka tab baharu.
+Redupkan latar	Redupkan latar belakang
+Supaya tulisan tetap terbaca.	Supaya tulisan itu kekal terbaca.
+Tata letak	Susun atur
+Letak jam, pencarian, dan pintasan.	Lokasi jam, carian dan pintasan.
+Menu titik tiga	Menu tiga titik
+Aplikasi yang tampil duluan di pojok kanan atas.	Aplikasi yang muncul dahulu di sudut kanan atas.
+Aplikasi Google	Google Apps
+Ekosistem Pufutara	Ekosistem Pufutara
+Jam	Jam
+Jam besar di atas kotak pencarian.	Jam besar di atas kotak carian.
+Format 24 jam	Format 24 jam
+Matikan untuk 1 sampai 12.	Matikan untuk 1 hingga 12.
+Sapaan	Teks ucapan salam
+Selamat pagi, siang, sore, atau malam.	Selamat pagi, tengahari, tengahari atau petang.
+Sapaan sendiri	Sambut diri sendiri
+Kosongkan untuk sapaan sesuai jam.	Biarkan kosong untuk salam setiap jam.
+Semangat hari ini.	Ceriakan hari ini.
+Pintasan situs	Pintasan laman web
+Deretan ikon situs favorit.	Barisan ikon tapak kegemaran.
+Diambil dari riwayat di komputer ini.	Dipetik daripada sejarah pada komputer ini.
+Kotak catatan yang tersimpan sendiri.	Kotak nota simpanan anda sendiri.
+Bentuk pencarian	Bentuk kotak carian
+Sudut kotak pencarian.	Sudut kotak carian.
+Ukuran pintasan	Saiz pintasan
+Besar ikon situs.	Ikon tapak besar.
+Kecil	Kecil
+Besar	Besar
+Pakai situs lain	Gunakan laman web lain
+Isi alamat kalau tab baru mau langsung membuka situs tertentu.	Isikan alamat jika anda ingin membuka tab baharu terus ke tapak tertentu.
+Pencarian dan saran	Carian dan cadangan
+Mesin pencari, saran saat mengetik, dan AI.	Enjin carian, cadangan menaip dan AI.
+Dari mesin pencari	Daripada enjin carian
+Yang kamu ketik dikirim ke mesin pencari pilihanmu. Jendela privat tidak pernah mengirimnya.	Perkara yang anda taip dihantar ke enjin carian pilihan anda. Tetingkap peribadi tidak pernah menghantarnya.
+Sumber saran	Sumber nasihat
+Mesin pencari buatan sendiri tidak punya saran, jadi pilih sumbernya di sini.	Enjin carian homebrew tidak mempunyai cadangan, jadi pilih sumber di sini.
+Ikuti mesin pencari	Ikut enjin carian
+Dari riwayat	Dari sejarah pelayaran
+Satu baris bisa dihapus langsung dari daftar saran, atau dengan Shift+Delete.	Baris boleh dipadamkan terus daripada senarai cadangan, atau dengan Shift+Delete.
+Dari bookmark	Daripada penanda buku
+Bookmark yang cocok muncul paling atas.	Penanda halaman yang sepadan muncul di bahagian atas.
+Pindah ke tab	Beralih ke tab ini
+Tab yang sudah terbuka muncul di saran, jadi tidak dibuka dua kali.	Tab yang sudah dibuka muncul dalam cadangan, jadi ia tidak dibuka dua kali.
+Lengkapi alamat	Lengkapkan alamat
+Ketik "you", Enter, langsung ke YouTube kalau kamu sering membukanya.	Taip “anda”, Enter, pergi terus ke YouTube jika anda sering membukanya.
+AI dan jalan pintas	AI dan pintasan
+Tombol Tanya AI	Butang “Tanya AI”
+Dipakai di tab baru dan saat mengetik !ai.	Digunakan dalam tab baharu dan semasa menaip !ai.
+Alamat AI	Alamat web AI
+Tulis %s di tempat pertanyaan kalau situsnya mendukung.	Tulis %s dalam kawasan soalan jika tapak menyokongnya.
+Jalan pintas tanda seru	Pintasan tanda seru
+!yt untuk YouTube, !ig, !w, dan ribuan lain. Kode yang tidak dikenal diteruskan ke Brave Search.	!yt for YouTube, !ig, !w, and thousands more. Unknown codes are passed on to Brave Search.
+Performa	Prestasi
+Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	Sejauh mana kipas adalah: cekap memori, seimbang atau kuasa penuh.
+Kecepatan kipas	Kelajuan kipas
+Keadaan sekarang	Status semasa
+Tab paling berat	Tab menggunakan paling banyak memori
+Memori tiap tab, dari yang terbesar.	Memori untuk setiap tab, daripada terbesar.
+Atur sendiri	Tetapan manual
+Tidurkan tab	Letakkan tab untuk tidur
+Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	Tab yang sudah lama tidak dibuka berhenti menggunakan pemproses. Tab bunyi tidak ditidurkan.
+Setelah 1 jam	Selepas 1 jam
+Batas memori	Had ingatan
+Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	Jika terlepas, tab yang paling lama tidak dilihat akan dikeluarkan dan dimuat semula apabila dibuka. Tab yang disematkan, dinyahredamkan atau mengecas adalah selamat.
+Tanpa batas	Tanpa had
+1,5 GB	1.5GB
+Hemat memori kartu grafis	Simpan memori kad grafik
+Matikan kalau gulir terasa berat di layar 4K. Game 3D tetap memakai kartu grafis. Berlaku setelah dibuka ulang.	Matikannya jika menatal terasa berat pada skrin 4K. Permainan 3D masih menggunakan kad grafik. Sah selepas dibuka semula.
+Tahan putar otomatis	Tahan automain
+Video dan suara menunggu sampai halamannya kamu klik. Berlaku setelah dibuka ulang.	Video dan bunyi tunggu sehingga anda mengklik pada halaman. Sah selepas dibuka semula.
+Situs yang tidak pernah tidur	Laman web yang tidak pernah tidur
+Satu alamat per baris. Untuk musik, chat, atau halaman yang harus tetap jalan.	Satu alamat setiap baris. Untuk muzik, sembang atau halaman yang perlu terus berjalan.
+Privasi	Privasi
+Iklan, pelacak, DNS, dan jejak penjelajahan.	Iklan, penjejak, DNS dan jejak penyemakan imbas.
+Iklan dan pelacak	Iklan dan penjejak
+Blokir iklan dan pelacak	Sekat iklan dan penjejak
+Situs yang boleh beriklan	Tapak yang boleh mengiklan
+Satu alamat per baris.	Satu alamat setiap baris.
+Alamat iklan tambahan	Alamat pengiklanan tambahan
+Ikut disaring di semua situs. Satu alamat per baris.	Dapatkan saringan di semua tapak. Satu alamat setiap baris.
+Situs dan jaringan	Tapak dan rangkaian
+Situs yang diblokir	Laman web yang disekat
+Tidak bisa dibuka sama sekali. Satu alamat per baris, subdomainnya ikut.	Tak boleh buka langsung. Satu alamat setiap baris, termasuk subdomain.
+Wajib lewat DNS ini	Sentiasa memerlukan DNS ini
+Kalau server DNS-nya mati, situs tidak bisa dibuka. Kalau dimatikan, DNS Windows dipakai sebagai cadangan.	Jika pelayan DNS tidak berfungsi, tapak tidak boleh dibuka. Jika ia dimatikan, DNS Windows digunakan sebagai sandaran.
+Riwayat, cache, cookie, dan data situs.	Sejarah, cache, kuki dan data tapak.
+Hapus data	Padamkan data penyemakan imbas
+Kata sandi untuk profil dan situs, dan mode fokus untuk belajar.	Kata laluan untuk profil dan tapak, dan mod fokus untuk belajar.
+Kunci dan mode fokus	Mod kunci dan fokus
+Kunci dengan kata sandi, atau tahan situs pengganggu selama belajar.	Kunci dengan kata laluan, atau sekat tapak yang mengganggu semasa belajar.
+Kata sandi tersimpan	Kata laluan disimpan
+Lihat, impor, dan ubah sandi yang disimpan Flow.	Lihat, import dan tukar kata laluan yang disimpan Flow.
+Biarkan aplikasi AI menjelajah lewat Flow, bukan Chrome. Mati sampai kamu menyalakannya.	Benarkan apl AI menyemak imbas melalui Flow, bukan Chrome. Matikan sehingga anda menghidupkannya.
+Tempat simpan dan kecepatan unduhan.	Simpan lokasi dan kelajuan muat turun.
+Folder unduhan	Muat turun folder
+Folder Downloads milik Windows.	Folder Muat Turun Windows.
+Tanya lokasi	Minta lokasi
+Pilih tempat simpan setiap kali mengunduh.	Pilih lokasi simpan setiap kali anda memuat turun.
+Unduhan cepat	Muat turun pantas
+Berkas di atas 3 MB diambil lewat beberapa jalur sekaligus. Kalau servernya tidak mendukung, dipakai cara biasa.	Fail melebihi 3 MB diambil melalui beberapa laluan sekaligus. Jika pelayan tidak menyokongnya, gunakan kaedah biasa.
+Mati	Tutup
+4 jalur	4 lorong
+8 jalur	8 lorong
+16 jalur	16 lorong
+Bagian pengaturan	Bahagian tetapan
+Cari pengaturan	Cari tetapan
+Tidak ada pengaturan yang cocok. Coba kata lain, misalnya "tab" atau "iklan".	Tiada tetapan yang sepadan. Cuba perkataan lain, seperti “tab” atau “iklan.”
+Pembaruan	Kemas kini
+Lainnya	Lagi
+Bentuk	Bentuk
+Letak	Kedudukan
+Tab gagal dibuka: {0}	Tab gagal dibuka: {0}
+Tab baru di sebelahnya	Tab baharu di sebelahnya
+Duplikat	Salin tab ini
+Lepas sematan	Nyahsemat
+Sematkan tab	Semat tab
+Masukkan ke grup baru	Tambahkan pada kumpulan baharu
+grup tanpa nama	kumpulan tanpa nama
+Masukkan ke {0}	Tambahkan pada kumpulan {0}
+Keluarkan dari grup	Alih keluar daripada kumpulan
+Tukar sisi	Tukar dua belah
+Akhiri layar terbagi	Tamatkan skrin belah
+Layar terbagi dengan tab baru	Pisahkan skrin dengan tab baharu
+Layar terbagi dengan tab ini	Pisahkan skrin dengan tab ini
+Lepas ke jendela baru	Jatuhkan ke tetingkap baharu
+Kembalikan ke jendela utama	Kembali ke tetingkap utama
+Tutup tab lain	Tutup tab lain
+Tutup tab di sebelah kanan	Tutup tab di sebelah kanan
+Buka di tab baru	Buka dalam tab baharu
+Buka di latar belakang	Buka di latar belakang
+{0}. Klik untuk membuka.	{0}. Klik untuk membuka.
+Tab Angin tidak bisa dipindah ke jendela lain.	Tab Angin tidak boleh dialihkan ke tetingkap lain.
+Jendela ini hanya punya satu tab.	Tetingkap ini hanya mempunyai satu tab.
+Google Gambar	Imej Google
+Google Berita	Google News
+Google Terjemahan	Terjemahan Google
+Wikipedia Indonesia	Wikipedia bahasa Indonesia
+Wikipedia Inggris	Wikipedia Bahasa Inggeris
+https://translate.google.com/?sl=auto&tl=id&text=%s	https://translate.google.com/?sl=auto&tl=ms&text=%s
+Taruh di kotak untuk diubah	Masukkan ke dalam kotak untuk menukar
+Hapus dari riwayat	Padam daripada sejarah
+Grup	Kumpulan
+{0}: {1} tab. Klik untuk {2}, klik kanan untuk mengubah.	{0}: {1} tab. Klik untuk {2}, klik kanan untuk menukar.
+membuka	mengembang
+melipat	lipat
+Nama grup	Nama kumpulan
+Warna {0}	Warna {0}
+Grup tab	Kumpulan tab
+Tab baru di grup ini	Tab baharu dalam kumpulan ini
+Bubarkan grup	Alih keluar tab daripada kumpulan
+Tutup grup	Tutup kumpulan ini
+{0} tab kembar ditutup. Ctrl+Shift+T untuk membukanya lagi.	{0} tab berkembar ditutup. Ctrl+Shift+T untuk membukanya semula.
+Tidak ada tab kembar.	Tiada tab berkembar.
+{0} grup dibuat.	{0} kumpulan dibuat.
+Belum ada dua tab dari situs yang sama di luar grup.	Belum ada dua tab tapak yang sama di luar kumpulan.
+Cari tab	Cari tab
+Tidak ada tab yang cocok.	Tiada tab yang sepadan.
+Baru ditutup	Tab yang ditutup baru-baru ini
+{0} tab terbuka	{0} tab dibuka
+Grupkan per situs	Kumpulan tab mengikut tapak web
+Tutup yang kembar	Tutup tab pendua
+Lepas dari memori	Habis ingatan
+Bisukan atau bunyikan	Hidupkan atau matikan bunyi
+Tegel	Jubin lantai
+Kertas	Kertas
+Kipas	Kipas
+Bukit	Bukit
+Kota	Latar langit bandar
+Fajar	Matahari terbit
+Laguna	Lagun
+Malam	Malam
+Gambar sendiri	Lukis sendiri
+Halaman Flow	Halaman Flow penyemak imbas
+Ini bagian dari browsernya, bukan situs web. Isinya ada di komputermu.	Ini adalah sebahagian daripada penyemak imbas, bukan tapak web. Kandungan ada pada komputer anda.
+Koneksi aman	Sambungan selamat
+Yang kamu kirim ke situs ini, seperti kata sandi, dienkripsi di perjalanan. Ini tidak menjamin pemilik situsnya jujur.	Perkara yang anda hantar ke tapak ini, seperti kata laluan, disulitkan dalam transit. Ini tidak menjamin bahawa pemilik tapak adalah jujur.
+Komputer ini	Komputer ini
+Server di komputer ini	Pelayan pada komputer ini
+Halaman ini datang dari komputermu sendiri dan tidak lewat internet. Isi kata sandi hanya kalau kamu tahu program yang menjalankannya.	Halaman ini datang dari komputer anda sendiri dan bukan melalui internet. Hanya masukkan kata laluan jika anda tahu program yang menjalankannya.
+Jaringan lokal	Rangkaian tempatan
+Jaringan lokal, jangan isi sandi penting	Rangkaian tempatan, jangan masukkan kata laluan penting
+Koneksi jaringan lokal, tidak dienkripsi	Sambungan rangkaian tempatan, tidak disulitkan
+Orang lain di Wi-Fi yang sama bisa membaca yang kamu ketik. Jangan isi kata sandi yang kamu pakai di tempat lain.	Orang lain yang menggunakan Wi-Fi yang sama boleh membaca perkara yang anda taip. Jangan masukkan kata laluan yang anda gunakan di tempat lain.
+Tidak aman	Sambungan tidak selamat
+Tidak aman, jangan isi sandi	Tidak selamat, jangan masukkan kata laluan
+Koneksi tidak aman	Sambungan tidak selamat
+Situs ini tidak mengenkripsi data. Kata sandi atau nomor kartu yang kamu kirim bisa dibaca orang lain.	Tapak ini tidak menyulitkan data. Kata laluan atau nombor kad yang anda hantar boleh dibaca oleh orang lain.
+Sertifikat tidak dikenal	Sijil tidak diketahui
+Kamu memilih tetap membuka situs ini walau sertifikatnya tidak bisa diverifikasi. Bisa jadi yang menjawab bukan situs aslinya.	Anda memilih untuk terus membuka tapak ini walaupun sijil tidak dapat disahkan. Boleh jadi jawapannya bukan tapak asal.
+Diizinkan	Dibenarkan
+Ditolak	Ditolak
+{0}: {1}. Klik untuk mengganti.	{0}: {1}. Klik untuk menggantikan.
+Hapus cookie dan data yang disimpan situs ini	Padamkan kuki dan data yang disimpan oleh tapak ini
+Semua setelan situs ini	Semua tetapan tapak ini
+Blokir iklan di sini	Sekat iklan di sini
+Cookie	Kuki
+{0} cookie tersimpan	{0} kuki disimpan
+Tidak ada cookie	Tiada kuki
+Hapus data {0}?	Padamkan data {0}?
+Kamu akan keluar dari akun di situs ini, dan data yang disimpannya di komputer ini hilang.	Anda akan dilog keluar daripada akaun anda di tapak ini dan sebarang data yang disimpan pada komputer ini akan hilang.
+Data situs dihapus.	Data tapak dipadamkan.
+Kamera	Kamera
+Mikrofon	Mikrofon
+Lokasi	Akses lokasi
+Notifikasi	Pemberitahuan
+Papan klip	Papan klip
+Banyak unduhan	Banyak muat turun
+Ubah berkas	Tukar fail
+Atur jendela	Urus tetingkap apl
+Daftar huruf	Senarai fon
+Alat MIDI	Alat MIDI
+Sensor gerak	Penderia gerakan
+Mode tamu tidak punya kunci situs.	Mod tetamu tidak mempunyai kunci tapak.
+Buat dulu kata sandi kuncinya, lalu kunci situs ini.	Mula-mula buat kata laluan kunci, kemudian kunci tapak ini.
+{0} terkunci. Buka dengan kata sandi kunci.	{0} dikunci. Buka dengan kata laluan utama.
+Situs yang diatur	Tapak terkawal
+Diblokir	Disekat
+{0} izin diatur	{0} kebenaran ditetapkan
+Belum diatur	Tidak dikonfigurasikan
+Blokir situs ini	Sekat laman web ini
+Tidak bisa dibuka sampai blokirnya dilepas.	Tidak boleh dibuka sehingga blok dikeluarkan.
+Kunci dengan kata sandi	Kunci dengan kata laluan
+Lepas lewat halaman Kunci dan fokus.	Keluarkan melalui halaman Kunci dan fokus.
+Kata sandi kunci diminta sebelum situs terbuka.	Kata laluan utama diminta sebelum tapak dibuka.
+Atur	Konfigurasikan
+Jangan pernah tidurkan	Jangan sekali-kali meletakkannya untuk tidur
+Tabnya tetap jalan di latar, untuk musik, chat, atau halaman yang lama.	Tab kekal berjalan di latar belakang, untuk muzik, sembang atau halaman panjang.
+Boleh beriklan	Benarkan iklan di tapak web ini
+Pemblokir iklan dimatikan khusus di situs ini.	Penyekat iklan dimatikan secara khusus di tapak ini.
+Klik sebuah izin untuk menggantinya: tanya dulu, diizinkan, atau ditolak.	Klik kebenaran untuk menukarnya: tanya dahulu, benarkan atau tolak.
+Tautan disalin tanpa penanda pelacak.	Pautan disalin tanpa penanda penjejakan.
+{0} diblokir.	{0} disekat.
+{0} bisa dibuka lagi.	{0} boleh dibuka semula.
+Buka blokir situs	Nyahsekat tapak web
+Kunci situs ini	Kunci tapak web ini dengan kata laluan
+Terjemahkan	Terjemah
+Sembunyikan tombol Alat	Sembunyikan butang Alat
+Tombol Alat disembunyikan. Alatnya tetap ada di menu titik tiga, dan tombolnya bisa dimunculkan lagi di Pengaturan.	Butang Alat disembunyikan. Alat ini kekal dalam menu tiga titik dan butang itu boleh muncul semula dalam Tetapan.
+Tautan atau tulisan	Pautan atau teks
+Isi kode QR	Isikan kod QR
+Kode QR	Kod QR
+Salin gambar	Salin imej
+Gambar kode QR disalin.	Imej kod QR disalin.
+Gambar tidak bisa disalin.	Imej tidak boleh disalin.
+Buka dulu halaman yang mau diterjemahkan.	Mula-mula buka halaman yang ingin anda terjemahkan.
+Teks asli dikembalikan.	Teks asal dipulihkan.
+Menerjemahkan. Teks halaman ini dikirim ke Google Translate.	Terjemah. Teks halaman ini telah dihantar ke Terjemahan Google.
+Penerjemah tidak menjawab. Coba lagi nanti.	Penterjemah tidak menjawab. Cuba lagi nanti.
+Halaman ini tidak bisa diterjemahkan.	Halaman ini tidak boleh diterjemahkan.
+Buka dulu halaman yang ada videonya.	Mula-mula buka halaman dengan video.
+Klik video yang mau diunduh. Esc untuk batal.	Klik video yang ingin anda muat turun. Esc untuk membatalkan.
+Buka link di tab baru	Buka pautan dalam tab baharu
+Cari	Cari
+Terjemahkan halaman	Terjemah halaman
+Lihat sumber halaman	Lihat kod sumber halaman
+Tinggalkan halaman ini?	Tinggalkan halaman ini?
+Perubahan yang belum disimpan bisa hilang.	Perubahan yang tidak disimpan mungkin hilang.
+Pilih gambar latar beranda	Pilih imej latar belakang halaman utama
+Pilih folder extension (berisi manifest.json)	Pilih folder sambungan (mengandungi manifest.json)
+Pilih berkas extension	Pilih sambungan fail
+Flow tidak bisa dibuka. Pastikan Microsoft Edge WebView2 Runtime terpasang.	Flow tidak boleh dibuka. Pastikan Microsoft Edge WebView2 Runtime dipasang.
+Sambungan terputus.	Sambungan terputus.
+Server menjawab {0}.	Pelayan menjawab {0}.
+server menjawab {0}	pelayan menjawab {0}
+Berkas di server berubah.	Fail pada pelayan berubah.
+Berkas ini ditolak oleh pemindai Windows.	Fail ini ditolak oleh pengimbas Windows.
+Daftar isi alat tidak terbaca.	Jadual kandungan alat tidak boleh dibaca.
+Isi alat pengunduh tidak cocok, jadi tidak dipasang.	Kandungan alat muat turun tidak sepadan, jadi ia tidak dipasang.
+Alat pengunduh tidak bisa disimpan.	Alat muat turun tidak boleh disimpan.
+Situsnya meminta login, jadi video ini tidak bisa diambil.	Tapak ini memerlukan log masuk, jadi video ini tidak boleh diambil semula.
+Tidak ada video yang bisa diunduh di halaman itu.	Tiada video yang boleh dimuat turun pada halaman itu.
+Halaman itu tidak bisa dibuka. Periksa tautan dan internetmu.	Halaman tidak boleh dibuka. Semak pautan dan internet anda.
+Video ini dilindungi DRM dan tidak bisa diunduh.	Video ini dilindungi DRM dan tidak boleh dimuat turun.
+Unduhan gagal.	Muat turun gagal.
+Alat pengunduh tidak bisa dijalankan.	Alat muat turun tidak boleh dijalankan.
+Menyiapkan alat pengunduh	Menyediakan alat muat turun
+Folder unduhan tidak bisa ditulis.	Folder muat turun tidak boleh ditulis.
+Menggabungkan gambar dan suara	Menggabungkan imej dan bunyi
+Gambar dan suara gagal digabung ({0}).	Imej dan bunyi gagal digabungkan ({0}).
+Berkas tidak bisa dipindah ke folder unduhan.	Fail tidak boleh dialihkan ke folder muat turun.
+Mencari video	Sedang mencari video
+berkas .crx rusak	Fail .crx rosak
+isinya terlalu besar	kandungannya terlalu besar
+tidak ada manifest.json yang sah	tiada manifes yang sah.json
+Extension tidak bisa dipasang: {0}.	Sambungan tidak dapat dipasang: {0}.
+Folder itu bukan extension: manifest.json tidak ada.	Folder itu bukan sambungan: manifest.json tidak wujud.
+Tautan itu bukan alamat web.	Pautan itu bukan alamat web.
+Alamat harus diawali https://.	Alamat mesti bermula dengan https://.
+Berkas itu bukan skrip pengguna.	Fail itu bukan skrip pengguna.
+Unduhan dari Web Store gagal: {0}	Muat turun dari Kedai Web gagal: {0}
+Mesin web menolak extension ini ({0}).	Enjin web menolak sambungan ini ({0}).
+Tautan itu bukan halaman extension Chrome Web Store.	Pautan itu bukan halaman sambungan Kedai Web Chrome.
+alamat tidak sah	alamat tidak sah
+tidak diizinkan: {0}	tidak dibenarkan: {0}
+pengalihan tidak sah	ubah hala tidak sah
+pengalihan ke http ditolak	ubah hala ke http ditolak
+pengalihan ke situs lain ditolak	ubah hala ke tapak lain ditolak
+terlalu banyak pengalihan	terlalu banyak lencongan
+jawaban terlalu besar	jawapan terlalu besar
+Alamat DNS tidak sah.	Alamat DNS tidak sah.
+Server DNS tidak memberi alamat.	Pelayan DNS tidak menyediakan alamat.
+Ini bukan skrip pengguna: blok ==UserScript== dan @name tidak ada.	Ini bukan skrip pengguna: blok ==UserScript== dan @name tiada.
+Skrip tidak bisa disimpan.	Skrip tidak dapat disimpan.
+isi skrip bukan teks	kandungan skrip bukan teks
+Tidak bisa menghubungi server pembaruan.	Tidak boleh menghubungi pelayan kemas kini.
+Berkas pembaruan terlalu besar.	Fail kemas kini terlalu besar.
+Folder aplikasi tidak bisa ditulis.	Folder aplikasi tidak boleh ditulis.
+Aplikasi sedang dipakai program lain.	Aplikasi ini sedang digunakan oleh program lain.
+Berkas baru gagal dipasang; versi lama tetap dipakai.	Fail baharu gagal dipasang; versi lama masih digunakan.
+Pembaruan sedang dipasang oleh profil lain.	Kemas kini sedang dipasang oleh profil lain.
+Info pembaruan tidak terbaca.	Maklumat kemas kini tidak boleh dibaca.
+Alamat pembaruan tidak sah.	Alamat kemas kini tidak sah.
+Isi pembaruan tidak cocok, jadi tidak dipasang.	Kandungan kemas kini tidak sepadan, jadi ia tidak dipasang.
+Bahasa baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	Bahasa baharu digunakan selepas membuka semula Flow. Tab yang sama akan dibuka semula.
+Bahasa (Language)	Bahasa (Language)
+Untuk menu, pengaturan, dan pesan Flow. Isi situs tidak berubah.	Untuk menu Flow, tetapan dan mesej. Kandungan tapak tidak berubah.
+Gagal memuat	Gagal memuatkan
+Tombol	Butang
+Latar	Latar belakang
+Isi	Kandungan
+Jejak	Melayari jejak
+Halaman diterjemahkan, termasuk halaman lain di situs ini. Alt+T untuk kembali ke aslinya.	Halaman yang diterjemahkan, termasuk halaman lain di tapak ini. Alt+T untuk kembali kepada asal.
+Halaman ini sudah berbahasa {0}.	Halaman ini sudah mempunyai {0} bahasa.
+Terjemahkan halaman ke	Terjemah halaman ke
+Dipakai saat menekan Alt+T di situs berbahasa asing.	Digunakan apabila menekan Alt+T pada tapak bahasa asing.
+Gambar profil di samping menu. Ctrl+Shift+M tetap jalan.	Imej profil di sebelah menu. Ctrl+Shift+M masih berfungsi.
+Tampilkan teks asli	Tunjukkan teks asal
+Tampilkan semua	Tunjukkan semua
+Buka gambar di tab baru	Buka imej dalam tab baharu
+Bahasa ini belum bisa diunduh. Periksa internet, lalu coba lagi.	Bahasa ini tidak boleh dimuat turun lagi. Semak internet, kemudian cuba lagi.
+Bahasa ini tidak dikenal.	Bahasa ini tidak diketahui.
+Folder bookmark	Folder penanda halaman
+Tambah bookmark	Tambah penanda halaman
+Impor	Import
+Ekspor	Eksport
+Judul	Tajuk
+Folder	Folder
+Tanpa folder	Tiada folder
+Buka semua	Buka semua
+Ubah nama	Tukar nama
+Ubah nama folder	Tukar nama folder
+Kosongkan untuk membubarkan foldernya. Bookmark di dalamnya tetap ada.	Kosong untuk membubarkan folder. Penanda buku di dalamnya kekal.
+Seret bookmark untuk mengurutkan atau memindahkannya ke folder lain.	Seret penanda halaman untuk mengisih atau mengalihkannya ke folder lain.
+Belum ada bookmark. Tekan Ctrl+D pada halaman yang ingin disimpan, atau impor dari browser lama.	Tiada penanda halaman lagi. Tekan Ctrl+D pada halaman yang ingin anda simpan, atau import daripada penyemak imbas lama.
+Alamatnya harus alamat web, misalnya https://contoh.com.	Alamat tersebut mestilah alamat web, seperti https://example.com.
+Alamat ini sudah ada di bookmark.	Alamat ini telah ditandakan.
+Bookmark disimpan.	Penanda halaman disimpan.
+Tidak ada bookmark di berkas itu. Pakai berkas HTML hasil ekspor bookmark dari browser lama.	Tiada penanda halaman dalam fail. Gunakan fail HTML yang dieksport daripada penanda halaman daripada penyemak imbas lama anda.
+{0} bookmark diimpor, {1} dilewati karena sudah ada.	{0} penanda halaman diimport, {1} dilangkau kerana ia sudah wujud.
+Bookmark diekspor. Berkasnya bisa dibuka browser lain.	Penanda halaman dieksport. Fail boleh dibuka dalam pelayar lain.
+Berkasnya tidak bisa ditulis di sana.	Fail tidak boleh ditulis di sana.
+Spasi	Angkasa
+Kiri	Kiri
+Atas	Hidup
+Kanan	Betul
+Bawah	Lebih rendah
+Tekan tombolnya	Tekan butang
+Pakai Ctrl atau Alt, supaya tidak bentrok dengan mengetik.	Gunakan Ctrl atau Alt, supaya ia tidak bercanggah dengan menaip.
+Ctrl+Alt dipakai untuk mengetik simbol. Pilih yang lain.	Ctrl+Alt digunakan untuk menaip simbol. Pilih yang lain.
+Tombol itu dipakai untuk menyalin dan menempel. Pilih yang lain.	Butang ini digunakan untuk menyalin dan menampal. Pilih yang lain.
+{0} sudah dipakai untuk "{1}".	{0} sudah digunakan untuk “{1}”.
+{0} sudah dipakai Flow.	{0} sudah digunakan oleh Flow.
+Kembalikan bawaan	Pulihkan lalai
+Klik sebuah tombol, lalu tekan kombinasi barunya. Backspace mematikannya, Esc membatalkan.	Klik butang, kemudian tekan gabungan baharu. Backspace mematikannya, Esc membatalkannya.
+belum ada pintasan	belum ada jalan pintas
+Pakai EasyList dan EasyPrivacy	Gunakan EasyList dan EasyPrivacy
+Daftar iklan dan pelacak buatan komunitas, diperbarui sendiri tiap 4 hari dari easylist.to. Ukurannya sekitar 4 MB. Kalau dimatikan, daftar pendek bawaan Flow yang dipakai.	Senarai iklan dan penjejak yang dibuat oleh komuniti, dikemas kini setiap 4 hari daripada easylist.to. Saiznya lebih kurang 4 MB. Jika dimatikan, senarai pendek lalai Flow digunakan.
+Tab samping saat tidak dipakai	Tab sisi apabila tidak digunakan
+Muncul lagi saat kursor menyentuh tepi jendela di sisi tab.	Ia muncul semula apabila kursor menyentuh tepi tetingkap di sisi tab.
+Mengecil jadi ikon	Mengecil menjadi ikon
+Hilang sepenuhnya	Hilang sama sekali
+Selalu terbuka	Sentiasa buka
+Bookmark, riwayat, dan setelan disimpan di folder khusus Flow di Google Drive-mu. Flow tidak bisa membuka berkas Drive yang lain, dan sandi tidak ikut.	Penanda halaman, sejarah dan tetapan disimpan dalam folder Flow khas dalam Google Drive anda. Flow tidak dapat membuka fail Drive lain dan kata laluan tidak dipaparkan.
+{0}, terakhir {1}	{0}, {1} terakhir
+Menyinkronkan...	Menyegerakkan...
+Pilih akunmu di tab Google yang terbuka.	Pilih akaun anda dalam tab Google yang terbuka.
+Sinkronisasi menyala. Masuk dengan akun yang sama di komputer lain.	Penyegerakan dihidupkan. Log masuk dengan akaun yang sama pada komputer lain.
+Berhenti menyinkronkan?	Berhenti menyegerak?
+Bookmark, riwayat, dan setelan di komputer ini tetap ada. Salinannya di Google Drive juga tetap ada untuk komputer lain.	Penanda halaman, sejarah dan tetapan pada komputer ini kekal. Salinan dalam Google Drive juga kekal untuk komputer lain.
+Berhenti	Berhenti
+Hapus salinan di Google Drive?	Padamkan salinan dalam Google Drive?
+Salinan di Drive dihapus permanen dan sinkronisasi di komputer ini berhenti. Isi di komputer ini tetap ada.	Salinan dalam Drive dipadamkan secara kekal dan penyegerakan pada komputer ini berhenti. Kandungan pada komputer ini kekal.
+Hapus salinan	Padamkan salinan
+Sinkronkan	Segerakkan
+Masuk dengan Google	Log masuk dengan Google
+Sinkronisasi	Penyegerakan
+Salinan di Google Drive	Salin dalam Google Drive
+Hapus kalau tidak ingin memakai sinkronisasi lagi.	Padam jika anda tidak mahu menggunakan penyegerakan lagi.
+Akun	Akaun
+Google tidak bisa dihubungi. Periksa internet.	Google tidak dapat dihubungi. Semak internet.
+Login Google sudah tidak berlaku. Masuk lagi.	Log masuk Google tidak lagi sah. Log masuk semula.
+Google menolak permintaan ini. Coba lagi nanti.	Google menolak permintaan ini. Cuba lagi nanti.
+Sinkronisasi belum tersedia di versi ini.	Penyegerakan belum tersedia dalam versi ini.
+Google tidak memberi kunci masuk. Coba lagi.	Google tidak menyediakan kunci log masuk. Cuba lagi.
+Login Google tidak diselesaikan.	Log masuk Google tidak selesai.
+Login Google dibatalkan.	Log masuk Google dibatalkan.
+Flow sudah tersambung. Tab ini boleh ditutup.	Flow disambungkan. Tab ini boleh ditutup.
+Salinan di Google Drive dibuat Flow yang lebih baru. Perbarui Flow dulu.	Salinan dalam Google Drive dibuat oleh Flow yang lebih baharu. Kemas kini Flow dahulu.
+Agen AI bisa memakai Flow.	Ejen AI boleh menggunakan Flow.
+Lewat MCP, Claude, Cursor, dan aplikasi AI lain bisa membuka situs, membaca, mengeklik, dan mengetik di tabnya sendiri. Sandi dan kartu tidak bisa diisinya.	Melalui MCP, Claude, Cursor dan aplikasi AI lain boleh membuka tapak, membaca, mengklik dan menaip tab mereka sendiri. Kata laluan dan kad tidak boleh diisi.
+Agen AI: diizinkan	Ejen AI: dibenarkan
+Agen AI: mati	Ejen AI: dimatikan
+Salin perintah Claude Code	Salin arahan Claude Code
+Satu tombol, banyak alat.	Satu butang, banyak alatan.
+Jadikan Flow browser utama	Jadikan Flow pelayar utama anda
+Terjemahkan halaman ini (Alt+T)	Terjemah halaman ini (Alt+T)
+Terjemahkan halaman ini	Terjemah halaman ini
+Tampilkan teks asli (Alt+T)	Tunjukkan teks asal (Alt+T)
+Di ujung kotak alamat. Alt+T tetap jalan.	Di hujung kotak alamat. Alt+T terus berjalan.
+Sehari-hari	Setiap hari
+Perlindungan	Perlindungan
+Alat untuk situs ini	Alat untuk laman web ini
+Alat untuk situs ini (Alt+A)	Alat untuk tapak ini (Alt+A)
+Halaman ini	Halaman ini
+Ganti akun	Tukar akaun
+Tambah akun	Tambah akaun
+Kelola akun	Urus akaun
+Sedang dipakai	Sedang digunakan
+Begini tampilnya nanti	Beginilah rupanya nanti
+Semua unduhan	Semua muat turun
+Berkas dan video yang kamu unduh muncul di sini.	Fail dan video yang anda muat turun dipaparkan di sini.
+Video dan tautan	Video dan pautan
+Atur situs dan fokus	Tetapkan tapak dan fokus
+Paling jelas	Gambar paling tajam
+Pas untuk laptop	Sesuai dengan skrin komputer riba
+Hemat kuota	Menjimatkan data mudah alih
+Suara	Suara
+Tanpa gambar	Tanpa video
+Tempel tautan videonya di bawah	Tampal pautan video di bawah
+Menyaring alamat pengiklan dan pelacak yang dikenal. {0} diblokir sejak Flow dibuka.	Menapis alamat pengiklan dan penjejak yang diketahui. {0} disekat sejak Flow dibuka.
+Tekan Alt+A di halaman mana pun, atau klik tombol Alat. Tanpa extension.	Tekan Alt+A pada mana-mana halaman, atau klik butang Alat. Tiada sambungan.
+Unduhan lewat banyak jalur.	Muat turun melalui berbilang laluan.
+Berkas di atas 3 MB dibagi ke beberapa sambungan sekaligus, seperti IDM. Sudah ada di dalam Flow, tanpa aplikasi tambahan.	Fail melebihi 3 MB dikongsi merentasi beberapa sambungan sekaligus, seperti IDM. Ia terbina dalam Flow, tanpa sebarang apl tambahan.
+Jumlah jalur unduhan	Bilangan laluan muat turun
+Mulai ulang	Mulakan semula
+{0} dimulai ulang.	{0} dimulakan semula.
+Matikan	Matikan
+{0} dimatikan. Nyalakan lagi dari tombol Alat, Extension.	{0} dimatikan. Hidupkannya semula dari butang Alat, Sambungan.
+Lepas dari toolbar	Keluarkan dari bar alat
+Lepas tab yang tidak dilihat	Alih keluar mana-mana tab yang anda tidak lihat
+Sembunyikan tombol ini	Sembunyikan butang ini
+Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	Butang disembunyikan. Paparkan sekali lagi dalam Tetapan, Butang dan alamat.
+Atur tombol toolbar	Tetapkan butang bar alat
+Buka ulang Flow	Buka semula Flow
+Tutup jendela ini	Tutup tingkap ini
+Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	Mengklik kanan butang dalam bar alat kini membuka pilihan, bukannya segera menyembunyikannya.
+Klik kanan ikon extension untuk membuka, memulai ulang, mematikan, atau melepasnya.	Klik kanan ikon sambungan untuk membuka, memulakan semula, mematikan atau mengalih keluarnya.
+Mematikan extension tidak lagi menghapus datanya.	Mematikan sambungan tidak lagi memadamkan datanya.
+Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	Tab baharu lebih ringan: apabila ia melahu, pemproses berfungsi lebih kurang.

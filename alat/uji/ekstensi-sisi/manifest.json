@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"Uji Sisi","version":"1.0","permissions":["sidePanel","storage","tabs","scripting","activeTab"],"host_permissions":["<all_urls>"],"action":{"default_title":"Uji"},"side_panel":{"default_path":"sisi.html"},"background":{"service_worker":"sw.js"},"content_scripts":[{"matches":["<all_urls>"],"js":["isi.js"]}]}

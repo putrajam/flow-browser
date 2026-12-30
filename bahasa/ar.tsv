@@ -1,0 +1,1280 @@
+Tab {0} terbuka: {1}	تم فتح علامة التبويب {0}: {1}
+Agen AI	وكيل ذكاء اصطناعي
+Izinkan agen AI	السماح لوكلاء الذكاء الاصطناعي
+Claude, Cursor, dan aplikasi AI lain di komputer ini bisa membuka dan memakai situs lewat Flow, termasuk situs tempat kamu sudah masuk.	يمكن لـ Claude وCursor وتطبيقات الذكاء الاصطناعي الأخرى الموجودة على هذا الكمبيوتر فتح المواقع واستخدامها من خلال Flow، بما في ذلك المواقع التي قمت بتسجيل الدخول إليها.
+Sambungkan	يتصل
+Salin, lalu jalankan sekali di terminal.	انسخه، ثم قم بتشغيله مرة واحدة في المحطة.
+Salin perintah	انسخ الأمر
+Perintah disalin. Tempel di terminal.	تم نسخ الأمر. الصقها في المحطة.
+Claude Desktop, Cursor, dan lainnya	كلود سطح المكتب، المؤشر، وغيرها
+Tempel ke berkas pengaturan MCP aplikasinya.	الصقه في ملف إعدادات MCP الخاص بالتطبيق.
+Salin setelan	إعدادات النسخ
+Setelan MCP disalin.	تم نسخ إعدادات MCP.
+Batasnya	القيود
+Tab sendiri	علامات التبويب الخاصة بها
+Agen hanya melihat tab di grup "Agen AI" yang ia buka. Tab lain milikmu tidak terlihat.	يرى الوكيل فقط علامات التبويب التي فتحها، في مجموعة “وكيل الذكاء الاصطناعي”. تظل علامات التبويب الأخرى مخفية عنها.
+Sandi dan kartu	كلمات المرور والبطاقات
+Kolom sandi dan kartu tidak bisa diisi agen. Situs yang kamu kunci atau blokir tetap tertutup.	لا يمكن للوكيل ملء حقول كلمة المرور أو البطاقة. تظل المواقع التي أغلقتها أو حظرتها مغلقة.
+Tetap awasi	إبقاء العين على ذلك
+Situs bisa menyelipkan perintah palsu untuk agen. Matikan kalau sedang tidak dipakai.	يمكن أن تنزلق المواقع في تعليمات مزيفة للوكيل. قم بإيقاف تشغيل هذا عندما لا تستخدمه.
+Buka profil {0}{1}	فتح الملف الشخصي {0}{1}
+Mesin pencari utama	محرك البحث الافتراضي
+Dipakai di kotak alamat dan beranda.	تستخدم في شريط العناوين وعلى الصفحة الرئيسية.
+Jadikan utama	تعيين كافتراضي
+Ubah	تعديل
+Hapus	حذف
+Mesin pencari sendiri	محركات البحث الخاصة بك
+Situs apa saja yang punya pencarian. Kodenya bisa langsung dipakai, misalnya !toko sepatu.	أي موقع يحتوي على صفحة بحث. يعمل الرمز على الفور، على سبيل المثال !shop Shoes.
+Tambah	إضافة
+Tokoku	متجري
+toko	محل
+https://tokoku.id/cari?q=%s	https://myshop.com/search?q=%s
+Simpan	حفظ
+Batal	إلغاء
+Nama	اسم
+Kode	شفرة
+Alamat pencarian, dengan %s di tempat kata kunci	عنوان البحث، مع %s حيث تذهب كلمات البحث
+Kode hanya boleh huruf, angka, titik, atau garis, tanpa spasi.	يمكن أن يستخدم الرمز فقط الأحرف أو الأرقام أو النقاط أو الشرطات، بدون مسافات.
+Kode !{0} sudah dipakai.	الكود ! {0} قيد الاستخدام بالفعل.
+Cari sesuatu di situsnya, salin alamat hasilnya, lalu ganti kata kuncinya dengan %s.	ابحث عن شيء ما في الموقع، وانسخ عنوان النتائج، ثم استبدل كلمات البحث بـ %s.
+Alamat harus diawali https:// dan nama situs yang benar.	يجب أن يبدأ العنوان بـ https:// واسم موقع صالح.
+Di jendela Setelan Windows, pilih Flow Browser, lalu tekan "Atur default".	في إعدادات Windows، اختر Flow Browser، ثم اضغط على “Set default”.
+Windows menolak pendaftarannya. Coba pasang ulang Flow.	رفض Windows التسجيل. حاول إعادة تثبيت Flow.
+Browser utama Windows	متصفح Windows الافتراضي
+Memeriksa.	جارٍ التحقق.
+Tautan dari program lain sudah terbuka di Flow.	الروابط من البرامج الأخرى مفتوحة بالفعل في Flow.
+Tautan dari WhatsApp, email, dan program lain belum terbuka di Flow.	لا يتم فتح الروابط من WhatsApp والبريد الإلكتروني والبرامج الأخرى في Flow حتى الآن.
+Jadikan Flow browser utama?	هل تريد جعل Flow متصفحك الافتراضي؟
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di sini.	سيتم فتح الروابط من WhatsApp والبريد الإلكتروني والبرامج الأخرى هنا.
+Jangan tanya lagi	لا تسألني مرة أخرى
+Nanti	لاحقًا
+Melihat alamat dan judul semua tab	انظر عنوان وعنوان كل علامة تبويب
+Membaca dan mengubah riwayat	قراءة وتغيير التاريخ الخاص بك
+Membaca dan mengubah bookmark	قراءة وتغيير الإشارات المرجعية الخاصة بك
+Mengatur unduhan	إدارة التنزيلات
+Membaca dan mengubah cookie	قراءة وتغيير ملفات تعريف الارتباط
+Membaca papan klip	قراءة الحافظة
+Mengisi papan klip	الكتابة إلى الحافظة
+Melihat lalu lintas jaringan	انظر حركة مرور الشبكة
+Menahan atau mengubah lalu lintas jaringan	حظر أو تغيير حركة مرور الشبكة
+Memblokir alamat tertentu	حظر عناوين معينة
+Memblokir atau mengubah permintaan situs	حظر طلبات الموقع أو تغييرها
+Menjalankan kode di halaman	تشغيل التعليمات البرمجية على الصفحات
+Menjalankan skrip buatan pengguna	تشغيل البرامج النصية للمستخدم
+Mengetahui lokasimu	تعرف على موقعك
+Mengirim notifikasi	إرسال الإخطارات
+Berbicara dengan program di komputermu	تحدث إلى البرامج الموجودة على جهاز الكمبيوتر الخاص بك
+Mengatur proxy internet	السيطرة على وكيل الإنترنت الخاص بك
+Mengelola extension lain	إدارة الملحقات الأخرى
+Mengubah setelan privasi	تغيير إعدادات الخصوصية
+Mengendalikan halaman lewat alat pengembang	التحكم بالصفحات من خلال أدوات المطورين
+Melihat perpindahan halaman	تعرف على الصفحات التي تنتقل بينها
+Merekam layar	سجل الشاشة
+Merekam isi tab	تسجيل محتويات علامة التبويب
+Meminta login akun	اطلب تسجيل الدخول إلى الحساب
+Menambah menu klik kanan	إضافة عناصر قائمة النقر بزر الماوس الأيمن
+Membaca tab saat kamu mengkliknya	اقرأ علامة التبويب عند النقر فوقها
+Menyimpan data	تخزين البيانات على جهاز الكمبيوتر
+Hanya di {0}	فقط على موقع الويب {0}
+Membaca dan mengubah semua situs	قراءة وتغيير كافة المواقع
+dan {0} lainnya	و {0} آخرين
+Membaca dan mengubah {0}{1}	قراءة وتغيير {0}{1}
+Tidak membaca situs mana pun	لا يقرأ أي موقع
+Aktifkan {0}?	هل تريد تفعيل {0}؟
+Extension ini bisa:	يمكن لهذا الامتداد:
+Aktifkan	تفعيل
+Jangan pasang	لا تقم بالتثبيت
+Terpasang, tetapi mesin WebView2 tidak menyediakan izin skrip untuk extension. Pasang skripnya lewat bagian Skrip pengguna.	تم التثبيت، لكن محرك WebView2 لا يوفر إذن البرنامج النصي للملحقات. قم بتثبيت البرنامج النصي ضمن البرامج النصية للمستخدم بدلاً من ذلك.
+{0} terpasang. Pakai dari tombol Alat, Extension, atau sematkan di toolbar.	تم تثبيت {0}. استخدمه من زر “الأدوات” أو “الإضافات” أو قم بتثبيته على شريط الأدوات.
+Pasang dari Chrome Web Store	التثبيت من سوق Chrome الإلكتروني
+Tempel tautan halaman extension di Chrome Web Store.	الصق الرابط إلى صفحة الإضافة في سوق Chrome الإلكتروني.
+Pasang	تثبيت
+Mengunduh extension.	تنزيل الامتداد.
+Situs untuk {0}	مواقع الويب لـ {0}
+Tulis situs yang boleh dibaca, pisahkan dengan koma. Kosongkan untuk kembali ke izin aslinya.	قم بإدراج المواقع التي يمكنه قراءتها، مفصولة بفواصل. اتركه فارغًا للعودة إلى أذوناته الأصلية.
+"{0}" bukan alamat situs, jadi tidak ada yang diubah.	“{0}” ليس عنوان موقع، لذا لم يتم تغيير أي شيء.
+Izin situs disimpan. Muat ulang tab untuk menerapkan.	تم حفظ الوصول إلى الموقع. أعد تحميل علامات التبويب لتطبيقها.
+tidak ada situs	لا مواقع
+Berjalan di: {0}	يعمل على: {0}
+situs yang sedang dibuka, selain itu bertanya dulu	الموقع الذي قمت بفتحه؛ يسأل أولا عن أي شيء آخر
+Menghubungi: {0}	يتصل بـ: {0}
+Menyimpan data di komputer ini	يخزن البيانات على هذا الكمبيوتر
+Skrip bisa membaca dan mengubah halaman di situs itu, termasuk yang kamu ketik. Pasang hanya dari pembuat yang kamu percaya.	يمكن للنصوص البرمجية قراءة الصفحات الموجودة على تلك المواقع وتغييرها، بما في ذلك ما تكتبه. قم بتثبيت البرامج النصية من المؤلفين الذين تثق بهم فقط.
+Perbarui	تحديث
+{0} skrip {1}?	{0} النص {1} ؟
+{0} terpasang. Muat ulang tab untuk menjalankannya.	تم تثبيت {0}. قم بإعادة تحميل علامات التبويب الخاصة بك لتشغيلها.
+Skrip dipasang dari jendela biasa, karena jendela privat tidak menjalankannya.	تثبيت البرامج النصية من نافذة عادية، لأن النوافذ الخاصة لا تقوم بتشغيلها.
+Membaca skrip.	قراءة السيناريو.
+Isi skrip	رمز البرنامج النصي
+Skrip baru	سكريبت مستخدم جديد
+Buka Web Store	افتح المتجر الإلكتروني
+Dari tautan	من الرابط
+Dari .crx	من .crx
+Dari folder	من مجلد
+Extension Chrome jalan di Flow, kecuali yang butuh fitur milik Google Chrome seperti sinkronisasi akun. Extension dan skrip tidak jalan di jendela privat.	تعمل ملحقات Chrome في Flow، باستثناء تلك التي تحتاج إلى ميزات Google Chrome الخاصة، مثل مزامنة الحساب. لا تعمل الملحقات والبرامج النصية في النوافذ الخاصة.
+Belum ada extension. Buka Web Store, salin tautan halaman extension-nya, lalu pilih Dari tautan.	لا توجد ملحقات حتى الآن. افتح Web Store، وانسخ الرابط إلى صفحة ملحقة، ثم اختر من رابط.
+Opsi	خيارات
+Hapus {0}?	هل تريد حذف {0}؟
+Berkas extension ini dihapus dari Flow.	سيتم حذف ملفات هذا الامتداد من Flow.
+Extension dihapus. Muat ulang tab.	تم حذف الإضافة. أعد تحميل علامات التبويب الخاصة بك.
+Muat ulang tab untuk menerapkan.	أعد تحميل علامات التبويب لتطبيقها.
+Aktifkan {0}	تفعيل {0}
+Sematkan di toolbar	تثبيت على شريط الأدوات
+Kalau tidak, tetap bisa dibuka dari tombol Alat, Extension.	إذا لم يكن الأمر كذلك، فلا يزال بإمكانك فتحه من زر الأدوات، الإضافات.
+Extension ini tidak punya jendela kecil, jadi jalan sendiri.	لا يحتوي هذا الملحق على نافذة منبثقة، لذا فهو يعمل من تلقاء نفسه.
+Izin situs	الوصول إلى الموقع
+Semua situs	جميع المواقع
+Atur situs	اختر مواقع الويب
+Izin lain	أذونات أخرى
+Skrip di extension ini tidak jalan	لا تعمل البرامج النصية في هذا الملحق
+Mesin WebView2 tidak memberi izin itu ke extension. Pasang skripnya di Skrip pengguna, di bawah.	لا يمنح محرك WebView2 الامتدادات هذا الإذن. قم بتثبيت البرنامج النصي ضمن البرامج النصية للمستخدم أدناه.
+Skrip pengguna	البرامج النصية للمستخدم
+Skrip .user.js dari Greasy Fork dan sejenisnya, format yang sama dengan Tampermonkey. Klik tombol pasang di situsnya, dan Flow menawarkan untuk memasangnya.	نصوص .user.js من Greasy Fork والمواقع المشابهة، بنفس تنسيق Tampermonkey. انقر فوق “تثبيت” على الموقع وسيعرض Flow تثبيته.
+Cari di Greasy Fork	تصفح دهني فورك
+Tulis skrip	اكتب نصًا
+Cabut izin	إبطال الوصول
+Izin situs tambahan dicabut.	تم إبطال الوصول إلى الموقع الإضافي.
+Hapus skrip {0}?	هل تريد حذف البرنامج النصي {0} ؟
+Skrip dan data yang disimpannya dihapus.	سيتم حذف البرنامج النصي والبيانات المخزنة فيه.
+Ikon extension disembunyikan. Extension tetap jalan, dan ikonnya bisa dimunculkan lagi di Pengaturan.	تم إخفاء أيقونات الإضافة. يستمر تشغيل الإضافات، ويمكنك إظهار الرموز مرة أخرى في الإعدادات.
+{0} dilepas dari toolbar. Buka lagi dari tombol Alat, Extension.	تم إلغاء تثبيت {0}. افتحه من زر الأدوات، الإضافات.
+Muat ulang tab yang sedang dipakai supaya {0} jalan di sana.	أعد تحميل علامة التبويب التي تستخدمها حتى يعمل {0} هناك.
+Lepas {0} dari toolbar	قم بإزالة تثبيت {0} من شريط الأدوات
+Sematkan {0} di toolbar	قم بتثبيت {0} على شريط الأدوات
+Panel samping {0}	اللوحة الجانبية: {0}
+Kelola extension	إدارة الملحقات
+Sembunyikan ikon extension	إخفاء أيقونات الامتداد
+Tautan video	رابط الفيديو
+Isi tautan videonya dulu.	أدخل رابط الفيديو أولا.
+Unduh alat yt-dlp?	هل تريد تنزيل أداة yt-dlp؟
+Flow memakai yt-dlp, program sumber terbuka, untuk mengambil video. Ukurannya sekitar 23 MB, diunduh sekali dari github.com/yt-dlp dan isinya dicek sebelum dipakai. Setelah itu diperbarui sendiri.	يستخدم Flow برنامج yt-dlp، وهو برنامج مفتوح المصدر، لجلب مقاطع الفيديو. يبلغ حجمه حوالي 23 ميغابايت، وتم تنزيله مرة واحدة من github.com/yt-dlp والتحقق منه قبل الاستخدام. وبعد ذلك يقوم بتحديث نفسه.
+Unduh alatnya	قم بتنزيل الأداة
+Unduh video	قم بتنزيل الفيديو
+Tunjuk video di halaman	أشر إلى مقطع فيديو على الصفحة
+Pemakaian pertama mengunduh alat 23 MB.	استخدم أولاً تنزيل أداة بحجم 23 ميجابايت.
+Unduh hanya yang boleh kamu simpan. Sebagian situs, termasuk YouTube, melarangnya di aturan mereka.{0}	قم فقط بتنزيل ما يُسمح لك بالاحتفاظ به. بعض المواقع، بما في ذلك موقع يوتيوب، تحظر ذلك في شروطها. {0}
+15 menit	15 دقيقة
+25 menit	25 دقيقة
+50 menit	50 دقيقة
+1,5 jam	1.5 ساعة
+3 jam	3 ساعات
+Kunci ini menahan orang yang memakai browsermu. Berkas profil di komputer tidak ikut dienkripsi; untuk sandi, pakai brankas.	يمنع هذا القفل الأشخاص الذين يستخدمون متصفحك. ملفات التعريف الموجودة على الكمبيوتر غير مشفرة؛ لكلمات المرور، استخدم القبو.
+{0} detik	{0} ثانية
+{0} menit	{0} دقيقة
+Terlalu banyak percobaan. Coba lagi {0} lagi.	محاولات كثيرة جدًا. حاول مرة أخرى خلال {0}.
+Kata sandinya salah.	كلمة مرور خاطئة.
+Profil terkunci	الملف الشخصي مغلق
+Minimalkan	تصغير
+Tutup	إغلاق
+Kata sandi kunci	كلمة المرور للقفل
+Buka	فتح
+Profil ini terkunci.	تم تأمين هذا الملف الشخصي.
+Mode tamu	وضع الضيف
+Profil lain	ملف تعريف مستخدم آخر
+Profil {0} terkunci.	الملف الشخصي {0} مقفل.
+Situs terkunci sudah dikunci lagi.	يتم قفل المواقع المغلقة مرة أخرى.
+Nyalakan dulu kunci profil, atau tambahkan situs.	قم بتشغيل قفل الملف الشخصي أولاً، أو قم بإضافة موقع.
+Buat dulu kata sandi kuncinya.	قم بإنشاء كلمة مرور القفل أولاً.
+Beranda	الصفحة الرئيسية
+Ke halaman lain	انتقل إلى صفحة أخرى
+Hentikan fokus	إيقاف وضع التركيز
+Buka blokirnya	قم بإزالة الكتلة
+Buka situs	افتح الموقع
+Sesi fokus selesai.	انتهت جلسة التركيز.
+Fokus {0} mnt	وضع التركيز، {0} دقيقة
+Mode fokus sampai {0}	وضع التركيز حتى {0}
+Fokus ketat {0}?	تركيز صارم على {0} ؟
+Sesi ini tidak bisa dihentikan sebelum waktunya habis, juga dengan membuka ulang Flow.	لا يمكن إيقاف هذه الجلسة قبل نفاد الوقت، ولا حتى عن طريق إعادة تشغيل Flow.
+Mulai	ابدأ
+Fokus dimulai, sampai {0}.	بدأ التركيز حتى {0}.
+Isi dulu situs yang mau ditahan.	أدخل المواقع للتراجع أولا.
+Fokus ketat berjalan sampai {0}.	يتم التركيز بشدة حتى {0}.
+Hentikan fokus sekarang?	هل تريد إيقاف وضع التركيز الآن؟
+Masih ada {0} menit lagi.	هناك {0} دقيقة متبقية.
+Hentikan	قف
+Lanjut fokus	متابعة وضع التركيز
+Ganti kata sandi kunci	تغيير كلمة مرور القفل
+Tulis kata sandi yang sekarang.	أدخل كلمة المرور الحالية.
+Lanjut	التالي
+Kata sandi baru	كلمة المرور الجديدة
+Minimal 4 karakter.	4 أحرف على الأقل.
+Kata sandi baru minimal 4 karakter.	كلمة المرور الجديدة تحتاج إلى 4 أحرف على الأقل.
+Ulangi kata sandi baru	كرر كلمة المرور الجديدة
+Ganti	تغيير
+Dua isian tidak sama, jadi tidak diganti.	الإدخالان غير متطابقين، لذلك لم يتغير شيء.
+Kata sandi kunci diganti.	تم تغيير كلمة مرور القفل.
+Minimal 4 karakter	4 أحرف على الأقل
+Ketik ulang	اكتب كلمة المرور مرة أخرى
+Ulangi	كرر كلمة المرور
+Dua isian tidak sama.	الإدخالان غير متطابقين.
+Kunci gagal dibuat.	لا يمكن إنشاء القفل.
+contoh.com	example.com
+Situs yang mau dikunci	موقع للقفل
+Kunci situs	قفل الموقع
+Tulis alamat situsnya, misalnya contoh.com.	أدخل عنوان الموقع، على سبيل المثال example.com.
+Lepas	إزالة
+Lepas kunci {0}?	هل تريد إزالة القفل الموجود على {0} ؟
+Situs ini bisa dibuka lagi tanpa kata sandi.	يمكن فتح هذا الموقع بدون كلمة مرور مرة أخرى.
+Fokus sampai {0}	وضع التركيز حتى {0}
+Sesi ketat, jadi tidak bisa dihentikan.	جلسة صارمة، لذلك لا يمكن إيقافها.
+{0} situs ditahan. {1}	تم إيقاف {0} موقع. {1}
+Lama sesi	مدة الجلسة
+Situs yang ditahan	مواقع للتراجع
+Satu alamat per baris. Subdomainnya ikut tertahan.	عنوان واحد في كل سطر. يتم إيقاف النطاقات الفرعية أيضًا.
+Ketat	حازم
+Sesi tidak bisa dihentikan sebelum waktunya habis.	لا يمكن إيقاف الجلسة قبل نفاد الوقت.
+Mulai fokus	بدء وضع التركيز
+Tab yang sudah terbuka ikut ditutup layar, tapi isinya tidak hilang.	يتم أيضًا تغطية علامات التبويب المفتوحة بالفعل، ولكن لا يتم فقدان أي شيء فيها.
+Mode fokus	وضع التركيز
+Kunci	القفل
+{0} Lupa kata sandinya berarti kamu tidak bisa membukanya dari Flow.	{0} إذا نسيت كلمة المرور، فلن تتمكن من فتحها من Flow.
+Buat kata sandi	إنشاء كلمة المرور
+Kunci profil ini	قفل هذا الملف الشخصي
+Kata sandi diminta tiap kali profil ini dibuka.	يتم طلب كلمة المرور في كل مرة يتم فيها فتح ملف التعريف هذا.
+Matikan kunci profil?	قم بإيقاف تشغيل قفل الملف الشخصي؟
+Siapa pun yang memakai komputer ini bisa membuka profil ini.	سيتمكن أي شخص يستخدم هذا الكمبيوتر من فتح ملف التعريف هذا.
+Kunci otomatis	قفل تلقائيا
+Saat komputer tidak disentuh. Tidak berlaku selama ada tab yang bersuara.	عندما يتم ترك الكمبيوتر وحده. لا ينطبق أثناء تشغيل علامة التبويب للصوت.
+Jangan	أبدًا
+Setelah 1 menit	بعد 1 دقيقة
+Setelah 5 menit	بعد 5 دقائق
+Setelah 15 menit	بعد 15 دقيقة
+Setelah 30 menit	بعد 30 دقيقة
+Longgarkan kunci otomatis?	تخفيف القفل التلقائي؟
+Kunci sekarang	قفل الآن
+Hapus kunci	قم بإزالة القفل
+Melepas kunci profil dan semua situs.	يزيل القفل من الملف الشخصي وجميع المواقع.
+Hapus semua kunci?	إزالة كافة الأقفال؟
+Profil dan situsmu bisa dibuka lagi tanpa kata sandi.	يمكن فتح ملفك الشخصي ومواقعك بدون كلمة مرور مرة أخرى.
+Situs terkunci	المواقع المغلقة
+Kata sandi diminta sekali, lalu situsnya terbuka sampai Flow ditutup atau dikunci lagi. Berlaku di profil ini, bukan di mode tamu atau browser lain.	يتم طلب كلمة المرور مرة واحدة، ثم يظل الموقع مفتوحًا حتى يتم إغلاق Flow أو قفله مرة أخرى. ينطبق على هذا الملف الشخصي، وليس على وضع الضيف أو المتصفحات الأخرى.
+id-ID	ar-u-nu-latn
+Ganti latar	تغيير الخلفية
+Latar tab baru	خلفية علامة تبويب جديدة
+Redupkan	تعتيم الصورة
+Isi di tengah	يتمحور المحتوى
+Isi di kiri	المحتوى على اليسار
+Aplikasi	التطبيقات
+Aplikasi Google dan Pufutara	تطبيقات جوجل و Pufutara
+Ganti profil	تبديل الملف الشخصي
+Cari, ketik alamat, atau !yt lagu	ابحث، اكتب عنوانًا، أو !yt موسيقى
+Cari atau ketik alamat	ابحث عن عنوان أو اكتبه
+Saran	اقتراحات
+Riwayat, cookie, dan tab di jendela ini tidak disimpan setelah ditutup. Berkas yang kamu unduh dan bookmark yang kamu buat tetap ada. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	لا يتم الاحتفاظ بالمحفوظات وملفات تعريف الارتباط وعلامات التبويب في هذه النافذة بعد إغلاقها. تبقى الملفات التي تقوم بتنزيلها والإشارات المرجعية التي تقوم بإنشائها. لا يزال بإمكان مزود خدمة الإنترنت الخاص بك والمواقع التي تفتحها رؤية زياراتك.
+Sering dibuka	تمت زيارته بشكل متكرر
+Catatan	ملاحظات
+Tersimpan otomatis di komputer ini	تم الحفظ تلقائيًا على هذا الكمبيوتر
+Tambah situs	أضف موقعًا إلكترونيًا
+Alamat	عنوان الويب
+Dokumen	المستندات
+Slide	الشرائح
+Kalender	تقويم
+Foto	صور
+Terjemahan	يترجم
+Formulir	النماذج
+Kelola akun Google	إدارة حساب جوجل
+Lihat Ekosistem Pufutara	انظر النظام البيئي Pufutara
+Tanya {0}	اسأل المساعد {0}
+Mode tamu. Semua dihapus saat ditutup.	وضع الضيف. يتم حذف كل شيء على مقربة.
+Profil: {0}. Klik untuk ganti.	الملف الشخصي: {0}. انقر للتبديل.
+Ubah situs	تحرير الموقع
+Ubah atau hapus {0}	تعديل أو حذف {0}
+Selamat pagi.	صباح الخير.
+Selamat siang.	نهارك سعيد.
+Selamat sore.	مساء الخير.
+Selamat malam.	مساء الخير.
+Cari di web	ابحث في الويب
+Isi nama dan alamat yang benar, misalnya youtube.com.	أدخل اسمًا وعنوانًا صالحين، على سبيل المثال youtube.com.
+Nama itu sudah dipakai. Pilih nama lain.	هذا الاسم قيد الاستخدام بالفعل. اختر آخر.
+Jendela privat	نافذة خاصة
+Tab Angin	تبويب النسيم
+Lewat, lalu hilang. Tab ini tidak menulis riwayat, dan menutup dirinya sendiri saat waktunya habis; sisa menitnya ada di tabnya. Cookie dan login di sini terpisah dari tab lain dan ikut hilang. Penyedia internet dan situs yang kamu buka masih bisa melihat kunjunganmu.	يمر ثم يختفي. علامة التبويب هذه لا تكتب أي سجل وتغلق نفسها عند نفاد الوقت؛ تظهر الدقائق المتبقية على علامة التبويب. تكون ملفات تعريف الارتباط وتسجيلات الدخول هنا منفصلة عن علامات التبويب الأخرى وتختفي معها. لا يزال بإمكان مزود خدمة الإنترنت الخاص بك والمواقع التي تفتحها رؤية زياراتك.
+Tab baru (Ctrl+T)	علامة تبويب جديدة (Ctrl+T)
+Tab baru	علامة تبويب جديدة
+Daftar tab	قائمة علامات التبويب
+Perbesar / Pulihkan	تعظيم / استعادة
+Kembali (Alt+Kiri)	العودة (Alt+Left)
+Kembali	رجوع
+Maju (Alt+Kanan)	للأمام (Alt+Right)
+Maju	تقدم
+Muat ulang (Ctrl+R)	إعادة التحميل (Ctrl+R)
+Muat ulang	إعادة تحميل
+Beranda (Alt+Home)	الصفحة الرئيسية (Alt+Home)
+Informasi situs	معلومات الموقع
+Unduh video di halaman ini	قم بتنزيل الفيديو على هذه الصفحة
+Unduhan (Ctrl+J)	التنزيلات (Ctrl+J)
+Unduhan	التنزيلات
+Versi baru sudah siap	نسخة جديدة جاهزة
+Pemakaian memori. Klik untuk melepas tab lain	استخدام الذاكرة. انقر لإلغاء تحميل علامات التبويب الأخرى
+Memori	ذاكرة الكمبيوتر
+Profil (Ctrl+Shift+M)	الملف الشخصي (Ctrl+Shift+M)
+Profil	الملف الشخصي
+Menu Flow	قائمة Flow
+Buka ulang untuk memperbarui	أعد التشغيل للتحديث
+Jendela baru	نافذة جديدة
+Riwayat	السجل
+Kata sandi	كلمات المرور
+Kunci dan fokus	القفل والتركيز
+Perkecil zoom	تصغير
+Perbesar zoom	تكبير
+Layar penuh	ملء الشاشة
+Bar bookmark	شريط الإشارات المرجعية
+Layar terbagi	تقسيم الشاشة
+Mode baca	وضع القراءة
+Tangkap layar	لقطة شاشة
+Video mengambang	فيديو عائم
+Temukan di halaman	البحث في الصفحة
+Cetak	طباعة
+Simpan halaman	حفظ الصفحة
+Cari tab dan perintah	علامات التبويب والأوامر للبحث
+Pengelola tab	مدير علامات التبويب
+Pintasan keyboard	اختصارات لوحة المفاتيح
+Alat pengembang	أدوات المطور
+Hapus data penjelajahan	مسح بيانات التصفح
+Pengaturan	الإعدادات
+Keluar	خروج
+Alat	أدوات
+Info situs	معلومات الموقع
+Buka folder	افتح المجلد
+Kelola bookmark	إدارة الإشارات المرجعية
+Sebelumnya (Shift+Enter)	السابق (Shift+Enter)
+Berikutnya (Enter)	التالي (أدخل)
+Tutup (Esc)	إغلاق (خروج)
+Geser batas layar terbagi	اسحب لتغيير حجم الانقسام
+Geser lebar panel samping	اسحب لتغيير حجم اللوحة الجانبية
+Tutup panel samping	إغلاق اللوحة الجانبية
+Izinkan akses?	السماح بالوصول؟
+Blokir	حظر
+Sekali saja	هذه المرة فقط
+Selalu izinkan	السماح دائما
+Konfirmasi	تأكيد
+Blokir dialog halaman ini	حظر مربعات الحوار من هذه الصفحة
+Lanjutkan	متابعة
+Cari tab, bookmark, atau perintah	البحث في علامات التبويب أو الإشارات المرجعية أو الأوامر
+Polos	لون خالص
+Laut	محيط
+Hutan	غابة
+Senja	شفق المساء
+Anggur	العنب
+Tinta	حبر
+Langit	سماء
+Bata	لبنة
+Zaitun	زيتون
+Mawar	وَردَة
+Madu	عسل
+Batu	حجر
+Memori sebelumnya {0}, sekarang {1}. Tab yang bersuara atau sedang diisi dibiarkan.	الذاكرة كانت {0} والآن {1}. تم ترك علامات التبويب التي تعمل بالصوت أو التي يتم ملؤها بمفردها.
+Hemat	توفير
+Tab ditinggal 5 menit langsung tidur, memori dibatasi 1 GB.	تنام علامات التبويب بعد مرور 5 دقائق، وتكون الذاكرة بحد أقصى 1 جيجابايت.
+Seimbang	متوازن
+Tab ditinggal 30 menit tidur, memori tidak dibatasi.	تنام علامات التبويب بعد مرور 30 دقيقة، ولا يتم تحديد سقف للذاكرة.
+Kencang	سرعة قصوى
+Tab tidak pernah tidur, halaman digambar kartu grafis. Untuk komputer kuat dan game.	علامات التبويب لا تنام أبدًا، ويتم رسم الصفحات بواسطة بطاقة الرسومات. لأجهزة الكمبيوتر والألعاب القوية.
+Cara menggambar halaman berubah setelah Flow dibuka ulang.	تتغير طريقة رسم الصفحات بعد إعادة تشغيل Flow.
+WebGL mati, jadi game 3D tidak jalan. Coba perbarui driver kartu grafismu.	تم إيقاف تشغيل WebGL، لذا لن يتم تشغيل الألعاب ثلاثية الأبعاد. حاول تحديث برنامج تشغيل الرسومات الخاص بك.
+Digambar prosesor ({0}), jadi game 3D akan berat. Coba perbarui driver kartu grafismu.	يتم رسمها بواسطة المعالج ({0})، لذلك ستكون الألعاب ثلاثية الأبعاد بطيئة. حاول تحديث برنامج تشغيل الرسومات الخاص بك.
+, WebGPU menyala	، WebGPU قيد التشغيل
+{0}. WebGL 2 menyala{1}. Siap untuk game 3D.	{0}. WebGL 2 موجود على {1}. جاهز للألعاب ثلاثية الأبعاد.
+Tab Angin: hilang sendiri dalam {0} menit, tanpa riwayat	تبويب النسيم: تختفي خلال {0} دقيقة، ولا تترك أي سجل
+Tab Angin sudah berlalu. Riwayat dan cookie-nya ikut hilang.	لقد مرت تبويب النسيم. لقد اختفى تاريخها وملفات تعريف الارتباط أيضًا.
+Gambar latar dipasang.	مجموعة صور الخلفية.
+baru	جديد
+Versi {0} sudah terpasang. Dipakai saat Flow dibuka lagi.	تم تثبيت الإصدار {0}. سيتم استخدامه في المرة التالية التي يفتح فيها Flow.
+Versi {0} sudah terpasang. Buka ulang untuk memakainya.	تم تثبيت الإصدار {0}. أعد التشغيل لاستخدامه.
+Versi {0} sudah yang terbaru.	الإصدار {0} هو الأحدث.
+Memeriksa pembaruan.	التحقق من وجود تحديثات.
+Versi {0}.	الإصدار {0}.
+Flow diperbarui ke {0}	تم تحديث Flow إلى {0}
+{0}\n\nLogin, bookmark, dan sandimu tidak berubah.	{0}\n \n لن تتغير عمليات تسجيل الدخول والإشارات المرجعية وكلمات المرور الخاصة بك.
+Lihat panduan	أظهر الدليل
+Pasang versi {0} sekarang?	هل تريد تثبيت الإصدار {0} الآن؟
+Flow ditutup sebentar lalu terbuka lagi dengan tab yang sama. Login tetap ada. Kalau ada formulir yang belum dikirim, kirim dulu.	يُغلق Flow لفترة وجيزة، ثم يُعاد فتحه بنفس علامات التبويب. ابق مسجلاً للدخول. إذا كان لديك نموذج لم يتم إرساله، فأرسله أولاً.
+Buka ulang	إعادة التشغيل
+resep nasi goreng	وصفة الأرز المقلي
+Jelaskan inflasi pakai contoh warung	اشرح التضخم باستخدام كشك الطعام
+Kemarin gorengan 1.000, sekarang 1.500. Uangnya sama, dapatnya lebih sedikit.	بالأمس كانت تكلفة الوجبة الخفيفة 1000 واليوم 1500. نفس المال، ووجبات خفيفة أقل.
+{1}Tab Angin	{1}تبويب النسيم
+Selamat datang di Flow.	مرحبًا بك في Flow.
+Beberapa langkah pendek, satu hal di tiap langkah. Semuanya bisa diubah lagi di Pengaturan.	بضع خطوات قصيرة، شيء واحد في وقت واحد. يمكنك تغيير كل ذلك لاحقًا في الإعدادات.
+Terang atau gelap?	موضوع الضوء أو موضوع الظلام؟
+Jendela ini langsung ikut berubah.	تتغير هذه النافذة على الفور.
+Pilih warnanya.	اختر اللون.
+Warna tombol dan jendela. Warna lain bisa dibuat sendiri nanti.	لون الأزرار والنوافذ. يمكنك صنعها بنفسك لاحقًا.
+Tab di mana?	أين يجب أن تذهب علامات التبويب؟
+Di samping lebih lega kalau tabmu banyak.	يحتوي الجانب على مساحة أكبر إذا احتفظت بالعديد من علامات التبويب.
+Bar bookmark: {0}	شريط الإشارات المرجعية: {0}
+tampil	مرئي
+sembunyi	مختفي
+Seberapa kencang kipasnya?	ما مدى السرعة التي يجب أن تدور بها المروحة؟
+Hemat untuk RAM kecil, Kencang untuk game dan komputer kuat.	موفر لذاكرة الوصول العشوائي الصغيرة، والسرعة الكاملة للألعاب وأجهزة الكمبيوتر القوية.
+Mencari lewat apa?	أي محرك بحث؟
+Mesin pencari	محرك البحث
+Bertanya ke AI mana?	ما هو الذكاء الاصطناعي الذي تسأله؟
+Jadi tombol di beranda. Akunnya tetap akunmu sendiri di situs itu.	يصبح زرًا على الصفحة الرئيسية. يمكنك استخدام حسابك الخاص على هذا الموقع.
+Tombol Tanya AI membuka	يتم فتح الزر “اسأل AI”
+Ketik !yt, langsung ke YouTube.	اكتب !yt، وانتقل مباشرة إلى YouTube.
+Tanda seru dan kode situs, namanya bang. Coba di sini.	علامة التعجب ورمز الموقع: هذه ضجة كبيرة. جربه هنا.
+!yt lagu tidur	!yt sleep music
+Coba bang	جرّب رمز !
+Mencari "{0}" di {1}.	البحث عن “{0}” في {1}.
+Membuka pengunduh video untuk tautan itu.	يفتح برنامج تنزيل الفيديو لهذا الرابط.
+Membuka {0}.	يفتح {0}.
+!ig kucing	!ig cats
+!shopee sepatu	!shopee shoes
+!ai jelaskan inflasi	!ai explain inflation
+AI pilihanmu	الذكاء الاصطناعي الذي اخترته
+Unduh video dari halamannya.	تحميل الفيديوهات من الصفحة.
+Di YouTube, Instagram, TikTok, dan situs video lain, tombol unduh muncul di kotak alamat. Pemakaian pertama mengunduh alatnya, 23 MB.	على YouTube وInstagram وTikTok ومواقع الفيديو الأخرى، يظهر زر التنزيل في شريط العناوين. أول استخدام لتنزيل الأداة، 23 ميجابايت.
+Tab Angin: lewat, lalu hilang.	تبويب النسيم: يمر ثم يذهب.
+Ctrl+Shift+K membuka tab privat yang menutup dirinya sendiri setelah 10 menit. Riwayat dan cookie-nya tidak tersisa.	يفتح Ctrl+Shift+K علامة تبويب خاصة تغلق نفسها بعد 10 دقائق. لم يتم ترك أي سجل أو ملفات تعريف الارتباط.
+Extension Chrome bisa dipasang.	تعمل ملحقات Chrome هنا.
+Salin alamatnya dari Chrome Web Store, lalu buka menu, Extension, Dari tautan. Baca izin yang diminta sebelum mengaktifkan.	انسخ العنوان من سوق Chrome الإلكتروني، ثم افتح القائمة، الامتداد، من الرابط. اقرأ الأذونات قبل تشغيلها.
+Jadikan browser utama?	هل تجعله متصفحك الافتراضي؟
+Tautan dari WhatsApp, email, dan program lain langsung terbuka di Flow. Windows membuka halamannya, kamu yang memilih di sana.	يتم فتح الروابط من WhatsApp والبريد الإلكتروني والبرامج الأخرى في Flow. يفتح Windows الصفحة، ويمكنك الاختيار هناك.
+Buka Setelan Windows	افتح إعدادات Windows
+Profil dan situs bisa dikunci.	يمكن قفل الملفات الشخصية والمواقع.
+Kata sandi diminta sebelum profil atau situs pilihanmu terbuka. Kalau mau memakainya, atur nanti di Pengaturan, Kunci dan fokus.	يتم طلب كلمة المرور قبل فتح الملف الشخصي أو المواقع التي تختارها. قم بإعداده لاحقًا في الإعدادات والقفل والتركيز.
+Langkah {0} dari {1}	الخطوة {0} من {1}
+Mulai menjelajah	ابدأ بتصفح الويب
+Sambutan	مرحباً
+Lewati	تخطٍ
+Permainan Orbit Dodge	لعبة أوربت دودج
+Main Orbit Dodge	العب أوربت دودج
+Terbaik {0}	أفضل نتيجة {0}
+Main lagi	العب اللعبة مرة أخرى
+Setelan situs	إعدادات الموقع
+Tentang	حول
+Halaman tidak ada	لم يتم العثور على الصفحة
+Hari ini	اليوم
+Kemarin	أمس
+Cari di riwayat...	سجل البحث...
+Hapus semua	احذف كل شيء
+Hapus semua riwayat?	هل تريد حذف السجل بالكامل؟
+Seluruh riwayat penjelajahan akan dihapus permanen.	سيتم حذف سجل التصفح بالكامل نهائيًا.
+Riwayat dibersihkan.	تم مسح التاريخ.
+Belum ada riwayat yang cocok.	لا يوجد سجل مطابق حتى الآن.
+Belum ada berkas yang diunduh.	لم يتم تنزيل أي ملفات حتى الآن.
+Jeda	إيقاف مؤقت
+Tampilkan	إظهار
+Berkas tanpa nama	ملف بدون اسم
+{0} detik lagi	{0} ثانية متبقية
+{0} menit lagi	متبقي {0} دقيقة
+{0} jam {1} menit lagi	{0} ساعة {1} دقيقة متبقية
+Selesai	تم
+Selesai • {0}	تم • {0}
+Dibatalkan	تم إلغاء التنزيل
+Terganggu	تمت مقاطعة التنزيل
+lewat {0} jalur	أكثر من {0} اتصال
+, {0}/dtk{1}	, {0}/s{1}
+{0} dari {1}{2}{3}	{0} من {1}{2}{3}
+{0} diunduh	تم تنزيل {0}
+Belum ada unduhan	لا التنزيلات بعد
+Ya	نعم
+Oke	حسنًا
+Tidak	لا
+Izinkan skrip menghubungi situs ini?	السماح للبرنامج النصي الاتصال بهذا الموقع؟
+Sebuah skrip pengguna ingin mengambil atau mengirim data ke situs yang tidak ada di daftarnya.	يريد البرنامج النصي للمستخدم الحصول على البيانات أو إرسالها إلى موقع غير موجود في قائمته.
+Izinkan akses kamera?	هل تريد السماح بالوصول إلى الكاميرا؟
+Situs ini ingin menggunakan kamera kamu untuk mengambil gambar atau video.	يريد هذا الموقع استخدام الكاميرا الخاصة بك لالتقاط الصور أو الفيديو.
+Izinkan akses mikrofon?	هل تريد السماح بالوصول إلى الميكروفون؟
+Situs ini ingin menggunakan mikrofon kamu untuk merekam suara.	يريد هذا الموقع استخدام الميكروفون الخاص بك لتسجيل الصوت.
+Izinkan kamera & mikrofon?	هل تريد السماح بالكاميرا والميكروفون؟
+Situs ini ingin menggunakan kamera dan mikrofon kamu.	يريد هذا الموقع استخدام الكاميرا والميكروفون.
+Izinkan lokasi kamu?	السماح لموقعك؟
+Situs ini ingin mengetahui lokasi kamu saat ini.	يريد هذا الموقع معرفة موقعك الحالي.
+Izinkan notifikasi?	هل تريد السماح بالإشعارات؟
+Situs ini ingin mengirim notifikasi ke perangkat kamu.	يريد هذا الموقع إرسال إشعارات إلى جهازك.
+Izinkan membaca papan klip?	هل تريد السماح بقراءة الحافظة؟
+Situs ini ingin membaca isi papan klip kamu.	يريد هذا الموقع قراءة الحافظة الخاصة بك.
+Izinkan perangkat MIDI?	هل تريد السماح بأجهزة MIDI؟
+Situs ini ingin mengakses perangkat MIDI.	يريد هذا الموقع الوصول إلى أجهزة MIDI.
+Izinkan mode layar penuh?	هل تريد السماح بملء الشاشة؟
+Situs ini ingin ditampilkan dalam mode layar penuh.	يريد هذا الموقع أن يظهر بملء الشاشة.
+Izinkan kunci penunjuk?	السماح بقفل المؤشر؟
+Situs ini ingin mengunci penunjuk tetikus kamu.	يريد هذا الموقع قفل مؤشر الماوس الخاص بك.
+Izinkan berbagi layar?	هل تريد السماح بمشاركة الشاشة؟
+Situs ini ingin menampilkan atau merekam layar kamu.	يريد هذا الموقع عرض شاشتك أو تسجيلها.
+Izinkan membuka aplikasi?	هل تريد السماح بفتح التطبيق؟
+Situs ini ingin membuka aplikasi eksternal.	يريد هذا الموقع فتح تطبيق خارجي.
+Situs ini meminta izin "{0}".	يطلب هذا الموقع الإذن “{0}”.
+Skrip {0} ke {1}	البرنامج النصي {0} إلى {1}
+Permintaan dari: {0}	طلب من: {0}
+Permintaan dari situs ini	الطلب من هذا الموقع
+Ubah bookmark	تحرير الإشارة المرجعية
+Bookmark dihapus.	تم حذف الإشارة المرجعية.
+Riwayat dihapus.	تم حذف إدخال التاريخ.
+Buat kata sandi utama. Semua sandi dikunci dengannya dan tak bisa dibuka tanpa itu, bahkan oleh program lain di komputer ini. Lupa kata sandi utama = semua sandi hilang dan tidak bisa dipulihkan.	إنشاء كلمة مرور رئيسية. جميع كلمات المرور مقفلة به ولا يمكن فتحها بدونه، ولا حتى عن طريق البرامج الأخرى الموجودة على هذا الكمبيوتر. نسيت كلمة المرور الرئيسية = يتم فقدان جميع كلمات المرور ولا يمكن استعادتها.
+Minimal 8 karakter	ما لا يقل عن 8 أحرف
+Buat kata sandi utama	إنشاء كلمة مرور رئيسية
+Kata sandi utama minimal 8 karakter.	تحتاج كلمة المرور الرئيسية إلى 8 أحرف على الأقل.
+Brankas sandi dibuat.	تم إنشاء مخزن كلمات المرور.
+Gagal membuat brankas.	لا يمكن إنشاء المخزن.
+Kata sandi utama	كلمة المرور الرئيسية
+Masukkan kata sandi utama untuk membuka brankas.	أدخل كلمة المرور الرئيسية لفتح المخزن.
+Brankas terbuka.	تم فتح الخزنة.
+Kata sandi utama salah.	كلمة مرور رئيسية خاطئة.
+Ubah sandi	تحرير كلمة المرور
+Tambah sandi	أضف كلمة المرور
+Nama pengguna atau email	اسم المستخدم أو البريد الإلكتروني
+Sandi	كلمة المرور
+Lihat	إظهار
+Sembunyikan	إخفاء
+Sandi tidak boleh kosong.	لا يمكن أن تكون كلمة المرور فارغة.
+Sandi disimpan.	تم حفظ كلمة المرور.
+Alamat situs	عنوان الموقع
+Nama pengguna	اسم المستخدم
+Berkas itu bukan ekspor sandi yang dikenal. Kolomnya harus memuat url, username, dan password.	هذا الملف ليس تصدير كلمة مرور معروفة. يجب أن تتضمن أعمدتها عنوان URL واسم المستخدم وكلمة المرور.
+{0} sandi diimpor	تم استيراد {0} كلمات مرور
+{0} dilewati karena sudah ada. Hapus berkas CSV-nya sekarang: isinya sandi yang bisa dibaca siapa saja.	تم تخطي {0} لأنها موجودة بالفعل. احذف ملف CSV الآن: فهو يحتوي على كلمات مرور يمكن لأي شخص قراءتها.
+Mengerti	فهمت
+Impor CSV	استيراد ملف CSV
+Sandi tersimpan terenkripsi. Saat kamu login di sebuah situs, Flow menawarkan menyimpannya, lalu mengisinya otomatis saat kamu kembali.	يتم تخزين كلمات المرور مشفرة. عندما تقوم بتسجيل الدخول إلى أحد المواقع، يعرض Flow عليك حفظ كلمة المرور، ثم يملأها عند عودتك.
+Belum ada sandi tersimpan.	لا توجد كلمات مرور محفوظة حتى الآن.
+Salin	نسخ
+Sandi disalin. Tempel segera; papan klip bisa dibaca aplikasi lain.	تم نسخ كلمة المرور. لصقه قريبا. يمكن للتطبيقات الأخرى قراءة الحافظة.
+Hapus sandi {0}?	هل تريد حذف كلمة المرور لـ {0} ؟
+Sandi ini dihapus permanen dari brankas.	سيتم حذف كلمة المرور هذه نهائيًا من المخزن.
+Ganti kata sandi utama	تغيير كلمة المرور الرئيسية
+Masukkan kata sandi utama sekarang.	أدخل كلمة المرور الرئيسية الحالية.
+Kata sandi utama baru	كلمة المرور الرئيسية الجديدة
+Minimal 8 karakter. Catat baik-baik; lupa = semua sandi hilang.	ما لا يقل عن 8 أحرف. اكتبها؛ إنساها = يتم فقدان جميع كلمات المرور.
+Gagal: kata sandi baru minimal 8 karakter.	فشل: كلمة المرور الجديدة تحتاج إلى 8 أحرف على الأقل.
+Kata sandi utama diganti.	تم تغيير كلمة المرور الرئيسية.
+Gagal: kata sandi utama sekarang salah.	فشل: كلمة المرور الرئيسية الحالية خاطئة.
+Perbarui sandi {0}?	هل تريد تحديث كلمة المرور لـ {0} ؟
+Simpan sandi {0}?	حفظ كلمة المرور لـ {0} ؟
+Sandi disimpan di brankas.	كلمة المرور المحفوظة في القبو.
+foto yang hilang	صورة مفقودة
+papan jalannya kosong	الإشارة فارغة
+pintunya ditutup	الباب مغلق
+nunggunya kelamaan	انتظرت طويلا جدا
+gemboknya nggak cocok	القفل لا يصلح
+servernya lagi pusing	الخادم يشعر بالدوار
+nggak boleh lewat	ممنوع الدخول
+digembok pemiliknya	مقفل من قبل صاحبه
+sebentar lagi kok	هناك تقريبا
+Aduh	أوه
+yah, sobek	أوه لا، ممزقة
+kabelnya lepas	جاء الكابل مفككًا
+Pilih profil	اختر ملفًا شخصيًا
+Buka sebagai siapa?	من يستخدم المتصفح؟
+Nama, misalnya Sekolah	الاسم مثلا المدرسة
+Nama profil	اسم الملف الشخصي
+Buat dan buka	إنشاء وفتح
+Tambah profil	إضافة الملف الشخصي
+Semua jejaknya dihapus saat ditutup	يتم حذف كل أثر عند الإغلاق
+Tanyakan setiap kali dibuka	اسأل في كل مرة يفتح فيها
+Sedang terbuka	مفتوح بالفعل
+Terkunci	مقفل
+Tekan Enter untuk membuka	اضغط على Enter لفتح
+Tamu	ضيف
+Privat	خاص
+Profil: {0} (Ctrl+Shift+M)	الملف الشخصي: {0} (Ctrl+Shift+M)
+Semua dihapus saat ditutup	يتم حذف كل شيء على مقربة
+Tutup mode tamu	ترك وضع الضيف
+Kelola profil	إدارة الملفات الشخصية
+Ubah profil	تحرير الملف الشخصي
+Warna	لون
+Gambar	صورة
+Profil baru	ملف تعريف جديد
+Isi dulu nama profilnya.	أدخل اسم الملف الشخصي أولاً.
+Profil gagal disimpan.	لا يمكن حفظ الملف الشخصي.
+Hapus profil {0}?	هل تريد حذف الملف الشخصي {0} ؟
+Login, bookmark, riwayat, dan pengaturan profil ini dihapus permanen. Berkas di folder unduhan tetap ada.	سيتم حذف عمليات تسجيل الدخول والإشارات المرجعية والسجل والإعدادات لهذا الملف الشخصي نهائيًا. تبقى الملفات الموجودة في مجلد التنزيلات.
+Profil {0} dihapus.	تم حذف الملف الشخصي {0}.
+{0} terkunci. Buka profil itu dan hapus kuncinya dulu.	{0} مقفل. افتح ملف التعريف هذا وأزل قفله أولاً.
+Tutup dulu semua jendela {0}, lalu hapus lagi.	أغلق جميع نوافذ {0} أولاً، ثم احذفها مرة أخرى.
+Profil ini tidak bisa dihapus.	لا يمكن حذف ملف التعريف هذا.
+Pakai profil berbeda untuk sekolah, pribadi, atau orang lain di komputer ini. Klik namanya untuk membuka. Profil bisa dikunci dengan kata sandi lewat menu, Kunci dan fokus.	استخدم ملفات تعريف مختلفة للمدرسة، أو للاستخدام الشخصي، أو للأشخاص الآخرين على هذا الكمبيوتر. انقر فوق اسم لفتحه. يمكن قفل الملفات الشخصية بكلمة مرور من القائمة، القفل والتركيز.
+Tanyakan profil saat dibuka	اطلب ملفًا شخصيًا في البداية
+Pemilih profil muncul kalau ada lebih dari satu profil.	يظهر منتقي ملف التعريف عندما يكون هناك أكثر من ملف تعريف واحد.
+Sedang dipakai di jendela ini	قيد الاستخدام في هذه النافذة
+Ubah nama dan warna	تغيير الاسم واللون
+Tidak ada internet	لا يوجد اتصال بالإنترنت
+Periksa Wi-Fi atau kabel jaringan. Halaman dimuat ulang sendiri begitu koneksi kembali.	تحقق من شبكة Wi-Fi أو كابل الشبكة. يتم إعادة تحميل الصفحة من تلقاء نفسها بمجرد معاودة الاتصال بالإنترنت.
+Alamat ini tidak ditemukan	لم يتم العثور على هذا العنوان
+Tidak ada situs di {0}. Periksa ejaannya, atau cari namanya.	لا يوجد موقع في {0}. قم بالتدقيق الإملائي، أو ابحث عن اسمه.
+Situs menolak tersambung	رفض الموقع الاتصال
+{0} ada, tapi tidak menerima sambungan. Coba lagi beberapa saat lagi.	{0} موجود ولكنه لا يقبل الاتصالات. حاول مرة أخرى بعد فترة.
+Situs terlalu lama menjawab	الموقع استغرق وقتا طويلا للرد
+{0} tidak merespons. Situsnya mungkin sedang ramai, atau koneksimu lambat.	{0} لا يستجيب. قد يكون الموقع مشغولاً، أو أن اتصالك بطيء.
+Koneksi ke situs ini tidak aman	الاتصال بهذا الموقع غير آمن
+Sertifikat {0} tidak bisa diverifikasi. Sandi atau data yang kamu kirim bisa dibaca orang lain.	لا يمكن التحقق من شهادة {0}. يمكن لأشخاص آخرين قراءة كلمات المرور أو البيانات التي ترسلها.
+Halaman ini diblokir	هذه الصفحة محظورة
+Pemblokir iklan menahan {0}. Matikan di Pengaturan kalau kamu memang ingin membukanya.	توقف مانع الإعلانات {0}. قم بإيقاف تشغيله في الإعدادات إذا كنت تريد فتحه حقًا.
+Halaman ini tidak ada	هذه الصفحة غير موجودة
+Mungkin alamatnya salah ketik, atau {0} sudah memindahkan halamannya.	ربما يكون العنوان مكتوبًا بشكل خاطئ، أو أن {0} قد قام بنقل الصفحة.
+Situs sedang bermasalah	الموقع يواجه مشكلة
+Server {0} gagal memproses permintaan. Masalahnya bukan di komputermu.	فشل خادم {0} في التعامل مع الطلب. المشكلة ليست في جهاز الكمبيوتر الخاص بك.
+Kamu tidak punya akses	ليس لديك حق الوصول
+{0} tidak mengizinkan halaman ini dibuka. Mungkin kamu perlu masuk dulu.	{0} لا يسمح بفتح هذه الصفحة. قد تحتاج إلى تسجيل الدخول أولاً.
+Halaman ini berhenti	توقفت هذه الصفحة
+Prosesnya kehabisan memori atau mengalami gangguan. Tab lain tidak terpengaruh.	نفدت الذاكرة من عمليتها أو تعطلت. علامات التبويب الأخرى لا تتأثر.
+Situs ini terkunci	هذا الموقع مغلق
+Masukkan kata sandi kunci untuk membuka {0}.	أدخل كلمة مرور القفل لفتح {0}.
+Nanti dulu, kamu sedang fokus	ليس الآن، أنت تركز
+{0} ditahan sampai {1}.	تم إيقاف {0} حتى {1}.
+Kamu memblokir situs ini	لقد قمت بحظر هذا الموقع
+{0} tidak dibuka karena ada di daftar blokirmu.	لم يتم فتح {0} لأنه موجود في قائمة الحظر الخاصة بك.
+Halaman tidak bisa dibuka	لا يمكن فتح الصفحة
+Sambungan ke {0} terputus sebelum halaman selesai dimuat.	تم فقدان الاتصال بـ {0} قبل انتهاء تحميل الصفحة.
+spasi atau klik untuk balik arah	مسافة أو انقر لتغيير الاتجاه
+situs ini	هذا الموقع
+Kembali ke aman	العودة إلى بر الأمان
+Tetap lanjutkan	استمر على أي حال
+Sertifikat tidak bisa diizinkan. Muat ulang halamannya dulu.	لا يمكن السماح بالشهادة. قم بإعادة تحميل الصفحة أولاً.
+Coba lagi	حاول ثانية
+Cari namanya	ابحث عن اسمها
+Cari versi arsip	ابحث عن نسخة مؤرشفة
+Buka pengaturan	افتح الإعدادات
+Ke beranda	اذهب إلى الصفحة الرئيسية
+Tab dan jendela	علامات التبويب والنوافذ
+Tab Angin, privat dan hilang sendiri	تبويب النسيم, خاصة وذهبت من تلقاء نفسها
+Tutup tab	إغلاق علامة التبويب
+Buka lagi tab yang ditutup	إعادة فتح علامة التبويب المغلقة
+Tutup tab kembar	إغلاق علامات التبويب المكررة
+Grupkan tab per situs	علامات التبويب المجموعة حسب الموقع
+Tab berikutnya	علامة التبويب التالية
+Tab sebelumnya	علامة التبويب السابقة
+Lepas tab ke jendela baru	نقل علامة التبويب إلى نافذة جديدة
+Kembalikan tab ke jendela utama	عودة علامة التبويب إلى النافذة الرئيسية
+Lepas tab lain dari memori	قم بإلغاء تحميل علامات التبويب الأخرى من الذاكرة
+Navigasi	ملاحة
+Ke address bar	انتقل إلى شريط العناوين
+Tunjuk video yang mau diunduh	أشر إلى مقطع فيديو لتنزيله
+Buat kode QR	قم بإنشاء رمز الاستجابة السريعة
+Salin tautan bersih	انسخ الرابط النظيف
+Alt+Kiri	Alt+Left
+Alt+Kanan	Alt+Right
+Muat ulang tanpa cache	إعادة التحميل بدون ذاكرة التخزين المؤقت
+Halaman	صفحة
+Terjemahkan halaman, atau kembalikan aslinya	ترجمة الصفحة، أو استعادة النسخة الأصلية
+Tangkap layar halaman	التقط لقطة شاشة للصفحة
+Simpan atau hapus bookmark	إضافة أو إزالة الإشارة المرجعية
+Lihat kode sumber	عرض كود مصدر الصفحة
+Perbesar	تكبير
+Perkecil	تصغير
+Ukuran normal	الحجم الطبيعي
+Ganti tema terang atau gelap	التبديل بين الضوء والظلام
+Tentang Flow	حول Flow
+Tab ini	علامة التبويب هذه
+Tidak ada yang cocok. Coba kata lain.	لا توجد مباريات. حاول كلمة أخرى.
+Buka artikel dulu, lalu nyalakan mode baca.	افتح مقالًا أولاً، ثم قم بتشغيل وضع القراءة.
+Halaman ini tidak punya artikel yang cukup panjang untuk mode baca.	لا تحتوي هذه الصفحة على مقالة طويلة بما يكفي لوضع القراءة.
+Kecilkan teks	نص أصغر
+Besarkan teks	نص أكبر
+Dari {0}, sekitar {1} menit baca	من {0}، حوالي {1} دقيقة للقراءة
+Disimpan ke folder unduhan: {0}	تم الحفظ في مجلد التنزيلات: {0}
+Tangkapan layar gagal disimpan. Periksa folder unduhan.	لا يمكن حفظ لقطة الشاشة. تحقق من مجلد التنزيلات.
+Tidak ada video di halaman ini.	لا يوجد فيديو على هذه الصفحة.
+Video ini tidak bisa dibuat mengambang.	لا يمكن لهذا الفيديو أن يطفو.
+Flow memakai {0} memori untuk semua jendela. Tutup tab yang berat untuk meringankan komputer.	يستخدم Flow {0} من الذاكرة لجميع النوافذ. أغلق علامات التبويب الثقيلة لتخفيف الحمل.
+Tidak aktif	غير نشط
+Namanya dari udara yang mengalir, logonya kipas dengan empat bilah. Kipas yang baik terasa anginnya, bukan bunyinya; browser ini maunya begitu juga. Dulu namanya Pufutara Browser.	يأتي الاسم من الهواء المتدفق، والشعار عبارة عن مروحة بأربع شفرات. مع المروحة الجيدة تشعر بالنسيم، وليس بالضوضاء؛ هذا المتصفح يريد أن يكون هو نفسه. كان يُطلق عليه اسم متصفح Pufutara.
+Versi {0}. Dibuat oleh Putra Azzam Elfathin, ditulis dengan Rust dan berjalan di atas mesin Chromium milik Windows (WebView2). Lisensi MIT.	الإصدار {0}. من إعداد بوترا عزام الفتحين، ومكتوب بلغة Rust ويعمل بمحرك Chromium الذي يأتي مع Windows (WebView2). رخصة معهد ماساتشوستس للتكنولوجيا.
+Lihat pintasan	إظهار اختصارات لوحة المفاتيح
+Periksa pembaruan	التحقق من وجود تحديثات
+Putar kipas	أدر المروحة
+Halaman Flow ini tidak ada	صفحة Flow هذه غير موجودة
+Yang tersedia: pengaturan, riwayat, bookmark, unduhan, extension, pintasan, tugas, profil, sambutan, game, dan tentang. Tulis setelah flow://	متاح: الإعدادات، والسجل، والإشارات المرجعية، والتنزيلات، والإضافات، والاختصارات، والمهام، والملفات الشخصية، والترحيب، واللعبة، وحول. اكتبها بعد flow://
+Tanpa judul	بدون عنوان
+Tidak ada tab yang bisa dibuka kembali.	لا توجد علامة تبويب لإعادة فتحها.
+Bunyikan tab	إلغاء كتم علامة التبويب
+Bisukan tab	كتم علامة التبويب
+Tab dibisukan.	تم كتم صوت علامة التبويب.
+Suara tab diaktifkan.	صوت علامة التبويب قيد التشغيل.
+Belum ada bookmark. Tekan Ctrl+D untuk menambahkan halaman ini.	لا توجد إشارات مرجعية حتى الآن. اضغط على Ctrl+D لإضافة هذه الصفحة.
+Hapus bookmark (Ctrl+D)	إزالة الإشارة المرجعية (Ctrl+D)
+Bookmark halaman ini (Ctrl+D)	وضع إشارة مرجعية على هذه الصفحة (Ctrl+D)
+Halaman ini tidak bisa di-bookmark.	لا يمكن وضع إشارة مرجعية على هذه الصفحة.
+Bookmark ditambahkan.	تمت إضافة الإشارة المرجعية.
+Kembalikan {0} tab sebelumnya?	هل تريد استعادة {0} من علامات التبويب السابقة؟
+, dan {0} lainnya	، و {0} آخرين
+Kembalikan	استعادة
+Ini hanya untuk halaman web.	وهذا يعمل فقط على صفحات الويب.
+Halaman ini tidak punya pencarian.	هذه الصفحة ليس لديها بحث.
+Gagal membuka dialog cetak.	لا يمكن فتح مربع حوار الطباعة.
+Halaman disimpan.	تم حفظ الصفحة.
+Situs ini	هذا الموقع
+{0} mau membuka jendela baru	يريد {0} فتح نافذة جديدة
+Ditahan karena muncul tanpa kamu klik.	تم تأجيله لأنه ظهر بدون نقرة.
+Abaikan	تجاهل
+Bawaan	افتراضي
+Isian itu belum benar, jadi tidak disimpan.	هذا الإدخال غير صالح، لذلك لم يتم حفظه.
+Terang, gelap, atau mengikuti Windows.	فاتح أو غامق أو مثل نظام Windows.
+Ikuti Windows	مثل Windows
+Terang	فاتح
+Gelap	داكن
+Hapus data penjelajahan?	هل تريد محو بيانات التصفح؟
+Riwayat, cache, cookie, dan data situs akan dihapus. Tindakan ini tidak bisa dibatalkan.	سيتم حذف السجل وذاكرة التخزين المؤقت وملفات تعريف الارتباط وبيانات الموقع. لا يمكن التراجع عن هذا.
+Data penjelajahan dihapus.	تم مسح بيانات التصفح.
+Kembalikan tampilan bawaan?	استعادة المظهر الافتراضي؟
+Warna, bentuk, dan tata letak kembali seperti awal. Data dan akunmu tidak berubah.	تعود الألوان والأشكال والتخطيط إلى ما كانت عليه في البداية. بياناتك وحساباتك لم تتغير.
+DNS Windows	Windows DNS
+Cloudflare Keluarga	عائلة كلاود فلير
+AdGuard (tahan iklan)	AdGuard (يمنع الإعلانات)
+AdGuard Keluarga	عائلة AdGuard
+Buka ulang Flow?	هل تريد إعادة تشغيل Flow؟
+DNS baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	يتم استخدام DNS الجديد بعد إعادة تشغيل Flow. سيتم فتح علامات التبويب نفسها مرة أخرى.
+Memeriksa server DNS...	جارٍ التحقق من خادم DNS...
+Server itu tidak menjawab, jadi tidak dipakai. {0}	لم يستجب هذا الخادم، لذلك لم يتم استخدامه. {0}
+Server DNS menjawab dalam {0} ms.	أجاب خادم DNS خلال {0} مللي ثانية.
+Alamat sendiri	عنوان مخصص
+Alamat server DNS	عنوان خادم DNS
+Alamat DNS lewat HTTPS dari penyediamu, misalnya NextDNS.	DNS عبر عنوان HTTPS من مزود الخدمة الخاص بك، على سبيل المثال NextDNS.
+Periksa dan pakai	فحص واستخدام
+DNS terenkripsi	DNS المشفر
+Nama situs yang kamu buka tidak terbaca oleh penyedia internet, tapi terlihat oleh penyedia DNS pilihanmu.	لا يستطيع مزود خدمة الإنترنت الخاص بك قراءة أسماء المواقع التي تفتحها، لكن مزود DNS الذي تختاره يمكنه ذلك.
+Letak tab	موضع علامة التبويب
+Di atas	في الأعلى
+Di samping kiri	في الجانب الأيسر
+Mode performa	وضع الأداء
+Versi	إصدار
+Periksa	تحقق
+Dipakai sekarang	قيد الاستخدام الآن
+Menghitung...	جارٍ الحساب...
+Ringankan	تحرير الذاكرة
+{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	{0} لجميع النوافذ وعلامات التبويب. يقوم Lighten بتفريغ علامات التبويب الأخرى دون إغلاقها.
+Belum bisa dihitung.	لا يمكن قياسها بعد.
+Grafis dan game 3D	الرسومات والألعاب ثلاثية الأبعاد
+Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	تعرف على بطاقة الرسومات المستخدمة وما إذا كان يمكن تشغيل الألعاب ثلاثية الأبعاد.
+Utama	عام
+Yang paling sering dicari: browser utama, saat dibuka, dan pembaruan.	أكثر ما يبحث عنه الأشخاص: المتصفح الافتراضي، وبدء التشغيل، والتحديثات.
+Tab terakhir	علامات التبويب من آخر مرة
+Yang dilakukan dengan tab sebelumnya saat Flow dibuka.	ما يجب فعله بعلامات التبويب السابقة عند فتح Flow.
+Tanya dulu	اسأل أولًا
+Langsung buka	افتح علامات التبويب
+Jangan buka	لا تفتح علامات التبويب
+Ukuran halaman	حجم الصفحة
+Zoom untuk situs yang belum kamu ubah sendiri.	قم بتكبير المواقع التي لم تغيرها بنفسك.
+Perbarui otomatis	التحديث تلقائيا
+Versi baru dipasang diam-diam dan dipakai saat Flow dibuka lagi.	يتم تثبيت الإصدارات الجديدة بهدوء ويتم استخدامها في المرة التالية التي يتم فيها فتح Flow.
+Ulangi langkah awal dan pengenalan fiturnya.	كرر الخطوات الأولى وجولة الميزات.
+Putar	تشغيل
+Versi {0}, pembuat, dan mesin web.	الإصدار {0} والصانع ومحرك الويب.
+Tampilan	المظهر
+Terang atau gelap, warna, huruf, dan bentuk.	فاتحة أو داكنة، الألوان، الخطوط، والأشكال.
+Warna tombol	لون الزر
+Untuk tombol utama, saklar, dan penanda.	للأزرار الرئيسية والمفاتيح والعلامات.
+Warna jendela	لون النافذة
+Mewarnai bar judul, tab, dan toolbar.	تلوين شريط العنوان وعلامات التبويب وشريط الأدوات.
+Gelapkan semua situs	الوضع المظلم لجميع المواقع
+Situs tanpa mode gelap ikut digelapkan. Beberapa gambar bisa tampak aneh.	يتم أيضًا تعتيم المواقع التي لا تحتوي على الوضع المظلم. قد تبدو بعض الصور غريبة.
+Sudut	الزوايا
+Bentuk sudut tombol, kartu, dan menu.	شكل زاوية للأزرار والبطاقات والقوائم.
+Bulat	دائري
+Sedang	متوسط
+Kotak	مربع
+Kerapatan	كثافة الواجهة
+Rapat memberi ruang lebih untuk halaman.	الاتفاق يترك مساحة أكبر للصفحة.
+Lega	واسع
+Rapat	متراص
+Huruf	الخط
+Huruf untuk Flow, bukan untuk situs.	الخط Flow وليس للمواقع.
+Tulisan tangan	الكتابة اليدوية
+Ukuran tampilan	حجم الواجهة
+Memperbesar tab, tombol, dan menu.	يجعل علامات التبويب والأزرار والقوائم أكبر.
+Tampilan bawaan	المظهر الافتراضي
+Mengembalikan semua warna, bentuk, dan tata letak.	يستعيد جميع الألوان والأشكال والتخطيط.
+Letak dan bentuk tab, serta Tab Angin.	موضع علامة التبويب وشكلها، وممارسة تبويب النسيم.
+Bentuk tab	شكل علامة التبويب
+Hanya untuk tab di atas.	فقط لعلامات التبويب في الأعلى.
+Menyatu dengan toolbar	تم الانضمام إلى شريط الأدوات
+Pil terpisah	شكل دائري منفصل
+Garis bawah	تحته خط
+Tombol tutup tab	الزر الذي يغلق علامة التبويب
+Tanda silang di tiap tab.	الصليب على كل علامة تبويب.
+Selalu tampil	مرئية دائما
+Saat disentuh kursor	عندما يكون مؤشر الماوس فوقه
+Tab baru dibuka	حيث يتم فتح علامات تبويب جديدة
+Tautan selalu dibuka di sebelah halaman asalnya.	يتم فتح الروابط دائمًا بجوار الصفحة التي أتت منها.
+Di paling ujung	في النهاية
+Di sebelah tab ini	بجوار علامة التبويب هذه
+Lebar tab di atas	عرض علامات التبويب في الأعلى
+Tab mengecil sendiri kalau banyak.	علامات التبويب تتقلص من تلقاء نفسها عندما يكون هناك الكثير.
+Lebar tab di samping	عرض علامات التبويب الجانبية
+Dipakai kalau tab di samping kiri.	يُستخدم عندما تكون علامات التبويب على الجانب الأيسر.
+Lewat, lalu hilang	يمر ثم يرحل
+Tab privat di jendela biasa. Menutup dirinya sendiri, tanpa riwayat dan cookie. Ctrl+Shift+K.	علامة تبويب خاصة في نافذة عادية. يغلق نفسه، بدون أي سجل أو ملفات تعريف الارتباط. Ctrl+Shift+K.
+Buka Tab Angin	فتح تبويب النسيم
+Hilang setelah	يختفي بعد هذا الوقت
+Berlaku untuk Tab Angin berikutnya.	ينطبق على تبويب النسيم التالية.
+5 menit	5 دقائق
+10 menit	10 دقائق
+30 menit	30 دقيقة
+1 jam	1 ساعة
+Tombol dan alamat	الأزرار والعنوان
+Pilih tombol yang tampil di atas. Yang disembunyikan tetap bisa dipakai dari menu.	اختر الأزرار التي تظهر في الأعلى. لا تزال العناصر المخفية تعمل من القائمة.
+Kembali ke halaman awal. Alt+Home tetap jalan.	يذهب إلى الصفحة الرئيسية. Alt+Home لا يزال يعمل.
+Alt+Kanan tetap jalan.	Alt+Right لا يزال يعمل.
+Ctrl+R tetap jalan.	Ctrl+R لا يزال يعمل.
+Bintang di kotak alamat. Ctrl+D tetap jalan.	النجمة في شريط العناوين. Ctrl + D لا يزال يعمل.
+Blokir situs, kunci, kode QR, layar terbagi, dan lainnya.	حظر المواقع والأقفال ورموز QR وتقسيم الشاشة والمزيد.
+Muncul di situs video yang dikenal.	يظهر على مواقع الفيديو المعروفة.
+Daftar berkas yang diunduh. Ctrl+J tetap jalan.	قائمة الملفات التي تم تنزيلها. Ctrl+J لا يزال يعمل.
+Hanya yang kamu sematkan di halaman Extension.	فقط تلك التي قمت بتثبيتها في صفحة الإضافات.
+Jumlah tab di pojok kanan atas, untuk mencari dan mengelompokkan.	عدد علامات التبويب في الزاوية اليمنى العليا للبحث والتجميع.
+Pemakaian memori saat ini. Klik untuk melepas tab lain.	استخدام الذاكرة الحالية. انقر لإلغاء تحميل علامات التبويب الأخرى.
+Tampil di samping gambar profil.	تظهر بجانب الصورة الشخصية.
+Kotak alamat	شريط العناوين
+Isi kotak alamat	محتويات شريط العناوين
+Alamat lengkap muncul lagi saat kotaknya diklik.	يعود العنوان الكامل عند النقر فوق الشريط.
+Nama situs jelas, sisanya abu-abu	اسم الموقع واضح والباقي باللون الرمادي
+Bersih, hanya nama situs	نظيف، اسم الموقع فقط
+Alamat lengkap	عنوان الويب الكامل
+Letak tulisan	موضع النص
+Saat kotaknya tidak sedang diketik.	بينما كنت لا تكتب فيه.
+Rata kiri	محاذاة لليسار
+Di tengah	في المركز
+Deretan bookmark di bawah kotak alamat. Ctrl+Shift+B.	صف الإشارات المرجعية أسفل شريط العناوين. Ctrl+Shift+B.
+Ikon saja	أيقونات فقط
+Nama disembunyikan supaya muat lebih banyak.	يخفي الأسماء حتى يناسبها المزيد.
+Latar dan isi halaman yang muncul saat membuka tab baru.	تظهر خلفية الصفحة ومحتوياتها في علامة تبويب جديدة.
+Redupkan latar	تعتيم الخلفية
+Supaya tulisan tetap terbaca.	يبقي النص قابلاً للقراءة.
+Tata letak	تَخطِيط
+Letak jam, pencarian, dan pintasan.	أين تذهب الساعة والبحث والاختصارات.
+Menu titik tiga	قائمة ذات ثلاث نقاط
+Aplikasi yang tampil duluan di pojok kanan atas.	تظهر التطبيقات أولاً في الزاوية اليمنى العليا.
+Aplikasi Google	تطبيقات جوجل
+Ekosistem Pufutara	النظام البيئي Pufutara
+Jam	الساعة
+Jam besar di atas kotak pencarian.	الساعة الكبيرة فوق مربع البحث.
+Format 24 jam	تنسيق 24 ساعة
+Matikan untuk 1 sampai 12.	إيقاف لمدة 1 إلى 12.
+Sapaan	نص تحية
+Selamat pagi, siang, sore, atau malam.	صباح الخير، بعد الظهر، أو في المساء.
+Sapaan sendiri	تحية خاصة بك
+Kosongkan untuk sapaan sesuai jam.	اتركه فارغا للتحية التي تتبع الوقت.
+Semangat hari ini.	أتمنى لك يوماً عظيماً.
+Pintasan situs	اختصارات الموقع
+Deretan ikon situs favorit.	صف أيقونات الموقع المفضلة.
+Diambil dari riwayat di komputer ini.	مأخوذة من التاريخ على هذا الكمبيوتر.
+Kotak catatan yang tersimpan sendiri.	مربع الملاحظات الذي يحفظ نفسه.
+Bentuk pencarian	شكل مربع البحث
+Sudut kotak pencarian.	زوايا مربع البحث.
+Ukuran pintasan	حجم الاختصار
+Besar ikon situs.	حجم أيقونات الموقع
+Kecil	صغير
+Besar	كبير
+Pakai situs lain	استخدام موقع آخر
+Isi alamat kalau tab baru mau langsung membuka situs tertentu.	أدخل عنوانًا إذا كانت علامات التبويب الجديدة يجب أن تفتح موقعًا معينًا.
+Pencarian dan saran	البحث والاقتراحات
+Mesin pencari, saran saat mengetik, dan AI.	محرك البحث، والاقتراحات أثناء الكتابة، والذكاء الاصطناعي.
+Dari mesin pencari	من محرك البحث
+Yang kamu ketik dikirim ke mesin pencari pilihanmu. Jendela privat tidak pernah mengirimnya.	يتم إرسال ما تكتبه إلى محرك البحث الذي اخترته. النوافذ الخاصة لا ترسلها أبدًا.
+Sumber saran	مصدر الاقتراح
+Mesin pencari buatan sendiri tidak punya saran, jadi pilih sumbernya di sini.	محركات البحث الخاصة بك ليس لديها أي اقتراحات، لذا اختر المصدر هنا.
+Ikuti mesin pencari	نفس محرك البحث
+Dari riwayat	من تاريخ التصفح
+Satu baris bisa dihapus langsung dari daftar saran, atau dengan Shift+Delete.	يمكنك حذف سطر مباشرة في قائمة الاقتراحات، أو باستخدام Shift+Delete.
+Dari bookmark	من الإشارات المرجعية
+Bookmark yang cocok muncul paling atas.	تظهر الإشارات المرجعية المطابقة في الأعلى.
+Pindah ke tab	قم بالتبديل إلى علامة التبويب هذه
+Tab yang sudah terbuka muncul di saran, jadi tidak dibuka dua kali.	تظهر علامات التبويب المفتوحة بالفعل في الاقتراحات، لذا لا يتم فتحها مرتين.
+Lengkapi alamat	عناوين كاملة
+Ketik "you", Enter, langsung ke YouTube kalau kamu sering membukanya.	اكتب “أنت”، وأدخل، وانتقل مباشرةً إلى YouTube إذا كنت تفتحه كثيرًا.
+AI dan jalan pintas	الذكاء الاصطناعي والاختصارات
+Tombol Tanya AI	زر “اسأل الذكاء الاصطناعي”
+Dipakai di tab baru dan saat mengetik !ai.	يُستخدم في علامات التبويب الجديدة وعند كتابة !ai.
+Alamat AI	عنوان الويب لالذكاء الاصطناعي
+Tulis %s di tempat pertanyaan kalau situsnya mendukung.	ضع %s في مكان السؤال إذا كان الموقع يدعمه.
+Jalan pintas tanda seru	اختصارات علامة التعجب
+!yt untuk YouTube, !ig, !w, dan ribuan lain. Kode yang tidak dikenal diteruskan ke Brave Search.	!yt for YouTube, !ig, !w, and thousands more. Unknown codes are passed on to Brave Search.
+Performa	الأداء
+Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	مدى سرعة دوران المروحة: توفير الذاكرة أو الطاقة المتوازنة أو الكاملة.
+Kecepatan kipas	سرعة المروحة
+Keadaan sekarang	الوضع الحالي
+Tab paling berat	علامات التبويب التي تستخدم معظم الذاكرة
+Memori tiap tab, dari yang terbesar.	الذاكرة لكل علامة تبويب، الأكبر أولاً.
+Atur sendiri	الإعدادات اليدوية
+Tidurkan tab	وضع علامات التبويب للنوم
+Tab yang lama tidak dibuka berhenti memakai prosesor. Tab bersuara tidak ditidurkan.	تتوقف علامات التبويب التي لم تفتحها منذ فترة عن استخدام المعالج. علامات التبويب التي تلعب الصوت تبقى مستيقظة.
+Setelah 1 jam	بعد 1 ساعة
+Batas memori	حد الذاكرة
+Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.	عند تجاوز ذلك، يتم إلغاء تحميل علامات التبويب التي لم تنظر إليها لفترة طويلة ويتم تحميلها مرة أخرى عند فتحها. تعتبر علامات التبويب المثبتة أو علامات التبويب التي تقوم بتشغيل الصوت أو علامات التبويب التي يتم ملؤها آمنة.
+Tanpa batas	لا يوجد حد
+1,5 GB	1.5 جيجابايت
+Hemat memori kartu grafis	حفظ ذاكرة الرسومات
+Matikan kalau gulir terasa berat di layar 4K. Game 3D tetap memakai kartu grafis. Berlaku setelah dibuka ulang.	قم بإيقاف التشغيل إذا كان التمرير ثقيلًا على شاشة 4K. لا تزال الألعاب ثلاثية الأبعاد تستخدم بطاقة الرسومات. ينطبق بعد إعادة التشغيل.
+Tahan putar otomatis	إيقاف التشغيل التلقائي
+Video dan suara menunggu sampai halamannya kamu klik. Berlaku setelah dibuka ulang.	الفيديو والصوت انتظر حتى تنقر على الصفحة. ينطبق بعد إعادة التشغيل.
+Situs yang tidak pernah tidur	المواقع التي لا تنام
+Satu alamat per baris. Untuk musik, chat, atau halaman yang harus tetap jalan.	عنوان واحد في كل سطر. للموسيقى أو الدردشة أو الصفحات التي يجب أن تستمر في التشغيل.
+Privasi	الخصوصية
+Iklan, pelacak, DNS, dan jejak penjelajahan.	الإعلانات وأجهزة التتبع وDNS وآثار التصفح.
+Iklan dan pelacak	الإعلانات وأجهزة التتبع
+Blokir iklan dan pelacak	منع الإعلانات وأجهزة التتبع
+Situs yang boleh beriklan	المواقع المسموح لها بعرض الإعلانات
+Satu alamat per baris.	عنوان واحد في كل سطر.
+Alamat iklan tambahan	عناوين إعلانية إضافية
+Ikut disaring di semua situs. Satu alamat per baris.	تمت تصفيتها على جميع المواقع أيضا. عنوان واحد في كل سطر.
+Situs dan jaringan	المواقع والشبكات
+Situs yang diblokir	المواقع المحجوبة
+Tidak bisa dibuka sama sekali. Satu alamat per baris, subdomainnya ikut.	لا يمكن فتحه على الإطلاق. عنوان واحد في كل سطر، بما في ذلك النطاقات الفرعية.
+Wajib lewat DNS ini	تتطلب دائما هذا DNS
+Kalau server DNS-nya mati, situs tidak bisa dibuka. Kalau dimatikan, DNS Windows dipakai sebagai cadangan.	إذا كان خادم DNS معطلاً، فلا يمكن فتح المواقع. عند إيقاف التشغيل، يتم استخدام Windows DNS كبديل.
+Riwayat, cache, cookie, dan data situs.	التاريخ وذاكرة التخزين المؤقت وملفات تعريف الارتباط وبيانات الموقع.
+Hapus data	حذف بيانات التصفح
+Kata sandi untuk profil dan situs, dan mode fokus untuk belajar.	كلمات مرور للملفات الشخصية والمواقع، ووضع التركيز للدراسة.
+Kunci dan mode fokus	الأقفال ووضع التركيز
+Kunci dengan kata sandi, atau tahan situs pengganggu selama belajar.	قفل بكلمة مرور، أو حجب المواقع التي تشتت انتباهك أثناء الدراسة.
+Kata sandi tersimpan	كلمات المرور المحفوظة
+Lihat, impor, dan ubah sandi yang disimpan Flow.	عرض واستيراد وتحرير كلمات المرور التي حفظها Flow.
+Biarkan aplikasi AI menjelajah lewat Flow, bukan Chrome. Mati sampai kamu menyalakannya.	اسمح لتطبيقات الذكاء الاصطناعي بالتصفح عبر Flow بدلاً من Chrome. إيقاف حتى تقوم بتشغيله.
+Tempat simpan dan kecepatan unduhan.	أين تذهب التنزيلات ومدى سرعتها.
+Folder unduhan	مجلد التنزيلات
+Folder Downloads milik Windows.	مجلد تنزيلات Windows.
+Tanya lokasi	اسأل أين تحفظ
+Pilih tempat simpan setiap kali mengunduh.	اختر مكانًا لكل تنزيل.
+Unduhan cepat	التنزيلات السريعة
+Berkas di atas 3 MB diambil lewat beberapa jalur sekaligus. Kalau servernya tidak mendukung, dipakai cara biasa.	يتم جلب الملفات التي يزيد حجمها عن 3 ميغابايت عبر عدة اتصالات في وقت واحد. إذا كان الخادم لا يدعم ذلك، يتم استخدام الطريقة العادية.
+Mati	إيقاف
+4 jalur	4 اتصالات
+8 jalur	8 اتصالات
+16 jalur	16 اتصالات
+Bagian pengaturan	أقسام الإعدادات
+Cari pengaturan	البحث في الإعدادات
+Tidak ada pengaturan yang cocok. Coba kata lain, misalnya "tab" atau "iklan".	لا توجد إعدادات مطابقة. جرّب كلمة أخرى، على سبيل المثال “علامة التبويب” أو “الإعلانات”.
+Pembaruan	التحديثات
+Lainnya	المزيد
+Bentuk	الشكل
+Letak	الموضع
+Tab gagal dibuka: {0}	لا يمكن فتح علامة التبويب: {0}
+Tab baru di sebelahnya	علامة تبويب جديدة بجانبه
+Duplikat	تكرار علامة التبويب هذه
+Lepas sematan	إلغاء التثبيت
+Sematkan tab	تثبيت علامة التبويب
+Masukkan ke grup baru	أضف إلى مجموعة جديدة
+grup tanpa nama	مجموعة غير مسماة
+Masukkan ke {0}	أضف إلى المجموعة {0}
+Keluarkan dari grup	إزالة من المجموعة
+Tukar sisi	مبادلة الجانبين
+Akhiri layar terbagi	نهاية تقسيم الشاشة
+Layar terbagi dengan tab baru	تقسيم الشاشة بعلامة تبويب جديدة
+Layar terbagi dengan tab ini	تقسيم الشاشة باستخدام علامة التبويب هذه
+Lepas ke jendela baru	الانتقال إلى نافذة جديدة
+Kembalikan ke jendela utama	العودة إلى النافذة الرئيسية
+Tutup tab lain	أغلق علامات التبويب الأخرى
+Tutup tab di sebelah kanan	إغلاق علامات التبويب على اليمين
+Buka di tab baru	افتح في علامة تبويب جديدة
+Buka di latar belakang	فتح في الخلفية
+{0}. Klik untuk membuka.	{0}. انقر لفتح.
+Tab Angin tidak bisa dipindah ke jendela lain.	لا يمكن نقل تبويب النسيم إلى نافذة أخرى.
+Jendela ini hanya punya satu tab.	تحتوي هذه النافذة على علامة تبويب واحدة فقط.
+Google Gambar	صور جوجل
+Google Berita	أخبار جوجل
+Google Terjemahan	ترجمة جوجل
+Wikipedia Indonesia	ويكيبيديا الاندونيسية
+Wikipedia Inggris	ويكيبيديا الانجليزية
+https://translate.google.com/?sl=auto&tl=id&text=%s	https://translate.google.com/?sl=auto&tl=ar&text=%s
+Taruh di kotak untuk diubah	ضعه في الشريط لتحريره
+Hapus dari riwayat	إزالة من التاريخ
+Grup	مجموعة
+{0}: {1} tab. Klik untuk {2}, klik kanan untuk mengubah.	{0}: {1} علامات التبويب. انقر على {2}، وانقر بزر الماوس الأيمن للتعديل.
+membuka	يوسع
+melipat	طية
+Nama grup	اسم المجموعة
+Warna {0}	اللون {0}
+Grup tab	مجموعة علامات التبويب
+Tab baru di grup ini	علامة تبويب جديدة في هذه المجموعة
+Bubarkan grup	إزالة علامات التبويب من المجموعة
+Tutup grup	أغلق هذه المجموعة
+{0} tab kembar ditutup. Ctrl+Shift+T untuk membukanya lagi.	{0} تم إغلاق علامات التبويب المكررة. Ctrl+Shift+T لإعادة فتحها.
+Tidak ada tab kembar.	لا توجد علامات تبويب مكررة.
+{0} grup dibuat.	تم إنشاء {0} مجموعة.
+Belum ada dua tab dari situs yang sama di luar grup.	لا توجد علامتي تبويب من نفس الموقع خارج المجموعة حتى الآن.
+Cari tab	البحث في علامات التبويب
+Tidak ada tab yang cocok.	لا توجد علامات تبويب مطابقة.
+Baru ditutup	علامات التبويب المغلقة مؤخرًا
+{0} tab terbuka	{0} علامات التبويب مفتوحة
+Grupkan per situs	علامات التبويب المجموعة حسب الموقع
+Tutup yang kembar	إغلاق علامات التبويب المكررة
+Lepas dari memori	تفريغ من الذاكرة
+Bisukan atau bunyikan	تشغيل الصوت أو إيقافه
+Tegel	بلاط الأرضيات
+Kertas	ورق
+Kipas	مروحة
+Bukit	التلال
+Kota	أفق المدينة
+Fajar	شروق الشمس
+Laguna	لاجون
+Malam	ليلة
+Gambar sendiri	صورتك الخاصة
+Halaman Flow	صفحة Flow المتصفح
+Ini bagian dari browsernya, bukan situs web. Isinya ada di komputermu.	هذا جزء من المتصفح وليس موقع ويب. محتوياته موجودة على جهاز الكمبيوتر الخاص بك.
+Koneksi aman	اتصال آمن
+Yang kamu kirim ke situs ini, seperti kata sandi, dienkripsi di perjalanan. Ini tidak menjamin pemilik situsnya jujur.	ما ترسله إلى هذا الموقع، مثل كلمات المرور، يتم تشفيره في الطريق. وهذا لا يضمن صدق مالك الموقع.
+Komputer ini	هذا الكمبيوتر
+Server di komputer ini	الخادم على هذا الكمبيوتر
+Halaman ini datang dari komputermu sendiri dan tidak lewat internet. Isi kata sandi hanya kalau kamu tahu program yang menjalankannya.	تأتي هذه الصفحة من جهاز الكمبيوتر الخاص بك، وليس عبر الإنترنت. أدخل كلمات المرور فقط إذا كنت تعرف البرنامج الذي يقف وراءها.
+Jaringan lokal	الشبكة المحلية
+Jaringan lokal, jangan isi sandi penting	الشبكة المحلية، لا تدخل كلمات مرور مهمة
+Koneksi jaringan lokal, tidak dienkripsi	اتصال الشبكة المحلية، غير مشفر
+Orang lain di Wi-Fi yang sama bisa membaca yang kamu ketik. Jangan isi kata sandi yang kamu pakai di tempat lain.	يمكن للأشخاص الآخرين المتصلين بنفس شبكة Wi-Fi قراءة ما تكتبه. لا تدخل كلمات المرور التي تستخدمها في أي مكان آخر.
+Tidak aman	الاتصال غير آمن
+Tidak aman, jangan isi sandi	غير آمن، لا تدخل كلمات المرور
+Koneksi tidak aman	الاتصال غير آمن
+Situs ini tidak mengenkripsi data. Kata sandi atau nomor kartu yang kamu kirim bisa dibaca orang lain.	هذا الموقع لا يقوم بتشفير البيانات. يمكن لأشخاص آخرين قراءة كلمات المرور أو أرقام البطاقات التي ترسلها.
+Sertifikat tidak dikenal	شهادة غير معروفة
+Kamu memilih tetap membuka situs ini walau sertifikatnya tidak bisa diverifikasi. Bisa jadi yang menjawab bukan situs aslinya.	لقد اخترت فتح هذا الموقع على الرغم من تعذر التحقق من شهادته. ربما لا تتحدث إلى الموقع الحقيقي.
+Diizinkan	مسموح
+Ditolak	مرفوض
+{0}: {1}. Klik untuk mengganti.	{0}: {1}. انقر للتغيير.
+Hapus cookie dan data yang disimpan situs ini	احذف ملفات تعريف الارتباط والبيانات المخزنة في هذا الموقع
+Semua setelan situs ini	جميع الإعدادات لهذا الموقع
+Blokir iklan di sini	منع الإعلانات هنا
+Cookie	ملفات تعريف الارتباط
+{0} cookie tersimpan	{0} ملفات تعريف الارتباط المخزنة
+Tidak ada cookie	لا توجد ملفات تعريف ارتباط
+Hapus data {0}?	مسح بيانات {0} ؟
+Kamu akan keluar dari akun di situs ini, dan data yang disimpannya di komputer ini hilang.	سيتم تسجيل خروجك من هذا الموقع، وستختفي البيانات المخزنة على هذا الكمبيوتر.
+Data situs dihapus.	تم مسح بيانات الموقع.
+Kamera	آلة تصوير
+Mikrofon	ميكروفون
+Lokasi	الوصول إلى الموقع
+Notifikasi	إشعارات
+Papan klip	الحافظة
+Banyak unduhan	تنزيلات متعددة
+Ubah berkas	تحرير الملفات
+Atur jendela	إدارة نوافذ التطبيقات
+Daftar huruf	قائمة الخطوط
+Alat MIDI	أجهزة ميدي
+Sensor gerak	أجهزة استشعار الحركة
+Mode tamu tidak punya kunci situs.	لا يحتوي وضع الضيف على أقفال للموقع.
+Buat dulu kata sandi kuncinya, lalu kunci situs ini.	قم بإنشاء كلمة مرور القفل أولاً، ثم قم بقفل هذا الموقع.
+{0} terkunci. Buka dengan kata sandi kunci.	{0} مقفل. افتحه بكلمة مرور القفل.
+Situs yang diatur	المواقع مع الإعدادات
+Diblokir	محظور
+{0} izin diatur	تم تعيين الأذونات {0}
+Belum diatur	لم يتم تكوينه
+Blokir situs ini	حظر هذا الموقع
+Tidak bisa dibuka sampai blokirnya dilepas.	لا يمكن فتحه حتى تقوم بإلغاء حظره.
+Kunci dengan kata sandi	القفل بكلمة مرور
+Lepas lewat halaman Kunci dan fokus.	قم بإزالته في صفحة القفل والتركيز.
+Kata sandi kunci diminta sebelum situs terbuka.	يتم طلب كلمة مرور القفل قبل فتح الموقع.
+Atur	تكوين
+Jangan pernah tidurkan	لا تنام أبدًا
+Tabnya tetap jalan di latar, untuk musik, chat, atau halaman yang lama.	تستمر علامات التبويب الخاصة به في العمل في الخلفية، للموسيقى أو الدردشة أو الصفحات البطيئة.
+Boleh beriklan	السماح بالإعلانات على هذا الموقع
+Pemblokir iklan dimatikan khusus di situs ini.	تم إيقاف مانع الإعلانات على هذا الموقع فقط.
+Klik sebuah izin untuk menggantinya: tanya dulu, diizinkan, atau ditolak.	انقر فوق إذن لتغييره: اسأل أولاً، أو مسموح به، أو مرفوض.
+Tautan disalin tanpa penanda pelacak.	تم نسخ الرابط بدون علامات التتبع.
+{0} diblokir.	{0} محظور.
+{0} bisa dibuka lagi.	يمكن فتح {0} مرة أخرى.
+Buka blokir situs	قم بإلغاء حظر الموقع
+Kunci situs ini	قفل هذا الموقع بكلمة مرور
+Terjemahkan	يترجم
+Sembunyikan tombol Alat	إخفاء زر الأدوات
+Tombol Alat disembunyikan. Alatnya tetap ada di menu titik tiga, dan tombolnya bisa dimunculkan lagi di Pengaturan.	زر الأدوات مخفي. لا تزال الأدوات موجودة في قائمة النقاط الثلاث، ويمكنك إظهار الزر مرة أخرى في الإعدادات.
+Tautan atau tulisan	الرابط أو النص
+Isi kode QR	محتويات رمز الاستجابة السريعة
+Kode QR	رمز الاستجابة السريعة
+Salin gambar	نسخ الصورة
+Gambar kode QR disalin.	تم نسخ صورة رمز الاستجابة السريعة.
+Gambar tidak bisa disalin.	لا يمكن نسخ الصورة.
+Buka dulu halaman yang mau diterjemahkan.	افتح الصفحة التي تريد ترجمتها أولاً.
+Teks asli dikembalikan.	تمت استعادة النص الأصلي.
+Menerjemahkan. Teks halaman ini dikirim ke Google Translate.	ترجمة. يتم إرسال نص هذه الصفحة إلى ترجمة جوجل.
+Penerjemah tidak menjawab. Coba lagi nanti.	ولم يجيب المترجم. حاول مرة أخرى لاحقًا.
+Halaman ini tidak bisa diterjemahkan.	لا يمكن ترجمة هذه الصفحة.
+Buka dulu halaman yang ada videonya.	افتح صفحة تحتوي على فيديو أولاً.
+Klik video yang mau diunduh. Esc untuk batal.	انقر على الفيديو الذي تريد تنزيله. Esc للإلغاء.
+Buka link di tab baru	افتح الرابط في علامة تبويب جديدة
+Cari	بحث
+Terjemahkan halaman	ترجمة الصفحة
+Lihat sumber halaman	عرض كود مصدر الصفحة
+Tinggalkan halaman ini?	هل تريد مغادرة هذه الصفحة؟
+Perubahan yang belum disimpan bisa hilang.	قد يتم فقدان التغييرات غير المحفوظة.
+Pilih gambar latar beranda	اختر صورة خلفية المنزل
+Pilih folder extension (berisi manifest.json)	اختر مجلد الامتداد (باستخدام البيان.json)
+Pilih berkas extension	اختر ملف الامتداد
+Flow tidak bisa dibuka. Pastikan Microsoft Edge WebView2 Runtime terpasang.	تعذر بدء Flow. تأكد من تثبيت Microsoft Edge WebView2 Runtime.
+Sambungan terputus.	تم فقدان الاتصال.
+Server menjawab {0}.	أجاب الخادم {0}.
+server menjawab {0}	أجاب الخادم {0}
+Berkas di server berubah.	تم تغيير الملف الموجود على الخادم.
+Berkas ini ditolak oleh pemindai Windows.	رفض الماسح الضوئي لنظام التشغيل Windows هذا الملف.
+Daftar isi alat tidak terbaca.	تعذرت قراءة قائمة ملفات الأداة.
+Isi alat pengunduh tidak cocok, jadi tidak dipasang.	لم تتطابق أداة التنزيل مع مجموعها الاختباري، لذا لم يتم تثبيتها.
+Alat pengunduh tidak bisa disimpan.	لا يمكن حفظ أداة التنزيل.
+Situsnya meminta login, jadi video ini tidak bisa diambil.	يطلب الموقع تسجيل الدخول، لذلك لا يمكن جلب هذا الفيديو.
+Tidak ada video yang bisa diunduh di halaman itu.	لا يوجد فيديو للتحميل على تلك الصفحة.
+Halaman itu tidak bisa dibuka. Periksa tautan dan internetmu.	لا يمكن فتح تلك الصفحة. تحقق من الرابط والإنترنت الخاص بك.
+Video ini dilindungi DRM dan tidak bisa diunduh.	هذا الفيديو محمي بموجب إدارة الحقوق الرقمية (DRM) ولا يمكن تنزيله.
+Unduhan gagal.	فشل التنزيل.
+Alat pengunduh tidak bisa dijalankan.	لا يمكن بدء تشغيل أداة التنزيل.
+Menyiapkan alat pengunduh	تحضير أداة التنزيل
+Folder unduhan tidak bisa ditulis.	لا يمكن الكتابة إلى مجلد التنزيلات.
+Menggabungkan gambar dan suara	ربط الصورة والصوت
+Gambar dan suara gagal digabung ({0}).	لا يمكن دمج الصورة والصوت ({0}).
+Berkas tidak bisa dipindah ke folder unduhan.	لا يمكن نقل الملف إلى مجلد التنزيلات.
+Mencari video	أبحث عن الفيديو
+berkas .crx rusak	ملف .crx تالف
+isinya terlalu besar	محتوياته كبيرة جدًا
+tidak ada manifest.json yang sah	لا يوجد Manifest.json صالح
+Extension tidak bisa dipasang: {0}.	لا يمكن تثبيت الامتداد: {0}.
+Folder itu bukan extension: manifest.json tidak ada.	هذا المجلد ليس امتدادًا: Manifest.json مفقود.
+Tautan itu bukan alamat web.	هذا الرابط ليس عنوان ويب.
+Alamat harus diawali https://.	يجب أن يبدأ العنوان بـ https://.
+Berkas itu bukan skrip pengguna.	هذا الملف ليس برنامج نصي للمستخدم.
+Unduhan dari Web Store gagal: {0}	فشل التنزيل من السوق الإلكتروني: {0}
+Mesin web menolak extension ini ({0}).	رفض محرك الويب هذا الامتداد ({0}).
+Tautan itu bukan halaman extension Chrome Web Store.	هذا الرابط ليس صفحة ملحقة لسوق Chrome الإلكتروني.
+alamat tidak sah	عنوان غير صالح
+tidak diizinkan: {0}	غير مسموح به: {0}
+pengalihan tidak sah	إعادة توجيه غير صالحة
+pengalihan ke http ditolak	تم رفض إعادة التوجيه إلى http
+pengalihan ke situs lain ditolak	تم رفض إعادة التوجيه إلى موقع آخر
+terlalu banyak pengalihan	عدد كبير جدًا من عمليات إعادة التوجيه
+jawaban terlalu besar	الجواب كبير جدا
+Alamat DNS tidak sah.	عنوان DNS غير صالح.
+Server DNS tidak memberi alamat.	لم يقدم خادم DNS أي عنوان.
+Ini bukan skrip pengguna: blok ==UserScript== dan @name tidak ada.	هذا ليس برنامج نصي للمستخدم: كتلة ==UserScript== و@name مفقودتان.
+Skrip tidak bisa disimpan.	لا يمكن حفظ البرنامج النصي.
+isi skrip bukan teks	البرنامج النصي ليس النص
+Tidak bisa menghubungi server pembaruan.	تعذر الوصول إلى خادم التحديث.
+Berkas pembaruan terlalu besar.	ملف التحديث كبير جدًا.
+Folder aplikasi tidak bisa ditulis.	لا يمكن الكتابة إلى مجلد التطبيق.
+Aplikasi sedang dipakai program lain.	التطبيق قيد الاستخدام من قبل برنامج آخر.
+Berkas baru gagal dipasang; versi lama tetap dipakai.	تعذر تثبيت الملف الجديد؛ يبقى الإصدار القديم قيد الاستخدام.
+Pembaruan sedang dipasang oleh profil lain.	يقوم ملف تعريف آخر بتثبيت التحديث.
+Info pembaruan tidak terbaca.	لا يمكن قراءة معلومات التحديث.
+Alamat pembaruan tidak sah.	عنوان التحديث غير صالح.
+Isi pembaruan tidak cocok, jadi tidak dipasang.	لم يتطابق التحديث مع المجموع الاختباري الخاص به، لذلك لم يتم تثبيته.
+Bahasa baru dipakai setelah Flow dibuka ulang. Tab yang sama akan terbuka lagi.	يتم استخدام اللغة الجديدة بعد إعادة تشغيل Flow. سيتم فتح علامات التبويب نفسها مرة أخرى.
+Bahasa (Language)	اللغة (Language)
+Untuk menu, pengaturan, dan pesan Flow. Isi situs tidak berubah.	بالنسبة لقوائم Flow وإعداداته ورسائله. محتويات الموقع لا تتغير.
+Gagal memuat	فشل التحميل
+Tombol	الأزرار
+Latar	الخلفية
+Isi	المحتوى
+Jejak	آثار التصفح
+Halaman diterjemahkan, termasuk halaman lain di situs ini. Alt+T untuk kembali ke aslinya.	الصفحة مترجمة، بما في ذلك الصفحات الأخرى على هذا الموقع. اضغط على Alt+T للعودة إلى النسخة الأصلية.
+Halaman ini sudah berbahasa {0}.	هذه الصفحة موجودة بالفعل في {0}.
+Terjemahkan halaman ke	ترجمة الصفحات إلى
+Dipakai saat menekan Alt+T di situs berbahasa asing.	يُستخدم عند الضغط على Alt+T في موقع بلغة أخرى.
+Gambar profil di samping menu. Ctrl+Shift+M tetap jalan.	صورة الملف الشخصي بجوار القائمة. Ctrl+Shift+M لا يزال يعمل.
+Tampilkan teks asli	إظهار النص الأصلي
+Tampilkan semua	إظهار الكل
+Buka gambar di tab baru	افتح الصورة في علامة تبويب جديدة
+Bahasa ini belum bisa diunduh. Periksa internet, lalu coba lagi.	لا يمكن تحميل هذه اللغة. تحقق من الإنترنت لديك، ثم حاول مرة أخرى.
+Bahasa ini tidak dikenal.	لغة غير معروفة.
+Folder bookmark	مجلد الإشارات المرجعية
+Tambah bookmark	إضافة إشارة مرجعية
+Impor	يستورد
+Ekspor	يصدّر
+Judul	عنوان
+Folder	مجلد
+Tanpa folder	لا يوجد مجلد
+Buka semua	افتح الكل
+Ubah nama	إعادة تسمية
+Ubah nama folder	إعادة تسمية المجلد
+Kosongkan untuk membubarkan foldernya. Bookmark di dalamnya tetap ada.	اتركه فارغًا لإزالة المجلد. يتم الاحتفاظ بالإشارات المرجعية بالداخل.
+Seret bookmark untuk mengurutkan atau memindahkannya ke folder lain.	اسحب الإشارات المرجعية لإعادة ترتيبها أو نقلها إلى مجلد آخر.
+Belum ada bookmark. Tekan Ctrl+D pada halaman yang ingin disimpan, atau impor dari browser lama.	لا توجد إشارات مرجعية حتى الآن. اضغط على Ctrl+D في الصفحة التي تريد الاحتفاظ بها، أو قم باستيرادها من متصفحك القديم.
+Alamatnya harus alamat web, misalnya https://contoh.com.	يجب أن يكون العنوان عنوان ويب، مثل https://example.com.
+Alamat ini sudah ada di bookmark.	تم وضع إشارة مرجعية على هذا العنوان بالفعل.
+Bookmark disimpan.	تم حفظ الإشارة المرجعية.
+Tidak ada bookmark di berkas itu. Pakai berkas HTML hasil ekspor bookmark dari browser lama.	لا يحتوي هذا الملف على إشارات مرجعية. استخدم ملف HTML الذي تم تصديره بواسطة متصفحك القديم.
+{0} bookmark diimpor, {1} dilewati karena sudah ada.	تم استيراد {0} إشارة مرجعية، وتم تخطي {1} لأنها موجودة لديك بالفعل.
+Bookmark diekspor. Berkasnya bisa dibuka browser lain.	تم تصدير الإشارات المرجعية. يمكن للمتصفحات الأخرى فتح الملف.
+Berkasnya tidak bisa ditulis di sana.	لا يمكن حفظ الملف هناك.
+Spasi	فضاء
+Kiri	غادر
+Atas	أعلى
+Kanan	يمين
+Bawah	تحت
+Tekan tombolnya	اضغط على المفاتيح
+Pakai Ctrl atau Alt, supaya tidak bentrok dengan mengetik.	استخدم Ctrl أو Alt حتى لا يعيق الكتابة.
+Ctrl+Alt dipakai untuk mengetik simbol. Pilih yang lain.	يُستخدم Ctrl+Alt لكتابة الرموز. اختر واحدة أخرى.
+Tombol itu dipakai untuk menyalin dan menempel. Pilih yang lain.	تُستخدم هذه المفاتيح للنسخ واللصق. اختر الآخرين.
+{0} sudah dipakai untuk "{1}".	تم استخدام {0} بالفعل لـ “{1}”.
+{0} sudah dipakai Flow.	{0} مستخدم بالفعل بواسطة Flow.
+Kembalikan bawaan	استعادة الإعدادات الافتراضية
+Klik sebuah tombol, lalu tekan kombinasi barunya. Backspace mematikannya, Esc membatalkan.	انقر فوق أحد المفاتيح، ثم اضغط على المجموعة الجديدة. يقوم Backspace بإيقاف تشغيله، بينما يلغي Esc.
+belum ada pintasan	لا يوجد اختصار حتى الآن
+Pakai EasyList dan EasyPrivacy	استخدم EasyList وEasyPrivacy
+Daftar iklan dan pelacak buatan komunitas, diperbarui sendiri tiap 4 hari dari easylist.to. Ukurannya sekitar 4 MB. Kalau dimatikan, daftar pendek bawaan Flow yang dipakai.	قوائم الإعلانات والمتتبعات التي أنشأها المجتمع، يتم تحديثها تلقائيًا كل 4 أيام من easylist.to. حوالي 4 ميجابايت. عند إيقاف التشغيل، يستخدم Flow قائمته المختصرة.
+Tab samping saat tidak dipakai	عروات جانبية عند عدم الاستخدام
+Muncul lagi saat kursor menyentuh tepi jendela di sisi tab.	وتعود عندما يلمس المؤشر حافة النافذة على جانب علامة التبويب.
+Mengecil jadi ikon	يتقلص إلى الرموز
+Hilang sepenuhnya	إخفاء تماما
+Selalu terbuka	مفتوح دائما
+Bookmark, riwayat, dan setelan disimpan di folder khusus Flow di Google Drive-mu. Flow tidak bisa membuka berkas Drive yang lain, dan sandi tidak ikut.	يتم تخزين الإشارات المرجعية والسجل والإعدادات في مجلد Flow خاص في Google Drive. لا يمكن لـ Flow فتح أي ملف Drive آخر، ولا يتم تضمين كلمات المرور.
+{0}, terakhir {1}	{0}، آخر مزامنة {1}
+Menyinkronkan...	جارٍ المزامنة...
+Pilih akunmu di tab Google yang terbuka.	اختر حسابك في علامة تبويب Google التي تم فتحها.
+Sinkronisasi menyala. Masuk dengan akun yang sama di komputer lain.	المزامنة قيد التشغيل. قم بتسجيل الدخول بنفس الحساب على أجهزة الكمبيوتر الأخرى.
+Berhenti menyinkronkan?	هل تريد إيقاف المزامنة؟
+Bookmark, riwayat, dan setelan di komputer ini tetap ada. Salinannya di Google Drive juga tetap ada untuk komputer lain.	يتم الاحتفاظ بالإشارات المرجعية والسجل والإعدادات على هذا الكمبيوتر. تبقى النسخة الموجودة في Google Drive أيضًا محفوظة لأجهزة الكمبيوتر الأخرى.
+Berhenti	قف
+Hapus salinan di Google Drive?	هل تريد حذف النسخة الموجودة في Google Drive؟
+Salinan di Drive dihapus permanen dan sinkronisasi di komputer ini berhenti. Isi di komputer ini tetap ada.	يتم حذف نسخة Drive نهائيًا وتتوقف المزامنة على هذا الكمبيوتر. يتم الاحتفاظ بكل شيء على هذا الكمبيوتر.
+Hapus salinan	حذف النسخة
+Sinkronkan	مزامنة الآن
+Masuk dengan Google	قم بتسجيل الدخول باستخدام جوجل
+Sinkronisasi	مزامنة
+Salinan di Google Drive	انسخ في جوجل درايف
+Hapus kalau tidak ingin memakai sinkronisasi lagi.	احذفه إذا لم تعد ترغب في استخدام المزامنة.
+Akun	حساب
+Google tidak bisa dihubungi. Periksa internet.	لا يمكن الوصول إلى جوجل. تحقق من اتصالك بالإنترنت.
+Login Google sudah tidak berlaku. Masuk lagi.	تسجيل دخولك إلى Google لم يعد صالحًا. قم بتسجيل الدخول مرة أخرى.
+Google menolak permintaan ini. Coba lagi nanti.	رفضت جوجل هذا الطلب. حاول مرة أخرى لاحقًا.
+Sinkronisasi belum tersedia di versi ini.	المزامنة غير متوفرة في هذا الإصدار حتى الآن.
+Google tidak memberi kunci masuk. Coba lagi.	لم تُرجع Google مفتاح تسجيل الدخول. حاول ثانية.
+Login Google tidak diselesaikan.	لم يكتمل تسجيل الدخول إلى Google.
+Login Google dibatalkan.	تم إلغاء تسجيل الدخول إلى Google.
+Flow sudah tersambung. Tab ini boleh ditutup.	Flow متصل. يمكنك إغلاق علامة التبويب هذه.
+Salinan di Google Drive dibuat Flow yang lebih baru. Perbarui Flow dulu.	تم إنشاء نسخة Google Drive بواسطة Flow. تحديث Flow أولا.
+Agen AI bisa memakai Flow.	يمكن لوكلاء الذكاء الاصطناعي استخدام Flow.
+Lewat MCP, Claude, Cursor, dan aplikasi AI lain bisa membuka situs, membaca, mengeklik, dan mengetik di tabnya sendiri. Sandi dan kartu tidak bisa diisinya.	من خلال MCP، يمكن لـ Claude وCursor وتطبيقات الذكاء الاصطناعي الأخرى فتح المواقع وقراءة علامات التبويب الخاصة بها والنقر عليها وكتابتها. لا يمكنهم ملء كلمات المرور أو البطاقات.
+Agen AI: diizinkan	وكلاء الذكاء الاصطناعي: مسموح بهم
+Agen AI: mati	عملاء الذكاء الاصطناعي: متوقفون
+Salin perintah Claude Code	نسخ أمر كلود كود
+Satu tombol, banyak alat.	زر واحد والعديد من الأدوات.
+Jadikan Flow browser utama	اجعل Flow متصفحك الافتراضي
+Terjemahkan halaman ini (Alt+T)	ترجمة هذه الصفحة (Alt+T)
+Terjemahkan halaman ini	ترجمة هذه الصفحة
+Tampilkan teks asli (Alt+T)	إظهار النص الأصلي (Alt+T)
+Di ujung kotak alamat. Alt+T tetap jalan.	في نهاية شريط العناوين. Alt+T لا يزال يعمل.
+Sehari-hari	كل يوم
+Perlindungan	حماية
+Alat untuk situs ini	أدوات لهذا الموقع
+Alat untuk situs ini (Alt+A)	أدوات هذا الموقع (Alt+A)
+Halaman ini	هذه الصفحة
+Ganti akun	تبديل الحساب
+Tambah akun	إضافة حساب
+Kelola akun	إدارة الحسابات
+Sedang dipakai	قيد الاستخدام حاليًا
+Begini tampilnya nanti	هذه هي الطريقة التي سوف تبدو
+Semua unduhan	جميع التنزيلات
+Berkas dan video yang kamu unduh muncul di sini.	تظهر الملفات ومقاطع الفيديو التي تقوم بتنزيلها هنا.
+Video dan tautan	الفيديو والروابط
+Atur situs dan fokus	ضوابط الموقع والتركيز
+Paling jelas	أبشع صورة
+Pas untuk laptop	مناسب لشاشات اللاب توب
+Hemat kuota	يحفظ بيانات الجوال
+Suara	صوتي
+Tanpa gambar	بدون فيديو
+Tempel tautan videonya di bawah	الصق رابط الفيديو أدناه
+Menyaring alamat pengiklan dan pelacak yang dikenal. {0} diblokir sejak Flow dibuka.	يقوم بتصفية عناوين الإعلانات والمتتبعات المعروفة. تم حظر {0} منذ فتح Flow.
+Tekan Alt+A di halaman mana pun, atau klik tombol Alat. Tanpa extension.	اضغط على Alt+A في أي صفحة، أو انقر فوق الزر “أدوات”. لا حاجة للتمديد.
+Unduhan lewat banyak jalur.	التنزيلات عبر عدة اتصالات.
+Berkas di atas 3 MB dibagi ke beberapa sambungan sekaligus, seperti IDM. Sudah ada di dalam Flow, tanpa aplikasi tambahan.	يتم تقسيم الملفات التي يزيد حجمها عن 3 ميغابايت عبر عدة اتصالات في وقت واحد، مثل IDM. مدمج في Flow، لا حاجة إلى تطبيق إضافي.
+Jumlah jalur unduhan	عدد اتصالات التنزيل
+Mulai ulang	إعادة تشغيل
+{0} dimulai ulang.	تمت إعادة تشغيل {0}.
+Matikan	إيقاف
+{0} dimatikan. Nyalakan lagi dari tombol Alat, Extension.	تم إيقاف {0}. قم بتشغيله مرة أخرى من زر الأدوات، الإضافات.
+Lepas dari toolbar	قم بإلغاء التثبيت من شريط الأدوات
+Lepas tab yang tidak dilihat	حرر علامات التبويب التي لا تشاهدها
+Sembunyikan tombol ini	إخفاء هذا الزر
+Tombol disembunyikan. Munculkan lagi di Pengaturan, Tombol dan alamat.	الزر مخفي. أظهره مرة أخرى في الإعدادات والأزرار والعنوان.
+Atur tombol toolbar	تخصيص أزرار شريط الأدوات
+Buka ulang Flow	إعادة تشغيل Flow
+Tutup jendela ini	أغلق هذه النافذة
+Klik kanan tombol di toolbar sekarang membuka pilihan, tidak langsung menyembunyikannya.	يؤدي النقر بزر الماوس الأيمن على زر شريط الأدوات الآن إلى فتح القائمة بدلاً من إخفائها على الفور.
+Klik kanan ikon extension untuk membuka, memulai ulang, mematikan, atau melepasnya.	انقر بزر الماوس الأيمن فوق رمز الامتداد لفتحه أو إعادة تشغيله أو إيقاف تشغيله أو إزالته من شريط الأدوات.
+Mematikan extension tidak lagi menghapus datanya.	لم يعد إيقاف تشغيل الإضافة يؤدي إلى حذف بياناتها.
+Tab baru lebih ringan: saat didiamkan, kerja prosesornya jauh berkurang.	علامات التبويب الجديدة أخف وزنًا: فهي تستهلك وقتًا أقل بكثير للمعالج عندما تكون في وضع الخمول.
