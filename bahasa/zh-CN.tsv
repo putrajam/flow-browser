@@ -1299,12 +1299,13 @@ Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah
 Tab tidur: {0}. Belum dimuat: {1}.	标签页休眠： {0}。未加载： {1}。
 Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	硬件加速关闭，所以 3D 游戏会很慢。下面将其打开。
 Buka tab dengan login akun Flow lain: klik kanan tab, lalu pilih akunnya. Semua situs di tab itu memakai login akun tersebut.	打开具有另一个 Flow 帐户登录名的标签页：右键单击标签页并选择帐户。该标签页中的每个站点都使用该帐户的登录信息。
-Layar terbagi juga ada di menu titik tiga.	分屏也在三点菜单中。
+Dua tab yang sedang berbagi layar sekarang menyatu di bar tab.	共享屏幕的两个标签页现在合并在标签页栏中。
 Agen AI lewat MCP bisa menunggu halaman, menjalankan beberapa langkah sekaligus, dan memilih profil. Buka ulang aplikasi AI-mu supaya alat barunya terbaca.	使用 MCP 的 AI 代理可以等待页面，一次运行多个步骤，然后选择一个配置文件。重新启动您的 AI 应用程序，以便它找到新工具。
-Gambar di tombol dan pilihan AI tampil lagi.	AI按钮和AI选项上的图片再次显示。
+Flow tidak lagi gagal dibuka ulang setelah setelan Performa diganti.	更改性能设置后， Flow不再无法重新打开。
 Buka dengan akun {0}	使用帐户{0}打开
 Memakai login akun {0}	使用帐户{0}登录
 Akun lain	另一个帐户
 Akun itu terkunci atau sudah dihapus.	该帐户已被锁定或被删除。
 akun itu terbuka dengan setelan mesin yang berbeda. Tutup jendelanya, lalu coba lagi.	该帐户是使用不同的引擎设置打开的。关闭其窗口，然后重试。
+Mesin web Flow yang lama belum berhenti. Mulai ulang komputer, lalu buka Flow lagi.	Flow之前的Web引擎还没有停止。重新启动计算机，然后再次打开 Flow。
 Login akun ini sedang dipakai di tab akun lain dengan setelan mesin yang berbeda. Tutup tab itu, lalu buka Flow lagi.	此帐户的登录信息正在具有不同引擎设置的另一个帐户的标签页中使用。关闭该标签页，然后再次打开 Flow。

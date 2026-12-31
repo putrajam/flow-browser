@@ -1299,12 +1299,13 @@ Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah
 Tab tidur: {0}. Belum dimuat: {1}.	Tab turu: {0}. Durung dimuat: {1}.
 Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	Akselerasi hardware dipateni, dadi game 3D bakal abot. Nguripake ing ngisor iki.
 Buka tab dengan login akun Flow lain: klik kanan tab, lalu pilih akunnya. Semua situs di tab itu memakai login akun tersebut.	Bukak tab karo akun Flow liyane sing mlebu: klik-tengen tab kasebut, banjur pilih akun kasebut. Kabeh situs ing tab kasebut nggunakake login akun kasebut.
-Layar terbagi juga ada di menu titik tiga.	Layar pamisah uga ana ing menu telung titik.
+Dua tab yang sedang berbagi layar sekarang menyatu di bar tab.	Loro tab sing nuduhake layar saiki gabung ing garis tab.
 Agen AI lewat MCP bisa menunggu halaman, menjalankan beberapa langkah sekaligus, dan memilih profil. Buka ulang aplikasi AI-mu supaya alat barunya terbaca.	Agen AI liwat MCP bisa ngenteni kaca, nindakake sawetara langkah bebarengan, lan milih profil. Bukak maneh aplikasi AI supaya alat anyar bisa diwaca.
-Gambar di tombol dan pilihan AI tampil lagi.	Gambar ing tombol lan pilihan AI katon maneh.
+Flow tidak lagi gagal dibuka ulang setelah setelan Performa diganti.	Flow ora gagal mbukak maneh sawise ngganti setelan Kinerja.
 Buka dengan akun {0}	Bukak nganggo akun {0}
 Memakai login akun {0}	Nggunakake login akun {0}
 Akun lain	Akun liyane
 Akun itu terkunci atau sudah dihapus.	Akun kasebut dikunci utawa wis dibusak.
 akun itu terbuka dengan setelan mesin yang berbeda. Tutup jendelanya, lalu coba lagi.	akun mbukak karo setelan mesin beda. Nutup jendhela, banjur coba maneh.
+Mesin web Flow yang lama belum berhenti. Mulai ulang komputer, lalu buka Flow lagi.	Mesin web Flow lawas durung mandheg. Wiwiti maneh komputer, banjur bukak Flow maneh.
 Login akun ini sedang dipakai di tab akun lain dengan setelan mesin yang berbeda. Tutup tab itu, lalu buka Flow lagi.	Login akun iki digunakake ing tab akun liyane kanthi setelan mesin sing beda. Nutup tab kasebut, banjur bukak Flow maneh.

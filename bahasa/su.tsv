@@ -1299,12 +1299,13 @@ Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah
 Tab tidur: {0}. Belum dimuat: {1}.	Tab saré: {0}. Teu acan dimuat: {1}.
 Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	Akselerasi hardware dipareuman, jadi kaulinan 3D bakal beurat. Hurungkeun di handap.
 Buka tab dengan login akun Flow lain: klik kanan tab, lalu pilih akunnya. Semua situs di tab itu memakai login akun tersebut.	Buka tab sareng akun Flow anu sanés log in: klik katuhu tab, teras pilih akunna. Sadaya situs dina tab éta nganggo login akun éta.
-Layar terbagi juga ada di menu titik tiga.	Layar pamisah ogé aya dina ménu tilu titik.
+Dua tab yang sedang berbagi layar sekarang menyatu di bar tab.	Dua tab anu ngabagi layar ayeuna ngahiji dina bar tab.
 Agen AI lewat MCP bisa menunggu halaman, menjalankan beberapa langkah sekaligus, dan memilih profil. Buka ulang aplikasi AI-mu supaya alat barunya terbaca.	Agén AI via MCP tiasa ngantosan halaman, ngalakukeun sababaraha léngkah sakaligus, sareng milih profil. Buka deui aplikasi AI anjeun supados alat énggal tiasa dibaca.
-Gambar di tombol dan pilihan AI tampil lagi.	Gambar dina tombol sareng pilihan AI muncul deui.
+Flow tidak lagi gagal dibuka ulang setelah setelan Performa diganti.	Flow henteu deui gagal dibuka deui saatos ngarobih setélan Performance.
 Buka dengan akun {0}	Buka nganggo akun {0}
 Memakai login akun {0}	Nganggo login akun {0}
 Akun lain	Rekening sejen
 Akun itu terkunci atau sudah dihapus.	Akun dikonci atanapi parantos dihapus.
 akun itu terbuka dengan setelan mesin yang berbeda. Tutup jendelanya, lalu coba lagi.	akun dibuka kalawan setélan mesin béda. Tutup jandela, teras cobian deui.
+Mesin web Flow yang lama belum berhenti. Mulai ulang komputer, lalu buka Flow lagi.	Mesin wéb Flow anu lami teu lirén. Balikan deui komputer anjeun, teras buka Flow deui.
 Login akun ini sedang dipakai di tab akun lain dengan setelan mesin yang berbeda. Tutup tab itu, lalu buka Flow lagi.	Login akun ieu dianggo dina tab akun anu sanés sareng setélan mesin anu béda. Tutup tab éta, teras buka Flow deui.

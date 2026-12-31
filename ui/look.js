@@ -255,9 +255,9 @@ const updateText = () => ({
 // Tulis ulang tiap rilis. Tampil sekali setelah pengguna memakai versi ini.
 const NEWS = [
     'Buka tab dengan login akun Flow lain: klik kanan tab, lalu pilih akunnya. Semua situs di tab itu memakai login akun tersebut.',
-    'Layar terbagi juga ada di menu titik tiga.',
+    'Dua tab yang sedang berbagi layar sekarang menyatu di bar tab.',
     'Agen AI lewat MCP bisa menunggu halaman, menjalankan beberapa langkah sekaligus, dan memilih profil. Buka ulang aplikasi AI-mu supaya alat barunya terbaca.',
-    'Gambar di tombol dan pilihan AI tampil lagi.'
+    'Flow tidak lagi gagal dibuka ulang setelah setelan Performa diganti.'
 ];
 
 async function tellNews() {

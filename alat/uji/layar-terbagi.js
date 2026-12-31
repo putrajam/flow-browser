@@ -11,6 +11,9 @@ const sesi=()=>{const f=fs.readdirSync(path.join(A.dir,'Default')).find(x=>/sess
  await A.ui("openSplit(allTabIds().at(-1))");await A.sleep(1200);
  const s=await A.ui("[...document.querySelectorAll('.pane')].filter(p=>p.clientWidth).map(p=>[p.dataset.tab,p.clientWidth])");ok('dua halaman berdampingan',s.length===2&&Math.abs(s[0][1]-s[1][1])<4,s);A.shot('b-belah');
  const w=async m=>A.js(m,'[innerWidth,document.visibilityState]');ok('keduanya terlihat',(await w('/a'))[1]==='visible'&&(await w('/b'))[1]==='visible',[await w('/a'),await w('/b')]);
+ const bentuk=()=>A.ui("(()=>{const [a,b]=split.ids.map(tabElement),p=a.getBoundingClientRect(),q=b.getBoundingClientRect(),c=e=>getComputedStyle(e);return {sela:Math.round(q.left-p.right),warna:c(a).backgroundColor===c(b).backgroundColor,sudut:c(a).borderTopRightRadius+c(b).borderTopLeftRadius}})()");
+ let t=await bentuk();ok('dua tab menyatu di bar',t.sela===0&&t.warna&&t.sudut==='0px0px',t);A.shot('b-menyatu');
+ await A.ui("(()=>{const b=tabElement(split.ids[1]);$('tabs-container').prepend(b);settleTab(b)})()");t=await bentuk();ok('tetap menyatu setelah ditarik',t.sela===0,t);
  await A.ui("split.ratio=.3;syncPanes()");await A.sleep(400);const [a,b]=[(await w('/a'))[0],(await w('/b'))[0]];ok('batas bisa digeser',a<b*.6,[a,b]);
  await A.ui("handleCommand('swap')");await A.ui('swapSplit()');await A.sleep(300);
  await A.ui("switchTab(allTabIds()[0])");await A.sleep(500);ok('tab lain memenuhi jendela',await A.ui("!splitShown()&&$('pane-2').hidden"));

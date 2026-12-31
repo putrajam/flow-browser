@@ -11,6 +11,7 @@ const visibleTabIds = () => allTabIds().filter((id) => !tabElement(id).classList
 /** Rapikan urutan: sematan di depan, anggota grup berdampingan setelah kepala grupnya. Dipanggil tiap kali susunannya berubah. */
 function arrangeTabs() {
     const box = $('tabs-container');
+    joinPair();
     const tabs = [...box.querySelectorAll('.tab')];
     const order = tabs.filter(isPinned);
     order.forEach((tab) => { delete tab.dataset.group; });
@@ -31,6 +32,7 @@ function arrangeTabs() {
         if (group) tab.style.setProperty('--group', GROUP_COLORS[group.color]);
     });
     $('tab-list-btn').querySelector('b').textContent = tabs.length;
+    paintPair();
     paintLogins();
 }
 

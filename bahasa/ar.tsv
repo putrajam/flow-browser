@@ -1299,12 +1299,13 @@ Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah
 Tab tidur: {0}. Belum dimuat: {1}.	علامات التبويب نائمة: {0}. لم يتم التحميل: {1}.
 Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	تم إيقاف تسريع الأجهزة، لذا ستكون الألعاب ثلاثية الأبعاد بطيئة. قم بتشغيله أدناه.
 Buka tab dengan login akun Flow lain: klik kanan tab, lalu pilih akunnya. Semua situs di tab itu memakai login akun tersebut.	افتح علامة تبويب تتضمن تسجيلات الدخول لحساب Flow آخر: انقر بزر الماوس الأيمن فوق علامة التبويب واختر الحساب. يستخدم كل موقع في علامة التبويب هذه معلومات تسجيل الدخول لهذا الحساب.
-Layar terbagi juga ada di menu titik tiga.	توجد أيضًا شاشة مقسمة في قائمة النقاط الثلاث.
+Dua tab yang sedang berbagi layar sekarang menyatu di bar tab.	تم الآن ضم علامتي تبويب تتشاركان الشاشة في شريط علامات التبويب.
 Agen AI lewat MCP bisa menunggu halaman, menjalankan beberapa langkah sekaligus, dan memilih profil. Buka ulang aplikasi AI-mu supaya alat barunya terbaca.	يمكن لوكلاء الذكاء الاصطناعي الذين يستخدمون MCP انتظار الصفحة، وتنفيذ عدة خطوات في وقت واحد، واختيار ملف تعريف. أعد تشغيل تطبيق الذكاء الاصطناعي الخاص بك حتى يجد الأدوات الجديدة.
-Gambar di tombol dan pilihan AI tampil lagi.	تظهر الصور الموجودة على زر الذكاء الاصطناعي وخيارات الذكاء الاصطناعي مرة أخرى.
+Flow tidak lagi gagal dibuka ulang setelah setelan Performa diganti.	لم يعد يفشل إعادة فتح Flow بعد تغيير إعداد الأداء.
 Buka dengan akun {0}	فتح باستخدام الحساب {0}
 Memakai login akun {0}	يستخدم معلومات تسجيل الدخول للحساب {0}
 Akun lain	حساب آخر
 Akun itu terkunci atau sudah dihapus.	تم قفل هذا الحساب أو تمت إزالته.
 akun itu terbuka dengan setelan mesin yang berbeda. Tutup jendelanya, lalu coba lagi.	هذا الحساب مفتوح بإعدادات محرك مختلفة. أغلق نافذته، ثم حاول مرة أخرى.
+Mesin web Flow yang lama belum berhenti. Mulai ulang komputer, lalu buka Flow lagi.	لم يتوقف محرك الويب السابق لـ Flow. أعد تشغيل الكمبيوتر، ثم افتح Flow مرة أخرى.
 Login akun ini sedang dipakai di tab akun lain dengan setelan mesin yang berbeda. Tutup tab itu, lalu buka Flow lagi.	تسجيلات الدخول لهذا الحساب قيد الاستخدام في علامة تبويب حساب آخر بإعدادات محرك مختلفة. أغلق علامة التبويب هذه، ثم افتح Flow مرة أخرى.

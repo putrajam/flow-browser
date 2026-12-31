@@ -1299,12 +1299,13 @@ Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah
 Tab tidur: {0}. Belum dimuat: {1}.	대기 중인 탭: {0}. 로드되지 않음: {1}.
 Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	하드웨어 가속이 꺼져 있으므로 3D 게임이 느려집니다. 아래에서 켜세요.
 Buka tab dengan login akun Flow lain: klik kanan tab, lalu pilih akunnya. Semua situs di tab itu memakai login akun tersebut.	다른 Flow 계정의 로그인이 포함된 탭을 엽니다. 탭을 마우스 오른쪽 버튼으로 클릭하고 계정을 선택합니다. 해당 탭의 모든 사이트는 해당 계정의 로그인을 사용합니다.
-Layar terbagi juga ada di menu titik tiga.	분할 화면은 점 3개 메뉴에도 있습니다.
+Dua tab yang sedang berbagi layar sekarang menyatu di bar tab.	이제 화면을 공유하는 두 개의 탭이 탭 표시줄에 결합됩니다.
 Agen AI lewat MCP bisa menunggu halaman, menjalankan beberapa langkah sekaligus, dan memilih profil. Buka ulang aplikasi AI-mu supaya alat barunya terbaca.	MCP를 사용하는 AI 에이전트는 페이지를 기다리고, 한 번에 여러 단계를 실행하고, 프로필을 선택할 수 있습니다. AI 앱을 다시 시작하면 새 도구를 찾을 수 있습니다.
-Gambar di tombol dan pilihan AI tampil lagi.	AI 버튼과 AI 선택 항목의 그림이 다시 표시됩니다.
+Flow tidak lagi gagal dibuka ulang setelah setelan Performa diganti.	성능 설정을 변경한 후 Flow 더 이상 다시 열리지 않습니다.
 Buka dengan akun {0}	{0} 계좌로 개설
 Memakai login akun {0}	{0} 계정의 로그인을 사용합니다
 Akun lain	다른 계정
 Akun itu terkunci atau sudah dihapus.	해당 계정은 잠겨 있거나 제거되었습니다.
 akun itu terbuka dengan setelan mesin yang berbeda. Tutup jendelanya, lalu coba lagi.	해당 계정은 다른 엔진 설정으로 열려 있습니다. 창을 닫은 후 다시 시도하세요.
+Mesin web Flow yang lama belum berhenti. Mulai ulang komputer, lalu buka Flow lagi.	Flow의 이전 웹 엔진은 멈추지 않았습니다. 컴퓨터를 다시 시작한 다음 Flow를 다시 엽니다.
 Login akun ini sedang dipakai di tab akun lain dengan setelan mesin yang berbeda. Tutup tab itu, lalu buka Flow lagi.	이 계정의 로그인은 다른 엔진 설정으로 다른 계정 탭에서 사용 중입니다. 해당 탭을 닫은 다음 Flow를 다시 엽니다.

@@ -2178,7 +2178,17 @@ fn main() {
     // Sebelum jendela: halaman pertama dimuat sangat awal dan harus sudah kena saringan.
     if app.profiles.current != profiles::PICKER && app.store.settings["filterLists"] == true && app.store.settings["adblockEnabled"] == true { update::filters(app.ctx.proxy.clone(), &app.profiles.root, false) }
     if let Err(error) = app.new_window(&events, false, "", None) {
-        rfd::MessageDialog::new().set_title("Flow Browser").set_description(format!("{}\n\n{error}", bahasa::t(if error.contains("0x8007139F") { "Login akun ini sedang dipakai di tab akun lain dengan setelan mesin yang berbeda. Tutup tab itu, lalu buka Flow lagi." } else { "Flow tidak bisa dibuka. Pastikan Microsoft Edge WebView2 Runtime terpasang." }))).show();
+        let refused = error.contains("0x8007139F");
+        // Mesin lama masih jalan dengan setelan lama. Sekali saja: hentikan, lalu mulai dari proses baru yang bersih.
+        if refused && !util::flags().any(|a| a == "--ulang") && app.profiles.free_engine() {
+            app.signal.take().into_iter().for_each(Profiles::release);
+            let _ = std::env::current_exe().and_then(|exe| std::process::Command::new(exe).arg("--ulang").args(std::env::args_os().skip(1)).spawn());
+            return;
+        }
+        let hint = if !refused { "Flow tidak bisa dibuka. Pastikan Microsoft Edge WebView2 Runtime terpasang." }
+            else if app.profiles.others_open() { "Login akun ini sedang dipakai di tab akun lain dengan setelan mesin yang berbeda. Tutup tab itu, lalu buka Flow lagi." }
+            else { "Mesin web Flow yang lama belum berhenti. Mulai ulang komputer, lalu buka Flow lagi." };
+        rfd::MessageDialog::new().set_title("Flow Browser").set_description(format!("{}\n\n{error}", bahasa::t(hint))).show();
         return;
     }
     tab::cool();

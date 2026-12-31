@@ -40,6 +40,7 @@ Tiap skrip memakai port sendiri, tapi uji yang memakai fokus atau posisi jendela
 | flow | tab baru, latar, setelan, Tab Angin |
 | agen | MCP: izin, tab, token |
 | agen-lanjut | MCP: tunggu, langkah beruntun, klik, gulir, titik gambar, profil, dibuka ulang |
+| ganti-mesin | Flow tetap terbuka saat mesin web lama dengan setelan lain masih jalan, macet, atau ditahan. `PORT=` memilih port lain |
 | akun-tab | login akun lain di tab; layar terbagi di menu |
 | ikon-ai | butuh internet; gambar tombol AI |
 | bahasa | sambutan, Pengaturan, dan semua halaman tanpa sisa teks Indonesia; ganti bahasa |

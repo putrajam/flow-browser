@@ -1299,12 +1299,13 @@ Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah
 Tab tidur: {0}. Belum dimuat: {1}.	Pestañas inactivas: {0}. No cargado: {1}.
 Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	La aceleración de hardware está desactivada, por lo que los juegos 3D serán lentos. Actívalo a continuación.
 Buka tab dengan login akun Flow lain: klik kanan tab, lalu pilih akunnya. Semua situs di tab itu memakai login akun tersebut.	Abra una pestaña con los inicios de sesión de otra cuenta Flow: haga clic derecho en una pestaña y elija la cuenta. Cada sitio en esa pestaña utiliza los inicios de sesión de esa cuenta.
-Layar terbagi juga ada di menu titik tiga.	La pantalla dividida también se encuentra en el menú de tres puntos.
+Dua tab yang sedang berbagi layar sekarang menyatu di bar tab.	Ahora hay dos pestañas que comparten la pantalla unidas en la barra de pestañas.
 Agen AI lewat MCP bisa menunggu halaman, menjalankan beberapa langkah sekaligus, dan memilih profil. Buka ulang aplikasi AI-mu supaya alat barunya terbaca.	Los agentes de IA que utilizan MCP pueden esperar una página, ejecutar varios pasos a la vez y elegir un perfil. Reinicie su aplicación de IA para que encuentre las nuevas herramientas.
-Gambar di tombol dan pilihan AI tampil lagi.	Las imágenes del botón AI y las opciones de AI se muestran nuevamente.
+Flow tidak lagi gagal dibuka ulang setelah setelan Performa diganti.	Flow ya no deja de volver a abrirse después de cambiar una configuración de rendimiento.
 Buka dengan akun {0}	Abrir con la cuenta {0}
 Memakai login akun {0}	Utiliza los inicios de sesión de la cuenta {0}
 Akun lain	Otra cuenta
 Akun itu terkunci atau sudah dihapus.	Esa cuenta está bloqueada o fue eliminada.
 akun itu terbuka dengan setelan mesin yang berbeda. Tutup jendelanya, lalu coba lagi.	esa cuenta está abierta con diferentes configuraciones de motor. Cierra la ventana y vuelve a intentarlo.
+Mesin web Flow yang lama belum berhenti. Mulai ulang komputer, lalu buka Flow lagi.	El anterior motor web de Flow no se ha detenido. Reinicie la computadora, luego abra Flow nuevamente.
 Login akun ini sedang dipakai di tab akun lain dengan setelan mesin yang berbeda. Tutup tab itu, lalu buka Flow lagi.	Los inicios de sesión de esta cuenta están en uso en la pestaña de otra cuenta con una configuración de motor diferente. Cierra esa pestaña y luego abre Flow nuevamente.

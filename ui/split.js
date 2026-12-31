@@ -29,14 +29,34 @@ function syncPanes() {
     });
     $('split-divider').hidden = !shown;
     $('split-btn').setAttribute('aria-pressed', String(shown));
-    document.querySelectorAll('.tab').forEach((tab) => tab.classList.toggle('paired', Boolean(split?.ids.includes(tab.dataset.tabId))));
+    paintPair();
+}
+
+/** Pasangan layar terbagi selalu bersebelahan dan segrup, supaya bisa digambar sebagai satu tab. */
+function joinPair() {
+    const [left, right] = (split?.ids || []).map(tabElement);
+    if (!left || !right || isPinned(left) !== isPinned(right)) return;
+    if (left.dataset.group) right.dataset.group = left.dataset.group;
+    else delete right.dataset.group;
+    left.after(right);
+}
+
+function paintPair() {
+    const [left, right] = (split?.ids || []).map(tabElement);
+    const joined = Boolean(left && right && left.nextElementSibling === right);
+    document.querySelectorAll('.tab').forEach((tab) => {
+        tab.classList.toggle('paired', tab === left || tab === right);
+        tab.classList.toggle('pair-start', joined && tab === left);
+        tab.classList.toggle('pair-end', joined && tab === right);
+        tab.classList.toggle('pair-open', joined && splitShown());
+    });
 }
 
 function openSplit(other) {
     const left = App.activeId;
     const right = other && other !== left ? other : createTab(HOME_PAGE, { background: true });
     split = { ids: [left, right], ratio: .5 };
-    tabElement(left).after(tabElement(right));
+    arrangeTabs();
     switchTab(right);
 }
 
@@ -51,7 +71,7 @@ document.addEventListener('DOMContentLoaded', () => $('split-btn').addEventListe
 function swapSplit() {
     split.ids.reverse();
     split.ratio = 1 - split.ratio;
-    tabElement(split.ids[0]).after(tabElement(split.ids[1]));
+    arrangeTabs();
     syncPanes();
 }
 

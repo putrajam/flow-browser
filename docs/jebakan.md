@@ -39,3 +39,6 @@ Jangan dibaca semua. Cari nama berkas, fungsi, atau topik yang sedang diubah, mi
 - `saveDisk` memakai `--disk-cache-size=1`: mesin lalu menyimpan cache di memori saja. `--disk-cache-dir=NUL` tidak berpengaruh. `alat/uji/performa.js` memeriksanya.
 - Dua proses Flow yang diuji bersamaan memakai port CDP yang sama: yang mesinnya menyala lebih dulu yang memilikinya (alat.js, `akun-tab.js`).
 - Di dalam halaman, titik `Input.dispatchMouseEvent` memakai piksel CSS; jangan dikali zoom (agen.js).
+- Mesin web lama bisa tetap hidup setelah semua jendela Flow tertutup. Kalau argumennya berbeda dari yang baru (misalnya `saveDisk` baru diganti), WebView2 menolak dengan 0x8007139F. `free_engine` (profiles.rs) menghentikannya lewat pemegang `EBWebView/lockfile`, lalu Flow mulai lagi sekali dengan `--ulang`. Tidak dilakukan kalau profil lain terbuka, karena tabnya bisa sedang meminjam mesin itu.
+- Mesin uji yang dihentikan paksa kadang tersangkut dan terus memegang port CDP-nya sampai komputer dimulai ulang. Uji lalu gagal dengan ECONNREFUSED; cek `netstat -ano`, pakai port lain.
+- Dua tab layar terbagi selalu bersebelahan dan segrup (`joinPair`, split.js), dipanggil dari `arrangeTabs`.

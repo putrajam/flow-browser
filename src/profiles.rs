@@ -248,6 +248,43 @@ impl Profiles {
         unsafe { OpenEventW(EVENT_MODIFY_STATE, false, &self.event_name(id)).map(|h| CloseHandle(h)).is_ok() }
     }
 
+    /// Adakah profil lain yang jendelanya terbuka? Tabnya bisa sedang meminjam mesin web profil ini.
+    pub fn others_open(&self) -> bool {
+        self.running(GUEST) || self.state()["items"].as_array().is_some_and(|items| items.iter().map(|item| text(item, "id")).any(|id| id != self.current && self.running(id)))
+    }
+
+    /// Hentikan mesin web lama yang masih memegang folder profil ini walau jendelanya sudah tidak ada.
+    /// Hanya dipanggil setelah mesin baru ditolak: mesin dengan setelan lain tidak bisa dipakai bersama.
+    pub fn free_engine(&self) -> bool {
+        use windows::{core::PWSTR, Win32::System::{RestartManager::{RmEndSession, RmGetList, RmRegisterResources, RmStartSession, CCH_RM_SESSION_KEY, RM_PROCESS_INFO}, Threading::{OpenProcess, TerminateProcess, WaitForSingleObject, PROCESS_SYNCHRONIZE, PROCESS_TERMINATE}}};
+        if self.others_open() {
+            return false;
+        }
+        let lock = HSTRING::from(self.dir().join("WebView/EBWebView/lockfile").as_path());
+        let (mut session, mut key) = (0, [0u16; CCH_RM_SESSION_KEY as usize + 1]);
+        let (mut found, mut needed, mut count, mut reason) = ([RM_PROCESS_INFO::default(); 8], 0, 8, 0);
+        let mut freed = false;
+        unsafe {
+            if RmStartSession(&mut session, None, PWSTR(key.as_mut_ptr())).is_err() {
+                return false;
+            }
+            if RmRegisterResources(session, Some(&[windows::core::PCWSTR(lock.as_ptr())]), None, None).is_ok() && RmGetList(session, &mut needed, &mut count, Some(found.as_mut_ptr()), &mut reason).is_ok() {
+                for item in &found[..count as usize] {
+                    // Hanya mesin web; antivirus atau pencadangan yang sedang membaca berkasnya dibiarkan.
+                    if !String::from_utf16_lossy(&item.strAppName).to_lowercase().contains("webview2") {
+                        continue;
+                    }
+                    if let Ok(process) = OpenProcess(PROCESS_TERMINATE | PROCESS_SYNCHRONIZE, false, item.Process.dwProcessId) {
+                        freed |= TerminateProcess(process, 0).is_ok() && WaitForSingleObject(process, 5000).0 == 0;
+                        let _ = CloseHandle(process);
+                    }
+                }
+            }
+            let _ = RmEndSession(session);
+        }
+        freed
+    }
+
     /// Titipkan tautan untuk jendela profil ini. Diambil lewat `take_links`.
     pub fn leave_link(&self, link: &str) {
         let _ = write_json(&self.dir().join("Tautan").join(format!("{}-{}.json", now_ms(), random_hex(4))), &json!(link));
@@ -341,7 +378,7 @@ mod tests {
         for index in 0..20 {
             assert!(profiles.create(&json!({"name": format!("Profil {index}")})).is_some());
         }
-        assert_eq!(profiles.count(), 22);
+        assert_eq!(profiles.list()["items"].as_array().unwrap().len(), 22);
         assert!(profiles.create(&json!({"name": "   "})).is_none());
         assert_eq!((profiles.remove(DEFAULT), profiles.remove("../../x"), profiles.remove("aabbccddeeff")), ("denied", "denied", "removed"));
         assert!(!profiles.root.join("Profiles/aabbccddeeff").exists());

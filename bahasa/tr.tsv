@@ -1299,12 +1299,13 @@ Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah
 Tab tidur: {0}. Belum dimuat: {1}.	Uykudaki sekmeler: {0}. Yüklenmedi: {1}.
 Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	Donanım hızlandırma kapalı olduğundan 3D oyunlar yavaş olacaktır. Aşağıdan açın.
 Buka tab dengan login akun Flow lain: klik kanan tab, lalu pilih akunnya. Semua situs di tab itu memakai login akun tersebut.	Başka bir Flow hesabının oturum açma bilgilerini içeren bir sekme açın: Bir sekmeye sağ tıklayın ve hesabı seçin. Bu sekmedeki her site o hesabın giriş bilgilerini kullanır.
-Layar terbagi juga ada di menu titik tiga.	Bölünmüş ekran da üç noktalı menüdedir.
+Dua tab yang sedang berbagi layar sekarang menyatu di bar tab.	Ekranı paylaşan iki sekme artık sekme çubuğunda birleştirildi.
 Agen AI lewat MCP bisa menunggu halaman, menjalankan beberapa langkah sekaligus, dan memilih profil. Buka ulang aplikasi AI-mu supaya alat barunya terbaca.	MCP kullanan AI aracıları bir sayfayı bekleyebilir, aynı anda birkaç adımı gerçekleştirebilir ve bir profil seçebilir. Yeni araçları bulması için AI uygulamanızı yeniden başlatın.
-Gambar di tombol dan pilihan AI tampil lagi.	AI düğmesindeki resimler ve AI seçenekleri yeniden gösteriliyor.
+Flow tidak lagi gagal dibuka ulang setelah setelan Performa diganti.	Performans ayarını değiştirdikten sonra Flow artık yeniden açılmıyor.
 Buka dengan akun {0}	{0} hesabıyla aç
 Memakai login akun {0}	{0} hesabının giriş bilgilerini kullanır
 Akun lain	Başka bir hesap
 Akun itu terkunci atau sudah dihapus.	Bu hesap kilitlendi veya kaldırıldı.
 akun itu terbuka dengan setelan mesin yang berbeda. Tutup jendelanya, lalu coba lagi.	bu hesap farklı motor ayarlarıyla açık. Penceresini kapatıp tekrar deneyin.
+Mesin web Flow yang lama belum berhenti. Mulai ulang komputer, lalu buka Flow lagi.	Flow'un önceki web motoru durmadı. Bilgisayarı yeniden başlatın ve ardından Flow'u tekrar açın.
 Login akun ini sedang dipakai di tab akun lain dengan setelan mesin yang berbeda. Tutup tab itu, lalu buka Flow lagi.	Bu hesabın giriş bilgileri başka bir hesabın sekmesinde farklı motor ayarlarıyla kullanılıyor. Bu sekmeyi kapatın ve ardından Flow'u tekrar açın.

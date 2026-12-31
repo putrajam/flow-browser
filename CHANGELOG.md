@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.13.1 (2026-12-31)
+
+- Fixed: Flow could fail to open with error 0x8007139F after a Performance setting was changed and Flow was restarted, because the previous web engine was still running. Flow now stops that engine and opens.
+- Two tabs in split screen are joined into one shape in the tab bar, and stay side by side.
+
 ## 3.13.0 (2026-12-31)
 
 - Open a tab with the logins of another Flow profile: right-click a tab and choose the account. Every site in that tab uses that profile's logins. Profiles with a lock are not offered. History, bookmarks and extensions stay those of the current profile.

@@ -1299,12 +1299,13 @@ Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah
 Tab tidur: {0}. Belum dimuat: {1}.	Tab tidur: {0}. Belum dimuatkan: {1}.
 Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	Pecutan perkakasan dimatikan, jadi permainan 3D akan menjadi berat. Hidupkannya di bawah.
 Buka tab dengan login akun Flow lain: klik kanan tab, lalu pilih akunnya. Semua situs di tab itu memakai login akun tersebut.	Buka tab dengan akaun Flow lain yang dilog masuk: klik kanan tab, kemudian pilih akaun. Semua tapak dalam tab itu menggunakan log masuk akaun itu.
-Layar terbagi juga ada di menu titik tiga.	Skrin pisah juga terdapat dalam menu tiga titik.
+Dua tab yang sedang berbagi layar sekarang menyatu di bar tab.	Dua tab yang berkongsi skrin kini bergabung dalam bar tab.
 Agen AI lewat MCP bisa menunggu halaman, menjalankan beberapa langkah sekaligus, dan memilih profil. Buka ulang aplikasi AI-mu supaya alat barunya terbaca.	Ejen AI melalui MCP boleh menunggu halaman, melakukan beberapa langkah sekaligus dan memilih profil. Buka semula aplikasi AI anda supaya alat baharu boleh dibaca.
-Gambar di tombol dan pilihan AI tampil lagi.	Imej pada butang dan pilihan AI muncul semula.
+Flow tidak lagi gagal dibuka ulang setelah setelan Performa diganti.	Flow tidak lagi gagal dibuka semula selepas menukar tetapan Prestasi.
 Buka dengan akun {0}	Buka dengan akaun {0}
 Memakai login akun {0}	Menggunakan log masuk akaun {0}
 Akun lain	Akaun lain
 Akun itu terkunci atau sudah dihapus.	Akaun dikunci atau telah dipadamkan.
 akun itu terbuka dengan setelan mesin yang berbeda. Tutup jendelanya, lalu coba lagi.	akaun dibuka dengan tetapan mesin yang berbeza. Tutup tetingkap, kemudian cuba lagi.
+Mesin web Flow yang lama belum berhenti. Mulai ulang komputer, lalu buka Flow lagi.	Enjin web Flow lama tidak berhenti. Mulakan semula komputer anda, kemudian buka Flow sekali lagi.
 Login akun ini sedang dipakai di tab akun lain dengan setelan mesin yang berbeda. Tutup tab itu, lalu buka Flow lagi.	Log masuk akaun ini digunakan dalam tab akaun lain dengan tetapan mesin yang berbeza. Tutup tab itu, kemudian buka Flow sekali lagi.

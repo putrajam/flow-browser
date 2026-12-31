@@ -1299,12 +1299,13 @@ Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah
 Tab tidur: {0}. Belum dimuat: {1}.	スリープ中のタブ: {0}。ロードされていません: {1}。
 Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	ハードウェア アクセラレーションがオフになっているため、3D ゲームが遅くなります。以下でオンにします。
 Buka tab dengan login akun Flow lain: klik kanan tab, lalu pilih akunnya. Semua situs di tab itu memakai login akun tersebut.	別の Flow アカウントのログインを含むタブを開きます。タブを右クリックしてアカウントを選択します。そのタブ内のすべてのサイトは、そのアカウントのログインを使用します。
-Layar terbagi juga ada di menu titik tiga.	分割画面も三点メニューにあります。
+Dua tab yang sedang berbagi layar sekarang menyatu di bar tab.	画面を共有している 2 つのタブがタブ バーに結合されました。
 Agen AI lewat MCP bisa menunggu halaman, menjalankan beberapa langkah sekaligus, dan memilih profil. Buka ulang aplikasi AI-mu supaya alat barunya terbaca.	MCP を使用する AI エージェントは、ページを待機し、複数のステップを一度に実行し、プロファイルを選択できます。 AI アプリを再起動して、新しいツールを見つけます。
-Gambar di tombol dan pilihan AI tampil lagi.	AI ボタンの絵と AI の選択肢が再び表示されます。
+Flow tidak lagi gagal dibuka ulang setelah setelan Performa diganti.	パフォーマンス設定を変更した後にFlow再度開くことに失敗することがなくなりました。
 Buka dengan akun {0}	アカウント{0}で開く
 Memakai login akun {0}	アカウント{0}のログインを使用します
 Akun lain	別のアカウント
 Akun itu terkunci atau sudah dihapus.	そのアカウントはロックされているか、削除されました。
 akun itu terbuka dengan setelan mesin yang berbeda. Tutup jendelanya, lalu coba lagi.	そのアカウントは異なるエンジン設定で開かれています。ウィンドウを閉じて、もう一度試してください。
+Mesin web Flow yang lama belum berhenti. Mulai ulang komputer, lalu buka Flow lagi.	Flow の以前の Web エンジンは停止していません。コンピューターを再起動し、Flow を再度開きます。
 Login akun ini sedang dipakai di tab akun lain dengan setelan mesin yang berbeda. Tutup tab itu, lalu buka Flow lagi.	このアカウントのログインは、異なるエンジン設定を持つ別のアカウントのタブで使用されています。そのタブを閉じてから、 Flow再度開きます。

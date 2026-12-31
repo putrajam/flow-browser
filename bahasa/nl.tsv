@@ -1299,12 +1299,13 @@ Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah
 Tab tidur: {0}. Belum dimuat: {1}.	Tabbladen in slaap: {0}. Niet geladen: {1}.
 Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	Hardwareversnelling is uitgeschakeld, dus 3D-games zullen traag zijn. Zet hem hieronder aan.
 Buka tab dengan login akun Flow lain: klik kanan tab, lalu pilih akunnya. Semua situs di tab itu memakai login akun tersebut.	Open een tabblad met de logins van een ander Flow-account: klik met de rechtermuisknop op een tabblad en kies het account. Elke site op dat tabblad gebruikt de logins van dat account.
-Layar terbagi juga ada di menu titik tiga.	Gesplitst scherm bevindt zich ook in het menu met drie stippen.
+Dua tab yang sedang berbagi layar sekarang menyatu di bar tab.	Twee tabbladen die het scherm delen, zijn nu samengevoegd in de tabbladbalk.
 Agen AI lewat MCP bisa menunggu halaman, menjalankan beberapa langkah sekaligus, dan memilih profil. Buka ulang aplikasi AI-mu supaya alat barunya terbaca.	AI-agenten die MCP gebruiken, kunnen op een pagina wachten, meerdere stappen tegelijk uitvoeren en een profiel kiezen. Start uw AI-app opnieuw zodat deze de nieuwe tools vindt.
-Gambar di tombol dan pilihan AI tampil lagi.	De afbeeldingen op de AI-knop en AI-keuzes worden opnieuw weergegeven.
+Flow tidak lagi gagal dibuka ulang setelah setelan Performa diganti.	Flow kan niet langer opnieuw worden geopend nadat u een prestatie-instelling hebt gewijzigd.
 Buka dengan akun {0}	Openen met rekening {0}
 Memakai login akun {0}	Gebruikt de aanmeldingsgegevens van account {0}
 Akun lain	Nog een rekening
 Akun itu terkunci atau sudah dihapus.	Dat account is vergrendeld of verwijderd.
 akun itu terbuka dengan setelan mesin yang berbeda. Tutup jendelanya, lalu coba lagi.	dat account is geopend met verschillende engine-instellingen. Sluit het venster en probeer het opnieuw.
+Mesin web Flow yang lama belum berhenti. Mulai ulang komputer, lalu buka Flow lagi.	De vorige webengine van Flow staat niet stil. Start de computer opnieuw op en open Flow opnieuw.
 Login akun ini sedang dipakai di tab akun lain dengan setelan mesin yang berbeda. Tutup tab itu, lalu buka Flow lagi.	De logins van dit account worden gebruikt op het tabblad van een ander account met andere engine-instellingen. Sluit dat tabblad en open Flow opnieuw.
