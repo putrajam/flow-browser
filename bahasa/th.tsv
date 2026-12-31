@@ -1298,7 +1298,13 @@ Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah
 {0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	{0} ของหน่วยความจำของคอมพิวเตอร์เครื่องนี้ แอป Flow ใช้ {1} ส่วนที่เหลือเป็นเว็บเอ็นจิ้น
 Tab tidur: {0}. Belum dimuat: {1}.	แท็บอยู่ในโหมดสลีป: {0} ไม่ได้โหลด: {1}
 Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	การเร่งด้วยฮาร์ดแวร์ปิดอยู่ ดังนั้นเกม 3D จึงช้าลง เปิดด้านล่าง
-Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	หน้าจอแยกมีปุ่มแถบเครื่องมือ: สองหน้าเคียงข้างกันในคลิกเดียว และการคลิกอีกครั้งก็จะสิ้นสุดลง
-Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	แถบด้านข้างที่ซ่อนอัตโนมัติสามารถเปิดและปิดได้อย่างราบรื่น
-Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	ขณะที่แท็บใหม่โหลด พื้นที่ที่สำรองไว้จะมีรูปทรงของหน้าแท็บใหม่ที่คุณตั้งค่าไว้อยู่แล้ว
-Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	การตั้งค่า ประสิทธิภาพ: มาตรวัดหน่วยความจำ ตัวเลือกในการลดการเขียน SSD และการเร่งความเร็วด้วยฮาร์ดแวร์ที่คุณสามารถปิดได้
+Buka tab dengan login akun Flow lain: klik kanan tab, lalu pilih akunnya. Semua situs di tab itu memakai login akun tersebut.	เปิดแท็บที่มีการเข้าสู่ระบบของบัญชี Flow อื่น: คลิกขวาที่แท็บและเลือกบัญชี ทุกไซต์ในแท็บนั้นใช้การเข้าสู่ระบบของบัญชีนั้น
+Layar terbagi juga ada di menu titik tiga.	หน้าจอแยกก็อยู่ในเมนูสามจุดเช่นกัน
+Agen AI lewat MCP bisa menunggu halaman, menjalankan beberapa langkah sekaligus, dan memilih profil. Buka ulang aplikasi AI-mu supaya alat barunya terbaca.	เจ้าหน้าที่ AI ที่ใช้ MCP สามารถรอเพจ รันหลายขั้นตอนพร้อมกัน และเลือกโปรไฟล์ได้ รีสตาร์ทแอป AI ของคุณเพื่อค้นหาเครื่องมือใหม่
+Gambar di tombol dan pilihan AI tampil lagi.	รูปภาพบนปุ่ม AI และตัวเลือก AI จะแสดงอีกครั้ง
+Buka dengan akun {0}	เปิดด้วยบัญชี {0}
+Memakai login akun {0}	ใช้ข้อมูลเข้าสู่ระบบของบัญชี {0}
+Akun lain	บัญชีอื่น
+Akun itu terkunci atau sudah dihapus.	บัญชีนั้นถูกล็อคหรือถูกลบออก
+akun itu terbuka dengan setelan mesin yang berbeda. Tutup jendelanya, lalu coba lagi.	บัญชีนั้นเปิดอยู่โดยมีการตั้งค่าเครื่องยนต์ที่แตกต่างกัน ปิดหน้าต่างแล้วลองอีกครั้ง
+Login akun ini sedang dipakai di tab akun lain dengan setelan mesin yang berbeda. Tutup tab itu, lalu buka Flow lagi.	การเข้าสู่ระบบของบัญชีนี้ใช้งานอยู่ในแท็บของบัญชีอื่นที่มีการตั้งค่าเอ็นจิ้นต่างกัน ปิดแท็บนั้น จากนั้นเปิด Flow อีกครั้ง

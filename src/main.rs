@@ -135,7 +135,7 @@ fn first_tab(url: &str, links: &[String], tabs: &[Value], auto: bool, home: &str
         [] if kept > 0 => {
             let at = tabs.iter().position(|tab| tab["active"] == true).unwrap_or(0);
             // Tab dengan login lain tidak boleh sempat dimuat memakai login utama.
-            Some((at + 1, text(&tabs[at], "url").to_string())).filter(|(_, url)| is_http(url) && tabs[at]["slot"].as_u64().unwrap_or(0) == 0)
+            Some((at + 1, text(&tabs[at], "url").to_string())).filter(|(_, url)| is_http(url) && (tabs[at]["slot"].is_null() || tabs[at]["slot"] == 0))
         }
         [] => [url, home].into_iter().find(|url| !url.is_empty()).filter(|url| is_http(url)).map(|url| (1, url.to_string())),
         _ => None,
@@ -322,7 +322,7 @@ impl App {
                 if let Some(id) = path.strip_prefix("/ikon-extension/") {
                     return Extensions::new(icons.join("Extensions")).icon(id).map_or_else(|| serve("", true), |icon| Response::new(Cow::Owned(icon)));
                 }
-                path.strip_prefix("/ikon/").map_or_else(|| serve(path, true), |host| ikon::serve(&icons, host, false))
+                path.strip_prefix("/ikon/").map_or_else(|| serve(path, true), |host| ikon::serve(&icons, host, request.uri().query() == Some("ambil")))
             })
             .with_navigation_handler(move |url| url == page)
             .with_initialization_script(format!("window.PUFU_CONFIG = {config};"))
@@ -1086,7 +1086,33 @@ impl App {
         }
     }
 
+    /// Nomor `slot` untuk memakai login profil lain. Mesinnya memakai folder dan setelan mesin profil itu, jadi bisa berjalan bersama jendelanya.
+    fn borrow_login(&self, account: &str) -> Result<u8, String> {
+        if account == self.profiles.current {
+            return Ok(0);
+        }
+        let dir = self.profiles.lend(account).ok_or("Akun itu terkunci atau sudah dihapus.")?;
+        let at = self.ctx.lent.borrow().iter().position(|(id, _)| id == account);
+        let slot = |at: usize| tab::LENT + at as u8;
+        if at.is_some_and(|at| self.wins.values().flat_map(|w| w.tabs.values()).any(|tab| tab.slot == slot(at))) {
+            return Ok(slot(at.unwrap_or(0)));
+        }
+        // Setelannya bisa sudah berubah sejak terakhir dipakai, jadi mesinnya disiapkan lagi kalau tidak ada tab yang memakainya.
+        let env = tab::engine(&dir.join("WebView"), engine_args(&Store::new(dir.clone()).settings), false).map_err(|e| e.to_string())?;
+        let mut lent = self.ctx.lent.borrow_mut();
+        match at {
+            Some(at) => lent[at].1 = env,
+            None => lent.push((account.into(), env)),
+        }
+        Ok(slot(at.unwrap_or(lent.len() - 1)))
+    }
+
     fn tab_call(&mut self, win: u32, id: &str, action: &str, a: &Value) -> Value {
+        let account = match a["slot"].as_str().filter(|_| action == "create").map(|account| self.borrow_login(account)) {
+            Some(Ok(slot)) => Some(slot),
+            Some(Err(error)) => return json!({"error": error}),
+            None => None,
+        };
         let (theme, dark) = (self.theme(), self.store.settings["forceDark"] == true);
         let busy = action == "close" && self.downloading().contains(&(win, id.to_string()));
         let opened = match self.pending.remove(text(a, "opened")) {
@@ -1096,7 +1122,7 @@ impl App {
         let Some(w) = self.wins.get_mut(&win) else { return Value::Null };
         if action == "create" {
             let private = w.private || a["private"] == true;
-            let slot = if private { 0 } else { a["slot"].as_u64().filter(|slot| (2..=SLOTS as u64).contains(slot)).unwrap_or(0) as u8 };
+            let slot = if private { 0 } else { a["slot"].as_u64().filter(|slot| (2..=SLOTS as u64).contains(slot)).map(|slot| slot as u8).or(account).unwrap_or(0) };
             let scripts = if private { vec![] } else { self.scripts.sources() };
             let early = w.early.take();
             if early.is_some() { self.ctx.first.take(); }
@@ -1133,6 +1159,7 @@ impl App {
                     w.layout = Value::Null; // UI mungkin sudah mengirim posisi sebelum tab ini ada.
                     json!(true)
                 }
+                Err(_) if slot >= tab::LENT => json!({"error": "akun itu terbuka dengan setelan mesin yang berbeda. Tutup jendelanya, lalu coba lagi."}),
                 Err(error) => json!({"error": error}),
             };
         }
@@ -1248,6 +1275,17 @@ impl App {
                     ctx.send(Ev::Reply(win, id, serde_json::from_str::<Value>(&result).map_or(Value::Null, |result| result["data"].clone())));
                     Ok(())
                 }))),
+                // Klik sungguhan di titik halaman. Perintahnya berurutan, jadi cukup menunggu yang terakhir.
+                "agent.mouse" => {
+                    let core = tab.ok_or_else(missing)?;
+                    let at = |kind: &str| json!({"type": kind, "x": a[1], "y": a[2], "button": if kind == "mouseMoved" { "none" } else { "left" }, "clickCount": 1});
+                    tab::devtools(&core, "Input.dispatchMouseEvent", at("mouseMoved"))?;
+                    tab::devtools(&core, "Input.dispatchMouseEvent", at("mousePressed"))?;
+                    core.CallDevToolsProtocolMethod(windows::core::w!("Input.dispatchMouseEvent"), &HSTRING::from(at("mouseReleased").to_string()), &CallDevToolsProtocolMethodCompletedHandler::create(Box::new(move |result, _| {
+                        ctx.send(Ev::Reply(win, id, json!(result.is_ok())));
+                        Ok(())
+                    })))
+                }
                 "page.savePage" => tab.ok_or_else(missing)?.cast::<ICoreWebView2_25>()?.ShowSaveAsUI(&ShowSaveAsUICompletedHandler::create(Box::new(move |result, status| {
                     ctx.send(Ev::Reply(win, id, json!({"saved": result.is_ok() && status == COREWEBVIEW2_SAVE_AS_UI_RESULT_SUCCESS})));
                     Ok(())
@@ -1362,7 +1400,7 @@ impl App {
                 if missing { update::filters(self.ctx.proxy.clone(), &self.profiles.root, true) }
                 *self.ctx.shortcuts.borrow_mut() = tab::shortcuts(settings);
                 if a[0].get("dnsServer").is_some() || a[0].get("dnsStrict").is_some() { net::dns::set(text(settings, "dnsServer"), settings["dnsStrict"] == true) }
-                agen::serve(settings["agentAccess"] == true && !self.profiles.is_guest(), &self.profiles.root, &self.ctx.proxy);
+                agen::serve(settings["agentAccess"] == true && !self.profiles.is_guest(), &self.profiles.dir(), &self.ctx.proxy);
                 let blocked = guard::clean_all(&settings["blockedSites"]);
                 let changed = self.ctx.guard.borrow().blocked != blocked;
                 self.ctx.guard.borrow_mut().blocked = blocked;
@@ -1546,7 +1584,7 @@ impl App {
                     self.reply(win, id, &Value::Null);
                     return;
                 }
-                if matches!(method.as_str(), "tab.eval" | "tab.eval-async" | "page.capture" | "agent.snapshot" | "page.savePage" | "data.tabMemory" | "site.cookies" | "site.clear") {
+                if matches!(method.as_str(), "tab.eval" | "tab.eval-async" | "page.capture" | "agent.snapshot" | "agent.mouse" | "page.savePage" | "data.tabMemory" | "site.cookies" | "site.clear") {
                     if self.later(win, id, &method, &a).is_err() {
                         self.reply(win, id, &Value::Null);
                     }
@@ -2077,7 +2115,7 @@ fn main() {
     }
     let profiles = Profiles::start();
     if util::flags().any(|flag| flag == "--mcp") {
-        agen::run(&profiles.root);
+        agen::run(&profiles);
         return;
     }
     let Some(signal) = profiles.claim() else { return };
@@ -2122,7 +2160,7 @@ fn main() {
     }
     net::dns::set(text(&store.settings, "dnsServer"), store.settings["dnsStrict"] == true);
     engine_dns(&dir.join("WebView").join("EBWebView"), &store.settings);
-    let ctx = Rc::new(Ctx { proxy: events.create_proxy(), env: OnceCell::new(), adblock: RefCell::new(Adblock::new(&store.settings)), guard: RefCell::new(Guard::new(dir.join("locks.json"))), certs: RefCell::default(), first: RefCell::default(), shortcuts: RefCell::new(tab::shortcuts(&store.settings)), dir: dir.clone() });
+    let ctx = Rc::new(Ctx { proxy: events.create_proxy(), env: OnceCell::new(), lent: RefCell::default(), adblock: RefCell::new(Adblock::new(&store.settings)), guard: RefCell::new(Guard::new(dir.join("locks.json"))), certs: RefCell::default(), first: RefCell::default(), shortcuts: RefCell::new(tab::shortcuts(&store.settings)), dir: dir.clone() });
     let mut app = App {
         ctx, store,
         vault: Vault::new(dir.join("vault.json")),
@@ -2134,18 +2172,18 @@ fn main() {
     app.ctx.guard.borrow_mut().blocked = guard::clean_all(&app.store.settings["blockedSites"]);
     app.extensions.upgrade();
     // Mesin web butuh paling lama untuk menyala, jadi dimulai selagi jendelanya masih dibuat.
-    if let Ok(env) = tab::engine(&dir.join("WebView"), engine_args(&app.store.settings)) {
+    if let Ok(env) = tab::engine(&dir.join("WebView"), engine_args(&app.store.settings), true) {
         let _ = app.ctx.env.set(env);
     }
     // Sebelum jendela: halaman pertama dimuat sangat awal dan harus sudah kena saringan.
     if app.profiles.current != profiles::PICKER && app.store.settings["filterLists"] == true && app.store.settings["adblockEnabled"] == true { update::filters(app.ctx.proxy.clone(), &app.profiles.root, false) }
     if let Err(error) = app.new_window(&events, false, "", None) {
-        rfd::MessageDialog::new().set_title("Flow Browser").set_description(format!("{}\n\n{error}", bahasa::t("Flow tidak bisa dibuka. Pastikan Microsoft Edge WebView2 Runtime terpasang."))).show();
+        rfd::MessageDialog::new().set_title("Flow Browser").set_description(format!("{}\n\n{error}", bahasa::t(if error.contains("0x8007139F") { "Login akun ini sedang dipakai di tab akun lain dengan setelan mesin yang berbeda. Tutup tab itu, lalu buka Flow lagi." } else { "Flow tidak bisa dibuka. Pastikan Microsoft Edge WebView2 Runtime terpasang." }))).show();
         return;
     }
     tab::cool();
     if app.profiles.current != profiles::PICKER {
-        agen::serve(app.store.settings["agentAccess"] == true && !app.profiles.is_guest(), &app.profiles.root, &app.ctx.proxy);
+        agen::serve(app.store.settings["agentAccess"] == true && !app.profiles.is_guest(), &app.profiles.dir(), &app.ctx.proxy);
         update::schedule(app.ctx.proxy.clone());
         if !app.profiles.is_guest() { sinkron::schedule(app.ctx.proxy.clone()) }
     }
@@ -2161,7 +2199,7 @@ fn main() {
         }
     });
     app.downloads.iter().filter(|d| d.ended.is_none()).filter_map(|d| d.fast.as_ref()).for_each(|job| job.cancel());
-    agen::serve(false, &app.profiles.root, &app.ctx.proxy);
+    agen::serve(false, &app.profiles.dir(), &app.ctx.proxy);
     let App { profiles, ctx, restart, signal, .. } = app;
     drop(ctx);
     signal.into_iter().for_each(Profiles::release);

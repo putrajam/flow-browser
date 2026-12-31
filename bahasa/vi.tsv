@@ -1298,7 +1298,13 @@ Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah
 {0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	{0} bộ nhớ của máy tính này. Ứng dụng Flow sử dụng {1}, phần còn lại là công cụ web.
 Tab tidur: {0}. Belum dimuat: {1}.	Các tab đang ngủ: {0}. Chưa được tải: {1}.
 Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	Tính năng tăng tốc phần cứng bị tắt nên trò chơi 3D sẽ chậm. Bật nó lên bên dưới.
-Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	Chia màn hình có một nút thanh công cụ: hai trang cạnh nhau chỉ bằng một cú nhấp chuột và một cú nhấp chuột khác sẽ kết thúc trang đó.
-Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	Các tab bên ẩn tự động giờ đóng mở mượt mà.
-Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	Trong khi tải tab mới, trình giữ chỗ của tab đó đã có sẵn hình dạng của trang tab mới mà bạn thiết lập.
-Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	Cài đặt, Hiệu suất: thước đo bộ nhớ, tùy chọn giảm tốc độ ghi vào SSD và khả năng tăng tốc phần cứng mà bạn có thể tắt.
+Buka tab dengan login akun Flow lain: klik kanan tab, lalu pilih akunnya. Semua situs di tab itu memakai login akun tersebut.	Mở một tab có thông tin đăng nhập của một tài khoản Flow khác: nhấp chuột phải vào tab và chọn tài khoản. Mọi trang web trong tab đó đều sử dụng thông tin đăng nhập của tài khoản đó.
+Layar terbagi juga ada di menu titik tiga.	Chia màn hình cũng có trong menu ba chấm.
+Agen AI lewat MCP bisa menunggu halaman, menjalankan beberapa langkah sekaligus, dan memilih profil. Buka ulang aplikasi AI-mu supaya alat barunya terbaca.	Tác nhân AI sử dụng MCP có thể đợi một trang, chạy nhiều bước cùng một lúc và chọn một hồ sơ. Khởi động lại ứng dụng AI của bạn để nó tìm thấy các công cụ mới.
+Gambar di tombol dan pilihan AI tampil lagi.	Hình ảnh trên nút AI và lựa chọn AI hiển thị lại.
+Buka dengan akun {0}	Mở bằng tài khoản {0}
+Memakai login akun {0}	Sử dụng thông tin đăng nhập của tài khoản {0}
+Akun lain	Tài khoản khác
+Akun itu terkunci atau sudah dihapus.	Tài khoản đó đã bị khóa hoặc đã bị xóa.
+akun itu terbuka dengan setelan mesin yang berbeda. Tutup jendelanya, lalu coba lagi.	tài khoản đó được mở với các cài đặt công cụ khác nhau. Đóng cửa sổ của nó rồi thử lại.
+Login akun ini sedang dipakai di tab akun lain dengan setelan mesin yang berbeda. Tutup tab itu, lalu buka Flow lagi.	Thông tin đăng nhập của tài khoản này đang được sử dụng trong tab của tài khoản khác với cài đặt công cụ khác. Đóng tab đó rồi mở lại Flow.

@@ -1298,7 +1298,13 @@ Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah
 {0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	{0} of this computer's memory. The Flow app uses {1}, the rest is the web engine.
 Tab tidur: {0}. Belum dimuat: {1}.	Tabs asleep: {0}. Not loaded: {1}.
 Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	Hardware acceleration is off, so 3D games will be slow. Turn it on below.
-Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	Split screen has a toolbar button: two pages side by side in one click, and another click ends it.
-Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	The auto-hiding side tabs now open and close smoothly.
-Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	While a new tab loads, its placeholder already has the shape of the new tab page you set up.
-Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	Settings, Performance: a memory gauge, an option to reduce SSD writes, and hardware acceleration you can turn off.
+Buka tab dengan login akun Flow lain: klik kanan tab, lalu pilih akunnya. Semua situs di tab itu memakai login akun tersebut.	Open a tab with the logins of another Flow account: right-click a tab and choose the account. Every site in that tab uses that account's logins.
+Layar terbagi juga ada di menu titik tiga.	Split screen is also in the three-dot menu.
+Agen AI lewat MCP bisa menunggu halaman, menjalankan beberapa langkah sekaligus, dan memilih profil. Buka ulang aplikasi AI-mu supaya alat barunya terbaca.	AI agents using MCP can wait for a page, run several steps at once, and choose a profile. Restart your AI app so it finds the new tools.
+Gambar di tombol dan pilihan AI tampil lagi.	The pictures on the AI button and AI choices show again.
+Buka dengan akun {0}	Open with account {0}
+Memakai login akun {0}	Uses the logins of account {0}
+Akun lain	Another account
+Akun itu terkunci atau sudah dihapus.	That account is locked or was removed.
+akun itu terbuka dengan setelan mesin yang berbeda. Tutup jendelanya, lalu coba lagi.	that account is open with different engine settings. Close its window, then try again.
+Login akun ini sedang dipakai di tab akun lain dengan setelan mesin yang berbeda. Tutup tab itu, lalu buka Flow lagi.	This account's logins are in use in another account's tab with different engine settings. Close that tab, then open Flow again.

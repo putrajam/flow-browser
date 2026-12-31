@@ -29,7 +29,7 @@ module.exports = (name, port, settings) => {
     // Tunggu keadaan, bukan jeda tetap: laptop yang sibuk tidak boleh membuat uji gagal palsu.
     const sampai = async (e, ms = 10000) => { for (const t = Date.now(); Date.now() - t < ms; await sleep(100)) if (await js('index.html', e).catch(() => false)) return true; return false; };
     process.on('exit', () => { if (p && p.exitCode === null) p.kill(); try { fs.rmSync(dir, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 }); } catch { /* Masih dipegang mesin web; aman dihapus kapan saja. */ } });
-    return { pid: () => p.pid, sampai, sleep, on, js, list, dir, siap, muat, ui: (e) => js('index.html', e),
+    return { args: `--remote-debugging-port=${port} --disable-backgrounding-occluded-windows `, pid: () => p.pid, sampai, sleep, on, js, list, dir, siap, muat, ui: (e) => js('index.html', e),
         start: (env = {}, exe = EXE) => { p = spawn(exe, [`--user-data-dir=${dir}`, '--profile=default'], { env: { ...process.env, ...(TAMPIL ? {} : { FLOW_LUAR: '1' }), ...env, WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS: `--remote-debugging-port=${port} --disable-backgrounding-occluded-windows ${env.ARGUMEN || ''}` }, stdio: 'ignore' }); return Date.now(); },
         // Foto butuh beberapa detik tiap lembar, jadi hanya diambil kalau diminta: FOTO=1.
         shot: (n) => process.env.FOTO && console.log(n, execFileSync('powershell', ['-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', path.join(__dirname, 'isi.ps1'), '-ProcId', p.pid, '-Out', path.join(out, `${n}.png`)], { encoding: 'utf8' }).trim()),

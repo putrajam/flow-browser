@@ -1298,7 +1298,13 @@ Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah
 {0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	{0} des Arbeitsspeichers dieses Computers. Die Flow-App verwendet {1}, der Rest ist die Web-Engine.
 Tab tidur: {0}. Belum dimuat: {1}.	Tabs schlafen: {0}. Nicht geladen: {1}.
 Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	Die Hardwarebeschleunigung ist deaktiviert, sodass 3D-Spiele langsam sind. Schalten Sie es unten ein.
-Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	Der geteilte Bildschirm verfügt über eine Symbolleistenschaltfläche: Mit einem Klick können Sie zwei Seiten nebeneinander anzeigen und mit einem weiteren Klick beenden.
-Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	Die automatisch ausgeblendeten Seitenlaschen lassen sich jetzt reibungslos öffnen und schließen.
-Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	Während ein neuer Tab geladen wird, hat sein Platzhalter bereits die Form der neuen Tab-Seite, die Sie eingerichtet haben.
-Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	Einstellungen, Leistung: eine Speicheranzeige, eine Option zum Reduzieren von SSD-Schreibvorgängen und eine Hardwarebeschleunigung, die Sie deaktivieren können.
+Buka tab dengan login akun Flow lain: klik kanan tab, lalu pilih akunnya. Semua situs di tab itu memakai login akun tersebut.	Öffnen Sie eine Registerkarte mit den Anmeldedaten eines anderen Flow-Kontos: Klicken Sie mit der rechten Maustaste auf eine Registerkarte und wählen Sie das Konto aus. Jede Site in dieser Registerkarte verwendet die Logins dieses Kontos.
+Layar terbagi juga ada di menu titik tiga.	Der geteilte Bildschirm befindet sich auch im Dreipunktmenü.
+Agen AI lewat MCP bisa menunggu halaman, menjalankan beberapa langkah sekaligus, dan memilih profil. Buka ulang aplikasi AI-mu supaya alat barunya terbaca.	KI-Agenten, die MCP verwenden, können auf eine Seite warten, mehrere Schritte gleichzeitig ausführen und ein Profil auswählen. Starten Sie Ihre KI-App neu, damit sie die neuen Tools findet.
+Gambar di tombol dan pilihan AI tampil lagi.	Die Bilder auf der AI-Schaltfläche und den AI-Auswahlmöglichkeiten werden erneut angezeigt.
+Buka dengan akun {0}	Mit Konto {0} eröffnen
+Memakai login akun {0}	Verwendet die Logins des Kontos {0}
+Akun lain	Ein anderes Konto
+Akun itu terkunci atau sudah dihapus.	Dieses Konto ist gesperrt oder wurde entfernt.
+akun itu terbuka dengan setelan mesin yang berbeda. Tutup jendelanya, lalu coba lagi.	Dieses Konto ist mit anderen Engine-Einstellungen geöffnet. Schließen Sie das Fenster und versuchen Sie es erneut.
+Login akun ini sedang dipakai di tab akun lain dengan setelan mesin yang berbeda. Tutup tab itu, lalu buka Flow lagi.	Die Anmeldedaten dieses Kontos werden auf der Registerkarte eines anderen Kontos mit anderen Engine-Einstellungen verwendet. Schließen Sie diese Registerkarte und öffnen Sie Flow erneut.

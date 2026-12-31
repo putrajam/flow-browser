@@ -45,7 +45,7 @@ const ONBOARDING = [
     { scene: 'cari', glyph: 'search', title: 'Mencari lewat apa?', text: 'Dipakai di kotak alamat dan beranda.', build: () => [
         onboardingChoice('Mesin pencari', Object.fromEntries(Object.entries(SEARCH_ENGINES).map(([id, { name }]) => [id, name])), () => App.settings.searchEngine, (value) => setSetting('searchEngine', value))] },
     { scene: 'ai', glyph: 'chat', title: 'Bertanya ke AI mana?', text: 'Jadi tombol di beranda. Akunnya tetap akunmu sendiri di situs itu.', build: () => [
-        onboardingChoice('Tombol Tanya AI membuka', Object.fromEntries(Object.entries(AI_PROVIDERS).map(([id, { name }]) => [id, name])), () => App.settings.aiProvider, (value) => setSetting('aiProvider', value), (id) => siteIcon(AI_PROVIDERS[id].url))] },
+        onboardingChoice('Tombol Tanya AI membuka', Object.fromEntries(Object.entries(AI_PROVIDERS).map(([id, { name }]) => [id, name])), () => App.settings.aiProvider, (value) => setSetting('aiProvider', value), (id) => AI_PROVIDERS[id].url)] },
     { scene: 'agen', glyph: 'bolt', title: 'Agen AI bisa memakai Flow.', text: 'Lewat MCP, Claude, Cursor, dan aplikasi AI lain bisa membuka situs, membaca, mengeklik, dan mengetik di tabnya sendiri. Sandi dan kartu tidak bisa diisinya.', build: () => {
         if (pufu.config.isGuest) return [];
         const row = document.createElement('div');
@@ -104,7 +104,7 @@ function onboardingChoice(label, options, read, write, icon) {
     const buttons = Object.entries(options).map(([value, name]) => {
         const button = settingButton(name, async () => { await write(value); mark(); });
         button.dataset.value = value;
-        if (icon) button.prepend(Object.assign(new Image(), { src: icon(value), alt: '' }));
+        if (icon) button.prepend(showIcon(Object.assign(new Image(), { alt: '' }), icon(value)));
         return button;
     });
     const mark = () => buttons.forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.value === String(read()))));

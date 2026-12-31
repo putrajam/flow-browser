@@ -254,10 +254,10 @@ const updateText = () => ({
 
 // Tulis ulang tiap rilis. Tampil sekali setelah pengguna memakai versi ini.
 const NEWS = [
-    'Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.',
-    'Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.',
-    'Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.',
-    'Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.'
+    'Buka tab dengan login akun Flow lain: klik kanan tab, lalu pilih akunnya. Semua situs di tab itu memakai login akun tersebut.',
+    'Layar terbagi juga ada di menu titik tiga.',
+    'Agen AI lewat MCP bisa menunggu halaman, menjalankan beberapa langkah sekaligus, dan memilih profil. Buka ulang aplikasi AI-mu supaya alat barunya terbaca.',
+    'Gambar di tombol dan pilihan AI tampil lagi.'
 ];
 
 async function tellNews() {

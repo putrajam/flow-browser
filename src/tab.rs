@@ -65,6 +65,8 @@ unsafe impl Send for UserEvent {}
 pub struct Ctx {
     pub proxy: EventLoopProxy<UserEvent>,
     pub env: OnceCell<ICoreWebView2Environment>,
+    /// Mesin web milik profil lain yang loginnya dipakai di tab sini. Urutannya menjadi nomor `slot` mulai `LENT`, jadi tidak pernah dihapus.
+    pub lent: RefCell<Vec<(String, ICoreWebView2Environment)>>,
     pub adblock: RefCell<Adblock>,
     pub guard: RefCell<Guard>,
     pub certs: RefCell<HashSet<String>>,
@@ -247,7 +249,7 @@ pub fn cool() {
 }
 
 /// Mesin web untuk satu proses. Semua WebView2 di proses ini memakai argumen yang sama.
-pub fn engine(dir: &std::path::Path, args: String) -> Result<ICoreWebView2Environment, webview2_com::Error> {
+pub fn engine(dir: &std::path::Path, args: String, warm: bool) -> Result<ICoreWebView2Environment, webview2_com::Error> {
     let (tx, rx) = std::sync::mpsc::channel();
     let options = CoreWebView2EnvironmentOptions::default();
     unsafe {
@@ -265,6 +267,9 @@ pub fn engine(dir: &std::path::Path, args: String) -> Result<ICoreWebView2Enviro
         }))).map_err(webview2_com::Error::WindowsError)?;
     }
     let env = webview2_com::wait_with_pump(rx)?.map_err(webview2_com::Error::WindowsError)?;
+    if !warm {
+        return Ok(env);
+    }
     // Membuat env saja belum menyalakan prosesnya. Permintaan pertama ini yang menyalakan. Hasilnya ditutup `cool` sesudah tab pertama ada, supaya mesinnya tidak sempat berhenti.
     unsafe {
         let _ = env.CreateCoreWebView2Controller(windows::Win32::UI::WindowsAndMessaging::HWND_MESSAGE, &CreateCoreWebView2ControllerCompletedHandler::create(Box::new(|_, spare| {
@@ -275,6 +280,9 @@ pub fn engine(dir: &std::path::Path, args: String) -> Result<ICoreWebView2Enviro
     Ok(env)
 }
 
+/// Nomor `slot` pertama untuk login profil lain (`Ctx.lent`).
+pub const LENT: u8 = 10;
+
 /// Nama profil mesin web. Foldernya di EBWebView diberi awalan WV2Profile_ oleh mesin.
 pub fn slot_name(slot: u8) -> String {
     format!("login-{slot}")
@@ -282,7 +290,10 @@ pub fn slot_name(slot: u8) -> String {
 
 #[allow(clippy::too_many_arguments)]
 pub fn create(ctx: &Rc<Ctx>, window: &Window, win: u32, id: &str, url: &str, private: bool, slot: u8, theme: wry::Theme, dark: bool, scripts: &[(String, bool, String)], side: Option<&str>) -> Result<Tab, String> {
-    let env = ctx.env.get().ok_or("mesin web belum siap")?.clone();
+    let env = match slot.checked_sub(LENT) {
+        Some(at) => ctx.lent.borrow().get(at as usize).map(|(_, env)| env.clone()),
+        None => ctx.env.get().cloned(),
+    }.ok_or("mesin web belum siap")?;
     let home = Rc::new(Cell::new(win));
     let (page_ctx, page_tab, page_home, dir) = (ctx.clone(), id.to_string(), home.clone(), ctx.dir.clone());
     let quiet = Rc::new(Cell::new(0u64));
@@ -292,7 +303,7 @@ pub fn create(ctx: &Rc<Ctx>, window: &Window, win: u32, id: &str, url: &str, pri
     if let Some(active) = side {
         builder = builder.with_initialization_script(side_script(active));
     }
-    if slot > 0 {
+    if (1..LENT).contains(&slot) {
         builder = builder.with_profile_name(slot_name(slot));
     }
     let view = builder

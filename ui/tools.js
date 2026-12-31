@@ -154,8 +154,8 @@ function zoomStepper() {
 /** Nomor login tab ini. Nomor lain membuka situs yang sama di tab sebelahnya. */
 function loginPicker() {
     const box = Object.assign(document.createElement('div'), { className: 'stepper' });
-    box.append(...LOGINS.map((slot) => {
-        const button = settingButton(String(slot || 1), () => { closeExtensionPanels(); openLogin(App.activeId, slot); });
+    box.append(...allLogins().map((slot) => {
+        const button = settingButton(String(loginMark(slot || 1)), () => { closeExtensionPanels(); openLogin(App.activeId, slot); });
         const own = slot === activeWebview().login;
         button.disabled = own;
         button.setAttribute('aria-pressed', String(own));

@@ -315,7 +315,7 @@ function createTab(url = HOME_PAGE, options = {}) {
 
     attachWebviewEvents(id, webview, element);
     if (wind) startWind(id, webview, element);
-    if (slot) element.querySelector('.close-tab').before(Object.assign(document.createElement('b'), { className: 'login-ke', textContent: slot, title: `Login ke-${slot}, terpisah dari tab lain`, style: `background: var(--login-${slot}, #404040)` }));
+    if (slot) element.querySelector('.close-tab').before(Object.assign(document.createElement('b'), { className: 'login-ke', ariaLabel: loginNote(slot), textContent: loginMark(slot), title: loginNote(slot), style: `background: var(--login-${slot}, #404040)` }));
     // Tab yang dibuka dari tab agen tetap milik agen.
     webview.agent = Boolean(options.agent || $(options.opener)?.agent);
     if (page) { webview.trail = { pages: [page], at: 0, own: true }; setPage(webview, page); }
@@ -624,7 +624,15 @@ function duplicateTab(id) {
 
 /** Login terpisah dalam satu profil: tiap nomor punya cookie sendiri. 0 = login utama. */
 const LOGINS = [0, 2, 3];
-const loginName = (slot) => (slot ? `Buka dengan login ke-${slot}` : 'Buka dengan login utama');
+/** Akun (profil) lain yang loginnya bisa dipakai di tab ini: nomor loginnya adalah id akunnya. Diisi refreshProfileButton. */
+let accounts = [];
+const isAccount = (slot) => typeof slot === 'string' && /^(default|[0-9a-f]{12})$/.test(slot);
+const accountOf = (slot) => accounts.find((item) => item.id === slot) || { name: 'Akun lain', color: 0 };
+const allLogins = () => [...LOGINS, ...accounts.map((item) => item.id)];
+const otherLogins = (webview) => (canSwitchLogin(webview) ? allLogins().filter((slot) => slot !== webview.login) : []);
+const loginName = (slot) => (isAccount(slot) ? `Buka dengan akun ${accountOf(slot).name}` : slot ? `Buka dengan login ke-${slot}` : 'Buka dengan login utama');
+const loginNote = (slot) => (isAccount(slot) ? `Memakai login akun ${accountOf(slot).name}` : `Login ke-${slot}, terpisah dari tab lain`);
+const loginMark = (slot) => (isAccount(slot) ? Array.from(accountOf(slot).name)[0].toUpperCase() : slot);
 const canSwitchLogin = (webview) => Boolean(webview && !App.isPrivate && !webview.wind && !webview.page);
 
 function openLogin(id, slot) {
@@ -1184,6 +1192,7 @@ function saveTabs() {
                 pinned: entry.element.classList.contains('pinned'),
                 active: id === App.activeId,
                 slot: entry.webview.login,
+                agent: entry.webview.agent,
                 group: tabGroups.get(entry.element.dataset.group)
             };
         })

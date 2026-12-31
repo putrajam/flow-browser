@@ -195,7 +195,7 @@ impl Store {
 
     pub fn save_session(&self, tabs: &Value) {
         let tabs: Vec<Value> = tabs.as_array().into_iter().flatten().filter(|tab| ["flow://", "pufutara://"].iter().any(|scheme| text(tab, "url").starts_with(scheme)) || is_http(text(tab, "url")) && !text(tab, "url").starts_with("http://pufu.localhost/"))
-            .map(|tab| json!({"url": tab["url"], "title": if text(tab, "title").is_empty() { &tab["url"] } else { &tab["title"] }, "pinned": tab["pinned"] == true, "active": tab["active"] == true, "group": tab["group"], "slot": tab["slot"]}))
+            .map(|tab| json!({"url": tab["url"], "title": if text(tab, "title").is_empty() { &tab["url"] } else { &tab["title"] }, "pinned": tab["pinned"] == true, "active": tab["active"] == true, "group": tab["group"], "slot": tab["slot"], "agent": tab["agent"] == true}))
             .collect();
         self.save("session.json", &json!({"savedAt": now_ms(), "tabs": tabs}));
     }

@@ -191,7 +191,7 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.500-4.500"/></svg>
                 <span id="bang" hidden></span>
                 <input id="query" type="text" placeholder="Cari, ketik alamat, atau !yt lagu" aria-label="Cari atau ketik alamat" autocomplete="off" spellcheck="false" autofocus>
-                <button type="button" id="ask-ai"><img alt="" src="data:,"><span></span></button>
+                <button type="button" id="ask-ai"><img alt="" hidden><span></span></button>
             </form>
             <div id="saran" role="listbox" aria-label="Saran" hidden></div>
         </div>
@@ -369,7 +369,7 @@
         document.body.classList.toggle('center', look.homeLayout !== 'kiri');
         const ai = aiProvider(look);
         $('ask-ai').querySelector('span').textContent = `Tanya ${ai.name}`;
-        $('ask-ai').querySelector('img').src = homeIcon(ai.url);
+        showIcon($('ask-ai').querySelector('img'), ai.url);
         $('ask-ai').title = `Tanya ${ai.name}`;
         updateClock();
         drawBand();

@@ -13,6 +13,9 @@ async function refreshProfileButton() {
     const profile = App.isGuest ? GUEST_PROFILE : items.find((item) => item.id === current);
     if (!profile) return;
     activeProfile = profile;
+    accounts = App.isPrivate || App.isGuest ? [] : items.filter((item) => item.lend);
+    accounts.forEach(({ id, color }) => document.body.style.setProperty(`--login-${id}`, PROFILE_COLORS[color]));
+    document.querySelectorAll('webview').forEach(({ id, login }) => { if (isAccount(login)) { const mark = tabElement(id)?.querySelector('.login-ke'); if (mark) { mark.textContent = loginMark(login); mark.title = mark.ariaLabel = loginNote(login); } } });
     document.querySelectorAll('webview').forEach(sendProfileToHome);
     LOGINS.slice(1).forEach((slot) => document.body.style.setProperty(`--login-${slot}`, PROFILE_COLORS[loginColor(slot)]));
     $('profile-btn').title = `Profil: ${profile.name} (Ctrl+Shift+M)`;
@@ -59,14 +62,14 @@ async function sendTaskbarIcon({ name, color, icon }, many) {
 
 /** Warna login lain tidak pernah sama dengan warna profilnya. */
 const loginColor = (slot) => [1, 10, 3].filter((color) => color !== activeProfile.color)[LOGINS.indexOf(slot) - 1];
-const loginAvatar = (slot) => makeAvatar(slot ? { name: String(slot), color: loginColor(slot) } : App.isPrivate ? PRIVATE_PROFILE : activeProfile);
+const loginAvatar = (slot) => makeAvatar(isAccount(slot) ? accountOf(slot) : slot ? { name: String(slot), color: loginColor(slot) } : App.isPrivate ? PRIVATE_PROFILE : activeProfile);
 
 /** Satu gambar untuk tiap login yang tabnya terbuka; milik tab aktif di depan. Dipanggil tiap kali tab berubah. */
 function paintLogins() {
     if (!activeProfile || !App.settings) return; // applyLook memanggil lagi setelah setelan dimuat.
     const button = $('profile-btn');
     const used = new Set(allTabIds().map((id) => $(id)?.login));
-    const logins = App.settings.showLogins === false ? [0] : LOGINS.filter((slot) => !slot || used.has(slot));
+    const logins = App.settings.showLogins === false ? [0] : [0, ...[...LOGINS.slice(1), ...[...used].filter(isAccount)].filter((slot) => used.has(slot))];
     const own = activeWebview()?.login || 0;
     const state = `${logins} ${own}`;
     if (button.childElementCount && button.dataset.logins === state) return;
@@ -75,7 +78,7 @@ function paintLogins() {
     button.replaceChildren(...logins.map((slot) => {
         const avatar = loginAvatar(slot);
         avatar.classList.toggle('own', slot === own);
-        if (slot) avatar.title = `Login ke-${slot}, terpisah dari tab lain`;
+        if (slot) avatar.title = loginNote(slot);
         return avatar;
     }), Object.assign(document.createElement('span'), { className: 'profile-name', textContent: App.isPrivate ? 'Privat' : activeProfile.name }));
 }
@@ -114,7 +117,7 @@ async function accountNodes() {
     if (!App.isGuest) head.append(Object.assign(document.createElement('button'), { type: 'button', textContent: 'Ubah', onclick: () => { closeProfilePanel(); closeToolbarMenu(); editProfile(active); } }));
     const others = items.filter((item) => item.id !== current).map((item) => profileMenuItem(item.name, () => pufu.profiles.open(item.id), makeAvatar(item), item.open ? 'Sedang terbuka' : item.locked ? 'Terkunci' : ''));
     const webview = activeWebview();
-    const logins = canSwitchLogin(webview) ? LOGINS.filter((slot) => slot !== webview.login).map((slot) => profileMenuItem(loginName(slot), () => openLogin(App.activeId, slot), loginAvatar(slot))) : [];
+    const logins = otherLogins(webview).map((slot) => profileMenuItem(loginName(slot), () => openLogin(App.activeId, slot), loginAvatar(slot)));
     const modes = [
         ...(App.isPrivate ? [] : [profileMenuItem('Jendela privat', () => pufu.window.createNew({ private: true }), makeAvatar(PRIVATE_PROFILE))]),
         ...(App.isGuest ? [] : [profileMenuItem('Mode tamu', () => pufu.profiles.open('guest'), makeAvatar(GUEST_PROFILE))])];

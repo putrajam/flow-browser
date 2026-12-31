@@ -1298,7 +1298,13 @@ Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah
 {0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	Bu bilgisayarın belleğinin {0} kadarı. Flow uygulaması {1} kullanır, gerisi web motorudur.
 Tab tidur: {0}. Belum dimuat: {1}.	Uykudaki sekmeler: {0}. Yüklenmedi: {1}.
 Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	Donanım hızlandırma kapalı olduğundan 3D oyunlar yavaş olacaktır. Aşağıdan açın.
-Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	Bölünmüş ekranın bir araç çubuğu düğmesi vardır: tek tıklamayla iki sayfa yan yana gelir ve başka bir tıklamayla bu sayfa sonlandırılır.
-Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	Otomatik gizlenen yan tırnaklar artık sorunsuz bir şekilde açılıp kapanıyor.
-Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	Yeni bir sekme yüklenirken yer tutucusu zaten ayarladığınız yeni sekme sayfasının şekline sahiptir.
-Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	Ayarlar, Performans: bir bellek ölçer, SSD yazma işlemlerini azaltma seçeneği ve kapatabileceğiniz donanım hızlandırmayı.
+Buka tab dengan login akun Flow lain: klik kanan tab, lalu pilih akunnya. Semua situs di tab itu memakai login akun tersebut.	Başka bir Flow hesabının oturum açma bilgilerini içeren bir sekme açın: Bir sekmeye sağ tıklayın ve hesabı seçin. Bu sekmedeki her site o hesabın giriş bilgilerini kullanır.
+Layar terbagi juga ada di menu titik tiga.	Bölünmüş ekran da üç noktalı menüdedir.
+Agen AI lewat MCP bisa menunggu halaman, menjalankan beberapa langkah sekaligus, dan memilih profil. Buka ulang aplikasi AI-mu supaya alat barunya terbaca.	MCP kullanan AI aracıları bir sayfayı bekleyebilir, aynı anda birkaç adımı gerçekleştirebilir ve bir profil seçebilir. Yeni araçları bulması için AI uygulamanızı yeniden başlatın.
+Gambar di tombol dan pilihan AI tampil lagi.	AI düğmesindeki resimler ve AI seçenekleri yeniden gösteriliyor.
+Buka dengan akun {0}	{0} hesabıyla aç
+Memakai login akun {0}	{0} hesabının giriş bilgilerini kullanır
+Akun lain	Başka bir hesap
+Akun itu terkunci atau sudah dihapus.	Bu hesap kilitlendi veya kaldırıldı.
+akun itu terbuka dengan setelan mesin yang berbeda. Tutup jendelanya, lalu coba lagi.	bu hesap farklı motor ayarlarıyla açık. Penceresini kapatıp tekrar deneyin.
+Login akun ini sedang dipakai di tab akun lain dengan setelan mesin yang berbeda. Tutup tab itu, lalu buka Flow lagi.	Bu hesabın giriş bilgileri başka bir hesabın sekmesinde farklı motor ayarlarıyla kullanılıyor. Bu sekmeyi kapatın ve ardından Flow'u tekrar açın.

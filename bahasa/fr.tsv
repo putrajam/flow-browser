@@ -1298,7 +1298,13 @@ Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah
 {0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	{0} de la mémoire de cet ordinateur. L'application Flow utilise {1}, le reste est le moteur Web.
 Tab tidur: {0}. Belum dimuat: {1}.	Onglets endormis : {0}. Non chargé : {1}.
 Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	L'accélération matérielle est désactivée, les jeux 3D seront donc lents. Allumez-le ci-dessous.
-Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	L'écran partagé possède un bouton dans la barre d'outils : deux pages côte à côte en un seul clic, et un autre clic le termine.
-Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	Les onglets latéraux à masquage automatique s'ouvrent et se ferment désormais en douceur.
-Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	Lors du chargement d'un nouvel onglet, son espace réservé a déjà la forme de la nouvelle page à onglet que vous avez configurée.
-Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	Paramètres, performances : une jauge de mémoire, une option pour réduire les écritures SSD et une accélération matérielle que vous pouvez désactiver.
+Buka tab dengan login akun Flow lain: klik kanan tab, lalu pilih akunnya. Semua situs di tab itu memakai login akun tersebut.	Ouvrez un onglet avec les identifiants d'un autre compte Flow : cliquez avec le bouton droit sur un onglet et choisissez le compte. Chaque site de cet onglet utilise les identifiants de ce compte.
+Layar terbagi juga ada di menu titik tiga.	L'écran partagé est également dans le menu à trois points.
+Agen AI lewat MCP bisa menunggu halaman, menjalankan beberapa langkah sekaligus, dan memilih profil. Buka ulang aplikasi AI-mu supaya alat barunya terbaca.	Les agents IA utilisant MCP peuvent attendre une page, exécuter plusieurs étapes à la fois et choisir un profil. Redémarrez votre application IA pour qu'elle trouve les nouveaux outils.
+Gambar di tombol dan pilihan AI tampil lagi.	Les images sur le bouton AI et les choix AI s'affichent à nouveau.
+Buka dengan akun {0}	Ouvrir avec le compte {0}
+Memakai login akun {0}	Utilise les identifiants du compte {0}
+Akun lain	Un autre compte
+Akun itu terkunci atau sudah dihapus.	Ce compte est verrouillé ou a été supprimé.
+akun itu terbuka dengan setelan mesin yang berbeda. Tutup jendelanya, lalu coba lagi.	ce compte est ouvert avec des paramètres de moteur différents. Fermez sa fenêtre, puis réessayez.
+Login akun ini sedang dipakai di tab akun lain dengan setelan mesin yang berbeda. Tutup tab itu, lalu buka Flow lagi.	Les identifiants de ce compte sont utilisés dans l'onglet d'un autre compte avec des paramètres de moteur différents. Fermez cet onglet, puis ouvrez à nouveau Flow.

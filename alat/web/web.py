@@ -63,6 +63,7 @@ F={
 ('Folder sendiri','Pilih satu folder tetap, atau ditanya setiap kali.','')],
 'Agen AI':[
 ('Kendali lewat MCP','Claude, Cursor, dan aplikasi AI lain bisa membuka, membaca, mengeklik, dan mengisi situs lewat Flow. Mati sampai kamu menyalakannya.',''),
+('Beberapa langkah sekaligus','Agen bisa menunggu halaman dan menjalankan beberapa langkah dalam satu panggilan.',''),
 ('Tab terpisah','Agen hanya melihat tab yang ia buka sendiri. Kolom sandi dan kartu tidak bisa ia isi.','')],
 'Extension dan skrip':[
 ('Extension Chrome','Pasang dari tautan Chrome Web Store, berkas .crx, atau folder. Yang butuh fitur khusus Chrome mungkin tidak jalan.',''),
@@ -75,6 +76,7 @@ F={
 ('Pintasan buatanmu','Ganti atau matikan pintasan keyboard satu per satu.',''),
 ('Banyak profil','Login, bookmark, riwayat, extension, dan tampilan terpisah.','Ctrl+Shift+M'),
 ('Beberapa login','Dua atau tiga akun di situs yang sama, tiap tab punya login sendiri.',''),
+('Login profil lain di tab','Buka satu tab dengan semua login milik profil lain, tanpa pindah jendela.',''),
 ('Mode tamu','Untuk teman yang pinjam sebentar. Datanya dihapus setelah selesai.',''),
 ('Brankas sandi','Dienkripsi dengan satu kata sandi utama. Kalau lupa, kami pun tidak bisa membukanya.',''),
 ('Impor sandi','Pindahkan sandi dari Chrome, Edge, Firefox, atau Bitwarden lewat berkas CSV.',''),

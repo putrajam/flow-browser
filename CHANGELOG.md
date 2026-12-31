@@ -1,5 +1,13 @@
 # Changelog
 
+## 3.13.0 (2026-12-31)
+
+- Open a tab with the logins of another Flow profile: right-click a tab and choose the account. Every site in that tab uses that profile's logins. Profiles with a lock are not offered. History, bookmarks and extensions stay those of the current profile.
+- Split screen is also in the main menu.
+- MCP: 13 tools. AI apps can wait for a page, read part of it, run several steps in one call, scroll inside a box, click a point, and choose a profile. Element numbers stay the same while the page changes, clicks report what really happened, and error messages say what to do. Restart your AI app to get the new tools.
+- The pictures on the AI button and AI choices show again. Flow gets them from the AI sites themselves.
+- `AGENTS.md` and `docs/` explain the code to AI agents and contributors.
+
 ## 3.12.0 (2026-12-31)
 
 - Split screen has a toolbar button. Click it to put a new tab beside the current page, click again to end it. The button can be hidden in Settings.

@@ -1298,7 +1298,13 @@ Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah
 {0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	{0} ng memorya ng computer na ito. Ang Flow app ay gumagamit ng {1}, ang iba ay ang web engine.
 Tab tidur: {0}. Belum dimuat: {1}.	Natutulog ang mga tab: {0}. Hindi na-load: {1}.
 Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	Naka-off ang hardware acceleration, kaya magiging mabagal ang mga 3D na laro. I-on ito sa ibaba.
-Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	Ang split screen ay may toolbar button: dalawang page na magkatabi sa isang click, at isa pang click ang magtatapos dito.
-Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	Ang auto-hiding side tab ay nagbubukas at nagsasara nang maayos.
-Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	Habang naglo-load ang isang bagong tab, ang placeholder nito ay mayroon nang hugis ng bagong pahina ng tab na iyong na-set up.
-Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	Mga Setting, Pagganap: isang memory gauge, isang opsyon para bawasan ang pagsusulat ng SSD, at hardware acceleration na maaari mong i-off.
+Buka tab dengan login akun Flow lain: klik kanan tab, lalu pilih akunnya. Semua situs di tab itu memakai login akun tersebut.	Magbukas ng tab na may mga login ng isa pang Flow account: i-right click ang isang tab at piliin ang account. Ang bawat site sa tab na iyon ay gumagamit ng mga pag-login ng account na iyon.
+Layar terbagi juga ada di menu titik tiga.	Ang split screen ay nasa three-dot menu din.
+Agen AI lewat MCP bisa menunggu halaman, menjalankan beberapa langkah sekaligus, dan memilih profil. Buka ulang aplikasi AI-mu supaya alat barunya terbaca.	Ang mga ahente ng AI na gumagamit ng MCP ay maaaring maghintay para sa isang pahina, magpatakbo ng ilang hakbang nang sabay-sabay, at pumili ng isang profile. I-restart ang iyong AI app para mahanap nito ang mga bagong tool.
+Gambar di tombol dan pilihan AI tampil lagi.	Ang mga larawan sa pindutan ng AI at mga pagpipilian sa AI ay muling makikita.
+Buka dengan akun {0}	Buksan gamit ang account na {0}
+Memakai login akun {0}	Gumagamit ng mga login ng account {0}
+Akun lain	Isa pang account
+Akun itu terkunci atau sudah dihapus.	Naka-lock o inalis ang account na iyon.
+akun itu terbuka dengan setelan mesin yang berbeda. Tutup jendelanya, lalu coba lagi.	bukas ang account na iyon na may iba't ibang setting ng engine. Isara ang bintana nito, pagkatapos ay subukang muli.
+Login akun ini sedang dipakai di tab akun lain dengan setelan mesin yang berbeda. Tutup tab itu, lalu buka Flow lagi.	Ang mga pag-login ng account na ito ay ginagamit sa tab ng isa pang account na may iba't ibang mga setting ng engine. Isara ang tab na iyon, pagkatapos ay buksan muli Flow.

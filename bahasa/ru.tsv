@@ -1298,7 +1298,13 @@ Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah
 {0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	{0} памяти этого компьютера. Приложение Flow использует {1}, остальное — веб-движок.
 Tab tidur: {0}. Belum dimuat: {1}.	Вкладки спят: {0}. Не загружено: {1}.
 Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	Аппаратное ускорение отключено, поэтому 3D-игры будут работать медленно. Включите его ниже.
-Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	На разделенном экране есть кнопка на панели инструментов: две страницы рядом в один клик, а еще один щелчок завершает работу.
-Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	Автоматически скрывающиеся боковые вкладки теперь открываются и закрываются плавно.
-Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	Пока загружается новая вкладка, ее заполнитель уже имеет форму страницы новой вкладки, которую вы настроили.
-Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	Настройки, Производительность: индикатор памяти, возможность уменьшить количество операций записи на SSD и аппаратное ускорение, которое можно отключить.
+Buka tab dengan login akun Flow lain: klik kanan tab, lalu pilih akunnya. Semua situs di tab itu memakai login akun tersebut.	Откройте вкладку с логинами другой учетной записи Flow: щелкните вкладку правой кнопкой мыши и выберите учетную запись. Каждый сайт на этой вкладке использует логины этой учетной записи.
+Layar terbagi juga ada di menu titik tiga.	Разделение экрана есть и в трехточечном меню.
+Agen AI lewat MCP bisa menunggu halaman, menjalankan beberapa langkah sekaligus, dan memilih profil. Buka ulang aplikasi AI-mu supaya alat barunya terbaca.	Агенты ИИ, использующие MCP, могут дождаться страницы, выполнить несколько шагов одновременно и выбрать профиль. Перезапустите приложение AI, чтобы оно обнаружило новые инструменты.
+Gambar di tombol dan pilihan AI tampil lagi.	Изображения на кнопке AI и выборе AI отображаются снова.
+Buka dengan akun {0}	Открыть с учетной записью {0}
+Memakai login akun {0}	Использует логины учетной записи {0}
+Akun lain	Другой аккаунт
+Akun itu terkunci atau sudah dihapus.	Эта учетная запись заблокирована или удалена.
+akun itu terbuka dengan setelan mesin yang berbeda. Tutup jendelanya, lalu coba lagi.	этот аккаунт открыт с другими настройками движка. Закройте окно и повторите попытку.
+Login akun ini sedang dipakai di tab akun lain dengan setelan mesin yang berbeda. Tutup tab itu, lalu buka Flow lagi.	Логины этой учетной записи используются на вкладке другой учетной записи с другими настройками движка. Закройте эту вкладку, затем снова откройте Flow.

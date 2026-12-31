@@ -45,7 +45,7 @@ const RTL = document.documentElement.dir === 'rtl';
         scripts: group('scripts', ['list', 'code', 'fetch', 'put', 'remove', 'setEnabled', 'forget']),
         site: group('site', ['cookies', 'clear', 'permissions', 'permit']),
         tools: group('tools', ['qr', 'dnsTest', 'translate', 'language', 'clipboard']),
-        agent: group('agent', ['reply', 'snapshot']),
+        agent: group('agent', ['reply', 'snapshot', 'mouse']),
         clip: group('clip', ['start', 'ready']),
         data: group('data', ['clear', 'adblockStats', 'tabMemory']),
         permissions: { respond },
@@ -155,7 +155,7 @@ const RTL = document.documentElement.dir === 'rtl';
         const paired = kind === 'tab' && split?.ids.includes(tab.id);
         const entries = given || (kind === 'tab' ? [
             ['Tab baru di sebelahnya', { command: 'tab-new-beside' }], ['Muat ulang', { command: 'tab-reload' }], ['Duplikat', { command: 'tab-duplicate' }],
-            ...(canSwitchLogin(document.getElementById(tab.id)) ? LOGINS.filter((slot) => slot !== document.getElementById(tab.id).login).map((slot) => [loginName(slot), { command: 'tab-login', slot }]) : []),
+            ...otherLogins(document.getElementById(tab.id)).map((slot) => [loginName(slot), { command: 'tab-login', slot }]),
             [tab.pinned ? 'Lepas sematan' : 'Sematkan tab', { command: 'tab-toggle-pin' }],
             [tab.muted ? 'Bunyikan tab' : 'Bisukan tab', { command: 'tab-toggle-mute' }], null,
             ['Masukkan ke grup baru', { command: 'tab-group-new' }],

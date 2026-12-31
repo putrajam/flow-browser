@@ -211,6 +211,7 @@ function toggleToolbarMenu() {
         showMenuAccounts(false);
         setTimeout(paintMemory);
         const url = currentUrl(), site = isHttp(url);
+        $('menu-split').textContent = splitShown() ? 'Akhiri layar terbagi' : 'Layar terbagi';
         $('menu-host').textContent = site ? hostOf(url).replace(/^www\./, '') : '';
         $('menu-page-tools').querySelectorAll('button:not([data-command="clip"])').forEach((button) => { button.disabled = !site; });
         if (!App.isPrivate && !App.isGuest && App.settings.askDefault) pufu.browser.isDefault().then((ours) => $('menu-default-btn').classList.toggle('hidden', ours));

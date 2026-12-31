@@ -141,6 +141,19 @@ const SUGGEST_ICONS = {
 /** Ikon yang disimpan Flow saat situsnya dibuka (src/ikon.rs). Yang belum pernah dibuka tidak punya ikon. */
 const siteIcon = (url) => { try { if (/^(putraazzamelfathin\.pages\.dev|pufutara\.vercel\.app)$/.test(new URL(url).host)) return 'assets/logo.svg'; const { hostname, protocol } = new URL(url); return /^https?:$/.test(protocol) ? `/ikon/${hostname.replace(/^www\./, '')}` : ''; } catch (error) { return ''; } };
 
+/** Pasang ikon situs pilihan pengguna. Selama belum ada gambarnya disembunyikan, bukan tampil rusak; dicoba lagi selagi ikonnya diunduh. */
+function showIcon(image, url) {
+    const icon = siteIcon(url), waits = [1500, 4000, 9000];
+    const load = () => { if (image.dataset.icon === url) image.src = icon.startsWith('/ikon/') ? `${icon}?ambil#${waits.length}` : icon; };
+    if (image.dataset.icon === url) return image;
+    image.dataset.icon = url;
+    image.hidden = true;
+    image.onload = () => { image.hidden = false; };
+    image.onerror = () => { image.hidden = true; if (waits.length) setTimeout(load, waits.shift()); };
+    load();
+    return image;
+}
+
 const suggestSvg = (name) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${SUGGEST_ICONS[name]}</svg>`;
 
 function renderSuggestions(box, items, selected, onPick, { edit, remove }) {

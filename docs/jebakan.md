@@ -1,0 +1,41 @@
+# Jebakan yang sudah pernah kena
+
+Jangan dibaca semua. Cari nama berkas, fungsi, atau topik yang sedang diubah, misalnya `grep -n -i "extension" docs/jebakan.md`.
+
+- wry memasang pendengar `NewWindowRequested` sendiri yang menandai semua sudah ditangani; pendengar kita harus mengembalikannya.
+- `facebook.net` tidak boleh diblokir: login Facebook memakainya.
+- Bilah cari dan panel pojok kanan berebut tempat: membuka satu menutup yang lain (`openFindBar`, `openPanel`).
+- Sesi WinHTTP yang ditutup sebelum isi dibaca memberi error kosong. Kini dijaga compiler lewat masa pinjam `Answer<'a>`.
+- Flag baris perintah untuk DoH tidak dipatuhi WebView2; harus lewat `Local State` sebelum mesin menyala. DNS baru untuk halaman berlaku setelah dibuka ulang.
+- Semua WebView2 dalam satu proses harus memakai argumen browser yang sama; karena itu `saveMemory` dan `stopAutoplay` juga butuh buka ulang.
+- Tab yang ditutup saat mengunduh dipindah ke `Win.leaving`; kalau dilepas, kabar unduhannya mati.
+- Tab yang bisa pindah jendela memakai `home: Rc<Cell<u32>>` untuk nomor jendela. Jangan menyimpan `win` sebagai angka tetap di dalam closure.
+- `NewWindowRequested` tidak memberi tahu cara tautannya diklik; page.js mengirim `latar` lebih dulu, dan tombol Ctrl dilihat langsung untuk klik di dalam frame.
+- Izin `multiple-downloads` muncul pada unduhan otomatis kedua; uji harus mengizinkannya dulu.
+- Catatan crash msedge muncul hanya saat proses uji dibunuh paksa, bukan bug.
+- Unduhan cepat tidak lewat pemeriksaan reputasi SmartScreen, tapi berkasnya ditandai dari internet dan dipindai antivirus (`vet` di cepat.rs). Unduhan tidak berlanjut setelah browser ditutup.
+- Terjemahan memakai alamat gratis Google yang tidak resmi; bisa mati sewaktu-waktu.
+- Mesin web butuh 1 sampai 5 detik untuk berhenti setelah jendela ditutup. Penanda profil dilepas di `App::close`, bukan di akhir `main`, supaya ikon yang langsung diklik lagi tetap membuka browser. Proses baru yang datang saat jendela lama sedang menutup menunggu sampai 2 detik lalu mengambil alih (`claim`); sejak itu `buka-lagi.js` 5 dari 5 (29 Des 2026).
+- Uji yang butuh fokus gagal dengan "bukan-depan" kalau ada yang memakai jendela lain, apalagi yang berjalan sebagai administrator. `tab` dan `jendela-baru` juga pernah gagal palsu saat jalan bersama uji lain; ulangi sendirian.
+- `situs-profil` meninggalkan dua proses dari `target\` (profil yang dibuatnya); hentikan setelah selesai.
+- "Save image as" bawaan mesin web sudah menanyakan tempat simpannya, lalu tetap memicu DownloadStarting. `start_download` mengenalinya dari foldernya yang bukan folder unduhan bawaan mesin; jangan ditimpa lagi.
+- Skrip extension hanya masuk ke halaman yang dimuat setelah extension aktif. `Ev::ExtensionAdded` mengirim `extension-live`, lalu `reloadFor` (extensions.js) memuat ulang tab yang cocok, kecuali yang sedang diisi atau bersuara.
+- Mematikan, menyalakan, dan memulai ulang extension memakai `Enable`, bukan `Remove`. `Remove` hanya untuk melepas dan untuk batas situs (`reload`).
+- Klik kanan tombol toolbar selalu membuka menu pilihan (`toolbarEntries` di panels.js, `extensionEntries` di extensions.js). Jangan langsung menyembunyikan.
+- Sudah dicoba dan TIDAK membantu, 30 Desember 2026: beranda satu berkas (tampil ±145 ms lebih lambat), CSS kerangka di dalam index.html (selisih tidak terbukti), `--optimize-for-size`, `--force-gpu-mem-available-mb`, `--num-raster-threads=1`. `NetworkServiceInProcess2` hemat ±8 MB dalam satu pengukuran, tidak dipakai: gangguan jaringan bisa menjatuhkan seluruh browser.
+- **Tab tidur** (look.js, `suspend` di main.rs): bawaan 5 menit, Hemat 1 menit, dan tab yang terakhir dilihat ikut tidur saat jendela diminimalkan (`sleepMinimized`). Ditolak untuk tab bersuara, yang mengirim data dalam 2 menit terakhir (`Tab.sent`), dan situs yang diizinkan memberi kabar atau memakai kamera/mikrofon (`stays_awake`). Diukur sekali, 30 Des 2026, beranda + 5 situs, exe debug: 766 MB bangun, 620 tab latar tidur, 509 semua tidur; prosesor 478, 364, 73 ms per detik.
+- BackForwardCache dua halaman: 272 lawan 248 MB setelah satu halaman dibuka, tanpa untung memori. Tidak dipakai; kecepatan tombol Kembali tidak diukur (30 Des 2026).
+- **Ikon situs** (ikon.rs): gambarnya diambil dari mesin saat situs dibuka (`GetFavicon`), disimpan di `<profil>/Ikon/i-<situs>.png`, disajikan di `/ikon/<situs>` hanya untuk halaman Flow, dan dihapus bersama riwayat. Mode privat tidak menyimpan. Jangan kembali ke layanan ikon Google. Hanya ikon di beranda dan pilihan AI (`?ambil`) yang boleh diminta sekali ke situsnya sendiri: `favicon.ico`, lalu `<link rel="icon">` di halamannya (`links`). Tombol AI memakai `showIcon` (suggest.js), yang menyembunyikan gambar selama belum ada; bookmark yang belum pernah dibuka memakai huruf depannya.
+- Memori rendah (`SetMemoryUsageTargetLevel` LOW) untuk proses tampilan selagi jendela terbuka: turun ±15 MB hanya selama diam, naik lagi begitu dipakai, dan panel pertama terbuka sekitar dua kali lebih lambat. Tidak dipakai (30 Des 2026).
+- Daftar iklan disimpan padat (`Piece` di saringan.rs): proses Flow 10,3 menjadi ±7,2 MB.
+- Jam beranda hanya menulis teks yang berubah. Menulis ulang tiap detik memakan ±36 ms prosesor per detik; sekarang ±12.
+- Memasang ulang extension dengan `Remove` menghapus datanya (`chrome.storage`). Saat memperbarui manifest lama (`upgrade`), jangan memakai jalur itu; mesin membaca ulang manifest sendiri saat dibuka.
+- Video Speed Controller mengabaikan video bisu yang berulang tanpa `controls` (dianggap GIF).
+- Toolbar hanya menampilkan extension dengan `toolbar: true` di index.json (kunci lama `pinned` diabaikan karena dulu selalu menyala). Daftarnya dibuka dari tombol Alat, Extension.
+- Zoom oleh pengguna (Ctrl+gulir, touchpad lama) diubah mesin web sendiri; kejadian `zoom` menyimpannya lewat `applyZoom`, yang juga menjadikannya bawaan tab itu.
+- Langkah pertama sambutan digambar sebelum `App.settings` ada.
+- Di mode tab samping `applyLook` memindahkan `#toolbar` ke dalam `#title-bar`. `sideAuto`: true = mengecil jadi ikon (bawaan), 'hilang' = sembunyi penuh dan muncul dari tepi 6px, false = selalu terbuka. Yang mengecil: 52px, melebar di atas halaman lewat `body.side-open` dan `FLOATING`. Lebarnya dianimasikan .2s; selama itu `sendLayout` di shim.js mengirim lubangnya tiap bingkai (`getAnimations`).
+- Kerangka tab baru (`.tulang` di style.css, `BONES` di shim.js, `src/kerangka.rs`) meniru ukuran home.html. Mengubah tata letak home.html berarti mengubah ketiganya; `alat/uji/tulang.js` membandingkan letaknya.
+- `saveDisk` memakai `--disk-cache-size=1`: mesin lalu menyimpan cache di memori saja. `--disk-cache-dir=NUL` tidak berpengaruh. `alat/uji/performa.js` memeriksanya.
+- Dua proses Flow yang diuji bersamaan memakai port CDP yang sama: yang mesinnya menyala lebih dulu yang memilikinya (alat.js, `akun-tab.js`).
+- Di dalam halaman, titik `Input.dispatchMouseEvent` memakai piksel CSS; jangan dikali zoom (agen.js).

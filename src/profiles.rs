@@ -99,6 +99,14 @@ impl Profiles {
         self.dir_of(&self.current)
     }
 
+    /// Tiap profil dengan foldernya, yang terakhir dibuka lebih dulu.
+    pub fn places(&self) -> Vec<(String, String, PathBuf)> {
+        let state = self.state();
+        let mut all: Vec<_> = state["items"].as_array().into_iter().flatten().map(|item| (text(item, "id").to_string(), text(item, "name").to_string(), self.dir_of(text(item, "id")))).collect();
+        all.sort_by_key(|(id, _, _)| id != text(&state, "last"));
+        all
+    }
+
     pub fn is_guest(&self) -> bool {
         self.current == GUEST
     }
@@ -109,12 +117,22 @@ impl Profiles {
         for item in items.as_array_mut().unwrap() {
             item["open"] = json!(item["id"] == self.current.as_str() || self.running(text(item, "id")));
             item["locked"] = json!(self.locked(text(item, "id")));
+            item["lend"] = json!(self.lend(text(item, "id")).is_some());
         }
         json!({"current": self.current, "picker": state["picker"], "items": items})
     }
 
     fn locked(&self, id: &str) -> bool {
         read_json(&self.dir_of(id).join("locks.json")).is_some_and(|lock| lock["profile"] == true)
+    }
+
+    /// Folder profil lain yang loginnya boleh dipakai di tab profil ini. Profil yang memakai kunci apa pun tidak dipinjamkan:
+    /// kuncinya hanya dijaga di jendelanya sendiri.
+    pub fn lend(&self, id: &str) -> Option<PathBuf> {
+        let known = self.state()["items"].as_array()?.iter().any(|item| item["id"] == id);
+        let lock = read_json(&self.dir_of(id).join("locks.json")).unwrap_or_default();
+        let free = lock["profile"] != true && lock["sites"].as_array().is_none_or(Vec::is_empty);
+        (known && free && id != self.current && !self.is_guest()).then(|| self.dir_of(id))
     }
 
     pub fn name(&self) -> String {
@@ -124,10 +142,6 @@ impl Profiles {
         let state = self.state();
         let found = state["items"].as_array().unwrap().iter().find(|item| item["id"] == self.current.as_str()).map(|item| text(item, "name").to_string());
         found.unwrap_or_default()
-    }
-
-    pub fn count(&self) -> usize {
-        self.state()["items"].as_array().map_or(0, Vec::len)
     }
 
     pub fn mark_used(&self) {
@@ -293,7 +307,7 @@ impl Profiles {
     }
 
     #[cfg(test)]
-    fn test(root: PathBuf) -> Self {
+    pub fn test(root: PathBuf) -> Self {
         Self { root, current: DEFAULT.into(), custom_root: true }
     }
 }

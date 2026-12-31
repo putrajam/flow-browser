@@ -1298,7 +1298,13 @@ Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah
 {0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	इस कंप्यूटर की मेमोरी का {0}. Flow ऐप {1} का उपयोग करता है, बाकी वेब इंजन है।
 Tab tidur: {0}. Belum dimuat: {1}.	टैब स्लीप: {0} । लोड नहीं किया गया: {1} ।
 Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	हार्डवेयर एक्सेलेरेशन बंद है, इसलिए 3डी गेम धीमे होंगे। इसे नीचे चालू करें.
-Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	स्प्लिट स्क्रीन में एक टूलबार बटन होता है: एक क्लिक में दो पेज एक साथ होते हैं, और दूसरे क्लिक से यह समाप्त हो जाता है।
-Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	ऑटो-छिपाने वाले साइड टैब अब आसानी से खुलते और बंद होते हैं।
-Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	जब कोई नया टैब लोड होता है, तो उसके प्लेसहोल्डर के पास पहले से ही आपके द्वारा सेट किए गए नए टैब पृष्ठ का आकार होता है।
-Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	सेटिंग्स, प्रदर्शन: एक मेमोरी गेज, एसएसडी लेखन को कम करने का एक विकल्प, और हार्डवेयर त्वरण जिसे आप बंद कर सकते हैं।
+Buka tab dengan login akun Flow lain: klik kanan tab, lalu pilih akunnya. Semua situs di tab itu memakai login akun tersebut.	किसी अन्य Flow खाते के लॉगिन के साथ एक टैब खोलें: एक टैब पर राइट-क्लिक करें और खाता चुनें। उस टैब की प्रत्येक साइट उस खाते के लॉगिन का उपयोग करती है।
+Layar terbagi juga ada di menu titik tiga.	स्प्लिट स्क्रीन भी थ्री-डॉट मेनू में है।
+Agen AI lewat MCP bisa menunggu halaman, menjalankan beberapa langkah sekaligus, dan memilih profil. Buka ulang aplikasi AI-mu supaya alat barunya terbaca.	एमसीपी का उपयोग करने वाले एआई एजेंट एक पेज की प्रतीक्षा कर सकते हैं, एक साथ कई चरण चला सकते हैं और एक प्रोफ़ाइल चुन सकते हैं। अपने AI ऐप को पुनः प्रारंभ करें ताकि उसे नए टूल मिलें।
+Gambar di tombol dan pilihan AI tampil lagi.	एआई बटन और एआई विकल्पों पर चित्र फिर से दिखाई देते हैं।
+Buka dengan akun {0}	खाते {0} से खोलें
+Memakai login akun {0}	खाते {0} के लॉगिन का उपयोग करता है
+Akun lain	एक और खाता
+Akun itu terkunci atau sudah dihapus.	वह खाता लॉक कर दिया गया है या हटा दिया गया है.
+akun itu terbuka dengan setelan mesin yang berbeda. Tutup jendelanya, lalu coba lagi.	वह खाता विभिन्न इंजन सेटिंग्स के साथ खुला है। इसकी विंडो बंद करें, फिर पुनः प्रयास करें।
+Login akun ini sedang dipakai di tab akun lain dengan setelan mesin yang berbeda. Tutup tab itu, lalu buka Flow lagi.	इस खाते के लॉगिन विभिन्न इंजन सेटिंग्स के साथ दूसरे खाते के टैब में उपयोग में हैं। उस टैब को बंद करें, फिर Flow दोबारा खोलें।

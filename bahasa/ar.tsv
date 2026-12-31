@@ -1298,7 +1298,13 @@ Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah
 {0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	{0} من ذاكرة هذا الكمبيوتر. يستخدم تطبيق Flow {1}، والباقي هو محرك الويب.
 Tab tidur: {0}. Belum dimuat: {1}.	علامات التبويب نائمة: {0}. لم يتم التحميل: {1}.
 Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	تم إيقاف تسريع الأجهزة، لذا ستكون الألعاب ثلاثية الأبعاد بطيئة. قم بتشغيله أدناه.
-Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	تحتوي الشاشة المقسمة على زر شريط أدوات: صفحتان جنبًا إلى جنب بنقرة واحدة، وتنتهي بنقرة أخرى.
-Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	يتم الآن فتح علامات التبويب الجانبية التي يتم إخفاءها تلقائيًا وإغلاقها بسلاسة.
-Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	أثناء تحميل علامة تبويب جديدة، يكون العنصر النائب لها بالفعل على شكل صفحة علامة التبويب الجديدة التي قمت بإعدادها.
-Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	الإعدادات والأداء: مقياس الذاكرة، وخيار لتقليل عمليات الكتابة على SSD، ويمكنك إيقاف تشغيل تسريع الأجهزة.
+Buka tab dengan login akun Flow lain: klik kanan tab, lalu pilih akunnya. Semua situs di tab itu memakai login akun tersebut.	افتح علامة تبويب تتضمن تسجيلات الدخول لحساب Flow آخر: انقر بزر الماوس الأيمن فوق علامة التبويب واختر الحساب. يستخدم كل موقع في علامة التبويب هذه معلومات تسجيل الدخول لهذا الحساب.
+Layar terbagi juga ada di menu titik tiga.	توجد أيضًا شاشة مقسمة في قائمة النقاط الثلاث.
+Agen AI lewat MCP bisa menunggu halaman, menjalankan beberapa langkah sekaligus, dan memilih profil. Buka ulang aplikasi AI-mu supaya alat barunya terbaca.	يمكن لوكلاء الذكاء الاصطناعي الذين يستخدمون MCP انتظار الصفحة، وتنفيذ عدة خطوات في وقت واحد، واختيار ملف تعريف. أعد تشغيل تطبيق الذكاء الاصطناعي الخاص بك حتى يجد الأدوات الجديدة.
+Gambar di tombol dan pilihan AI tampil lagi.	تظهر الصور الموجودة على زر الذكاء الاصطناعي وخيارات الذكاء الاصطناعي مرة أخرى.
+Buka dengan akun {0}	فتح باستخدام الحساب {0}
+Memakai login akun {0}	يستخدم معلومات تسجيل الدخول للحساب {0}
+Akun lain	حساب آخر
+Akun itu terkunci atau sudah dihapus.	تم قفل هذا الحساب أو تمت إزالته.
+akun itu terbuka dengan setelan mesin yang berbeda. Tutup jendelanya, lalu coba lagi.	هذا الحساب مفتوح بإعدادات محرك مختلفة. أغلق نافذته، ثم حاول مرة أخرى.
+Login akun ini sedang dipakai di tab akun lain dengan setelan mesin yang berbeda. Tutup tab itu, lalu buka Flow lagi.	تسجيلات الدخول لهذا الحساب قيد الاستخدام في علامة تبويب حساب آخر بإعدادات محرك مختلفة. أغلق علامة التبويب هذه، ثم افتح Flow مرة أخرى.

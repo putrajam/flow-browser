@@ -1,4 +1,4 @@
-// Menulis ulang peta kode (nama:baris) di AGENTS.md. Jalankan setelah mengubah kode: node alat/peta.mjs
+// Menulis ulang peta kode (nama:baris) di docs/peta.md. Jalankan setelah mengubah kode: node alat/peta.mjs
 import fs from 'fs';
 import path from 'path';
 
@@ -18,9 +18,6 @@ const list = (dir) => fs.readdirSync(path.join(root, dir)).filter((name) => /\.(
 const css = fs.readFileSync(path.join(root, 'ui/style.css'), 'utf8').split('\n').flatMap((line, i) => { const match = line.match(/^\/\* ([^-*].{2,60}?)\s*(?:\*\/|$)/); return match ? [`${match[1].trim()}:${i + 1}`] : []; });
 const map = ['### Rust', ...list('src'), '', '### UI', ...list('ui'), `- **ui/style.css**, bagian: ${css.join('; ')}`].join('\n');
 
-const target = path.join(root, 'AGENTS.md');
-const [open, close] = ['<!-- PETA: ditulis alat/peta.mjs, jangan diubah tangan -->', '<!-- AKHIR PETA -->'];
-const text = fs.readFileSync(target, 'utf8');
-if (!text.includes(open) || !text.includes(close)) throw new Error('Penanda peta tidak ada di AGENTS.md.');
-fs.writeFileSync(target, `${text.split(open)[0]}${open}\n${map}\n${close}${text.split(close)[1]}`);
-console.log(`Peta ditulis: ${map.length} huruf.`);
+const text = `# Peta kode (nama:baris)\n\nDitulis alat/peta.mjs, jangan diubah tangan. Jangan dibaca semua: cari berkasnya, misalnya \`grep "ui/tools.js" docs/peta.md\`.\n\n${map}\n`;
+fs.writeFileSync(path.join(root, 'docs/peta.md'), text);
+console.log(`Peta ditulis: ${text.length} huruf.`);

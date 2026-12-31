@@ -165,7 +165,8 @@ function restoreTabs(tabs) {
     const ids = tabs.map((tab) => {
         const { id, name, color, folded } = tab.group || {};
         if (id && !tabGroups.has(id)) tabGroups.set(id, { id, name: String(name || ''), color: Number(color) % GROUP_COLORS.length || 0, folded: Boolean(folded) });
-        return createTab(tab.url, { background: true, pinned: tab.pinned, lazy: true, title: tab.title, group: id, slot: LOGINS.includes(tab.slot) ? tab.slot : 0 });
+        if (tab.agent === true && tabGroups.has(id)) tabGroups.get(id).agent = true;
+        return createTab(tab.url, { background: true, pinned: tab.pinned, lazy: true, title: tab.title, group: id, slot: LOGINS.includes(tab.slot) || isAccount(tab.slot) ? tab.slot : 0, agent: tab.agent === true });
     });
     arrangeTabs();
     return ids[Math.max(0, tabs.findIndex((tab) => tab.active))];
