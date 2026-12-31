@@ -617,7 +617,7 @@ function handleContextMenuCommand(payload = {}) {
 
 const TOOLBAR_SWITCHES = {
     'forward-btn': 'showForward', 'reload-btn': 'showReload', 'home-btn': 'showHome', 'clip-btn': 'showVideo', 'bookmark-star-btn': 'showStar', 'translate-btn': 'showTranslate',
-    'tools-btn': 'showTools', 'dl-toggle-btn': 'showDownloads', 'memory-btn': 'showMemory', 'profile-btn': 'showProfile', 'tab-list-btn': 'showTabList'
+    'split-btn': 'showSplit', 'tools-btn': 'showTools', 'dl-toggle-btn': 'showDownloads', 'memory-btn': 'showMemory', 'profile-btn': 'showProfile', 'tab-list-btn': 'showTabList'
 };
 
 function toolbarEntries(id) {
@@ -625,6 +625,7 @@ function toolbarEntries(id) {
     const own = {
         'reload-btn': [run('Muat ulang', 'reload'), run('Muat ulang tanpa cache', 'hard-reload')],
         'dl-toggle-btn': [run('Buka', 'downloads'), ['Buka folder', () => pufu.downloads.openFolder()], run('Unduh video', 'clip')],
+        'split-btn': splitShown() ? [['Tukar sisi', swapSplit], ['Akhiri layar terbagi', closeSplit]] : [['Layar terbagi dengan tab baru', toggleSplit]],
         'memory-btn': [run('Lepas tab yang tidak dilihat', 'free-memory'), run('Pengelola tab', 'tasks')],
         'profile-btn': [run('Buka', 'profiles'), run('Kelola akun', 'manage-profiles')],
         'toolbar-menu-btn': [run('Tab baru', 'new-tab'), run('Jendela baru', 'new-window'), run('Jendela privat', 'new-private-window')]

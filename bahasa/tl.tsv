@@ -734,7 +734,6 @@ Periksa	Suriin
 Dipakai sekarang	Ginagamit ngayon
 Menghitung...	Kinakalkula...
 Ringankan	Magbakante ng memorya
-{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	{0} para sa lahat ng window at tab. Ang Lighten ay naglalabas ng iba pang mga tab nang hindi isinasara ang mga ito.
 Belum bisa dihitung.	Hindi pa masusukat.
 Grafis dan game 3D	Mga graphic at 3D na laro
 Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	Tingnan kung aling graphics card ang ginagamit at kung maaaring tumakbo ang mga 3D na laro.
@@ -885,8 +884,6 @@ Performa	Performance
 Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	Gaano kabilis ang pag-ikot ng fan: makatipid ng memorya, balanse, o buong lakas.
 Kecepatan kipas	Bilis ng bentilador
 Keadaan sekarang	Kasalukuyang katayuan
-Tab paling berat	Mga tab na gumagamit ng pinakamaraming memorya
-Memori tiap tab, dari yang terbesar.	Memory bawat tab, pinakamalaki muna.
 Atur sendiri	Mga manu-manong setting
 Tidurkan tab	Itulog ang mga tab
 Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	Ang mga tab na naiwang nag-iisa ay huminto sa paggamit ng processor. Patuloy na tumatakbo ang mga tab na nagpe-play ng tunog, nag-a-upload, o maaaring magpadala ng mga notification.
@@ -1290,7 +1287,18 @@ Ikon tiap login	Icon para sa bawat pag-login
 Muncul di samping menu saat satu situs dibuka dengan beberapa login.	Lumalabas sa tabi ng menu kapag ang isang site ay bukas na may higit sa isang pag-login.
 Buka dulu situsnya di tab biasa.	Buksan muna ang site sa isang regular na tab.
 Login di tab ini	Account na ginamit sa tab na ito
-Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	Isang site, maraming account: i-right-click ang isang tab at piliin ang Buksan gamit ang pag-login 2. Hanggang tatlong login sa isang profile, bawat tab ay may sarili nitong. Ang mga extension ay tumatakbo lamang sa pangunahing pag-login.
-Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	Ang bawat bukas na pag-login ay may sariling kulay na icon sa tabi ng menu, na tumutugma sa numero sa tab nito.
-Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	Kung mayroon kang higit sa isang profile, ang bawat isa ay mayroon na ngayong sariling taskbar button kasama ang larawan sa profile nito.
-Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	Ang mga button sa tatlong-tuldok na menu ay parisukat na ngayon, at mayroong isang Bookmark na button.
+Layar terbagi (Ctrl+Shift+D)	Hatiin ang screen (Ctrl+Shift+D)
+Dua halaman berdampingan. Ctrl+Shift+D tetap jalan.	Dalawang pahina na magkatabi. Gumagana pa rin ang Ctrl+Shift+D.
+Rincian	Mga Detalye
+Akselerasi perangkat keras	Pagpapabilis ng hardware
+Matikan kalau video buram atau situs tampil rusak. Game 3D jadi berat. Berlaku setelah dibuka ulang.	I-off kung malabo ang hitsura ng mga video o mukhang sira ang mga site. Ang mga 3D na laro ay magiging mabagal. Nalalapat pagkatapos ng pag-restart.
+Kurangi tulisan ke SSD	Bawasan ang pagsusulat ng SSD
+Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah dibuka bisa lebih lama dimuat. Berlaku setelah dibuka ulang.	Ang cache ng site ay nananatili sa memorya at nawawala kapag nagsara Flow, kaya ang mga site na binisita mo noon ay maaaring mag-load nang mas mabagal. Nalalapat pagkatapos ng pag-restart.
+{0} dari batas memori. Aplikasi Flow {1}, sisanya mesin web.	{0} ng limitasyon ng memorya. Ang Flow app ay gumagamit ng {1}, ang iba ay ang web engine.
+{0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	{0} ng memorya ng computer na ito. Ang Flow app ay gumagamit ng {1}, ang iba ay ang web engine.
+Tab tidur: {0}. Belum dimuat: {1}.	Natutulog ang mga tab: {0}. Hindi na-load: {1}.
+Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	Naka-off ang hardware acceleration, kaya magiging mabagal ang mga 3D na laro. I-on ito sa ibaba.
+Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	Ang split screen ay may toolbar button: dalawang page na magkatabi sa isang click, at isa pang click ang magtatapos dito.
+Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	Ang auto-hiding side tab ay nagbubukas at nagsasara nang maayos.
+Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	Habang naglo-load ang isang bagong tab, ang placeholder nito ay mayroon nang hugis ng bagong pahina ng tab na iyong na-set up.
+Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	Mga Setting, Pagganap: isang memory gauge, isang opsyon para bawasan ang pagsusulat ng SSD, at hardware acceleration na maaari mong i-off.

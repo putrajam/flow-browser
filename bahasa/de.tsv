@@ -734,7 +734,6 @@ Periksa	Prüfen
 Dipakai sekarang	Jetzt im Einsatz
 Menghitung...	Berechnen...
 Ringankan	Geben Sie Speicher frei
-{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	{0} für alle Fenster und Registerkarten. Lighten entlädt andere Tabs, ohne sie zu schließen.
 Belum bisa dihitung.	Kann noch nicht gemessen werden.
 Grafis dan game 3D	Grafik- und 3D-Spiele
 Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	Sehen Sie, welche Grafikkarte verwendet wird und ob 3D-Spiele lauffähig sind.
@@ -885,8 +884,6 @@ Performa	Leistung
 Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	Wie schnell sich der Lüfter dreht: Speicher sparen, ausgeglichen oder volle Leistung.
 Kecepatan kipas	Ventilatorstufe
 Keadaan sekarang	Aktueller Stand
-Tab paling berat	Tabs, die den meisten Speicher beanspruchen
-Memori tiap tab, dari yang terbesar.	Speicher pro Registerkarte, der größte zuerst.
 Atur sendiri	Manuelle Einstellungen
 Tidurkan tab	Tabs in den Ruhezustand versetzen
 Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	Tabs, die eine Weile in Ruhe gelassen werden, nutzen den Prozessor nicht mehr. Tabs, die Töne abspielen, hochladen oder Benachrichtigungen senden können, werden weiterhin ausgeführt.
@@ -1290,7 +1287,18 @@ Ikon tiap login	Symbol für jede Anmeldung
 Muncul di samping menu saat satu situs dibuka dengan beberapa login.	Wird neben dem Menü angezeigt, wenn eine Site mit mehr als einem Login geöffnet ist.
 Buka dulu situsnya di tab biasa.	Öffnen Sie die Website zunächst in einem regulären Tab.
 Login di tab ini	Konto, das in dieser Registerkarte verwendet wird
-Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	Eine Site, mehrere Konten: Klicken Sie mit der rechten Maustaste auf eine Registerkarte und wählen Sie „Mit Login 2 öffnen“. Bis zu drei Logins in einem Profil, jede Registerkarte mit ihrer eigenen. Erweiterungen laufen nur im Haupt-Login.
-Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	Für jedes geöffnete Login gibt es neben dem Menü ein eigenes farbiges Symbol, das mit der Nummer auf der Registerkarte übereinstimmt.
-Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	Wenn Sie mehr als ein Profil haben, verfügt jedes jetzt über eine eigene Taskleistenschaltfläche mit seinem Profilbild.
-Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	Die Schaltflächen im Dreipunktmenü sind jetzt quadratisch und es gibt eine Lesezeichenschaltfläche.
+Layar terbagi (Ctrl+Shift+D)	Geteilter Bildschirm (Ctrl+Shift+D)
+Dua halaman berdampingan. Ctrl+Shift+D tetap jalan.	Zwei Seiten nebeneinander. Ctrl+Shift+D funktioniert weiterhin.
+Rincian	Details
+Akselerasi perangkat keras	Hardwarebeschleunigung
+Matikan kalau video buram atau situs tampil rusak. Game 3D jadi berat. Berlaku setelah dibuka ulang.	Deaktivieren Sie die Funktion, wenn Videos verschwommen oder Websites fehlerhaft aussehen. 3D-Spiele werden langsam sein. Gilt nach einem Neustart.
+Kurangi tulisan ke SSD	Reduzieren Sie SSD-Schreibvorgänge
+Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah dibuka bisa lebih lama dimuat. Berlaku setelah dibuka ulang.	Der Site-Cache verbleibt im Speicher und wird gelöscht, wenn Flow geschlossen wird, sodass zuvor besuchte Sites möglicherweise langsamer geladen werden. Gilt nach einem Neustart.
+{0} dari batas memori. Aplikasi Flow {1}, sisanya mesin web.	{0} des Speicherlimits. Die Flow-App verwendet {1}, der Rest ist die Web-Engine.
+{0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	{0} des Arbeitsspeichers dieses Computers. Die Flow-App verwendet {1}, der Rest ist die Web-Engine.
+Tab tidur: {0}. Belum dimuat: {1}.	Tabs schlafen: {0}. Nicht geladen: {1}.
+Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	Die Hardwarebeschleunigung ist deaktiviert, sodass 3D-Spiele langsam sind. Schalten Sie es unten ein.
+Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	Der geteilte Bildschirm verfügt über eine Symbolleistenschaltfläche: Mit einem Klick können Sie zwei Seiten nebeneinander anzeigen und mit einem weiteren Klick beenden.
+Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	Die automatisch ausgeblendeten Seitenlaschen lassen sich jetzt reibungslos öffnen und schließen.
+Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	Während ein neuer Tab geladen wird, hat sein Platzhalter bereits die Form der neuen Tab-Seite, die Sie eingerichtet haben.
+Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	Einstellungen, Leistung: eine Speicheranzeige, eine Option zum Reduzieren von SSD-Schreibvorgängen und eine Hardwarebeschleunigung, die Sie deaktivieren können.

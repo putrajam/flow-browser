@@ -143,7 +143,17 @@ fn first_tab(url: &str, links: &[String], tabs: &[Value], auto: bool, home: &str
 }
 
 fn engine_args(settings: &Value) -> String {
-    format!("{ENGINE_ARGS}{}{}", if settings["saveMemory"] == false { "" } else { " --disable-gpu-rasterization" }, if settings["stopAutoplay"] == true { " --autoplay-policy=user-gesture-required" } else { "" })
+    let mut args = ENGINE_ARGS.to_string();
+    for (on, extra) in [
+        (settings["saveMemory"] != false, " --disable-gpu-rasterization"),
+        (settings["stopAutoplay"] == true, " --autoplay-policy=user-gesture-required"),
+        // Cache sebesar 1 byte membuat mesin menyimpannya di memori saja (diukur dengan alat/uji/performa.js). Ukuran yang terakhir yang dipakai.
+        (settings["saveDisk"] == true, " --disk-cache-size=1 --disable-gpu-shader-disk-cache"),
+        (settings["useGpu"] == false, " --disable-gpu"),
+    ] {
+        if on { args += extra }
+    }
+    args
 }
 
 fn tab_id(win: u32, order: usize) -> String {
@@ -287,7 +297,7 @@ impl App {
         let locked = self.ctx.guard.borrow().locked;
         if !picker && !locked {
             let settings = &self.store.settings;
-            let kind = if welcome { kerangka::Kind::Welcome } else { kerangka::Kind::Browser { side: match (settings["tabPosition"] == "samping", &settings["sideAuto"]) { (false, _) => 0, (_, Value::String(_)) => 6, (_, Value::Bool(true)) => 52, _ => settings["sideWidth"].as_i64().unwrap_or(210).clamp(150, 340) as i32 }, bookmarks: settings["bookmarkBarVisible"] == true } };
+            let kind = if welcome { kerangka::Kind::Welcome } else { kerangka::Kind::Browser { side: match (settings["tabPosition"] == "samping", &settings["sideAuto"]) { (false, _) => 0, (_, Value::String(_)) => 6, (_, Value::Bool(true)) => 52, _ => settings["sideWidth"].as_i64().unwrap_or(210).clamp(150, 340) as i32 }, bookmarks: settings["bookmarkBarVisible"] == true, left: settings["homeLayout"] == "kiri" } };
             kerangka::draw(HWND(window.hwnd() as _), window.scale_factor(), dark, &kind);
         }
         let ready_tab = !picker && !locked && !welcome && adopt.is_none();
@@ -1976,7 +1986,7 @@ fn qr(text: &str) -> Value {
 }
 
 fn memory(list: &ICoreWebView2ProcessExtendedInfoCollection, frames: &HashMap<u32, String>) -> windows::core::Result<Value> {
-    use windows::Win32::{Foundation::CloseHandle, System::{ProcessStatus::{GetProcessMemoryInfo, PROCESS_MEMORY_COUNTERS}, Threading::{OpenProcess, PROCESS_QUERY_LIMITED_INFORMATION}}};
+    use windows::Win32::{Foundation::CloseHandle, System::{ProcessStatus::{GetProcessMemoryInfo, PROCESS_MEMORY_COUNTERS}, SystemInformation::{GlobalMemoryStatusEx, MEMORYSTATUSEX}, Threading::{OpenProcess, PROCESS_QUERY_LIMITED_INFORMATION}}};
     let usage = |pid: u32| unsafe {
         let mut counters = PROCESS_MEMORY_COUNTERS::default();
         if let Ok(process) = OpenProcess(PROCESS_QUERY_LIMITED_INFORMATION, false, pid) {
@@ -1985,7 +1995,10 @@ fn memory(list: &ICoreWebView2ProcessExtendedInfoCollection, frames: &HashMap<u3
         }
         counters.PagefileUsage as u64 / 1024
     };
-    let (mut total, mut tabs) = (usage(std::process::id()), json!({}));
+    let app = usage(std::process::id());
+    let mut computer = MEMORYSTATUSEX { dwLength: size_of::<MEMORYSTATUSEX>() as u32, ..Default::default() };
+    let _ = unsafe { GlobalMemoryStatusEx(&mut computer) };
+    let (mut total, mut tabs) = (app, json!({}));
     unsafe {
         let count: u32 = value_of!(list.Count);
         for index in 0..count {
@@ -2006,7 +2019,7 @@ fn memory(list: &ICoreWebView2ProcessExtendedInfoCollection, frames: &HashMap<u3
             }
         }
     }
-    Ok(json!({"total": total, "tabs": tabs}))
+    Ok(json!({"total": total, "app": app, "computer": computer.ullTotalPhys / 1024, "tabs": tabs}))
 }
 
 /// Lama komputer tidak disentuh, di program mana pun.

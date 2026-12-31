@@ -13,6 +13,7 @@ F={
 ('Tab di samping','Tab pindah ke kiri atau kanan dan bisa disembunyikan penuh. Kotak alamat naik ke baris paling atas.',''),
 ('Tab tidur','Tab yang lama ditinggal berhenti memakai prosesor. Tab yang bersuara tidak ditidurkan.',''),
 ('Batas memori','Lewat batas pilihanmu, tab lama dilepas dan dimuat lagi saat dibuka. Isian yang belum dikirim aman.',''),
+('Kurangi tulisan ke SSD','Cache situs hanya di memori dan hilang saat Flow ditutup. Mati sampai kamu menyalakannya.',''),
 ('Tombol memori','Lihat pemakaian memori, klik untuk melepas tab lain tanpa menutupnya.',''),
 ('Situs yang tidak tidur','Musik, chat, dan halaman pilihanmu tetap jalan di latar.',''),
 ('Sematkan dan bisukan','Tab penting tetap di depan. Tab yang berisik dibungkam dengan mengeklik ikon suaranya.',''),

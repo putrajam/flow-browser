@@ -734,7 +734,6 @@ Periksa	Проверить
 Dipakai sekarang	Используется сейчас
 Menghitung...	Расчет...
 Ringankan	Освободите память
-{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	{0} для всех окон и вкладок. Lighten выгружает другие вкладки, не закрывая их.
 Belum bisa dihitung.	Пока невозможно измерить.
 Grafis dan game 3D	Графика и 3D игры
 Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	Посмотрите, какая видеокарта используется и можно ли запускать 3D-игры.
@@ -885,8 +884,6 @@ Performa	Производительность
 Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	Как быстро вращается вентилятор: экономия памяти, балансировка или полная мощность.
 Kecepatan kipas	Скорость вентилятора
 Keadaan sekarang	Текущий статус
-Tab paling berat	Вкладки, использующие больше всего памяти
-Memori tiap tab, dari yang terbesar.	Память на вкладку, сначала по величине.
 Atur sendiri	Ручные настройки
 Tidurkan tab	Усыпляйте вкладки
 Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	Вкладки, оставленные на некоторое время в покое, перестают использовать процессор. Вкладки, которые воспроизводят звук, загружают или могут отправлять уведомления, продолжают работать.
@@ -1290,7 +1287,18 @@ Ikon tiap login	Значок для каждого входа в систему
 Muncul di samping menu saat satu situs dibuka dengan beberapa login.	Появляется рядом с меню, когда сайт открыт с более чем одним входом.
 Buka dulu situsnya di tab biasa.	Сначала откройте сайт в обычной вкладке.
 Login di tab ini	Аккаунт, используемый на этой вкладке
-Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	Один сайт, несколько учетных записей: щелкните вкладку правой кнопкой мыши и выберите «Открыть с логином 2». До трех логинов в одном профиле, каждая вкладка своя. Расширения запускаются только при основном входе.
-Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	Каждый открытый логин имеет свой цветной значок рядом с меню, соответствующий номеру на вкладке.
-Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	Если у вас несколько профилей, каждый из них теперь имеет собственную кнопку на панели задач с изображением профиля.
-Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	Кнопки в трехточечном меню теперь квадратные, есть кнопка «Закладка».
+Layar terbagi (Ctrl+Shift+D)	Разделение экрана (Ctrl+Shift+D)
+Dua halaman berdampingan. Ctrl+Shift+D tetap jalan.	Две страницы рядом. Ctrl+Shift+D по-прежнему работает.
+Rincian	Подробности
+Akselerasi perangkat keras	Аппаратное ускорение
+Matikan kalau video buram atau situs tampil rusak. Game 3D jadi berat. Berlaku setelah dibuka ulang.	Выключите, если видео выглядит размытым или сайты не работают. 3D-игры будут медленными. Применяется после перезагрузки.
+Kurangi tulisan ke SSD	Уменьшите запись на SSD
+Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah dibuka bisa lebih lama dimuat. Berlaku setelah dibuka ulang.	Кэш сайта остается в памяти и исчезает при закрытии Flow, поэтому сайты, которые вы посещали ранее, могут загружаться медленнее. Применяется после перезагрузки.
+{0} dari batas memori. Aplikasi Flow {1}, sisanya mesin web.	{0} от ограничения памяти. Приложение Flow использует {1}, остальное — веб-движок.
+{0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	{0} памяти этого компьютера. Приложение Flow использует {1}, остальное — веб-движок.
+Tab tidur: {0}. Belum dimuat: {1}.	Вкладки спят: {0}. Не загружено: {1}.
+Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	Аппаратное ускорение отключено, поэтому 3D-игры будут работать медленно. Включите его ниже.
+Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	На разделенном экране есть кнопка на панели инструментов: две страницы рядом в один клик, а еще один щелчок завершает работу.
+Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	Автоматически скрывающиеся боковые вкладки теперь открываются и закрываются плавно.
+Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	Пока загружается новая вкладка, ее заполнитель уже имеет форму страницы новой вкладки, которую вы настроили.
+Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	Настройки, Производительность: индикатор памяти, возможность уменьшить количество операций записи на SSD и аппаратное ускорение, которое можно отключить.

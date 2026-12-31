@@ -734,7 +734,6 @@ Periksa	تحقق
 Dipakai sekarang	قيد الاستخدام الآن
 Menghitung...	جارٍ الحساب...
 Ringankan	تحرير الذاكرة
-{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	{0} لجميع النوافذ وعلامات التبويب. يقوم Lighten بتفريغ علامات التبويب الأخرى دون إغلاقها.
 Belum bisa dihitung.	لا يمكن قياسها بعد.
 Grafis dan game 3D	الرسومات والألعاب ثلاثية الأبعاد
 Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	تعرف على بطاقة الرسومات المستخدمة وما إذا كان يمكن تشغيل الألعاب ثلاثية الأبعاد.
@@ -885,8 +884,6 @@ Performa	الأداء
 Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	مدى سرعة دوران المروحة: توفير الذاكرة أو الطاقة المتوازنة أو الكاملة.
 Kecepatan kipas	سرعة المروحة
 Keadaan sekarang	الوضع الحالي
-Tab paling berat	علامات التبويب التي تستخدم معظم الذاكرة
-Memori tiap tab, dari yang terbesar.	الذاكرة لكل علامة تبويب، الأكبر أولاً.
 Atur sendiri	الإعدادات اليدوية
 Tidurkan tab	وضع علامات التبويب للنوم
 Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	علامات التبويب التي تركت بمفردها لفترة من الوقت تتوقف عن استخدام المعالج. يستمر تشغيل علامات التبويب التي تقوم بتشغيل الصوت أو التحميل أو إرسال إشعارات.
@@ -1290,7 +1287,18 @@ Ikon tiap login	رمز لكل تسجيل الدخول
 Muncul di samping menu saat satu situs dibuka dengan beberapa login.	يظهر بجوار القائمة عندما يكون الموقع مفتوحًا بأكثر من تسجيل دخول واحد.
 Buka dulu situsnya di tab biasa.	افتح الموقع في علامة تبويب عادية أولاً.
 Login di tab ini	الحساب المستخدم في علامة التبويب هذه
-Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	موقع واحد، عدة حسابات: انقر بزر الماوس الأيمن فوق علامة التبويب واختر فتح باستخدام تسجيل الدخول 2. ما يصل إلى ثلاث عمليات تسجيل دخول في ملف تعريف واحد، كل علامة تبويب خاصة بها. تعمل الإضافات فقط في تسجيل الدخول الرئيسي.
-Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	كل تسجيل دخول مفتوح له رمز ملون خاص به بجوار القائمة، يطابق الرقم الموجود في علامة التبويب الخاصة به.
-Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	إذا كان لديك أكثر من ملف تعريف واحد، فكل ملف شخصي لديه الآن زر شريط المهام الخاص به مع صورة الملف الشخصي الخاصة به.
-Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	أصبحت الأزرار الموجودة في قائمة النقاط الثلاث الآن مربعة، ويوجد زر الإشارة المرجعية.
+Layar terbagi (Ctrl+Shift+D)	تقسيم الشاشة (Ctrl+Shift+D)
+Dua halaman berdampingan. Ctrl+Shift+D tetap jalan.	صفحتان جنبًا إلى جنب. Ctrl+Shift+D لا يزال يعمل.
+Rincian	تفاصيل
+Akselerasi perangkat keras	تسريع الأجهزة
+Matikan kalau video buram atau situs tampil rusak. Game 3D jadi berat. Berlaku setelah dibuka ulang.	قم بإيقاف تشغيله إذا كانت مقاطع الفيديو تبدو ضبابية أو كانت المواقع تبدو معطلة. الألعاب ثلاثية الأبعاد ستكون بطيئة. ينطبق بعد إعادة التشغيل.
+Kurangi tulisan ke SSD	تقليل عمليات الكتابة SSD
+Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah dibuka bisa lebih lama dimuat. Berlaku setelah dibuka ulang.	تظل ذاكرة التخزين المؤقت للموقع في الذاكرة وتختفي عند إغلاق Flow، لذلك قد يتم تحميل المواقع التي قمت بزيارتها من قبل بشكل أبطأ. ينطبق بعد إعادة التشغيل.
+{0} dari batas memori. Aplikasi Flow {1}, sisanya mesin web.	{0} من حد الذاكرة. يستخدم تطبيق Flow {1}، والباقي هو محرك الويب.
+{0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	{0} من ذاكرة هذا الكمبيوتر. يستخدم تطبيق Flow {1}، والباقي هو محرك الويب.
+Tab tidur: {0}. Belum dimuat: {1}.	علامات التبويب نائمة: {0}. لم يتم التحميل: {1}.
+Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	تم إيقاف تسريع الأجهزة، لذا ستكون الألعاب ثلاثية الأبعاد بطيئة. قم بتشغيله أدناه.
+Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	تحتوي الشاشة المقسمة على زر شريط أدوات: صفحتان جنبًا إلى جنب بنقرة واحدة، وتنتهي بنقرة أخرى.
+Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	يتم الآن فتح علامات التبويب الجانبية التي يتم إخفاءها تلقائيًا وإغلاقها بسلاسة.
+Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	أثناء تحميل علامة تبويب جديدة، يكون العنصر النائب لها بالفعل على شكل صفحة علامة التبويب الجديدة التي قمت بإعدادها.
+Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	الإعدادات والأداء: مقياس الذاكرة، وخيار لتقليل عمليات الكتابة على SSD، ويمكنك إيقاف تشغيل تسريع الأجهزة.

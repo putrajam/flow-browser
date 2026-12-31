@@ -29,7 +29,7 @@ const S = 'http://127.0.0.1:9897/';
     const bagian = await A.ui("[...document.querySelectorAll('.settings-page nav button')].map(b=>b.textContent)"); ok('sebelas bagian dan tiga halaman, dikelompokkan', bagian.length === 14 && await A.ui("document.querySelectorAll('.settings-page nav .section-title').length") === 3, bagian);
     for (const [i, nama] of bagian.slice(0, 11).entries()) {
         await A.ui(`document.querySelectorAll('.settings-page nav button')[${i}].click()`); await A.sleep(450);
-        const r = await A.ui("(()=>{const p=[...document.querySelectorAll('.settings-page section')].filter(x=>!x.hidden);const rows=[...p[0].querySelectorAll('.settings-row')];return{n:p.length,tanpaIkon:rows.filter(r=>!r.querySelector('.row-glyph svg')).length,lebar:document.getElementById('page-view-body').scrollWidth-document.getElementById('page-view-body').clientWidth}})()");
+        const r = await A.ui("(()=>{const p=[...document.querySelectorAll('.settings-page section')].filter(x=>!x.hidden);const rows=[...p[0].querySelectorAll('.settings-row')];return{n:p.length,tanpaIkon:rows.filter(r=>!r.querySelector('.row-glyph svg, .memory-fan svg')).length,lebar:document.getElementById('page-view-body').scrollWidth-document.getElementById('page-view-body').clientWidth}})()");
         ok('bagian ' + nama, r.n === 1 && !r.tanpaIkon && r.lebar <= 0, r); A.shot('setelan-' + i);
     }
     await A.ui("void openSettingsAt('performa')"); await A.sleep(500); await A.ui("document.querySelector('.settings-page section:not([hidden]) [data-value=hemat]').click()"); await A.sleep(500);

@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.12.0 (2026-12-31)
+
+- Split screen has a toolbar button. Click it to put a new tab beside the current page, click again to end it. The button can be hidden in Settings.
+- Auto-hiding side tabs open and close with a smooth animation, and the icons stay in place.
+- The placeholder shown while a new tab loads matches your new tab page: layout, clock, shortcuts, icon size and background.
+- Settings, Performance: a memory gauge with the share used by Flow and by the web engine, and the number of sleeping and unloaded tabs.
+- New option to reduce SSD writes: the site cache stays in memory and is gone when Flow closes. Off by default.
+- Hardware acceleration can be turned off. The memory limit has a 512 MB choice.
+
 ## 3.11.0 (2026-12-30)
 
 - Each profile has its own taskbar button, with the profile picture on the icon.

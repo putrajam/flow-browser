@@ -15,7 +15,7 @@ const MAX_COPY: usize = 16 * 1024 * 1024;
 /// Penanda hapus disimpan 90 hari, supaya laptop yang lama mati tidak menghidupkan lagi yang sudah dihapus.
 const KEEP_DELETED: u64 = 90 * 24 * 3600 * 1000;
 /// Khusus satu komputer, atau menyangkut keamanan; tidak ikut disinkronkan.
-const LOCAL_ONLY: [&str; 11] = ["seenVersion", "downloadDirectory", "agentAccess", "askDefault", "askDefaultAfter", "homeStamp", "dnsServer", "dnsStrict", "memoryLimit", "uiScale", "saveMemory"];
+const LOCAL_ONLY: [&str; 13] = ["seenVersion", "downloadDirectory", "agentAccess", "askDefault", "askDefaultAfter", "homeStamp", "dnsServer", "dnsStrict", "memoryLimit", "uiScale", "saveMemory", "saveDisk", "useGpu"];
 const EXPIRED: &str = "Login Google sudah tidak berlaku. Masuk lagi.";
 static WORK: Mutex<()> = Mutex::new(());
 

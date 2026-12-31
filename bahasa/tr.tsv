@@ -734,7 +734,6 @@ Periksa	Denetle
 Dipakai sekarang	Şu anda kullanımda
 Menghitung...	Hesaplanıyor...
 Ringankan	Belleği boşaltın
-{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	Tüm pencereler ve sekmeler için {0}. Lighten, diğer sekmeleri kapatmadan kaldırır.
 Belum bisa dihitung.	Henüz ölçülemez.
 Grafis dan game 3D	Grafikler ve 3D oyunlar
 Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	Hangi grafik kartının kullanıldığını ve 3D oyunların çalışıp çalışmadığını görün.
@@ -885,8 +884,6 @@ Performa	Performans
 Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	Fanın dönme hızı: bellekten, dengeli veya tam güçten tasarruf edin.
 Kecepatan kipas	Vantilatör hızı
 Keadaan sekarang	Mevcut durum
-Tab paling berat	En fazla belleği kullanan sekmeler
-Memori tiap tab, dari yang terbesar.	Sekme başına bellek, önce en büyüğü.
 Atur sendiri	Manuel ayarlar
 Tidurkan tab	Sekmeleri uyku moduna geçirin
 Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	Bir süre yalnız bırakılan sekmeler işlemciyi kullanmayı bırakır. Ses çalan, yükleyen veya bildirim gönderebilen sekmeler çalışmaya devam eder.
@@ -1290,7 +1287,18 @@ Ikon tiap login	Her oturum açma simgesi
 Muncul di samping menu saat satu situs dibuka dengan beberapa login.	Bir site birden fazla girişle açıldığında menünün yanında görünür.
 Buka dulu situsnya di tab biasa.	Önce siteyi normal bir sekmede açın.
 Login di tab ini	Bu sekmede kullanılan hesap
-Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	Bir site, birkaç hesap: bir sekmeye sağ tıklayın ve Oturum açmayla aç'ı seçin 2. Bir profilde en fazla üç oturum açma, her sekmenin kendine ait olması. Uzantılar yalnızca ana girişte çalışır.
-Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	Her açık oturum açma işleminin, menünün yanında, sekmesindeki sayıyla eşleşen kendi renkli simgesi vardır.
-Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	Birden fazla profiliniz varsa artık her birinin profil resmiyle birlikte kendi görev çubuğu düğmesi var.
-Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	Üç noktalı menüdeki düğmeler artık kare şeklindedir ve bir Yer İşareti düğmesi vardır.
+Layar terbagi (Ctrl+Shift+D)	Bölünmüş ekran (Ctrl+Shift+D)
+Dua halaman berdampingan. Ctrl+Shift+D tetap jalan.	İki sayfa yan yana. Ctrl+Shift+D hala çalışıyor.
+Rincian	Detaylar
+Akselerasi perangkat keras	Donanım hızlandırma
+Matikan kalau video buram atau situs tampil rusak. Game 3D jadi berat. Berlaku setelah dibuka ulang.	Videolar bulanık görünüyorsa veya siteler bozuk görünüyorsa kapatın. 3D oyunlar yavaş olacaktır. Yeniden başlatmanın ardından geçerlidir.
+Kurangi tulisan ke SSD	SSD yazma işlemlerini azaltın
+Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah dibuka bisa lebih lama dimuat. Berlaku setelah dibuka ulang.	Site önbelleği bellekte kalır ve Flow kapatıldığında kaybolur, dolayısıyla daha önce ziyaret ettiğiniz siteler daha yavaş yüklenebilir. Yeniden başlatmanın ardından geçerlidir.
+{0} dari batas memori. Aplikasi Flow {1}, sisanya mesin web.	Bellek sınırının {0}. Flow uygulaması {1} kullanır, gerisi web motorudur.
+{0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	Bu bilgisayarın belleğinin {0} kadarı. Flow uygulaması {1} kullanır, gerisi web motorudur.
+Tab tidur: {0}. Belum dimuat: {1}.	Uykudaki sekmeler: {0}. Yüklenmedi: {1}.
+Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	Donanım hızlandırma kapalı olduğundan 3D oyunlar yavaş olacaktır. Aşağıdan açın.
+Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	Bölünmüş ekranın bir araç çubuğu düğmesi vardır: tek tıklamayla iki sayfa yan yana gelir ve başka bir tıklamayla bu sayfa sonlandırılır.
+Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	Otomatik gizlenen yan tırnaklar artık sorunsuz bir şekilde açılıp kapanıyor.
+Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	Yeni bir sekme yüklenirken yer tutucusu zaten ayarladığınız yeni sekme sayfasının şekline sahiptir.
+Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	Ayarlar, Performans: bir bellek ölçer, SSD yazma işlemlerini azaltma seçeneği ve kapatabileceğiniz donanım hızlandırmayı.

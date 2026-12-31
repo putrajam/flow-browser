@@ -237,9 +237,9 @@ function backgroundPick() {
 const ROW_GLYPHS = {
     restoreMode: 'back', defaultZoom: 'size', autoUpdate: 'bolt', accent: 'drop', tint: 'drop', forceDark: 'moon', radius: 'corner', density: 'list', font: 'text', uiScale: 'size', tabClose: 'ban', newTabPlace: 'tabs',
     addressStyle: 'globe', addressAlign: 'text', tabWidth: 'size', sideWidth: 'size', sideAuto: 'tabs', windMinutes: 'wind', bookmarkBarVisible: 'star', bookmarkIconsOnly: 'star', showTabList: 'list', showForward: 'buttons', showReload: 'back', showHome: 'house',
-    showStar: 'star', showTranslate: 'globe', showTools: 'wrench', showVideo: 'play', showDownloads: 'down', showExtensions: 'puzzle', showName: 'user', showProfile: 'user', showLogins: 'user', translateTo: 'globe', showMemory: 'chip', homepage: 'house', homeApps: 'buttons', homeLayout: 'text', homeSearchShape: 'search', homeIconSize: 'size',
+    showStar: 'star', showTranslate: 'globe', showSplit: 'buttons', showTools: 'wrench', showVideo: 'play', showDownloads: 'down', showExtensions: 'puzzle', showName: 'user', showProfile: 'user', showLogins: 'user', translateTo: 'globe', showMemory: 'chip', homepage: 'house', homeApps: 'buttons', homeLayout: 'text', homeSearchShape: 'search', homeIconSize: 'size',
     homeDim: 'sun', homeGreeting: 'chat', homeTitle: 'chat', homeSites: 'star', homeClock: 'clock', homeClock24: 'clock', homeRecent: 'back', homeNote: 'note', suggestHistory: 'back', suggestBookmarks: 'star', suggestTabs: 'tabs', autofill: 'bolt', customAi: 'chat',
-    bangs: 'bolt', agentAccess: 'bolt', sleepMinutes: 'moon', sleepMinimized: 'moon', keepAwake: 'sun', memoryLimit: 'chip', saveMemory: 'cube', stopAutoplay: 'play', adblockEnabled: 'ban', adblockAllow: 'list', filterLists: 'shield', blockedSites: 'ban', adblockExtra: 'list', downloadLanes: 'bolt', askWhereToSave: 'folder'
+    bangs: 'bolt', agentAccess: 'bolt', sleepMinutes: 'moon', sleepMinimized: 'moon', keepAwake: 'sun', memoryLimit: 'chip', saveMemory: 'cube', saveDisk: 'down', useGpu: 'bolt', stopAutoplay: 'play', adblockEnabled: 'ban', adblockAllow: 'list', filterLists: 'shield', blockedSites: 'ban', adblockExtra: 'list', downloadLanes: 'bolt', askWhereToSave: 'folder'
 };
 Object.keys(settingRow).forEach((kind) => {
     const make = settingRow[kind];
@@ -247,6 +247,35 @@ Object.keys(settingRow).forEach((kind) => {
 });
 const iconRow = (name, row) => { row.insertAdjacentHTML('afterbegin', `<i class="row-glyph">${glyph(name)}</i>`); return row; };
 const glyphRow = (name, row) => { row.dataset.glyph = name; return row; };
+
+/** Kipas pengukur memori: tiap bilah seperempat dari batas memori, atau dari memori komputer kalau tanpa batas. */
+function memoryGauge(control) {
+    const row = makeSettingsRow('Dipakai sekarang', 'Menghitung...', control);
+    const fan = Object.assign(document.createElement('div'), { className: 'memory-fan', innerHTML: LOGO_MARK });
+    const [title, share] = row.querySelectorAll('strong, span');
+    const [amount, tabs] = ['b', 'span'].map((tag) => document.createElement(tag));
+    title.after(amount);
+    share.after(tabs);
+    row.classList.add('memory-now');
+    row.prepend(fan);
+    const paint = async () => {
+        const usage = await pufu.data.tabMemory().catch(() => null);
+        if (!usage?.total) { share.textContent = 'Belum bisa dihitung.'; return; }
+        const limit = (Number(App.settings.memoryLimit) || 0) * 1024;
+        const part = usage.total / (limit || usage.computer);
+        fan.querySelectorAll('path').forEach((blade, index) => blade.setAttribute('opacity', .14 + .86 * clamp(part * 4 - index, 0, 1)));
+        amount.textContent = formatBytes(usage.total * 1024);
+        const percent = `${Math.round(part * 100)}%`;
+        const app = formatBytes(usage.app * 1024);
+        share.textContent = limit ? `${percent} dari batas memori. Aplikasi Flow ${app}, sisanya mesin web.` : `${percent} dari memori komputer. Aplikasi Flow ${app}, sisanya mesin web.`;
+        const sites = allTabIds().filter((id) => !$(id).page); // Halaman Flow sendiri tidak pernah dimuat mesin web.
+        const made = sites.filter((id) => $(id).pufuState.made);
+        tabs.textContent = `Tab tidur: ${made.filter((id) => tabElement(id).classList.contains('asleep')).length}. Belum dimuat: ${sites.length - made.length}.`;
+    };
+    paint();
+    const timer = setInterval(() => (row.isConnected ? document.hidden || paint() : clearInterval(timer)), 3000);
+    return row;
+}
 
 /** Tiap bagian: id, nama, ikon, satu kalimat penjelas, lalu kelompok barisnya. */
 function settingSections() {
@@ -257,8 +286,7 @@ function settingSections() {
         settingButton('Periksa', () => { showUpdateState({ state: 'memeriksa' }); pufu.update.check(); }),
         settingButton('Buka ulang', restartForUpdate)));
     updateRow.querySelector('span').id = 'update-status';
-    const memoryRow = makeSettingsRow('Dipakai sekarang', 'Menghitung...', settingButton('Ringankan', () => freeMemory().then(refreshActivePageView)));
-    memoryText().then((value) => { memoryRow.querySelector('span').textContent = value ? `${value} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.` : 'Belum bisa dihitung.'; });
+    const memoryRow = memoryGauge(buttons(settingButton('Rincian', () => openPageView('tasks')), settingButton('Ringankan', () => freeMemory().then(refreshActivePageView))));
     const graphicsRow = makeSettingsRow('Grafis dan game 3D', 'Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.', settingButton('Periksa', async () => { graphicsRow.querySelector('span').textContent = await graphicsText(); }));
 
     return [
@@ -303,6 +331,7 @@ function settingSections() {
                 settingRow.toggle('showReload', 'Muat ulang', 'Ctrl+R tetap jalan.'),
                 settingRow.toggle('showTranslate', 'Terjemahkan', 'Di ujung kotak alamat. Alt+T tetap jalan.'),
                 settingRow.toggle('showStar', 'Bookmark', 'Bintang di kotak alamat. Ctrl+D tetap jalan.'),
+                settingRow.toggle('showSplit', 'Layar terbagi', 'Dua halaman berdampingan. Ctrl+Shift+D tetap jalan.'),
                 settingRow.toggle('showTools', 'Alat', 'Blokir situs, kunci, kode QR, layar terbagi, dan lainnya.'),
                 settingRow.toggle('showVideo', 'Unduh video', 'Muncul di situs video yang dikenal.'),
                 settingRow.toggle('showDownloads', 'Unduhan', 'Daftar berkas yang diunduh. Ctrl+J tetap jalan.'),
@@ -369,12 +398,14 @@ function settingSections() {
                 glyphRow('user', makeSettingsRow('Kata sandi tersimpan', 'Lihat, impor, dan ubah sandi yang disimpan Flow.', settingButton('Buka', () => openPageView('passwords'))))] } },
         { kind: 'Lainnya', id: 'performa', name: 'Performa', glyph: 'fan', text: 'Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.', groups: {
             'Kecepatan kipas': [fanPick(refreshActivePageView)],
-            'Keadaan sekarang': [glyphRow('chip', memoryRow), glyphRow('cube', graphicsRow), glyphRow('list', makeSettingsRow('Tab paling berat', 'Memori tiap tab, dari yang terbesar.', settingButton('Lihat', () => openPageView('tasks'))))],
+            'Keadaan sekarang': [memoryRow, glyphRow('cube', graphicsRow)],
             'Atur sendiri': [
                 settingRow.pick('sleepMinutes', 'Tidurkan tab', 'Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.', { 0: 'Jangan', 1: 'Setelah 1 menit', 5: 'Setelah 5 menit', 15: 'Setelah 15 menit', 30: 'Setelah 30 menit', 60: 'Setelah 1 jam' }, Number),
                 settingRow.toggle('sleepMinimized', 'Tidurkan saat diminimalkan', 'Tab yang terakhir kamu lihat ikut tidur selama jendelanya diminimalkan.'),
-                settingRow.pick('memoryLimit', 'Batas memori', 'Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.', { 0: 'Tanpa batas', 768: '768 MB', 1024: '1 GB', 1536: '1,5 GB', 2048: '2 GB', 3072: '3 GB', 4096: '4 GB' }, Number),
+                settingRow.pick('memoryLimit', 'Batas memori', 'Kalau terlewati, tab yang paling lama tidak dilihat dilepas dan dimuat lagi saat dibuka. Tab yang disematkan, bersuara, atau sedang diisi aman.', { 0: 'Tanpa batas', 512: '512 MB', 768: '768 MB', 1024: '1 GB', 1536: '1,5 GB', 2048: '2 GB', 3072: '3 GB', 4096: '4 GB' }, Number),
                 settingRow.toggle('saveMemory', 'Hemat memori kartu grafis', 'Matikan kalau gulir terasa berat di layar 4K. Game 3D tetap memakai kartu grafis. Berlaku setelah dibuka ulang.'),
+                settingRow.toggle('useGpu', 'Akselerasi perangkat keras', 'Matikan kalau video buram atau situs tampil rusak. Game 3D jadi berat. Berlaku setelah dibuka ulang.'),
+                settingRow.toggle('saveDisk', 'Kurangi tulisan ke SSD', 'Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah dibuka bisa lebih lama dimuat. Berlaku setelah dibuka ulang.'),
                 settingRow.toggle('stopAutoplay', 'Tahan putar otomatis', 'Video dan suara menunggu sampai halamannya kamu klik. Berlaku setelah dibuka ulang.'),
                 settingRow.lines('keepAwake', 'Situs yang tidak pernah tidur', 'Satu alamat per baris. Untuk musik, chat, atau halaman yang harus tetap jalan.')] } },
         { id: 'agen', name: 'Agen AI', glyph: 'bolt', text: 'Biarkan aplikasi AI menjelajah lewat Flow, bukan Chrome. Mati sampai kamu menyalakannya.', groups: agentRows() }
@@ -409,7 +440,7 @@ function renderSettingsPage(body) {
         head.querySelector('p').textContent = text;
         part.append(head);
         Object.entries(groups).forEach(([title, rows]) => {
-            rows.filter((row) => row.classList.contains('settings-row')).forEach((row) => iconRow(row.dataset.glyph || sign, row));
+            rows.filter((row) => row.matches('.settings-row:not(.memory-now)')).forEach((row) => iconRow(row.dataset.glyph || sign, row));
             const card = document.createElement('div');
             card.className = 'card';
             card.append(...rows);

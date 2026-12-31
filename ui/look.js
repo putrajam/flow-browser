@@ -63,10 +63,22 @@ function applyLook() {
     body.classList.toggle('no-video', look.showVideo === false);
     body.classList.toggle('no-reload', look.showReload === false);
     body.classList.toggle('no-forward', look.showForward === false);
+    body.classList.toggle('no-split', look.showSplit === false);
     body.classList.toggle('no-tools', look.showTools === false);
     body.classList.toggle('no-tab-list', look.showTabList === false);
     body.classList.toggle('no-star', look.showStar === false);
     body.classList.toggle('no-translate', look.showTranslate === false);
+    // Kerangka tab baru mengikuti isi beranda yang dipilih.
+    const empty = App.isPrivate ? { jam: false, situs: false, sering: false, catatan: false } : { jam: look.homeClock, situs: look.homeSites, sering: look.homeRecent, catatan: look.homeNote };
+    body.dataset.beranda = [look.homeLayout === 'kiri' && 'kiri', look.homeTitle === false && 'tanpa-sapa', ...Object.keys(empty).map((name) => empty[name] === false && `tanpa-${name}`)].filter(Boolean).join(' ');
+    const scene = !App.isPrivate && (look.homeBackground === 'gambar' ? '#171717' : HOME_SCENES[look.homeBackground]);
+    body.classList.toggle('beranda-gambar', Boolean(scene));
+    body.classList.toggle('beranda-polos', Boolean(scene) || ['polos', 'kertas'].includes(look.homeBackground));
+    put('--t-latar', scene);
+    put('--t-redup', String((look.homeDim ?? 30) / 100));
+    put('--t-warna', isColor(look.tint) ? look.tint : '');
+    put('--t-ikon', { kecil: '42px', besar: '66px' }[look.homeIconSize]);
+    put('--t-cari', { sedang: '16px', kotak: '4px' }[look.homeSearchShape]);
     body.dataset.tabs = look.tabShape;
     body.dataset.close = look.tabClose;
     body.dataset.address = look.addressAlign;
@@ -172,6 +184,7 @@ async function setFanSpeed(name) {
 /** Kartu grafis yang dipakai halaman 3D, dan apakah WebGL serta WebGPU menyala. */
 async function graphicsText() {
     const gl = document.createElement('canvas').getContext('webgl2');
+    if (App.settings.useGpu === false) return 'Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.';
     if (!gl) return 'WebGL mati, jadi game 3D tidak jalan. Coba perbarui driver kartu grafismu.';
     const info = gl.getExtension('WEBGL_debug_renderer_info');
     const name = String(info ? gl.getParameter(info.UNMASKED_RENDERER_WEBGL) : '');
@@ -241,10 +254,10 @@ const updateText = () => ({
 
 // Tulis ulang tiap rilis. Tampil sekali setelah pengguna memakai versi ini.
 const NEWS = [
-    'Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.',
-    'Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.',
-    'Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.',
-    'Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.'
+    'Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.',
+    'Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.',
+    'Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.',
+    'Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.'
 ];
 
 async function tellNews() {

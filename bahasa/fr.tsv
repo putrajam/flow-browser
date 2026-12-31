@@ -734,7 +734,6 @@ Periksa	Vérifier
 Dipakai sekarang	En cours d'utilisation maintenant
 Menghitung...	Calculateur...
 Ringankan	Libérer de la mémoire
-{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	{0} pour toutes les fenêtres et tous les onglets. Lighten décharge les autres onglets sans les fermer.
 Belum bisa dihitung.	Ne peut pas encore être mesuré.
 Grafis dan game 3D	Jeux graphiques et 3D
 Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	Vérifiez quelle carte graphique est utilisée et si les jeux 3D peuvent fonctionner.
@@ -885,8 +884,6 @@ Performa	Performances
 Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	À quelle vitesse le ventilateur tourne : économisez de la mémoire, équilibré ou pleine puissance.
 Kecepatan kipas	Vitesse du ventilateur
 Keadaan sekarang	Statut actuel
-Tab paling berat	Onglets utilisant le plus de mémoire
-Memori tiap tab, dari yang terbesar.	Mémoire par onglet, la plus grande en premier.
 Atur sendiri	Paramètres manuels
 Tidurkan tab	Mettre les onglets en veille
 Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	Les onglets laissés seuls pendant un certain temps cessent d'utiliser le processeur. Les onglets qui diffusent du son, téléchargent ou peuvent envoyer des notifications continuent de fonctionner.
@@ -1290,7 +1287,18 @@ Ikon tiap login	Icône pour chaque connexion
 Muncul di samping menu saat satu situs dibuka dengan beberapa login.	Apparaît à côté du menu lorsqu'un site est ouvert avec plusieurs connexions.
 Buka dulu situsnya di tab biasa.	Ouvrez d’abord le site dans un onglet normal.
 Login di tab ini	Compte utilisé dans cet onglet
-Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	Un site, plusieurs comptes : faites un clic droit sur un onglet et choisissez Ouvrir avec connexion 2. Jusqu'à trois connexions dans un profil, chaque onglet ayant le sien. Les extensions s'exécutent uniquement dans la connexion principale.
-Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	Chaque connexion ouverte a sa propre icône colorée à côté du menu, correspondant au numéro sur son onglet.
-Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	Si vous avez plusieurs profils, chacun possède désormais son propre bouton dans la barre des tâches avec sa photo de profil.
-Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	Les boutons du menu à trois points sont désormais carrés et il y a un bouton Favoris.
+Layar terbagi (Ctrl+Shift+D)	Écran partagé (Ctrl+Shift+D)
+Dua halaman berdampingan. Ctrl+Shift+D tetap jalan.	Deux pages côte à côte. Ctrl+Shift+D fonctionne toujours.
+Rincian	Détails
+Akselerasi perangkat keras	Accélération matérielle
+Matikan kalau video buram atau situs tampil rusak. Game 3D jadi berat. Berlaku setelah dibuka ulang.	Désactivez-la si les vidéos semblent floues ou si les sites semblent endommagés. Les jeux 3D seront lents. S'applique après un redémarrage.
+Kurangi tulisan ke SSD	Réduire les écritures SSD
+Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah dibuka bisa lebih lama dimuat. Berlaku setelah dibuka ulang.	Le cache du site reste en mémoire et disparaît à la fermeture de Flow. Les sites que vous avez visités auparavant peuvent donc se charger plus lentement. S'applique après un redémarrage.
+{0} dari batas memori. Aplikasi Flow {1}, sisanya mesin web.	{0} de la limite de mémoire. L'application Flow utilise {1}, le reste est le moteur Web.
+{0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	{0} de la mémoire de cet ordinateur. L'application Flow utilise {1}, le reste est le moteur Web.
+Tab tidur: {0}. Belum dimuat: {1}.	Onglets endormis : {0}. Non chargé : {1}.
+Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	L'accélération matérielle est désactivée, les jeux 3D seront donc lents. Allumez-le ci-dessous.
+Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	L'écran partagé possède un bouton dans la barre d'outils : deux pages côte à côte en un seul clic, et un autre clic le termine.
+Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	Les onglets latéraux à masquage automatique s'ouvrent et se ferment désormais en douceur.
+Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	Lors du chargement d'un nouvel onglet, son espace réservé a déjà la forme de la nouvelle page à onglet que vous avez configurée.
+Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	Paramètres, performances : une jauge de mémoire, une option pour réduire les écritures SSD et une accélération matérielle que vous pouvez désactiver.

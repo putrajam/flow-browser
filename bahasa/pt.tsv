@@ -734,7 +734,6 @@ Periksa	Verificar
 Dipakai sekarang	Em uso agora
 Menghitung...	Calculando...
 Ringankan	Libere memória
-{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	{0} para todas as janelas e guias. Lighten descarrega outras guias sem fechá-las.
 Belum bisa dihitung.	Ainda não pode ser medido.
 Grafis dan game 3D	Gráficos e jogos 3D
 Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	Veja qual placa gráfica é usada e se jogos 3D podem ser executados.
@@ -885,8 +884,6 @@ Performa	Desempenho
 Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	A rapidez com que o ventilador gira: economize memória, balanceamento ou potência total.
 Kecepatan kipas	Velocidade do ventilador
 Keadaan sekarang	Estado atual
-Tab paling berat	Guias usando mais memória
-Memori tiap tab, dari yang terbesar.	Memória por guia, a maior primeiro.
 Atur sendiri	Configurações manuais
 Tidurkan tab	Coloque as guias para dormir
 Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	As guias deixadas sozinhas por um tempo param de usar o processador. As guias que reproduzem som, fazem upload ou podem enviar notificações continuam em execução.
@@ -1290,7 +1287,18 @@ Ikon tiap login	Ícone para cada login
 Muncul di samping menu saat satu situs dibuka dengan beberapa login.	Aparece ao lado do menu quando um site é aberto com mais de um login.
 Buka dulu situsnya di tab biasa.	Abra o site primeiro em uma guia normal.
 Login di tab ini	Conta usada nesta guia
-Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	Um site, várias contas: clique com o botão direito em uma aba e escolha Abrir com login 2. Até três logins em um perfil, cada aba com a sua. As extensões são executadas apenas no login principal.
-Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	Cada login aberto possui seu próprio ícone colorido próximo ao menu, correspondendo ao número em sua guia.
-Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	Se você tiver mais de um perfil, cada um agora terá seu próprio botão na barra de tarefas com sua foto de perfil.
-Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	Os botões no menu de três pontos agora são quadrados e há um botão Marcador.
+Layar terbagi (Ctrl+Shift+D)	Tela dividida (Ctrl+Shift+D)
+Dua halaman berdampingan. Ctrl+Shift+D tetap jalan.	Duas páginas lado a lado. Ctrl+Shift+D ainda funciona.
+Rincian	Detalhes
+Akselerasi perangkat keras	Aceleração de hardware
+Matikan kalau video buram atau situs tampil rusak. Game 3D jadi berat. Berlaku setelah dibuka ulang.	Desligue se os vídeos parecerem desfocados ou os sites parecerem corrompidos. Os jogos 3D serão lentos. Aplica-se após uma reinicialização.
+Kurangi tulisan ke SSD	Reduza gravações de SSD
+Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah dibuka bisa lebih lama dimuat. Berlaku setelah dibuka ulang.	O cache do site permanece na memória e desaparece quando o Flow fecha, portanto, os sites que você visitou antes podem carregar mais lentamente. Aplica-se após uma reinicialização.
+{0} dari batas memori. Aplikasi Flow {1}, sisanya mesin web.	{0} do limite de memória. O aplicativo Flow usa {1}, o restante é o mecanismo da web.
+{0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	{0} da memória deste computador. O aplicativo Flow usa {1}, o restante é o mecanismo da web.
+Tab tidur: {0}. Belum dimuat: {1}.	Guias adormecidas: {0}. Não carregado: {1}.
+Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	A aceleração de hardware está desativada, então os jogos 3D serão lentos. Ative-o abaixo.
+Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	A tela dividida possui um botão na barra de ferramentas: duas páginas lado a lado em um clique e outro clique encerra.
+Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	As guias laterais de ocultação automática agora abrem e fecham suavemente.
+Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	Enquanto uma nova guia é carregada, seu espaço reservado já tem o formato da página da nova guia que você configurou.
+Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	Configurações, desempenho: um medidor de memória, uma opção para reduzir gravações de SSD e aceleração de hardware que você pode desligar.

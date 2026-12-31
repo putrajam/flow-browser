@@ -734,7 +734,6 @@ Periksa	जाँचें
 Dipakai sekarang	अभी उपयोग में है
 Menghitung...	हिसाब लगाया जा रहा है...
 Ringankan	स्मृति खाली करें
-{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	सभी विंडो और टैब के लिए {0} । लाइटन अन्य टैब को बंद किए बिना अनलोड करता है।
 Belum bisa dihitung.	अभी तक मापा नहीं जा सका.
 Grafis dan game 3D	ग्राफ़िक्स और 3डी गेम
 Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	देखें कि किस ग्राफ़िक्स कार्ड का उपयोग किया गया है और क्या 3D गेम चल सकते हैं।
@@ -885,8 +884,6 @@ Performa	प्रदर्शन
 Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	पंखा कितनी तेजी से घूमता है: मेमोरी बचाएं, संतुलित, या पूरी शक्ति।
 Kecepatan kipas	पंखे की रफ़्तार
 Keadaan sekarang	वर्तमान स्थिति
-Tab paling berat	सबसे अधिक मेमोरी का उपयोग करने वाले टैब
-Memori tiap tab, dari yang terbesar.	प्रति टैब मेमोरी, सबसे पहले।
 Atur sendiri	मैन्युअल सेटिंग्स
 Tidurkan tab	सोने के लिए टैब लगाएं
 Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	थोड़ी देर के लिए अकेले छोड़े गए टैब प्रोसेसर का उपयोग करना बंद कर देते हैं। ध्वनि बजाने, अपलोड करने या सूचनाएं भेजने वाले टैब चलते रहते हैं।
@@ -1290,7 +1287,18 @@ Ikon tiap login	प्रत्येक लॉगिन के लिए चि
 Muncul di samping menu saat satu situs dibuka dengan beberapa login.	जब कोई साइट एक से अधिक लॉगिन के साथ खुली होती है तो मेनू के बगल में दिखाई देता है।
 Buka dulu situsnya di tab biasa.	सबसे पहले साइट को एक नियमित टैब में खोलें।
 Login di tab ini	इस टैब में उपयोग किया गया खाता
-Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	एक साइट, कई खाते: एक टैब पर राइट-क्लिक करें और लॉगिन 2 के साथ खोलें चुनें। एक प्रोफ़ाइल में तीन लॉगिन तक, प्रत्येक टैब का अपना टैब होता है। एक्सटेंशन केवल मुख्य लॉगिन में चलते हैं।
-Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	प्रत्येक खुले लॉगिन में मेनू के बगल में अपना स्वयं का रंगीन आइकन होता है, जो उसके टैब पर संख्या से मेल खाता है।
-Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	यदि आपके पास एक से अधिक प्रोफ़ाइल हैं, तो अब प्रत्येक के पास प्रोफ़ाइल चित्र के साथ अपना स्वयं का टास्कबार बटन है।
-Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	तीन-बिंदु वाले मेनू के बटन अब वर्गाकार हैं, और एक बुकमार्क बटन है।
+Layar terbagi (Ctrl+Shift+D)	स्प्लिट स्क्रीन (Ctrl+Shift+D)
+Dua halaman berdampingan. Ctrl+Shift+D tetap jalan.	दो पन्ने अगल-बगल. Ctrl+Shift+D अभी भी काम करता है।
+Rincian	विवरण
+Akselerasi perangkat keras	हार्डवेयर एक्सिलरेशन
+Matikan kalau video buram atau situs tampil rusak. Game 3D jadi berat. Berlaku setelah dibuka ulang.	यदि वीडियो धुंधले दिखें या साइटें टूटी हुई दिखें तो बंद कर दें। 3डी गेम धीमे होंगे. पुनरारंभ के बाद लागू होता है।
+Kurangi tulisan ke SSD	एसएसडी लिखना कम करें
+Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah dibuka bisa lebih lama dimuat. Berlaku setelah dibuka ulang.	साइट कैश मेमोरी में रहता है और Flow बंद होने पर गायब हो जाता है, इसलिए आपके द्वारा पहले देखी गई साइटें अधिक धीमी गति से लोड हो सकती हैं। पुनरारंभ के बाद लागू होता है।
+{0} dari batas memori. Aplikasi Flow {1}, sisanya mesin web.	स्मृति सीमा का {0}. Flow ऐप {1} का उपयोग करता है, बाकी वेब इंजन है।
+{0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	इस कंप्यूटर की मेमोरी का {0}. Flow ऐप {1} का उपयोग करता है, बाकी वेब इंजन है।
+Tab tidur: {0}. Belum dimuat: {1}.	टैब स्लीप: {0} । लोड नहीं किया गया: {1} ।
+Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	हार्डवेयर एक्सेलेरेशन बंद है, इसलिए 3डी गेम धीमे होंगे। इसे नीचे चालू करें.
+Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	स्प्लिट स्क्रीन में एक टूलबार बटन होता है: एक क्लिक में दो पेज एक साथ होते हैं, और दूसरे क्लिक से यह समाप्त हो जाता है।
+Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	ऑटो-छिपाने वाले साइड टैब अब आसानी से खुलते और बंद होते हैं।
+Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	जब कोई नया टैब लोड होता है, तो उसके प्लेसहोल्डर के पास पहले से ही आपके द्वारा सेट किए गए नए टैब पृष्ठ का आकार होता है।
+Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	सेटिंग्स, प्रदर्शन: एक मेमोरी गेज, एसएसडी लेखन को कम करने का एक विकल्प, और हार्डवेयर त्वरण जिसे आप बंद कर सकते हैं।

@@ -194,7 +194,7 @@ const RTL = document.documentElement.dir === 'rtl';
 
     /* ---------------- Posisi halaman web, dan lubang untuk menu yang tampil di atasnya ---------------- */
 
-    const FLOATING = '#toolbar-menu-panel.show, #profile-panel:not(.hidden), #ext-panel:not(.hidden), #clip-panel:not(.hidden), #tools-panel:not(.hidden), #site-panel:not(.hidden), #tabs-panel:not(.hidden), #bookmark-panel:not(.hidden), #shell-menu:not(.hidden), #dl-panel.show, #omnibox-popup.show, #find-bar.show, #status-pill:not(.hidden), .side-auto.side-open #tabs-container, .toast, .permission-overlay.show .permission-modal, .dialog-overlay.show .dialog-modal, .palette:not(.hidden) .palette-box';
+    const FLOATING = '#toolbar-menu-panel.show, #profile-panel:not(.hidden), #ext-panel:not(.hidden), #clip-panel:not(.hidden), #tools-panel:not(.hidden), #site-panel:not(.hidden), #tabs-panel:not(.hidden), #bookmark-panel:not(.hidden), #shell-menu:not(.hidden), #dl-panel.show, #omnibox-popup.show, #find-bar.show, #status-pill:not(.hidden), .side-auto #tabs-container, .toast, .permission-overlay.show .permission-modal, .dialog-overlay.show .dialog-modal, .palette:not(.hidden) .palette-box';
     const COVERING = '#onboarding, #lock-screen';
     const MODAL = '.permission-overlay.show, .dialog-overlay.show';
     /* Selama tab belum punya halaman, kerangkanya yang tampil. Dibatasi, supaya dialog masuk milik server tidak tertahan di baliknya. */
@@ -231,6 +231,8 @@ const RTL = document.documentElement.dir === 'rtl';
             lastLayout = text;
             call('layout', layout);
         }
+        // Tab samping sedang melebar atau menutup: lubangnya ikut tiap bingkai.
+        if (document.getElementById('tabs-container').getAnimations().length) queue();
     }
     const queue = () => {
         if (queued) return;
@@ -261,7 +263,11 @@ const RTL = document.documentElement.dir === 'rtl';
     on('html-fullscreen')((enter) => { windowToggleFullscreen(enter); queue(); });
     on('close-requested')(() => window.pufu.window.close());
 
+    // Tulang tab baru: susunannya sama dengan home.html.
+    const BONES = `<div class="tulang"><div class="t-pita"><u class="t-jam"></u><u class="t-sapa"></u></div><u class="t-cari"></u><div class="t-situs">${'<div><u></u><u></u></div>'.repeat(7)}</div><div class="t-panel"><div class="t-sering">${'<u></u>'.repeat(5)}</div><div class="t-catatan"><u></u><u></u></div></div><u class="t-pojok"></u></div>`;
+
     document.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('.kerangka').forEach((box) => box.insertAdjacentHTML('beforeend', BONES));
         new MutationObserver(queue).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['class', 'style', 'hidden', 'data-tab'] });
         new ResizeObserver(queue).observe(document.getElementById('webview-container'));
         ['resize', 'animationend', 'transitionend'].forEach((name) => addEventListener(name, queue));

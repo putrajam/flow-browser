@@ -734,7 +734,6 @@ Periksa	ตรวจสอบ
 Dipakai sekarang	ใช้งานอยู่ครับ
 Menghitung...	กำลังคำนวณ...
 Ringankan	เพิ่มหน่วยความจำ
-{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	{0} สำหรับหน้าต่างและแท็บทั้งหมด Lighten ยกเลิกการโหลดแท็บอื่นๆ โดยไม่ต้องปิด
 Belum bisa dihitung.	ยังไม่สามารถวัดได้
 Grafis dan game 3D	กราฟิกและเกมสามมิติ
 Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	ดูว่าการ์ดกราฟิกใดที่ใช้และเกม 3D สามารถรันได้หรือไม่
@@ -885,8 +884,6 @@ Performa	ประสิทธิภาพ
 Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	พัดลมหมุนเร็วแค่ไหน: บันทึกหน่วยความจำ สมดุล หรือเต็มกำลัง
 Kecepatan kipas	ความเร็วพัดลม
 Keadaan sekarang	สถานะปัจจุบัน
-Tab paling berat	แท็บที่ใช้หน่วยความจำมากที่สุด
-Memori tiap tab, dari yang terbesar.	หน่วยความจำต่อแท็บ ใหญ่ที่สุดก่อน
 Atur sendiri	การตั้งค่าด้วยตนเอง
 Tidurkan tab	วางแท็บเข้าสู่โหมดสลีป
 Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	แท็บที่ถูกทิ้งไว้ตามลำพังชั่วขณะหนึ่งจะหยุดใช้โปรเซสเซอร์ แท็บที่เล่นเสียง อัปโหลด หรืออาจส่งการแจ้งเตือนจะยังคงทำงานต่อไป
@@ -1290,7 +1287,18 @@ Ikon tiap login	ไอคอนสำหรับการเข้าสู่�
 Muncul di samping menu saat satu situs dibuka dengan beberapa login.	ปรากฏถัดจากเมนูเมื่อไซต์เปิดขึ้นโดยมีข้อมูลเข้าสู่ระบบมากกว่าหนึ่งรายการ
 Buka dulu situsnya di tab biasa.	เปิดไซต์ในแท็บปกติก่อน
 Login di tab ini	บัญชีที่ใช้ในแท็บนี้
-Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	ไซต์เดียว หลายบัญชี: คลิกขวาที่แท็บแล้วเลือกเปิดด้วยการเข้าสู่ระบบ 2 การเข้าสู่ระบบสูงสุดสามครั้งในโปรไฟล์เดียว แต่ละแท็บมีของตัวเอง ส่วนขยายจะทำงานเฉพาะในการเข้าสู่ระบบหลักเท่านั้น
-Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	การเข้าสู่ระบบที่เปิดอยู่แต่ละครั้งจะมีไอคอนสีของตัวเองอยู่ข้างๆ เมนู ซึ่งตรงกับหมายเลขบนแท็บ
-Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	หากคุณมีมากกว่าหนึ่งโปรไฟล์ ตอนนี้แต่ละโปรไฟล์จะมีปุ่มแถบงานพร้อมรูปโปรไฟล์ของตัวเอง
-Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	ขณะนี้ปุ่มในเมนูสามจุดเป็นรูปสี่เหลี่ยมจัตุรัส และมีปุ่มบุ๊กมาร์ก
+Layar terbagi (Ctrl+Shift+D)	แยกหน้าจอ (Ctrl+Shift+D)
+Dua halaman berdampingan. Ctrl+Shift+D tetap jalan.	สองหน้าติดกัน Ctrl+Shift+D ยังคงใช้งานได้
+Rincian	รายละเอียด
+Akselerasi perangkat keras	การเร่งความเร็วด้วยฮาร์ดแวร์
+Matikan kalau video buram atau situs tampil rusak. Game 3D jadi berat. Berlaku setelah dibuka ulang.	ปิดหากวิดีโอดูพร่ามัวหรือเว็บไซต์เสียหาย เกม 3D จะช้า ใช้หลังจากรีสตาร์ท
+Kurangi tulisan ke SSD	ลดการเขียน SSD
+Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah dibuka bisa lebih lama dimuat. Berlaku setelah dibuka ulang.	แคชของไซต์จะยังคงอยู่ในหน่วยความจำและจะหายไปเมื่อ Flow ปิด ดังนั้นไซต์ที่คุณเยี่ยมชมก่อนหน้านี้อาจโหลดได้ช้าลง ใช้หลังจากรีสตาร์ท
+{0} dari batas memori. Aplikasi Flow {1}, sisanya mesin web.	{0} ของขีดจำกัดหน่วยความจำ แอป Flow ใช้ {1} ส่วนที่เหลือเป็นเว็บเอ็นจิ้น
+{0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	{0} ของหน่วยความจำของคอมพิวเตอร์เครื่องนี้ แอป Flow ใช้ {1} ส่วนที่เหลือเป็นเว็บเอ็นจิ้น
+Tab tidur: {0}. Belum dimuat: {1}.	แท็บอยู่ในโหมดสลีป: {0} ไม่ได้โหลด: {1}
+Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	การเร่งด้วยฮาร์ดแวร์ปิดอยู่ ดังนั้นเกม 3D จึงช้าลง เปิดด้านล่าง
+Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	หน้าจอแยกมีปุ่มแถบเครื่องมือ: สองหน้าเคียงข้างกันในคลิกเดียว และการคลิกอีกครั้งก็จะสิ้นสุดลง
+Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	แถบด้านข้างที่ซ่อนอัตโนมัติสามารถเปิดและปิดได้อย่างราบรื่น
+Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	ขณะที่แท็บใหม่โหลด พื้นที่ที่สำรองไว้จะมีรูปทรงของหน้าแท็บใหม่ที่คุณตั้งค่าไว้อยู่แล้ว
+Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	การตั้งค่า ประสิทธิภาพ: มาตรวัดหน่วยความจำ ตัวเลือกในการลดการเขียน SSD และการเร่งความเร็วด้วยฮาร์ดแวร์ที่คุณสามารถปิดได้

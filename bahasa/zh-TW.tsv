@@ -734,7 +734,6 @@ Periksa	檢查
 Dipakai sekarang	現已使用中
 Menghitung...	正在計算...
 Ringankan	釋放記憶體
-{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	{0}適用於所有視窗和分頁。 Lighten 卸載其他分頁而不關閉它們。
 Belum bisa dihitung.	還無法測量。
 Grafis dan game 3D	圖形和 3D 遊戲
 Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	查看使用的是什麼顯示卡以及是否可以運行3D遊戲。
@@ -885,8 +884,6 @@ Performa	效能
 Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	風扇旋轉的速度：節省記憶體、平衡或全功率。
 Kecepatan kipas	風扇轉速
 Keadaan sekarang	目前狀態
-Tab paling berat	使用最多記憶體的分頁
-Memori tiap tab, dari yang terbesar.	每個分頁的內存，最大的在前。
 Atur sendiri	手動設定
 Tidurkan tab	讓分頁進入睡眠狀態
 Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	分頁閒置一段時間後會停止使用處理器。播放聲音、上傳或可能發送通知的分頁繼續運作。
@@ -1290,7 +1287,18 @@ Ikon tiap login	每次登入的圖標
 Muncul di samping menu saat satu situs dibuka dengan beberapa login.	當使用多個登入名稱開啟網站時，將顯示在選單旁邊。
 Buka dulu situsnya di tab biasa.	首先在常規分頁中開啟該網站。
 Login di tab ini	此分頁中使用的帳戶
-Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	一個站點，多個帳戶：右鍵單擊一個分頁，然後選擇「透過登入名稱開啟」 2. 一個設定檔中最多三個登入名，每個分頁都有自己的登入名稱。擴充功能僅在主登入中運行。
-Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	每個開啟的登入名稱在選單旁邊都有自己的彩色圖標，與其分頁上的數字相符。
-Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	如果您有多個個人資料，則每個個人資料現在都有自己的工作列按鈕及其個人資料圖片。
-Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	三點選單中的按鈕現在是方形的，並且有一個書籤按鈕。
+Layar terbagi (Ctrl+Shift+D)	分割畫面（Ctrl+Shift+D）
+Dua halaman berdampingan. Ctrl+Shift+D tetap jalan.	兩頁並排。 Ctrl+Shift+D 仍然有效。
+Rincian	細節
+Akselerasi perangkat keras	硬體加速
+Matikan kalau video buram atau situs tampil rusak. Game 3D jadi berat. Berlaku setelah dibuka ulang.	如果影片看起來模糊或網站看起來損壞，請關閉。 3D遊戲會很慢。重新啟動後適用。
+Kurangi tulisan ke SSD	減少SSD寫入
+Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah dibuka bisa lebih lama dimuat. Berlaku setelah dibuka ulang.	網站快取保留在記憶體中，並在 Flow 關閉時消失，因此您之前造訪過的網站可能載入速度較慢。重新啟動後適用。
+{0} dari batas memori. Aplikasi Flow {1}, sisanya mesin web.	記憶體限制的{0}。 Flow 應用程式使用{1}，其餘部分是網路引擎。
+{0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	此計算機記憶體的{0}。 Flow 應用程式使用{1}，其餘部分是網路引擎。
+Tab tidur: {0}. Belum dimuat: {1}.	分頁休眠： {0}。未載入： {1}。
+Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	硬體加速關閉，所以 3D 遊戲會很慢。下面將其打開。
+Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	分割畫面有一個工具列按鈕：按一下即可並排顯示兩個頁面，再按一下即可結束。
+Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	自動隱藏的側分頁現在可以順利打開和關閉。
+Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	載入新分頁時，其占位符已經具有您設定的新分頁頁的形狀。
+Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	設定、效能：記憶量表、減少 SSD 寫入的選項以及可以關閉的硬體加速。

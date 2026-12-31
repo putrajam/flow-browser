@@ -734,7 +734,6 @@ Periksa	Controleren
 Dipakai sekarang	Nu in gebruik
 Menghitung...	Berekenen...
 Ringankan	Maak geheugen vrij
-{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	{0} voor alle vensters en tabbladen. Met Lighten worden andere tabbladen verwijderd zonder ze te sluiten.
 Belum bisa dihitung.	Kan nog niet worden gemeten.
 Grafis dan game 3D	Grafische en 3D-spellen
 Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	Bekijk welke grafische kaart wordt gebruikt en of 3D-games kunnen worden uitgevoerd.
@@ -885,8 +884,6 @@ Performa	Prestaties
 Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	Hoe snel de ventilator draait: geheugen besparen, gebalanceerd of op vol vermogen.
 Kecepatan kipas	Ventilatorsnelheid
 Keadaan sekarang	Huidige status
-Tab paling berat	Tabbladen die het meeste geheugen gebruiken
-Memori tiap tab, dari yang terbesar.	Geheugen per tabblad, grootste eerst.
 Atur sendiri	Handmatige instellingen
 Tidurkan tab	Zet tabbladen in slaap
 Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	Tabbladen die een tijdje met rust worden gelaten, gebruiken de processor niet meer. Tabbladen die geluid afspelen, uploaden of meldingen kunnen verzenden, blijven actief.
@@ -1290,7 +1287,18 @@ Ikon tiap login	Pictogram voor elke login
 Muncul di samping menu saat satu situs dibuka dengan beberapa login.	Verschijnt naast het menu wanneer een site geopend is met meer dan één login.
 Buka dulu situsnya di tab biasa.	Open de site eerst op een normaal tabblad.
 Login di tab ini	Account gebruikt op dit tabblad
-Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	Eén site, meerdere accounts: klik met de rechtermuisknop op een tabblad en kies Openen met login 2. Maximaal drie logins in één profiel, elk tabblad zijn eigen. Extensies werken alleen in de hoofdaanmelding.
-Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	Elke open login heeft een eigen gekleurd pictogram naast het menu, overeenkomend met het nummer op het bijbehorende tabblad.
-Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	Als u meer dan één profiel heeft, heeft elk profiel nu een eigen taakbalkknop met een eigen profielfoto.
-Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	De knoppen in het menu met drie stippen zijn nu vierkant en er is een bladwijzerknop.
+Layar terbagi (Ctrl+Shift+D)	Gesplitst scherm (Ctrl+Shift+D)
+Dua halaman berdampingan. Ctrl+Shift+D tetap jalan.	Twee pagina's naast elkaar. Ctrl+Shift+D werkt nog steeds.
+Rincian	Details
+Akselerasi perangkat keras	Hardwareversnelling
+Matikan kalau video buram atau situs tampil rusak. Game 3D jadi berat. Berlaku setelah dibuka ulang.	Schakel dit uit als video's er wazig uitzien of sites er slecht uitzien. 3D-games zullen traag zijn. Geldt na een herstart.
+Kurangi tulisan ke SSD	Verminder SSD-schrijfbewerkingen
+Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah dibuka bisa lebih lama dimuat. Berlaku setelah dibuka ulang.	De sitecache blijft in het geheugen en is verdwenen wanneer Flow wordt gesloten, waardoor sites die u eerder bezocht, mogelijk langzamer laden. Geldt na een herstart.
+{0} dari batas memori. Aplikasi Flow {1}, sisanya mesin web.	{0} van de geheugenlimiet. De Flow app gebruikt {1}, de rest is de webengine.
+{0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	{0} van het geheugen van deze computer. De Flow app gebruikt {1}, de rest is de webengine.
+Tab tidur: {0}. Belum dimuat: {1}.	Tabbladen in slaap: {0}. Niet geladen: {1}.
+Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	Hardwareversnelling is uitgeschakeld, dus 3D-games zullen traag zijn. Zet hem hieronder aan.
+Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	Gesplitst scherm heeft een werkbalkknop: twee pagina's naast elkaar met één klik, en nog een klik beëindigt het.
+Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	De automatisch verbergende zijlipjes gaan nu soepel open en dicht.
+Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	Terwijl een nieuw tabblad wordt geladen, heeft de tijdelijke aanduiding ervan al de vorm van de nieuwe tabbladpagina die u hebt ingesteld.
+Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	Instellingen, prestaties: een geheugenmeter, een optie om SSD-schrijfbewerkingen te verminderen en hardwareversnelling die u kunt uitschakelen.

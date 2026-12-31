@@ -734,7 +734,6 @@ Periksa	Kiểm tra
 Dipakai sekarang	Hiện đang được sử dụng
 Menghitung...	Đang tính...
 Ringankan	Giải phóng bộ nhớ
-{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	{0} cho tất cả cửa sổ và tab. Làm sáng các tab khác mà không đóng chúng.
 Belum bisa dihitung.	Chưa thể đo được.
 Grafis dan game 3D	Đồ họa và trò chơi 3D
 Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	Xem card đồ họa nào được sử dụng và trò chơi 3D có thể chạy được hay không.
@@ -885,8 +884,6 @@ Performa	Hiệu năng
 Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	Tốc độ quay của quạt: tiết kiệm bộ nhớ, cân bằng hay hết công suất.
 Kecepatan kipas	Tốc độ quạt
 Keadaan sekarang	Tình trạng hiện tại
-Tab paling berat	Các tab sử dụng nhiều bộ nhớ nhất
-Memori tiap tab, dari yang terbesar.	Bộ nhớ trên mỗi tab, lớn nhất trước tiên.
 Atur sendiri	Cài đặt thủ công
 Tidurkan tab	Đặt các tab vào chế độ ngủ
 Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	Các tab còn lại một lúc sẽ ngừng sử dụng bộ xử lý. Các tab phát âm thanh, tải lên hoặc có thể gửi thông báo vẫn tiếp tục chạy.
@@ -1290,7 +1287,18 @@ Ikon tiap login	Biểu tượng cho mỗi lần đăng nhập
 Muncul di samping menu saat satu situs dibuka dengan beberapa login.	Xuất hiện bên cạnh menu khi một trang web được mở với nhiều lần đăng nhập.
 Buka dulu situsnya di tab biasa.	Trước tiên hãy mở trang web trong tab thông thường.
 Login di tab ini	Tài khoản được sử dụng trong tab này
-Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	Một trang web, nhiều tài khoản: nhấp chuột phải vào một tab và chọn Mở bằng thông tin đăng nhập 2. Tối đa ba thông tin đăng nhập trong một hồ sơ, mỗi tab có thông tin đăng nhập riêng. Tiện ích mở rộng chỉ chạy trong thông tin đăng nhập chính.
-Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	Mỗi lần đăng nhập mở có biểu tượng màu riêng bên cạnh menu, khớp với số trên tab của nó.
-Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	Nếu bạn có nhiều hồ sơ, giờ đây mỗi hồ sơ đều có nút thanh tác vụ riêng kèm theo ảnh hồ sơ.
-Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	Các nút trong menu ba chấm bây giờ có hình vuông và có nút Dấu trang.
+Layar terbagi (Ctrl+Shift+D)	Chia màn hình (Ctrl+Shift+D)
+Dua halaman berdampingan. Ctrl+Shift+D tetap jalan.	Hai trang cạnh nhau. Ctrl+Shift+D vẫn hoạt động.
+Rincian	Chi tiết
+Akselerasi perangkat keras	Tăng tốc phần cứng
+Matikan kalau video buram atau situs tampil rusak. Game 3D jadi berat. Berlaku setelah dibuka ulang.	Tắt nếu video trông mờ hoặc trang web có vẻ bị hỏng. Trò chơi 3D sẽ chậm. Áp dụng sau khi khởi động lại.
+Kurangi tulisan ke SSD	Giảm ghi SSD
+Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah dibuka bisa lebih lama dimuat. Berlaku setelah dibuka ulang.	Bộ nhớ đệm trang vẫn còn trong bộ nhớ và biến mất khi Flow đóng, do đó các trang bạn đã truy cập trước đây có thể tải chậm hơn. Áp dụng sau khi khởi động lại.
+{0} dari batas memori. Aplikasi Flow {1}, sisanya mesin web.	{0} trong giới hạn bộ nhớ. Ứng dụng Flow sử dụng {1}, phần còn lại là công cụ web.
+{0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	{0} bộ nhớ của máy tính này. Ứng dụng Flow sử dụng {1}, phần còn lại là công cụ web.
+Tab tidur: {0}. Belum dimuat: {1}.	Các tab đang ngủ: {0}. Chưa được tải: {1}.
+Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	Tính năng tăng tốc phần cứng bị tắt nên trò chơi 3D sẽ chậm. Bật nó lên bên dưới.
+Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	Chia màn hình có một nút thanh công cụ: hai trang cạnh nhau chỉ bằng một cú nhấp chuột và một cú nhấp chuột khác sẽ kết thúc trang đó.
+Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	Các tab bên ẩn tự động giờ đóng mở mượt mà.
+Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	Trong khi tải tab mới, trình giữ chỗ của tab đó đã có sẵn hình dạng của trang tab mới mà bạn thiết lập.
+Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	Cài đặt, Hiệu suất: thước đo bộ nhớ, tùy chọn giảm tốc độ ghi vào SSD và khả năng tăng tốc phần cứng mà bạn có thể tắt.

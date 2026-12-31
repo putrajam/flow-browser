@@ -734,7 +734,6 @@ Periksa	確認
 Dipakai sekarang	現在使用中
 Menghitung...	計算中...
 Ringankan	メモリを解放する
-{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	すべてのウィンドウとタブの場合は{0}。 Lighten は他のタブを閉じずにアンロードします。
 Belum bisa dihitung.	まだ測定できません。
 Grafis dan game 3D	グラフィックスと 3D ゲーム
 Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	どのグラフィックス カードが使用されているか、3D ゲームが実行できるかどうかを確認します。
@@ -885,8 +884,6 @@ Performa	パフォーマンス
 Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	ファンの回転速度: メモリを節約、バランス、またはフルパワー。
 Kecepatan kipas	扇風機の強さ
 Keadaan sekarang	現在の状況
-Tab paling berat	最も多くのメモリを使用するタブ
-Memori tiap tab, dari yang terbesar.	タブごとのメモリ、大きい順。
 Atur sendiri	手動設定
 Tidurkan tab	タブをスリープ状態にする
 Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	タブをしばらく放置すると、プロセッサの使用が停止されます。サウンドの再生、アップロード、または通知の送信を行うタブは実行され続けます。
@@ -1290,7 +1287,18 @@ Ikon tiap login	各ログインのアイコン
 Muncul di samping menu saat satu situs dibuka dengan beberapa login.	サイトが複数のログインで開かれている場合、メニューの横に表示されます。
 Buka dulu situsnya di tab biasa.	まず通常のタブでサイトを開きます。
 Login di tab ini	このタブで使用されるアカウント
-Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	1 つのサイト、複数のアカウント: タブを右クリックし、[ログインで開く] を選択します。 2. 1 つのプロファイルに最大 3 つのログインがあり、各タブに独自の情報が含まれます。拡張機能はメインログインでのみ実行されます。
-Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	開いている各ログインのメニューの横には、タブの番号と一致する独自の色のアイコンが表示されます。
-Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	複数のプロファイルがある場合、それぞれにプロファイル画像が付いた独自のタスク バー ボタンが表示されます。
-Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	3 点メニューのボタンが正方形になり、ブックマーク ボタンが追加されました。
+Layar terbagi (Ctrl+Shift+D)	画面の分割 (Ctrl+Shift+D)
+Dua halaman berdampingan. Ctrl+Shift+D tetap jalan.	2 ページを並べて表示します。 Ctrl+Shift+D は引き続き機能します。
+Rincian	詳細
+Akselerasi perangkat keras	ハードウェアアクセラレーション
+Matikan kalau video buram atau situs tampil rusak. Game 3D jadi berat. Berlaku setelah dibuka ulang.	ビデオがぼやけて見えたり、サイトが壊れて見える場合はオフにします。 3D ゲームは遅くなります。再起動後に適用されます。
+Kurangi tulisan ke SSD	SSDの書き込みを減らす
+Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah dibuka bisa lebih lama dimuat. Berlaku setelah dibuka ulang.	サイト キャッシュはメモリ内に残り、Flow が終了すると消去されるため、以前にアクセスしたサイトの読み込みが遅くなる可能性があります。再起動後に適用されます。
+{0} dari batas memori. Aplikasi Flow {1}, sisanya mesin web.	メモリ制限の{0}。 Flow アプリは{1}を使用し、残りは Web エンジンです。
+{0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	このコンピュータのメモリの{0}。 Flow アプリは{1}を使用し、残りは Web エンジンです。
+Tab tidur: {0}. Belum dimuat: {1}.	スリープ中のタブ: {0}。ロードされていません: {1}。
+Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	ハードウェア アクセラレーションがオフになっているため、3D ゲームが遅くなります。以下でオンにします。
+Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	分割画面にはツールバー ボタンがあり、1 回のクリックで 2 つのページを並べて表示し、もう 1 回クリックすると終了します。
+Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	自動非表示のサイドタブがスムーズに開閉できるようになりました。
+Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	新しいタブが読み込まれる間、そのプレースホルダーは、設定した新しいタブ ページの形状をすでに持っています。
+Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	設定、パフォーマンス: メモリ ゲージ、SSD 書き込みを減らすオプション、およびオフにできるハードウェア アクセラレーション。

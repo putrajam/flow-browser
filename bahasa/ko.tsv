@@ -734,7 +734,6 @@ Periksa	확인
 Dipakai sekarang	현재 사용 중
 Menghitung...	계산 중...
 Ringankan	메모리 확보
-{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	모든 창과 탭에 대해 {0}. Lighten은 다른 탭을 닫지 않고 언로드합니다.
 Belum bisa dihitung.	아직 측정할 수 없습니다.
 Grafis dan game 3D	그래픽 및 3D 게임
 Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	어떤 그래픽 카드가 사용되는지, 3D 게임 실행 가능 여부를 확인하세요.
@@ -885,8 +884,6 @@ Performa	성능
 Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	팬 회전 속도: 메모리 절약, 균형 조정 또는 전체 전력을 절약합니다.
 Kecepatan kipas	선풍기 세기
 Keadaan sekarang	현황
-Tab paling berat	가장 많은 메모리를 사용하는 탭
-Memori tiap tab, dari yang terbesar.	탭당 메모리(가장 큰 것부터).
 Atur sendiri	수동 설정
 Tidurkan tab	탭을 잠자기 상태로 설정
 Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	잠시 동안 방치된 탭은 프로세서 사용을 중지합니다. 소리를 재생하거나 업로드하거나 알림을 보낼 수 있는 탭은 계속 실행됩니다.
@@ -1290,7 +1287,18 @@ Ikon tiap login	로그인별 아이콘
 Muncul di samping menu saat satu situs dibuka dengan beberapa login.	두 번 이상의 로그인으로 사이트가 열려 있을 때 메뉴 옆에 나타납니다.
 Buka dulu situsnya di tab biasa.	먼저 일반 탭에서 사이트를 엽니다.
 Login di tab ini	이 탭에서 사용되는 계정
-Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	하나의 사이트, 여러 계정: 탭을 마우스 오른쪽 버튼으로 클릭하고 로그인으로 열기를 선택합니다. 2. 하나의 프로필에 최대 3개의 로그인이 가능하며 각 탭에는 고유한 로그인이 있습니다. 확장은 기본 로그인에서만 실행됩니다.
-Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	열려 있는 각 로그인에는 메뉴 옆에 해당 탭의 숫자와 일치하는 고유한 색상의 아이콘이 있습니다.
-Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	프로필이 두 개 이상인 경우 각 프로필에는 프로필 사진이 포함된 작업 표시줄 버튼이 있습니다.
-Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	점 3개 메뉴의 버튼은 이제 정사각형 모양이 되었으며 북마크 버튼이 있습니다.
+Layar terbagi (Ctrl+Shift+D)	화면 분할(Ctrl+Shift+D)
+Dua halaman berdampingan. Ctrl+Shift+D tetap jalan.	두 페이지가 나란히 있습니다. Ctrl+Shift+D는 여전히 작동합니다.
+Rincian	세부
+Akselerasi perangkat keras	하드웨어 가속
+Matikan kalau video buram atau situs tampil rusak. Game 3D jadi berat. Berlaku setelah dibuka ulang.	비디오가 흐릿하게 보이거나 사이트가 깨진 것처럼 보이면 끄세요. 3D 게임은 느려집니다. 재시작 후 적용됩니다.
+Kurangi tulisan ke SSD	SSD 쓰기 줄이기
+Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah dibuka bisa lebih lama dimuat. Berlaku setelah dibuka ulang.	사이트 캐시는 메모리에 남아 있으며 Flow가 닫히면 사라지므로 이전에 방문했던 사이트가 더 느리게 로드될 수 있습니다. 재시작 후 적용됩니다.
+{0} dari batas memori. Aplikasi Flow {1}, sisanya mesin web.	메모리 한도의 {0}. Flow 앱은 {1} 사용하고 나머지는 웹 엔진입니다.
+{0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	이 컴퓨터 메모리의 {0}. Flow 앱은 {1} 사용하고 나머지는 웹 엔진입니다.
+Tab tidur: {0}. Belum dimuat: {1}.	대기 중인 탭: {0}. 로드되지 않음: {1}.
+Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	하드웨어 가속이 꺼져 있으므로 3D 게임이 느려집니다. 아래에서 켜세요.
+Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	화면 분할에는 도구 모음 버튼이 있습니다. 한 번 클릭하면 두 페이지가 나란히 표시되고, 한 번 더 클릭하면 끝납니다.
+Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	이제 자동 숨김 측면 탭이 원활하게 열리고 닫힙니다.
+Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	새 탭이 로드되는 동안 해당 자리 표시자는 이미 설정한 새 탭 페이지의 모양을 갖습니다.
+Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	설정, 성능: 메모리 게이지, SSD 쓰기를 줄이는 옵션, 끌 수 있는 하드웨어 가속.

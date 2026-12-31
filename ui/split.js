@@ -28,6 +28,7 @@ function syncPanes() {
         if (shown && !page) $(id).wake();
     });
     $('split-divider').hidden = !shown;
+    $('split-btn').setAttribute('aria-pressed', String(shown));
     document.querySelectorAll('.tab').forEach((tab) => tab.classList.toggle('paired', Boolean(split?.ids.includes(tab.dataset.tabId))));
 }
 
@@ -45,6 +46,7 @@ function closeSplit() {
 }
 
 const toggleSplit = () => (splitShown() ? closeSplit() : openSplit());
+document.addEventListener('DOMContentLoaded', () => $('split-btn').addEventListener('click', toggleSplit));
 
 function swapSplit() {
     split.ids.reverse();

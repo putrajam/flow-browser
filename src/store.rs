@@ -16,12 +16,12 @@ fn defaults() -> Value {
     json!({
         "language": "", "translateTo": "", "theme": "system", "accent": "", "tint": "", "radius": "bulat", "density": "lega", "font": "inter", "uiScale": 100,
         "tabPosition": "atas", "tabWidth": 190, "sideWidth": 210, "sideAuto": true, "bookmarkBarVisible": true, "bookmarkIconsOnly": false,
-        "showHome": false, "showProfile": false, "showLogins": true, "showDownloads": true, "showName": false, "showMemory": false, "showExtensions": true, "showVideo": true, "showReload": true, "showForward": true, "showStar": true, "showTranslate": true, "showTools": true, "addressStyle": "sorot",
+        "showHome": false, "showProfile": false, "showLogins": true, "showDownloads": true, "showName": false, "showMemory": false, "showExtensions": true, "showVideo": true, "showReload": true, "showForward": true, "showStar": true, "showTranslate": true, "showSplit": true, "showTools": true, "addressStyle": "sorot",
         "tabShape": "kapsul", "newTabPlace": "akhir", "addressAlign": "tengah", "tabClose": "sentuh",
         "searchEngine": "google", "customSearch": "", "suggestEngine": "", "suggestHistory": true, "suggestBookmarks": true, "suggestTabs": true, "autofill": true, "askDefault": true, "askDefaultAfter": 0, "showTabList": true, "homepage": "", "searchSuggest": true, "seenVersion": "", "bangs": true, "customBangs": [], "aiProvider": "gemini", "customAi": "",
         "homeGreeting": "", "homeClock": true, "homeClock24": true, "homeNote": true, "homeSites": true, "homeTitle": true,
         "homeBackground": "tegel", "homeDim": 30, "homeLayout": "tengah", "homeApps": "google", "homeStamp": 0, "homeRecent": true, "homeIconSize": "sedang", "homeSearchShape": "bulat",
-        "restoreMode": "tanya", "sleepMinutes": 5, "sleepMinimized": true, "saveMemory": true, "forceDark": false, "defaultZoom": 1.0, "zoomLevels": {},
+        "restoreMode": "tanya", "sleepMinutes": 5, "sleepMinimized": true, "saveMemory": true, "saveDisk": false, "useGpu": true, "forceDark": false, "defaultZoom": 1.0, "zoomLevels": {},
         "adblockEnabled": true, "filterLists": true, "adblockAllow": [], "adblockExtra": [], "blockedSites": [],
         "focusMinutes": 25, "focusStrict": false, "focusSites": ["youtube.com", "instagram.com", "tiktok.com", "facebook.com", "x.com", "reddit.com", "netflix.com"],
         "shortcuts": {}, "windMinutes": 10, "agentAccess": false, "memoryLimit": 0, "keepAwake": [], "stopAutoplay": false, "dnsServer": "", "dnsStrict": false, "downloadLanes": 8, "downloadDirectory": "", "askWhereToSave": false, "autoUpdate": true

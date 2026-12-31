@@ -734,7 +734,6 @@ Periksa	检查
 Dipakai sekarang	现已使用中
 Menghitung...	正在计算...
 Ringankan	释放内存
-{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	{0}适用于所有窗口和标签页。 Lighten 卸载其他标签页而不关闭它们。
 Belum bisa dihitung.	还无法测量。
 Grafis dan game 3D	图形和 3D 游戏
 Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	查看使用的是什么显卡以及是否可以运行3D游戏。
@@ -885,8 +884,6 @@ Performa	性能
 Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	风扇旋转的速度：节省内存、平衡或全功率。
 Kecepatan kipas	风扇转速
 Keadaan sekarang	目前状态
-Tab paling berat	使用最多内存的标签页
-Memori tiap tab, dari yang terbesar.	每个标签页的内存，最大的在前。
 Atur sendiri	手动设置
 Tidurkan tab	让标签页进入睡眠状态
 Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	标签页闲置一段时间后会停止使用处理器。播放声音、上传或可能发送通知的标签页继续运行。
@@ -1290,7 +1287,18 @@ Ikon tiap login	每次登录的图标
 Muncul di samping menu saat satu situs dibuka dengan beberapa login.	当使用多个登录名打开站点时，将显示在菜单旁边。
 Buka dulu situsnya di tab biasa.	首先在常规标签页中打开该网站。
 Login di tab ini	此标签页中使用的帐户
-Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	一个站点，多个帐户：右键单击一个标签页，然后选择“通过登录名打开” 2. 一个配置文件中最多三个登录名，每个标签页都有自己的登录名。扩展程序仅在主登录中运行。
-Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	每个打开的登录名在菜单旁边都有自己的彩色图标，与其标签页上的数字相匹配。
-Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	如果您有多个个人资料，则每个个人资料现在都有自己的任务栏按钮及其个人资料图片。
-Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	三点菜单中的按钮现在是方形的，并且有一个书签按钮。
+Layar terbagi (Ctrl+Shift+D)	分屏（Ctrl+Shift+D）
+Dua halaman berdampingan. Ctrl+Shift+D tetap jalan.	两页并排。 Ctrl+Shift+D 仍然有效。
+Rincian	细节
+Akselerasi perangkat keras	硬件加速
+Matikan kalau video buram atau situs tampil rusak. Game 3D jadi berat. Berlaku setelah dibuka ulang.	如果视频看起来模糊或网站看起来损坏，请关闭。 3D游戏会很慢。重新启动后适用。
+Kurangi tulisan ke SSD	减少SSD写入
+Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah dibuka bisa lebih lama dimuat. Berlaku setelah dibuka ulang.	站点缓存保留在内存中，并在 Flow 关闭时消失，因此您之前访问过的站点可能加载速度较慢。重新启动后适用。
+{0} dari batas memori. Aplikasi Flow {1}, sisanya mesin web.	内存限制的{0}。 Flow 应用程序使用{1}，其余部分是网络引擎。
+{0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	此计算机内存的{0}。 Flow 应用程序使用{1}，其余部分是网络引擎。
+Tab tidur: {0}. Belum dimuat: {1}.	标签页休眠： {0}。未加载： {1}。
+Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	硬件加速关闭，所以 3D 游戏会很慢。下面将其打开。
+Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	分屏有一个工具栏按钮：单击一下即可并排显示两个页面，再单击一下即可结束。
+Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	自动隐藏的侧标签现在可以顺利打开和关闭。
+Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	加载新标签页时，其占位符已经具有您设置的新标签页页的形状。
+Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	设置、性能：内存量表、减少 SSD 写入的选项以及可以关闭的硬件加速。

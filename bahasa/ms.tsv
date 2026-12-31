@@ -734,7 +734,6 @@ Periksa	Semak
 Dipakai sekarang	Menggunakannya sekarang
 Menghitung...	Mengira...
 Ringankan	Kosongkan memori
-{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	{0} untuk semua tetingkap dan tab. Lepaskan tab lain secara perlahan tanpa menutupnya.
 Belum bisa dihitung.	Belum boleh mengiranya.
 Grafis dan game 3D	Grafik dan permainan 3D
 Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	Lihat kad grafik yang digunakan dan sama ada permainan 3D boleh dijalankan.
@@ -885,8 +884,6 @@ Performa	Prestasi
 Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	Sejauh mana kipas adalah: cekap memori, seimbang atau kuasa penuh.
 Kecepatan kipas	Kelajuan kipas
 Keadaan sekarang	Status semasa
-Tab paling berat	Tab menggunakan paling banyak memori
-Memori tiap tab, dari yang terbesar.	Memori untuk setiap tab, daripada terbesar.
 Atur sendiri	Tetapan manual
 Tidurkan tab	Letakkan tab untuk tidur
 Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	Tab yang sudah lama tidak dibuka berhenti menggunakan pemproses. Mereka yang bercakap, memuat naik, atau boleh memberikan berita akan diteruskan.
@@ -1290,7 +1287,18 @@ Ikon tiap login	Ikon untuk setiap log masuk
 Muncul di samping menu saat satu situs dibuka dengan beberapa login.	Muncul di sebelah menu apabila satu tapak dibuka dengan berbilang log masuk.
 Buka dulu situsnya di tab biasa.	Mula-mula buka tapak dalam tab biasa.
 Login di tab ini	Akaun yang digunakan dalam tab ini
-Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	Satu tapak, berbilang akaun: klik kanan tab, kemudian pilih Buka dengan log masuk ke-2. Maksimum tiga log masuk dalam satu profil, setiap tab mempunyai log masuk sendiri. Sambungan hanya berjalan pada log masuk utama.
-Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	Setiap log masuk terbuka mempunyai ikon berwarna sendiri di sebelah menu, warna yang sama dengan nombor pada tab.
-Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	Jika anda mempunyai berbilang profil, setiap profil kini mempunyai butang sendiri pada bar tugas, dengan gambar profilnya.
-Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	Butang dalam menu tiga titik kini berbentuk segi empat sama, dan terdapat butang Penanda Halaman.
+Layar terbagi (Ctrl+Shift+D)	Pisahkan skrin (Ctrl+Shift+D)
+Dua halaman berdampingan. Ctrl+Shift+D tetap jalan.	Dua muka surat bersebelahan. Ctrl+Shift+D terus berjalan.
+Rincian	Butiran
+Akselerasi perangkat keras	Pecutan perkakasan
+Matikan kalau video buram atau situs tampil rusak. Game 3D jadi berat. Berlaku setelah dibuka ulang.	Matikannya jika video itu kabur atau tapak kelihatan rosak. Permainan 3D adalah sukar. Sah selepas dibuka semula.
+Kurangi tulisan ke SSD	Kurangkan menulis kepada SSD
+Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah dibuka bisa lebih lama dimuat. Berlaku setelah dibuka ulang.	Cache tapak hanya dalam ingatan dan hilang apabila Flow ditutup, jadi tapak yang telah dibuka mungkin mengambil masa yang lebih lama untuk dimuatkan. Sah selepas dibuka semula.
+{0} dari batas memori. Aplikasi Flow {1}, sisanya mesin web.	{0} had ingatan. Aplikasi Flow {1}, enjin web yang lain.
+{0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	{0} daripada ingatan komputer. Aplikasi Flow {1}, enjin web yang lain.
+Tab tidur: {0}. Belum dimuat: {1}.	Tab tidur: {0}. Belum dimuatkan: {1}.
+Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	Pecutan perkakasan dimatikan, jadi permainan 3D akan menjadi berat. Hidupkannya di bawah.
+Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	Butang skrin belah berada dalam bar alat: dua halaman bersebelahan dengan satu klik, klik sekali lagi untuk tamat.
+Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	Tab sisi tutup sendiri kini mengembang dan ditutup dengan lancar.
+Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	Selagi tab baharu dimuatkan, garis besarnya akan sama dengan tab baharu pilihan anda.
+Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	Tetapan, Prestasi: kipas meter memori, pilihan untuk mengurangkan tulis ke SSD, dan pecutan perkakasan yang boleh dimatikan.

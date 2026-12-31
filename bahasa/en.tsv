@@ -734,7 +734,6 @@ Periksa	Check
 Dipakai sekarang	In use now
 Menghitung...	Counting...
 Ringankan	Lighten
-{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	{0} for all windows and tabs. Lighten unloads other tabs without closing them.
 Belum bisa dihitung.	Cannot be measured yet.
 Grafis dan game 3D	Graphics and 3D games
 Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	See which graphics card is used and whether 3D games can run.
@@ -885,8 +884,6 @@ Performa	Performance
 Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	How fast the fan spins: save memory, balanced, or full power.
 Kecepatan kipas	Fan speed
 Keadaan sekarang	Right now
-Tab paling berat	Heaviest tabs
-Memori tiap tab, dari yang terbesar.	Memory per tab, largest first.
 Atur sendiri	Set it yourself
 Tidurkan tab	Put tabs to sleep
 Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	Tabs left alone for a while stop using the processor. Tabs that play sound, upload, or may send notifications keep running.
@@ -1290,7 +1287,18 @@ Ikon tiap login	Icon for each login
 Muncul di samping menu saat satu situs dibuka dengan beberapa login.	Appears next to the menu when a site is open with more than one login.
 Buka dulu situsnya di tab biasa.	Open the site in a regular tab first.
 Login di tab ini	Login in this tab
-Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	One site, several accounts: right-click a tab and choose Open with login 2. Up to three logins in one profile, each tab with its own. Extensions run only in the main login.
-Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	Each open login has its own colored icon next to the menu, matching the number on its tab.
-Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	If you have more than one profile, each one now has its own taskbar button with its profile picture.
-Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	The buttons in the three-dot menu are now square, and there is a Bookmark button.
+Layar terbagi (Ctrl+Shift+D)	Split screen (Ctrl+Shift+D)
+Dua halaman berdampingan. Ctrl+Shift+D tetap jalan.	Two pages side by side. Ctrl+Shift+D still works.
+Rincian	Details
+Akselerasi perangkat keras	Hardware acceleration
+Matikan kalau video buram atau situs tampil rusak. Game 3D jadi berat. Berlaku setelah dibuka ulang.	Turn off if videos look blurry or sites look broken. 3D games will be slow. Applies after a restart.
+Kurangi tulisan ke SSD	Reduce SSD writes
+Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah dibuka bisa lebih lama dimuat. Berlaku setelah dibuka ulang.	The site cache stays in memory and is gone when Flow closes, so sites you visited before may load more slowly. Applies after a restart.
+{0} dari batas memori. Aplikasi Flow {1}, sisanya mesin web.	{0} of the memory limit. The Flow app uses {1}, the rest is the web engine.
+{0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	{0} of this computer's memory. The Flow app uses {1}, the rest is the web engine.
+Tab tidur: {0}. Belum dimuat: {1}.	Tabs asleep: {0}. Not loaded: {1}.
+Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	Hardware acceleration is off, so 3D games will be slow. Turn it on below.
+Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	Split screen has a toolbar button: two pages side by side in one click, and another click ends it.
+Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	The auto-hiding side tabs now open and close smoothly.
+Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	While a new tab loads, its placeholder already has the shape of the new tab page you set up.
+Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	Settings, Performance: a memory gauge, an option to reduce SSD writes, and hardware acceleration you can turn off.

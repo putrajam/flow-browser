@@ -734,7 +734,6 @@ Periksa	Priksa
 Dipakai sekarang	Gunakake saiki
 Menghitung...	Ngitung...
 Ringankan	Mbebasake memori
-{0} untuk semua jendela dan tab. Ringankan melepas tab lain tanpa menutupnya.	{0} kanggo kabeh jendhela lan tab. Bukak tab liyane tanpa nutup.
 Belum bisa dihitung.	Durung bisa ngitung.
 Grafis dan game 3D	Grafis lan game 3D
 Lihat kartu grafis yang dipakai dan apakah game 3D bisa jalan.	Deleng kertu grafis sing digunakake lan apa game 3D bisa mlaku.
@@ -885,8 +884,6 @@ Performa	Kinerja
 Seberapa kencang kipasnya: hemat memori, seimbang, atau tenaga penuh.	Sepira cepet kipas: memori efisien, imbang, utawa daya lengkap.
 Kecepatan kipas	Rikat kipas
 Keadaan sekarang	Status saiki
-Tab paling berat	Tab nggunakake memori paling
-Memori tiap tab, dari yang terbesar.	Memori kanggo saben tab, saka paling gedhe.
 Atur sendiri	Setelan manual
 Tidurkan tab	Sijine tab kanggo turu
 Tab yang lama tidak dibuka berhenti memakai prosesor. Yang bersuara, sedang mengunggah, atau boleh memberi kabar tetap jalan.	Tab sing wis suwe ora dibukak mandheg nggunakake prosesor. Sing ngomong, ngunggah, utawa bisa menehi kabar bakal terus.
@@ -1290,7 +1287,18 @@ Ikon tiap login	Ikon kanggo saben login
 Muncul di samping menu saat satu situs dibuka dengan beberapa login.	Katon ing jejere menu nalika siji situs dibukak kanthi pirang-pirang login.
 Buka dulu situsnya di tab biasa.	Pisanan mbukak situs ing tab normal.
 Login di tab ini	Akun sing digunakake ing tab iki
-Satu situs, beberapa akun: klik kanan tab, lalu pilih Buka dengan login ke-2. Maksimal tiga login dalam satu profil, tiap tab punya login sendiri. Extension hanya jalan di login utama.	Siji situs, pirang-pirang akun: klik-tengen ing tab kasebut, banjur pilih Open with 2nd login. Maksimal telung login ing siji profil, saben tab duwe login dhewe. Ekstensi mung mlaku ing login utama.
-Tiap login yang terbuka punya ikon berwarna sendiri di samping menu, sama dengan warna nomor di tabnya.	Saben mlebu mbukak duwe lambang colored dhewe ing jejere menu, werna padha karo nomer ing tab.
-Kalau kamu punya beberapa profil, tiap profil sekarang punya tombol sendiri di taskbar, dengan gambar profilnya.	Yen sampeyan duwe pirang-pirang profil, saben profil saiki duwe tombol dhewe ing taskbar, kanthi gambar profil.
-Tombol di menu titik tiga sekarang kotak, dan ada tombol Bookmark.	Tombol ing menu telung titik saiki kothak, lan ana tombol Bookmark.
+Layar terbagi (Ctrl+Shift+D)	Layar pamisah (Ctrl+Shift+D)
+Dua halaman berdampingan. Ctrl+Shift+D tetap jalan.	Loro kaca sisih dening sisih. Ctrl+Shift+D terus mlaku.
+Rincian	Rincian
+Akselerasi perangkat keras	Akselerasi hardware
+Matikan kalau video buram atau situs tampil rusak. Game 3D jadi berat. Berlaku setelah dibuka ulang.	Pateni yen video burem utawa situs katon rusak. Game 3D iku angel. Valid sawise mbukak maneh.
+Kurangi tulisan ke SSD	Ngurangi nulis menyang SSD
+Cache situs hanya di memori dan hilang saat Flow ditutup, jadi situs yang pernah dibuka bisa lebih lama dimuat. Berlaku setelah dibuka ulang.	Cache situs mung ana ing memori lan ilang nalika Flow ditutup, mula situs sing wis mbukak bisa uga butuh wektu luwih suwe kanggo mbukak. Valid sawise mbukak maneh.
+{0} dari batas memori. Aplikasi Flow {1}, sisanya mesin web.	{0} watesan memori. Aplikasi Flow {1}, mesin web liyane.
+{0} dari memori komputer. Aplikasi Flow {1}, sisanya mesin web.	{0} saka memori komputer. Aplikasi Flow {1}, mesin web liyane.
+Tab tidur: {0}. Belum dimuat: {1}.	Tab turu: {0}. Durung dimuat: {1}.
+Akselerasi perangkat keras dimatikan, jadi game 3D akan berat. Nyalakan di bawah.	Akselerasi hardware dipateni, dadi game 3D bakal abot. Nguripake ing ngisor iki.
+Tombol layar terbagi ada di toolbar: dua halaman berdampingan dengan sekali klik, klik lagi untuk mengakhiri.	Tombol layar pamisah ana ing toolbar: loro kaca sisih karo siji klik, klik maneh kanggo mungkasi.
+Tab samping yang menutup sendiri sekarang melebar dan menutup dengan halus.	Tab sisih sing nutup dhewe saiki nggedhekake lan nutup kanthi lancar.
+Selama tab baru dimuat, kerangkanya sudah sama bentuknya dengan tab baru pilihanmu.	Anggere tab anyar dimuat, outline bakal padha karo tab anyar sing dipilih.
+Pengaturan, Performa: kipas pengukur memori, pilihan mengurangi tulisan ke SSD, dan akselerasi perangkat keras yang bisa dimatikan.	Setelan, Kinerja: penggemar meter memori, pilihan kanggo nyuda nulis menyang SSD, lan akselerasi hardware sing bisa dipateni.
